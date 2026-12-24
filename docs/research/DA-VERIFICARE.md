@@ -11,9 +11,9 @@ di `core/12-normativa-aggiornamento.md`.
 | Tipo | Significato | Voci |
 |---|---|---|
 | senza record | affermazione che nessun record del registro copre | 21 |
-| record aperto | il record esiste ma il suo stato è `da verificare` | 28 |
-| una sola lettura | record letto da un solo lettore | 1 |
-| **Totale** | | **50** |
+| record aperto | il record esiste ma il suo stato è `da verificare` | 31 |
+| una sola lettura | record letto da un solo lettore | 3 |
+| **Totale** | | **55** |
 
 ## 1. Marcatori aperti nella skill
 
@@ -39,32 +39,37 @@ di `core/12-normativa-aggiornamento.md`.
 | `core/10-principi-e-normativa.md:64` | una sola lettura | ISA-014 | . |
 | `core/10-principi-e-normativa.md:79` | record aperto | GIU-010 | / Francia / Soglie di nomina del commissaire aux comptes e numerazione degli articoli dopo la ricodificazione: **non verificate su fonte primaria**… |
 | `core/10-principi-e-normativa.md:80` | record aperto | GIU-012 | / USA / Il PCAOB vigila sulle revisioni delle società quotate e dei broker-dealer registrati presso la SEC: i suoi principi riguardano gli emittent… |
-| `core/11-organo-di-controllo.md:78` | record aperto | SOC-034 | (già art. 2409)» e segnala il punto aperto; |
-| `core/11-organo-di-controllo.md:81` | record aperto | CCII-018 | . |
-| `core/11-organo-di-controllo.md:207` | senza record | — | / `VIG` / Sola vigilanza / art. 2396-quinquies c.c. (già art. 2403 c.c., prima del D.Lgs. 47/2026) / legalità, corretta amministrazione, adeguatezz… |
-| `core/11-organo-di-controllo.md:227` | record aperto | SOC-034 | ss. è un'interpretazione, non testo di legge. |
-| `core/11-organo-di-controllo.md:242` | record aperto | ISA-021 | - [ ] Il sindaco-revisore è soggetto al controllo della qualità (art. 20 D.Lgs. 39/2010); sistema di gestione della qualità dello studio: regole it… |
-| `core/11-organo-di-controllo.md:246` | senza record | — | - [ ] Se `REV`/`VIG+REV`: incarico conferito dall'assemblea su proposta motivata dell'organo di controllo, corrispettivo fissato per l'intera durat… |
-| `core/11-organo-di-controllo.md:247` | senza record | — | - [ ] Passaggio di consegne con l'organo o il revisore uscente: verbali, rilievi aperti, carte rilevanti, saldi di apertura. |
-| `core/11-organo-di-controllo.md:248` | senza record | — | - [ ] Antiriciclaggio: obblighi del professionista valutati per l'incarico. |
-| `core/11-organo-di-controllo.md:269` | senza record | — | disciplina della revisione legale si fanno nella stessa |
-| `core/11-organo-di-controllo.md:297` | senza record | — | in §7), uso del contante rispetto ai limiti di legge. |
-| `core/11-organo-di-controllo.md:313` | senza record | — | - compensazioni: esistenza del credito, limiti, eventuale visto di conformità; |
-| `core/11-organo-di-controllo.md:445` | senza record | — | ; libro delle adunanze e deliberazioni del collegio |
-| `core/11-organo-di-controllo.md:449` | senza record | — | , coerenza tra delibere e informazioni ricevute. |
-| `core/11-organo-di-controllo.md:455` | senza record | — | - informativa periodica degli organi delegati ricevuta; |
-| `core/11-organo-di-controllo.md:563` | record aperto | SOC-034 | ; |
-| `core/11-organo-di-controllo.md:564` | senza record | — | 7. impugnazione delle delibere e azione di responsabilità nei casi di legge. |
-| `core/11-organo-di-controllo.md:620` | record aperto | CCII-018 | «art. 2396-quinquies c.c. (già art. 2403)». |
-| `core/11-organo-di-controllo.md:662` | record aperto | CCII-023 | del 2019: nel testo vigente non compaiono; |
-| `core/11-organo-di-controllo.md:664` | senza record | — | di inerzia, dell'organo; |
-| `core/11-organo-di-controllo.md:671` | record aperto | ISA-020 | MEF/RGS: falla controllare all'utente. |
-| `core/11-organo-di-controllo.md:712` | senza record | — | / Relazione di revisione (`REV`, `VIG+REV`) / art. 14, c. 2, D.Lgs. 39/2010 (contenuto) / stesso deposito: termine non in registro / / |
-| `core/11-organo-di-controllo.md:724` | senza record | — | - scambio di informazioni con il revisore esterno, se `VIG`; |
-| `core/11-organo-di-controllo.md:740` | senza record | — | eventuale sottoscrizione delle dichiarazioni fiscali; |
-| `core/11-organo-di-controllo.md:782` | senza record | — | ; |
-| `core/11-organo-di-controllo.md:794` | record aperto | ISA-019 | . Le |
-| `core/11-organo-di-controllo.md:845` | senza record | — | `core/12` per costruirne il registro prima di operare. |
+| `core/11-organo-di-controllo.md:69` | una sola lettura | SOC-040 | all'esercizio in corso al 29-04-2026; |
+| `core/11-organo-di-controllo.md:71` | record aperto | SOC-041 | gli incarichi in corso, non è verificato; |
+| `core/11-organo-di-controllo.md:81` | record aperto | SOC-034 | (già art. 2409)» e segnala il punto aperto; |
+| `core/11-organo-di-controllo.md:84` | record aperto | CCII-018 | . |
+| `core/11-organo-di-controllo.md:98` | una sola lettura | SOC-042, SOC-043 | . Ricontrolla prima dell'uso se sono passati i termini di `core/12` |
+| `core/11-organo-di-controllo.md:211` | senza record | — | / `VIG` / Sola vigilanza / art. 2396-quinquies c.c. (già art. 2403 c.c., prima del D.Lgs. 47/2026) / legalità, corretta amministrazione, adeguatezz… |
+| `core/11-organo-di-controllo.md:231` | record aperto | SOC-034 | ss. è un'interpretazione, non testo di legge. |
+| `core/11-organo-di-controllo.md:246` | record aperto | ISA-021 | - [ ] Il sindaco-revisore è soggetto al controllo della qualità (art. 20 D.Lgs. 39/2010); sistema di gestione della qualità dello studio: regole it… |
+| `core/11-organo-di-controllo.md:250` | senza record | — | - [ ] Se `REV`/`VIG+REV`: incarico conferito dall'assemblea su proposta motivata dell'organo di controllo, corrispettivo fissato per l'intera durat… |
+| `core/11-organo-di-controllo.md:251` | senza record | — | - [ ] Passaggio di consegne con l'organo o il revisore uscente: verbali, rilievi aperti, carte rilevanti, saldi di apertura. |
+| `core/11-organo-di-controllo.md:252` | senza record | — | - [ ] Antiriciclaggio: obblighi del professionista valutati per l'incarico. |
+| `core/11-organo-di-controllo.md:273` | senza record | — | disciplina della revisione legale si fanno nella stessa |
+| `core/11-organo-di-controllo.md:301` | senza record | — | in §7), uso del contante rispetto ai limiti di legge. |
+| `core/11-organo-di-controllo.md:317` | senza record | — | - compensazioni: esistenza del credito, limiti, eventuale visto di conformità; |
+| `core/11-organo-di-controllo.md:449` | senza record | — | ; libro delle adunanze e deliberazioni del collegio |
+| `core/11-organo-di-controllo.md:453` | senza record | — | , coerenza tra delibere e informazioni ricevute. |
+| `core/11-organo-di-controllo.md:459` | senza record | — | - informativa periodica degli organi delegati ricevuta; |
+| `core/11-organo-di-controllo.md:567` | record aperto | SOC-034 | ; |
+| `core/11-organo-di-controllo.md:568` | senza record | — | 7. impugnazione delle delibere e azione di responsabilità nei casi di legge. |
+| `core/11-organo-di-controllo.md:625` | record aperto | CCII-026 | non è nel registro. **Verbalizza la data |
+| `core/11-organo-di-controllo.md:628` | record aperto | CCII-018 | «art. 2396-quinquies c.c. (già art. 2403)». |
+| `core/11-organo-di-controllo.md:670` | record aperto | CCII-023 | del 2019: nel testo vigente non compaiono; |
+| `core/11-organo-di-controllo.md:672` | senza record | — | di inerzia, dell'organo; |
+| `core/11-organo-di-controllo.md:679` | record aperto | ISA-020 | MEF/RGS: falla controllare all'utente. |
+| `core/11-organo-di-controllo.md:720` | senza record | — | / Relazione di revisione (`REV`, `VIG+REV`) / art. 14, c. 2, D.Lgs. 39/2010 (contenuto) / stesso deposito: termine non in registro / / |
+| `core/11-organo-di-controllo.md:732` | senza record | — | - scambio di informazioni con il revisore esterno, se `VIG`; |
+| `core/11-organo-di-controllo.md:745` | record aperto | CCII-026 | registro; |
+| `core/11-organo-di-controllo.md:749` | senza record | — | eventuale sottoscrizione delle dichiarazioni fiscali; |
+| `core/11-organo-di-controllo.md:791` | senza record | — | ; |
+| `core/11-organo-di-controllo.md:803` | record aperto | ISA-019 | . Le |
+| `core/11-organo-di-controllo.md:854` | senza record | — | `core/12` per costruirne il registro prima di operare. |
 | `templates/wiki/organo-controllo/relazione-annuale-art-2429.md:46` | record aperto | ISA-019 | - **Principi di revisione osservati:** [versione ISA Italia adottata con determina MEF/RGS per l'esercizio — da controllare sulla fonte, non a memo… |
 | `templates/wiki/organo-controllo/relazione-annuale-art-2429.md:95` | senza record | — | - **Consensi dell'organo all'iscrizione di voci dell'attivo:** [non richiesti / dettaglio] |
 | `templates/wiki/organo-controllo/scadenziario.md:53` | senza record | — | / Relazione di revisione (se `REV` / `VIG+REV`) / disciplina della revisione legale / stesso deposito / / / / |
@@ -72,11 +77,12 @@ di `core/12-normativa-aggiornamento.md`.
 
 ## 2. Record del registro con stato `da verificare`
 
-Voci: 19.
+Voci: 22.
 
 | Record | Argomento | File |
 |---|---|---|
 | SOC-034 | Rinvio dell'art. 2477 a un articolo abrogato | `01-diritto-societario-organo-di-controllo.md` |
+| SOC-041 | Portata dell'art. 11, c. 10, per le società non quotate; incarichi in corso | `01-diritto-societario-organo-di-controllo.md` |
 | ISA-018 | Progetto ISA 500 (elementi probativi) | `02-principi-di-revisione.md` |
 | ISA-019 | Elenco delle determine MEF/RGS e versioni vigenti degli ISA Italia | `02-principi-di-revisione.md` |
 | ISA-020 | Adozione italiana di ISA 570 (Revised 2024), ISA 240 (Revised), ISA for LCE | `02-principi-di-revisione.md` |
@@ -87,6 +93,8 @@ Voci: 19.
 | OIC-022 | Sospensione degli ammortamenti e altri documenti non verificati | `03-oic-e-bilancio.md` |
 | CCII-018 | Rinvio dell'art. 25-octies all'art. 2403 c.c. | `04-codice-della-crisi.md` |
 | CCII-023 | Che fine hanno fatto gli "indici di allerta" del 2019 | `04-codice-della-crisi.md` |
+| CCII-026 | Tempestività della segnalazione per l'insolvenza e, per la crisi, dopo il sessantesimo giorno | `04-codice-della-crisi.md` |
+| CCII-027 | Testo dell'art. 25-octies anteriore al 28-09-2024 | `04-codice-della-crisi.md` |
 | ANA-001 | Soglie MAD di Nigrini (prima cifra, seconda cifra, prime due cifre) | `06-audit-analytics.md` |
 | ANA-008 | Evidenza su dati bancari: conformità "tipica" di ogni processo | `06-audit-analytics.md` |
 | ANA-009 | La regola attuale della skill ("χ² oltre soglia oppure due cifre con /Z/ > 2,5") | `06-audit-analytics.md` |

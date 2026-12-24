@@ -141,12 +141,12 @@
     "inCloudBundle": "index and quick-citation tables only",
     "registers": 8,
     "openRecords": {
-      "total": 19,
+      "total": 22,
       "byPrefix": {
-        "SOC": 1,
+        "SOC": 2,
         "ISA": 4,
         "OIC": 4,
-        "CCII": 2,
+        "CCII": 4,
         "ANA": 3,
         "AI": 3,
         "GIU": 2

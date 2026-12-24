@@ -933,11 +933,11 @@ Definisci in `piano-revisione.md`:
 
 - **Materialità complessiva:** base (utile, ricavi, attivo, patrimonio) e
   percentuale, con motivazione.
-- **Materialità di performance** (significatività operativa): percentuale di
-  prassi motivata in base al rischio; il principio impone solo di
-  determinarla. Intervallo di prassi e fonte in `core/05-carte-lavoro.md`
-  §9.1 [fonte: ANA-021]. «Materialità» in questa skill corrisponde alla
-  «significatività» dei principi di revisione.
+- **Significatività operativa (materialità di performance):** percentuale
+  motivata della complessiva, più bassa quanto più alto è il rischio. L'ISA
+  320 non fissa percentuali; intervallo di prassi (manuale CNDCEC): 60%–85%
+  [fonte: ANA-021]. Vedi `core/05`. «Materialità» in questa skill corrisponde
+  alla «significatività» dei principi di revisione.
 - **Soglia di rilevazione:** importo sotto il quale non si indaga, salvo pattern.
 - **Soglia di comunicazione:** importo sopra il quale si informa il management.
 - **Rivalutazione:** se cambiano i dati o il rischio.
@@ -2946,7 +2946,7 @@ Chi cita a memoria sbaglia articolo:
 
 | Regola | Fino al 28-04-2026 | **Dal 29-04-2026** | Fonte |
 |---|---|---|---|
-| Doveri di vigilanza (il testo nuovo aggiunge controllo interno e gestione dei rischi) | art. 2403 | **art. 2396-quinquies** | [fonte: SOC-002] |
+| Doveri di vigilanza (controllo interno e gestione dei rischi: menzione espressa solo nel nuovo articolo) | art. 2403 | **art. 2396-quinquies** | [fonte: SOC-002] |
 | Poteri: ispezioni, notizie, convocazione dell'assemblea per fatti gravi | art. 2406, c. 2 (convocazione); per il resto collocazione anteriore non riportata nel registro: `da verificare` | **art. 2396-sexies** (ispezioni individuali: art. 2403-bis) | [fonte: SOC-004, SOC-005] |
 | Riunione almeno ogni novanta giorni; verbale, quorum, dissenso | art. 2404 | **art. 2396-octies** | [fonte: SOC-006, SOC-007] |
 | Ineleggibilità e decadenza | art. 2399 c. 1 | **art. 2396-septies** (art. 2399: testo residuo) | [fonte: SOC-012] |
@@ -2982,10 +2982,13 @@ esaminando, non alla data di oggi, e scrivi quale hai usato.**
   numero è quello della colonna «fino al», ma prima di citarne il *contenuto*
   apri la versione dell'epoca (multivigenza di Normattiva, `core/12` §4).
 - **Questioni transitorie non risolte dal registro: non scegliere, scrivi
-  `da verificare`.** In particolare: la regola dell'art. 11, c. 10, del
-  decreto sulle relazioni riferite all'esercizio in corso al 29-04-2026 e la
-  sua portata per le società non quotate [fonte: SOC-001]; i due rinvii qui
-  sotto.
+  `da verificare`.** In particolare: l'art. 11, c. 10, del decreto dispone
+  che le informazioni dovute per i doveri dell'organo di controllo ai sensi
+  dell'art. 2396-quinquies siano fornite nelle relazioni riferite
+  all'esercizio in corso al 29-04-2026 [fonte: SOC-040 — una sola lettura];
+  se valga anche per le società non quotate, e se i nuovi articoli regolino
+  gli incarichi in corso, non è verificato [fonte: SOC-041 — da verificare];
+  restano aperti anche i due rinvii qui sotto [fonte: SOC-001].
 - Le Norme di comportamento CNDCEC vigenti (dicembre 2024) citano ancora gli
   artt. 2403 e 2404: i contenuti restano utilizzabili, i riferimenti di legge
   vanno tradotti [fonte: SOC-035, SOC-037].
@@ -3010,7 +3013,8 @@ documenta lo spostamento; «stesso articolo» significa che la riforma del
 versione dell'epoca). **La data in «Verificato» riguarda la sola colonna
 «Dal 29-04-2026»**: il registro non ha riletto i testi anteriori, quindi la
 colonna «Fino al» dà il numero dell'articolo, non la garanzia del suo
-contenuto. Ricontrolla prima dell'uso se sono passati i termini di `core/12`
+contenuto; fanno eccezione i vecchi artt. 2403 e 2404, letti una volta
+[fonte: SOC-042, SOC-043 — una sola lettura]. Ricontrolla prima dell'uso se sono passati i termini di `core/12`
 §5.
 
 | Regola | Fino al 28-04-2026 | Dal 29-04-2026 | Record | Verificato |
@@ -3018,15 +3022,15 @@ contenuto. Ricontrolla prima dell'uso se sono passati i termini di `core/12`
 | L'organo si riunisce almeno ogni novanta giorni | art. 2404 c.c. | art. 2396-octies, c. 1, c.c. | SOC-006 | 2026-12-24 |
 | Verbale di ogni riunione, trascritto nel libro e sottoscritto; quorum; dissenso | art. 2404 c.c. | art. 2396-octies c.c., commi successivi al primo | SOC-007 | 2026-12-24 |
 | Libro delle adunanze e deliberazioni del collegio sindacale | stesso articolo | art. 2421, c. 1, n. 5, c.c. | SOC-028 | 2026-12-24 |
-| Doveri di vigilanza: legge e statuto, corretta amministrazione, adeguatezza e funzionamento degli assetti; dal 29-04-2026 anche sistema di controllo interno e di gestione dei rischi | art. 2403 c.c. — senza controllo interno e gestione dei rischi, novità del testo nuovo; resto del testo dell'epoca non riletto nel registro: `da verificare` | art. 2396-quinquies, c. 1, c.c. | SOC-002 | 2026-12-24 |
+| Doveri di vigilanza: legge e statuto, corretta amministrazione, adeguatezza e concreto funzionamento dell'assetto organizzativo, amministrativo e contabile; dal 29-04-2026 il testo nomina anche il sistema di controllo interno e di gestione dei rischi e il coordinamento delle sue funzioni (menzione espressa solo nel nuovo articolo) | art. 2403 c.c. | art. 2396-quinquies, c. 1, c.c. | SOC-002, SOC-042 (una sola lettura) | 2026-12-24 |
 | Poteri di ispezione, richiesta di notizie, convocazione dell'assemblea | convocazione per fatti gravi: art. 2406, c. 2, c.c.; resto: `da verificare` | art. 2396-sexies c.c. | SOC-004 | 2026-12-24 |
 | Ispezioni individuali e ausiliari | stesso articolo | art. 2403-bis c.c. | SOC-005 | 2026-12-24 |
 | Obbligo di assistere a consigli, assemblee, comitato esecutivo; decadenza | stesso articolo | art. 2405 c.c. | SOC-009 | 2026-12-24 |
-| Decadenza per due assenze ingiustificate alle riunioni del collegio in un esercizio | `da verificare` (collocazione anteriore non nel registro) | art. 2404 c.c. | SOC-008 | 2026-12-24 |
+| Decadenza per due assenze ingiustificate alle riunioni del collegio in un esercizio | art. 2404 c.c. (testo dell'epoca, con i novanta giorni) | art. 2404 c.c. | SOC-008, SOC-043 (una sola lettura) | 2026-12-24 |
 | Relazione all'assemblea: risultati, attività svolta, osservazioni e proposte | art. 2429, c. 2, c.c. | art. 2429, c. 2, c.c.; art. 2396-quinquies, c. 2, c.c. | SOC-025, SOC-002 | 2026-12-24 |
 | Bilancio comunicato all'organo almeno trenta giorni prima dell'assemblea | stesso articolo | art. 2429, c. 1, c.c. | SOC-024 | 2026-12-24 |
 | Bilancio e relazioni depositati in sede nei quindici giorni prima dell'assemblea | stesso articolo | art. 2429, c. 3, c.c. | SOC-025 | 2026-12-24 |
-| Assemblea entro 120 giorni dalla chiusura; fino a 180 se lo statuto lo prevede (consolidato o particolari esigenze) | stesso articolo | art. 2364, c. 2, c.c.; s.r.l.: art. 2478-bis, c. 1, c.c. | SOC-026, SOC-029 | 2026-12-24 |
+| Assemblea entro 120 giorni dalla chiusura; fino a 180 solo se lo statuto lo prevede e la società è tenuta al consolidato o lo richiedono particolari esigenze di struttura e oggetto | stesso articolo | art. 2364, c. 2, c.c.; s.r.l.: art. 2478-bis, c. 1, c.c. | SOC-026, SOC-029 | 2026-12-24 |
 | Deposito al registro delle imprese entro trenta giorni dall'approvazione | stesso articolo | art. 2435, c. 1, c.c.; s.r.l.: art. 2478-bis, c. 2, c.c. | SOC-027, SOC-029 | 2026-12-24 |
 | S.r.l.: nomina obbligatoria (consolidato; controllo di società obbligata alla revisione; uno dei limiti 4 mln attivo / 4 mln ricavi / 20 dipendenti medi superato per due esercizi consecutivi) | stesso articolo | art. 2477, c. 2, c.c. | SOC-030 | 2026-12-24 |
 | S.r.l.: cessazione dell'obbligo dopo tre esercizi; nomina entro trenta giorni | stesso articolo | art. 2477, c. 3 e 5, c.c. | SOC-031 | 2026-12-24 |
@@ -3034,10 +3038,10 @@ contenuto. Ricontrolla prima dell'uso se sono passati i termini di `core/12`
 | Tetto di responsabilità dei sindaci: 15 / 12 / 10 volte il compenso annuo secondo lo scaglione; non in caso di dolo | stesso articolo dal 12-04-2025; testo anteriore non letto: `da verificare` | art. 2407, c. 2, c.c. | SOC-016, SOC-017 | 2026-12-24 |
 | Prescrizione: cinque anni dal deposito della relazione ex art. 2429 | stesso articolo dal 12-04-2025; testo anteriore non letto: `da verificare` | art. 2407, c. 4, c.c. | SOC-018 | 2026-12-24 |
 | Segnalazione scritta e motivata di crisi o insolvenza all'organo amministrativo, da organo di controllo **e** revisore; termine fino a trenta giorni per riferire | stesso articolo dal 28-09-2024; prima: `da verificare` | art. 25-octies, c. 1, CCII | CCII-011 | 2026-12-24 |
-| Segnalazione sempre tempestiva se entro sessanta giorni dalla conoscenza della crisi (non dell'insolvenza); soglia di sicurezza, non termine | stesso articolo dal 28-09-2024; prima: `da verificare` | art. 25-octies, c. 2, CCII | CCII-012 | 2026-12-24 |
+| La legge non fissa una scadenza per segnalare; segnalazione in ogni caso considerata tempestiva se interviene entro sessanta giorni dalla conoscenza della crisi (soglia di sicurezza, non scadenza; non prevista per l'insolvenza) | stesso articolo dal 28-09-2024; prima: `da verificare` (CCII-027) | art. 25-octies, c. 2, CCII | CCII-012 | 2026-12-24 |
 | Soglie di segnalazione dei creditori pubblici (INPS, INAIL, Agenzia delle entrate, AdER) | stesso articolo | art. 25-novies, c. 1, CCII | CCII-013 … CCII-016 | 2026-12-24 |
 | Assetti organizzativi, amministrativi e contabili adeguati (dovere degli amministratori) | stesso articolo | art. 2086, c. 2, c.c. | CCII-001 | 2026-12-24 |
-| Vigilanza dell'organo sugli assetti (dal 29-04-2026 compreso il sistema di controllo interno e di gestione dei rischi) | art. 2403 c.c. — testo dell'epoca non riletto nel registro: `da verificare` | art. 2396-quinquies, c. 1, c.c. | CCII-024 | 2026-12-24 |
+| Vigilanza dell'organo sugli assetti | art. 2403 c.c. | art. 2396-quinquies, c. 1, c.c. | CCII-024 | 2026-12-24 |
 | Segnali di crisi | stesso articolo | art. 3, c. 4, CCII | CCII-005 … CCII-008 | 2026-12-24 |
 | Denunzia dei soci all'organo | art. 2408 c.c. | art. 2396-ter c.c. | SOC-021 | 2026-12-24 |
 | Denunzia al tribunale, anche su richiesta dell'organo | art. 2409 c.c. | art. 2396-quater c.c. | SOC-022 | 2026-12-24 |
@@ -3529,11 +3533,15 @@ trenta giorni** entro cui gli amministratori riferiscono sulle iniziative
 [fonte: CCII-011]. Il presupposto è la crisi o l'insolvenza, non il semplice
 squilibrio [fonte: CCII-011, CCII-020].
 
-**Tempestività.** La segnalazione è sempre tempestiva se interviene **entro
-sessanta giorni** dalla conoscenza della crisi; segnalazione tempestiva e
-vigilanza sulle trattative sono valutate per attenuare o escludere la
+**Tempestività.** La legge non fissa una scadenza per segnalare: chiede una
+segnalazione tempestiva. La segnalazione è **in ogni caso considerata
+tempestiva se interviene entro sessanta giorni** dalla conoscenza della
+crisi; per l'insolvenza questa soglia non è prevista. Segnalazione tempestiva
+e vigilanza sulle trattative sono valutate per attenuare o escludere la
 responsabilità (art. 25-octies, c. 2, CCII) [fonte: CCII-012]. I sessanta
-giorni sono una soglia di sicurezza, non una decadenza: **verbalizza la data
+giorni sono una soglia di sicurezza, non una scadenza; come si valuti la
+tempestività per l'insolvenza, e per la crisi dopo il sessantesimo giorno,
+non è nel registro [fonte: CCII-026 — da verificare]. **Verbalizza la data
 in cui l'organo ha avuto conoscenza della crisi**. Durante le trattative il
 dovere di vigilanza resta fermo: il testo rinvia ancora all'art. 2403; cita
 «art. 2396-quinquies c.c. (già art. 2403)» [fonte: CCII-018 — da verificare].
@@ -3611,7 +3619,7 @@ calcolo:
 - pianifica con margine (data prevista prima della data limite): la data
   limite è un massimo, non un appuntamento;
 - se statuto o regolamento fissano un intervallo più breve, vale quello
-  (deduzione della skill, non testo di legge);
+  (deduzione da «almeno», non testo espresso);
 - oggi > data limite → dillo subito, prima di ogni altra cosa, e proponi la
   prima data utile. Non retrodatare mai un verbale.
 - scrivi sempre il calcolo: «ultima 2026-03-12 + 90 gg = 2026-06-10».
@@ -3647,12 +3655,13 @@ La rinuncia ai termini da parte dei sindaci è prassi, non testo di legge
   (art. 2400 c.c.) [fonte: SOC-013];
 - s.r.l.: verifica annuale delle soglie di nomina sugli ultimi due e tre
   esercizi (art. 2477 c.c.) [fonte: SOC-030, SOC-031];
-- se crisi o insolvenza nota: segnalazione scritta e motivata, con termine
-  agli amministratori non superiore a trenta giorni [fonte: CCII-011]; per la
-  **sola crisi** la segnalazione è sempre tempestiva se interviene entro
-  sessanta giorni dalla conoscenza — soglia di sicurezza, non termine: oltre,
-  la tempestività si valuta in concreto; per l'insolvenza la legge non indica
-  i sessanta giorni [fonte: CCII-012];
+- se crisi nota: segnalazione tempestiva, in ogni caso tale se entro sessanta
+  giorni dalla conoscenza della crisi (soglia di sicurezza, non scadenza; non
+  prevista per l'insolvenza); termine dato agli amministratori per riferire,
+  fino a trenta giorni [fonte: CCII-011, CCII-012];
+- se insolvenza nota: stessa segnalazione scritta e motivata [fonte: CCII-011];
+  la legge non fissa una scadenza e come si valuti la tempestività non è nel
+  registro [fonte: CCII-026 — da verificare];
 - se `REV`/`VIG+REV`: scadenza dell'incarico di revisione all'assemblea sul
   bilancio del terzo esercizio [fonte: ISA-002]; pianificazione, interim,
   inventario fisico, conferme esterne, attestazioni della direzione,
@@ -3781,7 +3790,7 @@ paese; questo modulo dice **come ci si fida di una regola**.
 
 | Registro | Dove | Cosa contiene | Chi lo aggiorna |
 |---|---|---|---|
-| **Di serie** | `docs/research/` nel repository della skill: indice in `README.md`; `01-diritto-societario-organo-di-controllo.md` (SOC-001 … SOC-039); `02-principi-di-revisione.md` (ISA-001 … ISA-022); `03-oic-e-bilancio.md` (OIC-001 … OIC-026); `04-codice-della-crisi.md` (CCII-001 … CCII-025); `06-audit-analytics.md` (ANA-001 … ANA-024); `07-ai-nella-professione.md` (AI-001 … AI-018); `05-verifiche-fiscali-previdenziali.md` (TAX-001 … TAX-027); `08-altre-giurisdizioni.md` (GIU-001 … GIU-012); elenco generato di ciò che resta da verificare: `DA-VERIFICARE.md`. Ultima verifica: **2026-12-24** | regole lette su fonti ufficiali e rilette da un verificatore indipendente, con ID stabili | i manutentori della skill, a ogni rilascio |
+| **Di serie** | `docs/research/` nel repository della skill: indice in `README.md`; `01-diritto-societario-organo-di-controllo.md` (SOC-001 … SOC-043); `02-principi-di-revisione.md` (ISA-001 … ISA-022); `03-oic-e-bilancio.md` (OIC-001 … OIC-026); `04-codice-della-crisi.md` (CCII-001 … CCII-027); `06-audit-analytics.md` (ANA-001 … ANA-024); `07-ai-nella-professione.md` (AI-001 … AI-018); `05-verifiche-fiscali-previdenziali.md` (TAX-001 … TAX-027); `08-altre-giurisdizioni.md` (GIU-001 … GIU-012); elenco generato di ciò che resta da verificare: `DA-VERIFICARE.md`. Ultima verifica: **2026-12-24** | regole lette su fonti ufficiali e rilette da un verificatore indipendente, con ID stabili | i manutentori della skill, a ogni rilascio |
 | **Dell'incarico** | `wiki/normativa/` nel workspace (o sezione `WIKI › normativa` in chat) | le sole regole che servono a questo ente, ricontrollate, più quelle non coperte dal registro di serie | Francesco, durante il lavoro |
 
 Prefissi degli ID del registro di serie (oggi sono pubblicati `SOC-`,
@@ -3842,7 +3851,8 @@ Stati, con la **regola dei due lettori**:
   non ufficiale, fonte non raggiungibile, controllo scaduto (§5), oppure
   testo confermato ma conseguenza giuridica aperta (oggi: SOC-034, CCII-018,
   CCII-023, ISA-018 … ISA-021, OIC-004, OIC-018, OIC-020, OIC-022, ANA-001,
-  ANA-008, ANA-009, AI-007, AI-010, AI-017, GIU-010, GIU-012). L'elenco
+  ANA-008, ANA-009, AI-007, AI-010, AI-017, GIU-010, GIU-012, SOC-041, CCII-026,
+  CCII-027). L'elenco
   completo, con file e riga di ogni marcatore aperto, è in
   `docs/research/DA-VERIFICARE.md`. Per
   queste la skill **non afferma la regola**: dice che non è verificata e
@@ -5082,7 +5092,7 @@ owner: agente
 - [ ] Budget di tesoreria a dodici mesi: flussi adeguati alle obbligazioni [fonte: CCII-004, CCII-009] — esito:
 - [ ] Patrimonio netto e perdite rispetto al capitale — esito:
 - [ ] Segnalazioni di creditori pubblici e comunicazioni delle banche ricevute dall'organo [fonte: CCII-017, CCII-019] — esito:
-- [ ] Se crisi o insolvenza: data di conoscenza verbalizzata; segnalazione scritta e motivata all'organo amministrativo [fonte: CCII-011]. Per la sola crisi la segnalazione è sempre tempestiva se interviene entro 60 giorni dalla conoscenza: soglia di sicurezza, non termine; oltre, la tempestività si valuta in concreto; per l'insolvenza la legge non indica i sessanta giorni [fonte: CCII-012] — esito:
+- [ ] Se crisi o insolvenza: data di conoscenza verbalizzata; segnalazione scritta e motivata all'organo amministrativo, tempestiva, con termine fino a 30 giorni per riferire [fonte: CCII-011]. La legge non fissa una scadenza per segnalare: per la sola crisi la segnalazione è in ogni caso considerata tempestiva se interviene entro 60 giorni dalla conoscenza (soglia di sicurezza, non scadenza); per l'insolvenza questa soglia non è prevista [fonte: CCII-012] — esito:
 - [ ] Se segnali presenti: scala di reazione valutata (`core/11` §6–7) — esito:
 
 ### G. Follow-up
@@ -5268,8 +5278,8 @@ owner: agente
 - **Ruolo dell'utente:** [presidente / sindaco effettivo / sindaco unico / revisore]
 - **Nomina:** [AAAA-MM-GG] — **scadenza:** assemblea di approvazione del bilancio [AAAA]
 - **Chiusura esercizio:** [MM-GG]
-- **Intervallo tra verifiche:** [90] giorni — massimo di legge: art. 2396-octies, c. 1, c.c. (già art. 2404 c.c.); [fonte: SOC-006]; un intervallo statutario più breve prevale (deduzione della skill, non testo di legge)
-- **Termine dell'assemblea di bilancio:** [120 giorni / fino a 180 se previsto dallo statuto, per società tenute al consolidato o per particolari esigenze di struttura e oggetto] [fonte: SOC-026, SOC-029]
+- **Intervallo tra verifiche:** [90] giorni — massimo di legge: art. 2396-octies, c. 1, c.c. (già art. 2404 c.c.) [fonte: SOC-006]; un intervallo statutario più breve è ammesso (deduzione da «almeno», non testo espresso)
+- **Termine dell'assemblea di bilancio:** [120 giorni / fino a 180 solo se lo statuto lo prevede e la società è tenuta al consolidato o lo richiedono particolari esigenze di struttura e oggetto] [fonte: SOC-026, SOC-029]
 - **Compenso annuo deliberato:** [importo] (base del tetto di responsabilità) [fonte: SOC-015, SOC-016]
 - **Referente per i documenti:** [ruolo — contatto fornito dall'utente]
 
@@ -5292,7 +5302,7 @@ Stati: `pianificata → documenti richiesti → documenti ricevuti → eseguita 
 | Relazione dell'organo ai soci | art. 2429, c. 2, c.c. | pronta per il deposito in sede [fonte: SOC-025] | | | |
 | Relazione di revisione (se `REV` / `VIG+REV`) | disciplina della revisione legale | stesso deposito [fonte: da verificare] | | | |
 | Deposito presso la sede | art. 2429, c. 3, c.c. | nei 15 giorni che precedono l'assemblea [fonte: SOC-025] | | | |
-| Assemblea di approvazione | art. 2364, c. 2, c.c.; s.r.l.: art. 2478-bis, c. 1, c.c. | entro 120 giorni dalla chiusura; fino a 180 se lo statuto lo prevede, per società tenute al consolidato o per particolari esigenze di struttura e oggetto [fonte: SOC-026, SOC-029] | | | |
+| Assemblea di approvazione | art. 2364, c. 2, c.c.; s.r.l.: art. 2478-bis, c. 1, c.c. | entro 120 giorni dalla chiusura; fino a 180 solo se lo statuto lo prevede e la società è tenuta al consolidato o lo richiedono particolari esigenze di struttura e oggetto (ragioni nella relazione sulla gestione) [fonte: SOC-026, SOC-029] | | | |
 | Deposito al registro delle imprese | art. 2435, c. 1, c.c.; s.r.l.: art. 2478-bis, c. 2, c.c. | entro 30 giorni dall'approvazione [fonte: SOC-027, SOC-029] | | | |
 
 ## Riunioni di consiglio e assemblee
@@ -5321,7 +5331,7 @@ Stati: `pianificata → documenti richiesti → documenti ricevuti → eseguita 
 | Scadenza del mandato (assemblea sul bilancio del terzo esercizio) [fonte: SOC-013] | | sempre | | |
 | Scadenza dell'incarico di revisione (tre esercizi) e proposta motivata per il nuovo conferimento [fonte: ISA-002] | | `REV` / `VIG+REV` / revisore esterno | | |
 | S.r.l.: verifica delle soglie di nomina [fonte: SOC-030, SOC-031] | | s.r.l. | | |
-| Crisi o insolvenza nota: segnalazione scritta e motivata all'organo amministrativo [fonte: CCII-011]. Per la sola crisi la segnalazione è sempre tempestiva se interviene entro 60 giorni dalla conoscenza: soglia di sicurezza, non termine; oltre, la tempestività si valuta in concreto; per l'insolvenza la legge non indica i sessanta giorni [fonte: CCII-012] | | se crisi o insolvenza | | |
+| Crisi nota: segnalazione tempestiva; in ogni caso tempestiva se entro 60 giorni dalla conoscenza della crisi (soglia di sicurezza ai fini della responsabilità, non scadenza; non prevista per l'insolvenza) [fonte: CCII-012] | | se crisi | | l'obbligo di segnalare riguarda anche l'insolvenza [fonte: CCII-011] |
 
 ## Controllo dello scadenziario — [AAAA-MM-GG]
 
@@ -5450,7 +5460,7 @@ stima etichettata come tale (`core/11`, B.3) [fonte: TAX-011, TAX-014]:
 - Budget / piano di tesoreria prospettico: presente / assente — orizzonte: [mesi]
 - Segnali dell'art. 3, c. 4, CCII misurati (retribuzioni, fornitori, banche, creditori pubblici): [nessuno / elenco con importo, soglia e fonte] [fonte: CCII-005, CCII-006, CCII-007, CCII-008]
 - Segnalazioni di creditori pubblici o comunicazioni bancarie ricevute dall'organo: [nessuna / elenco] [fonte: CCII-017, CCII-019]
-- Se crisi o insolvenza: data in cui l'organo ne ha avuto conoscenza [AAAA-MM-GG]; segnalazione scritta e motivata inviata il [AAAA-MM-GG] [fonte: CCII-011]; per la sola crisi è sempre tempestiva se entro 60 giorni dalla conoscenza (soglia di sicurezza, non termine) [fonte: CCII-012]
+- Se crisi o insolvenza: data in cui l'organo ne ha avuto conoscenza [AAAA-MM-GG]; segnalazione scritta e motivata inviata il [AAAA-MM-GG] [fonte: CCII-011]. La legge non fissa una scadenza per segnalare: per la sola crisi la segnalazione è in ogni caso considerata tempestiva se interviene entro 60 giorni dalla conoscenza (soglia di sicurezza, non scadenza); per l'insolvenza questa soglia non è prevista [fonte: CCII-012]
 - Valutazione: [testo motivato]
 
 ### G. Follow-up dei rilievi precedenti
@@ -5761,14 +5771,14 @@ in `core/12-normativa-aggiornamento.md`).
 
 | File | Ambito | Record | Consultato | Stato della verifica |
 |---|---|---|---|---|
-| [01-diritto-societario-organo-di-controllo.md](01-diritto-societario-organo-di-controllo.md) | Codice civile: organo di controllo di s.p.a. e s.r.l. non quotate, responsabilità dei sindaci, termini di bilancio, soglie dell'art. 2477, Norme di comportamento CNDCEC | SOC-001 … SOC-039 | 2026-12-24 | due lettori: 38 `confermato` (uno corretto in verifica: SOC-001), 1 `da verificare` (SOC-034) |
+| [01-diritto-societario-organo-di-controllo.md](01-diritto-societario-organo-di-controllo.md) | Codice civile: organo di controllo di s.p.a. e s.r.l. non quotate, responsabilità dei sindaci, termini di bilancio, soglie dell'art. 2477, Norme di comportamento CNDCEC | SOC-001 … SOC-043 | 2026-12-24 | due lettori: 38 `confermato` (uno corretto in verifica: SOC-001), 1 `da verificare` (SOC-034); aggiunti dopo la confutazione dei rilievi: SOC-040, SOC-042, SOC-043 (una sola lettura) e SOC-041 (`da verificare`) |
 | [02-principi-di-revisione.md](02-principi-di-revisione.md) | D.Lgs. 39/2010 (principi, incarico, relazione, indipendenza, qualità), attestazione di sostenibilità e calendario CSRD, principi IAASB rivisti, guida CNDCEC | ISA-001 … ISA-022 | 2026-12-24 | due lettori: 17 `confermato`; ISA-014 `confermato in verifica (una sola lettura)`; 4 `da verificare` (ISA-018 … ISA-021: sito MEF/RGS non raggiungibile, versioni ISA Italia in vigore e adozione italiana dei principi rivisti **non verificate**) |
 | [03-oic-e-bilancio.md](03-oic-e-bilancio.md) | Soglie di abbreviato, micro e consolidato; esoneri; OIC 34; emendamenti e documenti interpretativi 2022-2026; norme generali sugli schemi | OIC-001 … OIC-026 | 2026-12-24 | due lettori: 22 `confermato`; 4 `da verificare` (OIC-004 decorrenza delle soglie in Italia, OIC-018, OIC-020, OIC-022) |
 | [05-verifiche-fiscali-previdenziali.md](05-verifiche-fiscali-previdenziali.md) | Versamenti F24, rinvii per sabato, festivi e agosto, IVA periodica e comunicazioni, INAIL, sanzioni e ravvedimento (regole del 2026 e testo unico dal 1° gennaio 2027), soglie penali degli omessi versamenti, dichiarazioni, scritture contabili | TAX-001 … TAX-027 | 2026-12-24 | due lettori; nessun record `da verificare`; tre regole vigenti solo nelle note di aggiornamento di Normattiva (TAX-006, TAX-010, TAX-026) |
 | [08-altre-giurisdizioni.md](08-altre-giurisdizioni.md) | Soglie e obbligo di revisione: direttiva contabile UE, Germania, Regno Unito, Svizzera, Spagna; Francia e USA | GIU-001 … GIU-012 | 2026-12-24 | due lettori; `da verificare`: GIU-010 (Francia), GIU-012 (USA) |
 | [06-audit-analytics.md](06-audit-analytics.md) | Legge di Benford e test sulle cifre, campionamento, test sulle scritture, significatività, analisi comparativa, conferme esterne | ANA-001 … ANA-024 | 2026-12-24 | due lettori; `da verificare`: ANA-001 (classi MAD attribuite a Nigrini: solo fonti secondarie), ANA-008, ANA-009 (la vecchia regola Benford della skill non ha fonte) |
 | [07-ai-nella-professione.md](07-ai-nella-professione.md) | L. 132/2025 art. 13, date del regolamento UE sull'IA, guide delle autorità di vigilanza, evidenze pubblicate sugli errori dei modelli linguistici, regole pratiche | AI-001 … AI-018 | 2026-12-24 | due lettori; `da verificare`: AI-007 (Garante, segreto professionale, CNDCEC), AI-010, AI-017 |
-| [04-codice-della-crisi.md](04-codice-della-crisi.md) | Art. 2086 c.c. e D.Lgs. 14/2019: assetti adeguati, segnali, segnalazioni, composizione negoziata | CCII-001 … CCII-025 | 2026-12-24 | due lettori: 23 `confermato`, 2 `da verificare` (CCII-018, CCII-023) |
+| [04-codice-della-crisi.md](04-codice-della-crisi.md) | Art. 2086 c.c. e D.Lgs. 14/2019: assetti adeguati, segnali, segnalazioni, composizione negoziata | CCII-001 … CCII-027 | 2026-12-24 | due lettori: 23 `confermato`, 2 `da verificare` (CCII-018, CCII-023); aggiunti dopo la confutazione dei rilievi: CCII-026, CCII-027 (`da verificare`) |
 
 Tutti gli otto registri sono pubblicati. L'elenco di ciò che nella skill
 resta da verificare, con file e riga, è in
