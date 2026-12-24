@@ -375,7 +375,7 @@ tra il 2020 e il 24-12-2026.
 - Consultato: 2026-12-24
 - Estratto: "2) il costo delle immobilizzazioni, materiali e immateriali, la cui utilizzazione è limitata nel tempo deve essere sistematicamente ammortizzato in ogni esercizio in relazione con la loro residua possibilità di utilizzazione. Eventuali modifiche dei criteri di ammortamento e dei coefficienti applicati devono essere motivate nella nota integrativa;"
 - Stato: confermato in verifica (una sola lettura, 2026-12-24)
-- Note: il criterio è la residua possibilità di utilizzazione, non l'aliquota fiscale: l'articolo non cita i coefficienti ministeriali. Sospensione degli ammortamenti per leggi speciali: OIC-022 (`da verificare`). Costi di impianto, sviluppo e avviamento hanno regole proprie (nn. 5 e 6), con il consenso del collegio sindacale, ove esistente, per l'iscrizione.
+- Note: il criterio è la residua possibilità di utilizzazione, non l'aliquota fiscale: l'articolo non cita i coefficienti ministeriali. Sospensione degli ammortamenti per leggi speciali: OIC-022 (`da verificare`). Costi di impianto, sviluppo e avviamento: OIC-044.
 
 ### OIC-031 — Art. 2426, n. 3): svalutazione per perdita durevole di valore
 - Affermazione: l'immobilizzazione che alla chiusura dell'esercizio risulta durevolmente di valore inferiore al costo ammortizzato deve essere iscritta a tale minor valore; il minor valore non può essere mantenuto se vengono meno i motivi della rettifica, salvo che per l'avviamento.
@@ -467,6 +467,16 @@ tra il 2020 e il 24-12-2026.
 - Stato: confermato in verifica (una sola lettura, 2026-12-24)
 - Note: base civilistica della verifica della regolare tenuta (ISA-024). La norma è scritta per i registri cartacei: per la tenuta con strumenti informatici vedi i record sulle scritture contabili del registro 05 e l'art. 2215-bis c.c. (non aperto). Applicarla per analogia alle modifiche non tracciate in un gestionale è una lettura, non il testo.
 
+### OIC-044 — Art. 2426, nn. 5) e 6): consenso del collegio sindacale per costi di impianto, sviluppo e avviamento
+- Affermazione: i costi di impianto e di ampliamento e i costi di sviluppo con utilità pluriennale possono essere iscritti nell'attivo con il **consenso, ove esistente, del collegio sindacale**; lo stesso vale per l'avviamento, solo se acquisito a titolo oneroso e nei limiti del costo sostenuto. Ammortamento: impianto e ampliamento entro cinque anni; sviluppo e avviamento secondo la vita utile o, nei casi eccezionali in cui non è stimabile attendibilmente, entro cinque anni (sviluppo) e dieci anni (avviamento). Finché impianto, ampliamento e sviluppo non sono ammortizzati si distribuiscono dividendi solo se restano riserve disponibili sufficienti a coprire l'importo non ammortizzato.
+- Fonte: codice civile, art. 2426, primo comma, nn. 5) e 6)
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2426!vig=2026-12-24
+- In vigore dal / versione: 1-1-2016 (versione 5)
+- Consultato: 2026-12-24
+- Estratto: "5) i costi di impianto e di ampliamento e i costi di sviluppo aventi utilità pluriennale possono essere iscritti nell'attivo con il consenso, ove esistente, del collegio sindacale." […] "6) l'avviamento può essere iscritto nell'attivo con il consenso, ove esistente, del collegio sindacale, se acquisito a titolo oneroso, nei limiti del costo per esso sostenuto."
+- Stato: confermato in verifica (una sola lettura, 2026-12-24)
+- Note: il consenso è del collegio sindacale, non del revisore. La legge non ne fissa forma né data: che risulti da un verbale è buona pratica, non testo. La nota integrativa spiega il periodo di ammortamento dell'avviamento. I costi di ricerca e di pubblicità non sono nominati. OIC 24 non aperto.
+
 ## G. IVA e competenza
 
 Regole IVA sul momento dell'operazione e della fattura, messe qui con ID `OIC-`
@@ -519,7 +529,7 @@ l'art. 2423-bis, n. 3) (OIC-028) e, per i ricavi, l'OIC 34 (OIC-013).
 | Record | Cosa manca | Dove guardare |
 |---|---|---|
 | OIC-004 | Decorrenza italiana delle nuove soglie e regola per il confronto dei "due esercizi consecutivi" (artt. 16, 17, 18 D.Lgs. 125/2024 riletti in verifica: nessuna norma espressa) | Relazione illustrativa D.Lgs. 125/2024; documenti CNDCEC/OIC |
-| — | Art. 2427 c.c.: non aperto (artt. 2424, 2424-bis, 2425 e 2426 letti nella seconda sessione: OIC-029 … OIC-037; dell'art. 2426 non hanno un record i nn. 4, 5, 6, 7, 8-bis, 11 e 11-bis) | Normattiva, URN `...262:2~artNNNN` |
+| — | Art. 2427 c.c.: non aperto (artt. 2424, 2424-bis, 2425 e 2426 letti nella seconda sessione: OIC-029 … OIC-035, OIC-037, OIC-044; dell'art. 2426 non hanno un record i nn. 4, 7, 8-bis, 11 e 11-bis) | Normattiva, URN `...262:2~artNNNN` |
 | OIC-010 | Chiarimenti OIC 34 del 21 e 28-12-2023 e del 26-2-2025; eventuali emendamenti incorporati nel PDF 2026 | fondazioneoic.eu |
 | OIC-015 | Contenuto degli emendamenti 8-12-2025 a OIC 13, 16, 24, 25, 31 | Allegato "Emendamenti ai PCN" alla notizia |
 | OIC-016 | Testo del Documento Interpretativo 12 (i commi 65-66 dell'art. 1 L. 199/2025 sono stati letti in verifica) | fondazioneoic.eu |

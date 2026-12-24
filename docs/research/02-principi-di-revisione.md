@@ -312,6 +312,16 @@ Normattiva con il suffisso `!vig=2026-12-24` e letti da un solo lettore.
 - Stato: confermato in verifica (una sola lettura, 2026-12-24)
 - Note: l'obbligo è reciproco e la legge dice «tempestivamente», senza cadenza. L'articolo parla ancora di «collegio sindacale», non di «organo di controllo». Per la s.r.l. passa dal rinvio dell'art. 2477, quarto comma (SOC-032). Diverso è lo scambio con gli organi delle controllate (art. 2396-sexies, SOC-004).
 
+### ISA-027 — Art. 14, comma 5: deposito della relazione di revisione
+- Affermazione: per la relazione di revisione si osservano i termini e le modalità di deposito degli artt. 2429, terzo comma, e 2435, primo comma, c.c.: la relazione resta depositata in sede, con il bilancio, durante i quindici giorni che precedono l'assemblea e finché il bilancio non è approvato, e poi è depositata al registro delle imprese con il bilancio approvato.
+- Fonte: D.Lgs. 27 gennaio 2010, n. 39, art. 14, comma 5; codice civile, art. 2429, terzo comma
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-01-27;39~art14!vig=2026-12-24 ; https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2429!vig=2026-12-24
+- In vigore dal / versione: art. 14 dal 6-3-2026; art. 2429 dal 18-3-2016
+- Consultato: 2026-12-24
+- Estratto: "Si osservano i termini e le modalità di deposito di cui agli articoli 2429, terzo comma, e 2435, primo comma, del codice civile." […] "insieme con le relazioni degli amministratori, dei sindaci e del soggetto incaricato della revisione legale dei conti, durante i quindici giorni che precedono l'assemblea, e finchè sia approvato" (art. 2429)
+- Stato: confermato in verifica (una sola lettura, 2026-12-24)
+- Note: su Normattiva il comma 5 riporta la frase due volte, la seconda con «salvo quanto disposto dall'articolo 154-ter del TUF» (società quotate). Deposito presso il registro delle imprese: SOC-027. Il termine di quindici giorni è quello del deposito in sede, non un termine per firmare: la data di consegna alla società si concorda nell'incarico.
+
 ## Da verificare
 
 | Record | Cosa manca | Dove guardare |

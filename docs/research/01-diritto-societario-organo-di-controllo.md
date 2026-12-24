@@ -568,7 +568,7 @@ le versioni vigenti degli artt. 2447, 2482-bis e 2482-ter sono anteriori al 2011
 - Consultato: 2026-12-24
 - Estratto: "non si applicano gli articoli 2446, secondo e terzo comma, 2447, 2482-bis, quarto, quinto e sesto comma, e 2482-ter del codice civile e non opera la causa di scioglimento della società" […] "Il termine entro il quale la perdita deve risultare diminuita a meno di un terzo stabilito dagli articoli 2446, secondo comma, e 2482-bis, quarto comma, del codice civile, è posticipato al quinto esercizio successivo; l'assemblea che approva il bilancio di tale esercizio deve ridurre il capitale in proporzione delle perdite accertate."
 - Stato: confermato in verifica (una sola lettura, 2026-12-24)
-- Note: che il primo comma dell'art. 2446 resti dovuto si ricava dall'elenco dei commi disapplicati e dalle parole «l'assemblea convocata senza indugio dagli amministratori» del comma 3. Il rinvio per il capitale sotto il minimo richiede una **delibera** dell'assemblea («può deliberare di rinviare»): va cercata nel libro delle assemblee. Non aperti: circolari ministeriali e documenti notarili sulla nozione di perdite «emerse».
+- Note: che il primo comma dell'art. 2446 resti dovuto si ricava dall'elenco dei commi disapplicati e dalle parole «l'assemblea convocata senza indugio dagli amministratori» del comma 3. Il rinvio per il capitale sotto il minimo richiede una **delibera** dell'assemblea («può deliberare di rinviare»): va cercata nel libro delle assemblee. Nozione di perdite «emerse»: SOC-060; circolari ministeriali non aperte.
 
 ### SOC-053 — Quali perdite: esercizi in corso al 31 dicembre 2020, 2021 e 2022
 - Affermazione: la norma riguarda le perdite emerse nell'esercizio in corso al 31 dicembre 2020 (testo in vigore dal 1-1-2021), poi al 31 dicembre 2021 (dal 1-3-2022), poi al 31 dicembre 2022 (dal 30-12-2022). Per le perdite emerse in esercizi successivi non c'è proroga nel testo vigente al 24-12-2026: vale il regime ordinario. Con esercizio pari all'anno solare il quinto esercizio successivo è il **2025** per le perdite 2020, il **2026** per le perdite 2021, il **2027** per le perdite 2022.
@@ -578,7 +578,7 @@ le versioni vigenti degli artt. 2447, 2482-bis e 2482-ter sono anteriori al 2011
 - Consultato: 2026-12-24
 - Estratto: "le parole: «31 dicembre 2021» sono sostituite dalle seguenti: «31 dicembre 2022»" (D.L. 198/2022, art. 3, comma 9) […] "la disapplicazione dei predetti obblighi si estende anche alle perdite emerse nell'esercizio in corso alla data del 31 dicembre 2022" (dossier)
 - Stato: confermato in verifica (una sola lettura, 2026-12-24)
-- Note: gli anni 2025, 2026 e 2027 sono un **calcolo** sul testo («quinto esercizio successivo»), non parole della legge. Conseguenza oggi: per le perdite 2020 il termine è già scaduto con l'assemblea che ha approvato il bilancio 2025; per le perdite 2021 scade con l'approvazione del bilancio 2026. Il testo vigente nomina solo il 2022: che le perdite 2020 e 2021 restino coperte si fonda sulle versioni precedenti e sulla parola «anche» del dossier, non su una norma transitoria espressa. Fino al 31-12-2020 la versione 1 aveva una formula diversa («fattispecie verificatesi nel corso degli esercizi chiusi entro la predetta data»).
+- Note: gli anni 2025, 2026 e 2027 sono un **calcolo** sul testo («quinto esercizio successivo»), non parole della legge. Conseguenza oggi: per le perdite 2020 il termine è già scaduto con l'assemblea che ha approvato il bilancio 2025; per le perdite 2021 scade con l'approvazione del bilancio 2026. Il testo vigente nomina solo il 2022: che le perdite 2020 e 2021 restino coperte si fonda sulle versioni precedenti e sulla parola «anche» del dossier, non su una norma transitoria espressa. Fino al 31-12-2020 la versione 1 aveva una formula diversa («fattispecie verificatesi nel corso degli esercizi chiusi entro la predetta data»). Quali perdite contare: SOC-060.
 
 ### SOC-054 — Perdite 2020-2022: che cosa deve mostrare la nota integrativa
 - Affermazione: le perdite coperte dall'art. 6 D.L. 23/2020 devono essere indicate distintamente nella nota integrativa, specificando in appositi prospetti la loro origine e le movimentazioni intervenute nell'esercizio.
@@ -640,6 +640,16 @@ le versioni vigenti degli artt. 2447, 2482-bis e 2482-ter sono anteriori al 2011
 - Stato: confermato in verifica (una sola lettura, 2026-12-24)
 - Note: estratto dall'art. 2433; l'art. 2478-bis dice «ripartizione degli utili». L'art. 6 D.L. 23/2020 non cita questi articoli tra quelli disapplicati (SOC-052).
 
+### SOC-060 — Perdite 2020-2022: orientamenti notarili su quali perdite contare (non concordi)
+- Affermazione: sul testo riferito al 2020 due orientamenti notarili divergono. Per la massima 196 del Consiglio Notarile di Milano le perdite «emerse» sono tutte quelle risultanti dal bilancio o dalla situazione patrimoniale riferiti all'esercizio in corso alla data indicata, **anche se prodotte in esercizi precedenti**. Per l'orientamento T.A.1 dei Consigli notarili delle Tre Venezie sono **la sola perdita di quell'esercizio** (voce 21 del conto economico), al lordo delle riserve. Concordano su due punti: la convocazione senza indugio dell'assemblea resta dovuta; negli anni di sospensione le perdite sospese non si contano per verificare se le perdite successive superano il terzo.
+- Fonte: Consiglio Notarile di Milano, Commissione società, massima n. 196; Comitato interregionale dei Consigli notarili delle Tre Venezie, orientamenti T.A.1, T.A.4, T.A.9 e T.A.13
+- URL: https://www.consiglionotarilemilano.it/massime-commissione-societa/196/ ; https://www.notaitriveneto.it/orientamenti-societari/orientamenti-societari-ta/
+- In vigore dal / versione: massima 196 (2021); orientamenti T.A. pubblicati nel 5/2021 e nel 9/2021; entrambi scritti sul testo con la data del 31 dicembre 2020
+- Consultato: 2026-12-24
+- Estratto: "a prescindere da quale sia l'esercizio in cui le perdite si siano prodotte" (Milano 196) […] "il risultato economico negativo di un singolo esercizio sociale" (T.A.1) […] "nel periodo predetto il calcolo per valutare l'incidenza sul capitale non include le vecchie perdite" (Milano 196)
+- Stato: confermato in verifica (una sola lettura, 2026-12-24)
+- Note: è prassi notarile, non legge: confermato è solo che cosa dicono i due testi. Quale lettura sia corretta e se valga allo stesso modo per le perdite 2021 e 2022 resta aperto (tabella «Da verificare»): se il risultato cambia tra le due letture, scriverlo nel verbale e chiedere un parere. Capitale sotto il minimo: per T.A.9, senza delibera di rinvio, opera la causa di scioglimento; per T.A.4 serve comunque un documento contabile che evidenzi le perdite, con la relazione dell'organo di controllo.
+
 ---
 
 ## Da verificare
@@ -658,7 +668,7 @@ le versioni vigenti degli artt. 2447, 2482-bis e 2482-ter sono anteriori al 2011
 | SOC-044 | «Senza indugio»: nessun termine in giorni nella legge; termine entro cui gli amministratori consegnano la relazione all'organo di controllo | Giurisprudenza; massime notarili |
 | SOC-047 | Potere del solo revisore di s.r.l. di convocare l'assemblea se gli amministratori sono inerti: il testo letto non lo prevede | Dottrina; documenti CNDCEC |
 | SOC-049 | S.r.l. con capitale inferiore a 10.000 euro e s.r.l. semplificate: come operano gli artt. 2482-bis e 2482-ter, che rinviano al minimo di 10.000 euro | Massime notarili; giurisprudenza |
-| SOC-053 | Perdite «emerse» nell'esercizio: solo la perdita di quell'esercizio o anche quelle precedenti; permanenza della copertura 2020 e 2021 dopo le sostituzioni di data (nessuna norma transitoria espressa); effetto delle perdite sospese sul calcolo del terzo negli anni successivi | Circolari ministeriali; massime notarili; documenti CNDCEC e OIC |
+| SOC-053, SOC-060 | Quale lettura di perdite «emerse» prevale (Milano 196: anche le precedenti; Triveneto T.A.1: solo quelle dell'esercizio) e se vale anche per 2021 e 2022; permanenza della copertura 2020 e 2021 dopo le sostituzioni di data (nessuna norma transitoria espressa) | Circolari ministeriali; giurisprudenza; documenti CNDCEC e OIC |
 | SOC-055 | Misura di «oltre un terzo» nella giurisprudenza di legittimità (piste da fonti secondarie: Cass. 5740/2004, 8221/2007) | Sentenze della Corte di cassazione |
 | SOC-051, SOC-058 | Art. 2545-duodecies c.c. (cooperative); art. 44 D.Lgs. 14/2019 | Normattiva |
 
