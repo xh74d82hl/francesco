@@ -375,7 +375,15 @@ logica di §0):
   notifica di atti di liquidazione o di accertamento, comprese le
   comunicazioni di irregolarità. Riduzioni della sanzione: 1/10 del minimo
   entro 30 giorni, 1/9 entro 90, 1/8 entro il termine della dichiarazione
-  dell'anno della violazione, 1/7 oltre. L'applicabilità ai contributi INPS
+  dell'anno della violazione (un anno dalla violazione se non è prevista una
+  dichiarazione periodica), 1/7 oltre. **Dopo un controllo le frazioni sono
+  altre:** 1/6 dopo la comunicazione dello schema di atto non preceduto da un
+  verbale di constatazione; 1/5 dopo il verbale di constatazione e prima dello
+  schema di atto; 1/4 dopo lo schema di atto relativo alla violazione
+  constatata con verbale. Per i tributi non amministrati dall'Agenzia delle
+  entrate il ravvedimento è precluso se la violazione è già constatata o i
+  controlli sono iniziati e formalmente conosciuti; tributi doganali e accise
+  hanno una regola propria: leggi il record. L'applicabilità ai contributi INPS
   e il tasso degli interessi legali non sono verificati [fonte: TAX-014];
 - **dal 1° gennaio 2027** il testo unico riproduce le due norme in altri
   articoli (tabella in §0-bis); le misure del nuovo articolo sugli omessi
@@ -418,6 +426,7 @@ Fatti e regola, non consulenza:
    alla verifica successiva;
 5. **nessun calcolo di sanzioni.** Se serve un ordine di grandezza, solo per
    i tributi e solo con il metodo dei record [fonte: TAX-011, TAX-014],
+   con la frazione di B.2 che corrisponde alla fase del controllo,
    calcolato con uno strumento ed etichettato «stima, non liquidazione;
    interessi esclusi (tasso non verificato)». Mai per i contributi INPS:
    sanzioni e ravvedimento sui contributi non sono nel registro;
