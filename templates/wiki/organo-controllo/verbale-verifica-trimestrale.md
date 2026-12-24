@@ -123,9 +123,9 @@ Esito: [testo]. F24 attesi e non reperiti: [elenco]
 |---|---|---|---|---|
 | F-### | | D-### | | |
 
-## 7. Limitazioni
+## 7. Aree su cui non è stato possibile concludere
 
-[Verifiche non svolte o svolte parzialmente, con il motivo.]
+[Verifiche non svolte o svolte parzialmente, con il motivo e il documento richiesto. Nessuna conclusione, nemmeno rassicurante, su queste aree nel resto del verbale. Poste non ancora scadute alla data di riferimento: qui o nella prossima verifica, non tra i rilievi.]
 
 ## 8. Prossima verifica
 

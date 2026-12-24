@@ -30,7 +30,7 @@ file o da un'abitudine.
 
 | Giurisdizione | Contabilità | Revisione | Fonti ufficiali |
 |---|---|---|---|
-| Italia | OIC, IFRS se obbligatorio | ISA Italia, principi CNDCEC | Normattiva, Gazzetta Ufficiale, CNDCEC, MEF |
+| Italia | OIC (elenco in vigore: registro), IFRS se obbligatorio | principi adottati ex art. 11 D.Lgs. 39/2010 (ISA Italia: versione vigente da controllare sulle determine MEF/RGS), norme CNDCEC come prassi | Normattiva, Gazzetta Ufficiale, MEF/RGS, Fondazione OIC, CNDCEC |
 | Germania | HGB, IFRS per quotate | ISA, IDW PS | BGBl, Bundesanzeiger, IDW, BaFin |
 | Francia | PCG, IFRS per quotate | NEP, ISA | Légifrance, JORF, CNCC, AMF |
 | USA | US GAAP | PCAOB / AICPA | SEC EDGAR, FASB, PCAOB, AICPA |
@@ -40,6 +40,28 @@ file o da un'abitudine.
 
 Questa tabella è un orientamento, non una consulenza legale. Verifica sempre la
 versione vigente e l'applicabilità all'ente.
+
+### 2.1 Italia: che cosa è verificato nel registro (2026-12-24)
+
+- Revisione legale: principi applicabili [fonte: ISA-001], incarico
+  [fonte: ISA-002], relazione [fonte: ISA-004], indipendenza [fonte: ISA-008].
+- **Non verificato, da non dichiarare:** versioni vigenti degli ISA Italia
+  [fonte: ISA-019 — da verificare]; adozione italiana di ISA 570 (Revised
+  2024), ISA 240 (Revised) e ISA for LCE [fonte: ISA-020 — da verificare];
+  ISQM Italia [fonte: ISA-021 — da verificare]. Le date IAASB sono fatti a
+  livello IAASB [fonte: ISA-015, ISA-016, ISA-017]; rimanda l'utente alla
+  determina MEF/RGS.
+- Principi contabili: OIC in vigore dal 2 al 35, senza 6, 7, 22, 27
+  [fonte: OIC-021]; OIC 34 Ricavi dagli esercizi che iniziano dal 1° gennaio
+  2024 [fonte: OIC-010]; emendamenti dell'8 dicembre 2025 dagli esercizi
+  2026 [fonte: OIC-015]; Documento Interpretativo 12 per i titoli del
+  circolante 2025–2026 [fonte: OIC-016].
+- Schemi e soglie di bilancio: `core/06` §11. Organo di controllo e crisi:
+  `core/11`.
+- Sostenibilità: calendario italiano e soglie transitorie
+  [fonte: ISA-011, ISA-012]; direttiva (UE) 2025/794 [fonte: ISA-013];
+  direttiva Omnibus (UE) 2026/470, da recepire entro il 19 marzo 2027
+  [fonte: ISA-014 — una sola lettura].
 
 ---
 

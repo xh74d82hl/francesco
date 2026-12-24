@@ -40,15 +40,18 @@ Ai soci di {{ENTE}}
 
 ## Sezione A — Relazione di revisione (solo `VIG+REV`)
 
-**ai sensi dell'art. 14 del D.Lgs. 39/2010** [fonte: da verificare]
+**ai sensi dell'art. 14 del D.Lgs. 39/2010** [fonte: ISA-004]
+
+- **Principi di revisione osservati:** [versione ISA Italia adottata con determina MEF/RGS per l'esercizio — da controllare sulla fonte, non a memoria] [fonte: ISA-019 — da verificare]
 
 - **Giudizio:** senza modifica / con rilievi / negativo / impossibilità di esprimere un giudizio
 - **Elementi alla base del giudizio:** [testo — carte `CL-###`]
-- **Continuità aziendale:** [nessuna incertezza significativa / paragrafo dedicato]
+- **Dichiarazione su incertezze significative sulla continuità aziendale:** [nessuna / testo] [fonte: ISA-004]
 - **Richiami di informativa / altri aspetti:** [testo o "nessuno"]
 - **Responsabilità degli amministratori e dell'organo per il bilancio:** [testo standard del modello vigente]
 - **Responsabilità del revisore:** [testo standard del modello vigente]
-- **Giudizio sulla coerenza della relazione sulla gestione e conformità alle norme di legge:** [testo / non applicabile]
+- **Giudizio di coerenza della relazione sulla gestione con il bilancio e di conformità alle norme di legge; dichiarazione su eventuali errori significativi:** [testo / non applicabile: relazione sulla gestione non redatta] [fonte: ISA-004]
+- **Se giudizio con rilievi, negativo o impossibilità:** motivi illustrati analiticamente [fonte: ISA-004]
 
 Costruzione del giudizio: `core/07-relazione-finale.md`.
 

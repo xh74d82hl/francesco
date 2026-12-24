@@ -112,7 +112,8 @@ owner: agente
 ## 3. Dopo la seduta
 
 - [ ] Verbale redatto dal modello `verbale-verifica-trimestrale.md`
-- [ ] Rilievi registrati in `anomalie-findings.md`, vigilanza e revisione separati
+- [ ] Rilievi registrati in `anomalie-findings.md`, vigilanza e revisione separati, severità motivata con il parametro usato (`core/05` §9)
+- [ ] In tabella rilievi solo eccezioni provate dai documenti; il resto in «documenti richiesti» o «aree su cui non è stato possibile concludere»
 - [ ] Limitazioni scritte per ogni sezione non eseguita
 - [ ] Scadenziario aggiornato: prossima data limite = [AAAA-MM-GG]
 - [ ] Numeri delle tabelle ricontrollati sui documenti d'origine

@@ -136,3 +136,18 @@ Non serve alcun software aggiuntivo.
 - [ ] I numeri sono formattati in modo uniforme.
 - [ ] Le fonti sono citate.
 - [ ] Il file è nella cartella output concordata.
+
+---
+
+## 9. Documenti per il cliente: niente note di processo
+
+Un documento destinato al cliente, ai soci o a un organo sociale **non
+contiene** il funzionamento interno della skill: nomi di cartelle e di file
+di lavoro, percorsi, fasi della macchina a stati, banner di avanzamento, ID
+tecnici non spiegati, riferimenti a moduli `core/`, marcatori di fonte tra
+parentesi quadre.
+Le fonti si citano in chiaro («estratto conto al 30 settembre», «art. … c.c.,
+consultato il …»). Tutto il resto resta nella Wiki e nel registro attività.
+
+Prima di consegnare, rileggi il documento con gli occhi del destinatario: se
+una riga ha senso solo per chi usa la skill, toglila.

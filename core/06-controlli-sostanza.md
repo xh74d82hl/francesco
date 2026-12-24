@@ -201,7 +201,17 @@ Soglie indicative:
 - χ²(8) ≈ 20,09 a p = 0,01; ≈ 15,51 a p = 0,05.
 - |Z| > 2,5 → cifra anomala.
 - **Flag** se χ² supera la soglia **oppure** almeno due cifre hanno |Z| > 2,5.
-- Popolazione minima consigliata: 100–300 importi; sotto, conclusioni prudenti.
+- Popolazione minima consigliata: 100–300 importi; sotto, conclusioni prudenti
+  [fonte: da verificare].
+
+**Condizioni di applicabilità (regola dura).** Dichiara sempre la numerosità
+`n` della popolazione e come è stata costruita. Se le condizioni non sono
+soddisfatte (popolazione piccola, importi su pochi ordini di grandezza,
+valori con minimi o massimi imposti, prezzi fissi) **non eseguire il test e
+non interpretarlo**: scrivi «test non applicabile: n = …, motivo …» e usa
+altri controlli. Lo stesso vale per i test sulle cifre di §7.2. Soglie di χ²,
+di Z e di numerosità sono in attesa del registro delle analitiche
+[fonte: da verificare].
 
 ### 7.2 Pattern complementari
 
@@ -269,3 +279,42 @@ verificabile: non si passa alla relazione finché resta aperto.
 - [ ] Anomalie collegate a finding.
 - [ ] Conclusione proporzionata alle evidenze.
 - [ ] Conferma utente prima della chiusura.
+
+---
+
+## 11. Italia: titolo allo schema e controlli sugli schemi
+
+Soglie e controlli dal registro (`docs/research/03-oic-e-bilancio.md`).
+
+| Schema | Condizione: non superare due limiti su tre, nel primo esercizio o per due esercizi consecutivi | Fonte |
+|---|---|---|
+| Abbreviato (art. 2435-bis c.c.) | attivo 5.500.000 euro · ricavi 11.000.000 euro · 50 dipendenti medi | [fonte: OIC-001] |
+| Micro (art. 2435-ter c.c.) | attivo 220.000 euro · ricavi 440.000 euro · 5 dipendenti medi | [fonte: OIC-002] |
+| Esonero dal consolidato (art. 27 D.Lgs. 127/1991) | su base consolidata, due esercizi consecutivi: attivo 25.000.000 euro · ricavi 50.000.000 euro · 250 dipendenti medi | [fonte: OIC-003] |
+
+**Da quale esercizio valgono in Italia queste soglie non è verificato**
+(limiti precedenti: 4.400.000 / 8.800.000 per l'abbreviato, 175.000 / 350.000
+per le micro): non dichiararlo, segnala il punto e fallo controllare
+[fonte: OIC-004 — da verificare]. Le soglie di nomina dell'organo di controllo
+nelle s.r.l. sono un'altra cosa: `core/11` §1.1.
+
+Controlli di schema:
+
+- [ ] La società ha titolo allo schema adottato (tabella sopra) [fonte: OIC-001, OIC-002].
+- [ ] Abbreviato senza rendiconto finanziario: corretto; ordinario senza rendiconto: anomalia [fonte: OIC-005, OIC-023].
+- [ ] Abbreviato: crediti e debiti esigibili oltre l'esercizio successivo indicati separatamente [fonte: OIC-006].
+- [ ] Nota integrativa abbreviata: presenti le informazioni minime richieste [fonte: OIC-007].
+- [ ] Niente relazione sulla gestione: informazioni su azioni proprie e di controllanti presenti in nota integrativa (in calce allo stato patrimoniale per le micro) [fonte: OIC-008, OIC-009].
+- [ ] Micro senza nota integrativa: informazioni richieste in calce allo stato patrimoniale [fonte: OIC-009].
+- [ ] Comparativi per ogni voce; nessuna compensazione di partite; non comparabilità commentata in nota [fonte: OIC-025].
+- [ ] Irrilevanza invocata: criteri illustrati in nota integrativa [fonte: OIC-023].
+- [ ] Prudenza, continuità, sostanza dell'operazione [fonte: OIC-026].
+- [ ] Rendiconto finanziario, se dovuto: disponibilità iniziali e finali, flussi operativi, di investimento e di finanziamento, operazioni con i soci [fonte: OIC-024].
+- [ ] Ricavi: politica contabile OIC 34 (dal 2024) e scelta di prima applicazione descritte in nota [fonte: OIC-010, OIC-011, OIC-014]; ricavo da vendita di beni rilevato al trasferimento sostanziale di rischi e benefici con ammontare determinabile [fonte: OIC-013].
+- [ ] Titoli del circolante valutati in deroga (esercizi 2025 e 2026): effetto sul risultato indicato in nota [fonte: OIC-016].
+- [ ] Emendamenti OIC dell'8 dicembre 2025 (OIC 13, 16, 24, 25, 31): si applicano dagli esercizi che iniziano dal 1° gennaio 2026, anticipabili al 2025; contenuto non letto nel registro, leggilo prima di trarre conclusioni [fonte: OIC-015].
+- [ ] Sospensione degli ammortamenti e altri regimi derogatori: non affermare che siano o non siano utilizzabili senza riaprire la norma [fonte: OIC-022 — da verificare].
+
+La base di legge della quadratura (attivo = passivo e netto; utile del conto
+economico = utile dello stato patrimoniale) non è stata letta nel registro
+[fonte: da verificare]: il controllo aritmetico di §1 si esegue comunque.

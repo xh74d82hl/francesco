@@ -13,12 +13,13 @@ paese; questo modulo dice **come ci si fida di una regola**.
 
 | Registro | Dove | Cosa contiene | Chi lo aggiorna |
 |---|---|---|---|
-| **Di serie** | `docs/research/` nel repository della skill: indice in `README.md`; `01-diritto-societario-organo-di-controllo.md` (SOC-001 … SOC-039); `04-codice-della-crisi.md` (CCII-001 … CCII-025). Ultima verifica: **2026-12-24** | regole lette su fonti ufficiali e rilette da un verificatore indipendente, con ID stabili | i manutentori della skill, a ogni rilascio |
+| **Di serie** | `docs/research/` nel repository della skill: indice in `README.md`; `01-diritto-societario-organo-di-controllo.md` (SOC-001 … SOC-039); `02-principi-di-revisione.md` (ISA-001 … ISA-022); `03-oic-e-bilancio.md` (OIC-001 … OIC-026); `04-codice-della-crisi.md` (CCII-001 … CCII-025). Ultima verifica: **2026-12-24** | regole lette su fonti ufficiali e rilette da un verificatore indipendente, con ID stabili | i manutentori della skill, a ogni rilascio |
 | **Dell'incarico** | `wiki/normativa/` nel workspace (o sezione `WIKI › normativa` in chat) | le sole regole che servono a questo ente, ricontrollate, più quelle non coperte dal registro di serie | Francesco, durante il lavoro |
 
-Prefissi degli ID del registro di serie (oggi sono pubblicati `SOC-` e
-`CCII-`; gli altri registri sono in verifica e i loro marcatori restano
-`da verificare`): `SOC-` diritto societario, `ISA-`
+Prefissi degli ID del registro di serie (oggi sono pubblicati `SOC-`,
+`CCII-`, `ISA-`, `OIC-`; in verifica `TAX-` fisco e previdenza, `ANA-`
+analitiche di revisione, `AI-` intelligenza artificiale nella professione,
+`GIU-` altre giurisdizioni: i loro marcatori restano `da verificare`): `SOC-` diritto societario, `ISA-`
 principi di revisione, `OIC-` principi contabili, `CCII-` codice della crisi,
 `TAX-` fisco e previdenza. I moduli `core/` citano le regole così:
 `[fonte: SOC-012]`. Un marcatore `[fonte: da verificare]` è un debito: la
@@ -72,7 +73,9 @@ Stati, con la **regola dei due lettori**:
 - **`da verificare`** — tutto il resto: ricordato a memoria, letto su fonte
   non ufficiale, fonte non raggiungibile, controllo scaduto (§5), oppure
   testo confermato ma conseguenza giuridica aperta (oggi: SOC-034, CCII-018,
-  CCII-023).
+  CCII-023, ISA-018 … ISA-021, OIC-004, OIC-018, OIC-020, OIC-022). Per
+  queste la skill **non afferma la regola**: dice che non è verificata e
+  indica all'utente la fonte da aprire.
 
 ### 2.1 Regola dura: mai un articolo a memoria
 

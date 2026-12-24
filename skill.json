@@ -89,6 +89,8 @@
     "regulationRegister": [
       "docs/research/README.md",
       "docs/research/01-diritto-societario-organo-di-controllo.md",
+      "docs/research/02-principi-di-revisione.md",
+      "docs/research/03-oic-e-bilancio.md",
       "docs/research/04-codice-della-crisi.md"
     ],
     "direction": "DIRECTION.md"
@@ -120,6 +122,18 @@
   "regulationRegister": {
     "lastVerified": "2026-12-24",
     "rule": "two independent readers",
-    "inCloudBundle": "index and quick-citation table only"
+    "prefixes": [
+      "SOC",
+      "ISA",
+      "OIC",
+      "CCII"
+    ],
+    "pending": [
+      "TAX",
+      "ANA",
+      "AI",
+      "GIU"
+    ],
+    "inCloudBundle": "index and quick-citation tables only"
   }
 }

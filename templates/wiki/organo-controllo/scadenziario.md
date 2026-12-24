@@ -72,6 +72,7 @@ Stati: `pianificata → documenti richiesti → documenti ricevuti → eseguita 
 | Attestazioni della direzione | | `REV` / `VIG+REV` | | |
 | Sottoscrizione dichiarazioni fiscali | | se prevista | | [fonte: da verificare] |
 | Scadenza del mandato (assemblea sul bilancio del terzo esercizio) [fonte: SOC-013] | | sempre | | |
+| Scadenza dell'incarico di revisione (tre esercizi) e proposta motivata per il nuovo conferimento [fonte: ISA-002] | | `REV` / `VIG+REV` / revisore esterno | | |
 | S.r.l.: verifica delle soglie di nomina [fonte: SOC-030, SOC-031] | | s.r.l. | | |
 | Crisi nota: 60 giorni dalla conoscenza per la segnalazione [fonte: CCII-012] | | se crisi | | |
 

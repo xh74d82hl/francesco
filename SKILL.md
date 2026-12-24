@@ -219,8 +219,8 @@ non è disponibile, il bundle cloud contiene già tutti i moduli.
    risultati, eccezioni, conclusione.
 6. **Sostanza** — quadrature, riconciliazioni, analitiche, campioni, Benford,
    cut-off, stime, parti correlate, continuità aziendale.
-7. **Findings** — classifica (critico / alto / medio / basso / osservazione),
-   collega evidenze, chiedi management response.
+7. **Findings** — solo eccezioni provate dai documenti; severità per criteri
+   dichiarati (`core/05` §9); collega evidenze, chiedi management response.
 8. **Relazione** — giudizio, rilievi, KAM, continuità, firma, data.
 9. **Chiusura** — snapshot Wiki, indice, archivio, prossima azione.
 

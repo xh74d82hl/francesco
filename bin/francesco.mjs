@@ -366,14 +366,14 @@ function cmdDoctor() {
   const registerDir = path.join(ROOT, "docs", "research");
   const recordIds = new Set();
   for (const file of walk(registerDir).filter((f) => f.endsWith(".md"))) {
-    for (const m of read(file).matchAll(/^### ((?:SOC|CCII|ISA|OIC|TAX)-\d{3})\b/gm)) recordIds.add(m[1]);
+    for (const m of read(file).matchAll(/^### ((?:SOC|CCII|ISA|OIC|TAX|ANA|AI|GIU)-\d{3})\b/gm)) recordIds.add(m[1]);
   }
   add(recordIds.size > 0, "registro normativo: record presenti in docs/research", String(recordIds.size));
   const unknown = [];
   const marked = [...walk(path.join(ROOT, "core")), ...walk(path.join(ROOT, "templates")), path.join(ROOT, "SKILL.md")];
   for (const file of marked.filter((f) => f.endsWith(".md"))) {
     for (const m of read(file).matchAll(/\[fonte: ([^\]]+)\]/g)) {
-      for (const id of m[1].match(/\b(?:SOC|CCII|ISA|OIC|TAX)-\d{3}\b/g) || []) {
+      for (const id of m[1].match(/\b(?:SOC|CCII|ISA|OIC|TAX|ANA|AI|GIU)-\d{3}\b/g) || []) {
         if (!recordIds.has(id)) unknown.push(`${rel(file)}:${id}`);
       }
     }

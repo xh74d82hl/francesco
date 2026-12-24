@@ -9,11 +9,15 @@ in `core/12-normativa-aggiornamento.md`).
 | File | Ambito | Record | Consultato | Stato della verifica |
 |---|---|---|---|---|
 | [01-diritto-societario-organo-di-controllo.md](01-diritto-societario-organo-di-controllo.md) | Codice civile: organo di controllo di s.p.a. e s.r.l. non quotate, responsabilità dei sindaci, termini di bilancio, soglie dell'art. 2477, Norme di comportamento CNDCEC | SOC-001 … SOC-039 | 2026-12-24 | due lettori: 38 `confermato` (uno corretto in verifica: SOC-001), 1 `da verificare` (SOC-034) |
+| [02-principi-di-revisione.md](02-principi-di-revisione.md) | D.Lgs. 39/2010 (principi, incarico, relazione, indipendenza, qualità), attestazione di sostenibilità e calendario CSRD, principi IAASB rivisti, guida CNDCEC | ISA-001 … ISA-022 | 2026-12-24 | due lettori: 17 `confermato`; ISA-014 `confermato in verifica (una sola lettura)`; 4 `da verificare` (ISA-018 … ISA-021: sito MEF/RGS non raggiungibile, versioni ISA Italia in vigore e adozione italiana dei principi rivisti **non verificate**) |
+| [03-oic-e-bilancio.md](03-oic-e-bilancio.md) | Soglie di abbreviato, micro e consolidato; esoneri; OIC 34; emendamenti e documenti interpretativi 2022-2026; norme generali sugli schemi | OIC-001 … OIC-026 | 2026-12-24 | due lettori: 22 `confermato`; 4 `da verificare` (OIC-004 decorrenza delle soglie in Italia, OIC-018, OIC-020, OIC-022) |
 | [04-codice-della-crisi.md](04-codice-della-crisi.md) | Art. 2086 c.c. e D.Lgs. 14/2019: assetti adeguati, segnali, segnalazioni, composizione negoziata | CCII-001 … CCII-025 | 2026-12-24 | due lettori: 23 `confermato`, 2 `da verificare` (CCII-018, CCII-023) |
 
-Non ancora pubblicati (in verifica): principi di revisione (`ISA-`), principi
-contabili (`OIC-`), fisco e previdenza (`TAX-`). Finché mancano, i moduli
-riportano `[fonte: da verificare]` su quelle regole.
+Non ancora pubblicati (in verifica): verifiche fiscali e previdenziali
+(`TAX-`, file 05), analitiche di revisione (`ANA-`, file 06), intelligenza
+artificiale nella professione (`AI-`, file 07), altre giurisdizioni (`GIU-`,
+file 08). Finché mancano, i moduli riportano `[fonte: da verificare]` su
+quelle regole.
 
 ## Stati
 
@@ -32,8 +36,11 @@ riportano `[fonte: da verificare]` su quelle regole.
   del documento: vedi `core/11-organo-di-controllo.md` §0.
 - Punti aperti dichiarati: SOC-034 (rinvio dell'art. 2477 a un articolo
   abrogato), CCII-018 (rinvio dell'art. 25-octies CCII al vecchio art. 2403),
-  CCII-023 (storia degli indici di allerta), più le tabelle «Da verificare»
-  in fondo a ciascun registro.
+  CCII-023 (storia degli indici di allerta), ISA-018 … ISA-021 (ISA Italia in
+  vigore e adozione dei principi IAASB rivisti: controllare le determine
+  MEF/RGS), OIC-004 (esercizio di decorrenza delle nuove soglie), OIC-018,
+  OIC-020, OIC-022, più le tabelle «Da verificare» in fondo a ciascun
+  registro.
 - Il registro riporta il testo vigente alla data di consultazione; il
   contenuto delle versioni anteriori non è stato riletto.
 

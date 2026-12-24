@@ -270,8 +270,8 @@ non è disponibile, il bundle cloud contiene già tutti i moduli.
    risultati, eccezioni, conclusione.
 6. **Sostanza** — quadrature, riconciliazioni, analitiche, campioni, Benford,
    cut-off, stime, parti correlate, continuità aziendale.
-7. **Findings** — classifica (critico / alto / medio / basso / osservazione),
-   collega evidenze, chiedi management response.
+7. **Findings** — solo eccezioni provate dai documenti; severità per criteri
+   dichiarati (`core/05` §9); collega evidenze, chiedi management response.
 8. **Relazione** — giudizio, rilievi, KAM, continuità, firma, data.
 9. **Chiusura** — snapshot Wiki, indice, archivio, prossima azione.
 
@@ -1559,6 +1559,65 @@ Non serve Word. Il browser stampa in PDF con "Stampa → Salva come PDF".
 - Sign-off mancante.
 - Carta chiusa senza conferma.
 
+---
+
+## 9. Rilievi: cosa entra in tabella e con quale severità
+
+Regole generali, valide per carte di lavoro, verbali e relazioni.
+
+### 9.1 Severità per criteri dichiarati, non a istinto
+
+Prima di classificare, **dichiara il parametro di riferimento** (es.
+materialità del piano, oppure una percentuale motivata di attivo, patrimonio
+netto, ricavi o risultato) e scrivilo nel documento. Poi valuta tre cose:
+
+| Criterio | Domanda |
+|---|---|
+| Importo | quanto pesa rispetto al parametro dichiarato? |
+| Natura | è un'irregolarità fiscale o contributiva, la violazione di un dovere di legge o di statuto, un indicatore di frode, un fatto che tocca la continuità? |
+| Pervasività | è un caso isolato o il sintomo di qualcosa di sistematico (ripetuto, più conti, più periodi, controllo che non funziona)? |
+
+| Severità | Quando |
+|---|---|
+| `alta` | importo rilevante rispetto al parametro, **oppure** natura grave a prescindere dall'importo (indicatore di frode, omesso versamento fiscale o contributivo, violazione di un dovere di legge, segnale di crisi), **oppure** errore pervasivo |
+| `media` | importo non trascurabile ma sotto il parametro, o debolezza di controllo che può produrre errori rilevanti, senza gli elementi di gravità sopra |
+| `bassa` | importo trascurabile, isolato, senza implicazioni di natura; errori formali |
+
+Un piccolo addebito bancario non contabilizzato è `bassa`, salvo che riveli
+qualcosa di sistematico. Le scale più fini della skill si raccordano così:
+`critico` è un `alta` che incide sul giudizio; `osservazione` sta sotto
+`bassa`. Per ogni rilievo scrivi in una riga **perché** ha quella severità.
+
+### 9.2 Solo eccezioni provate
+
+- La tabella dei rilievi contiene **solo eccezioni sostenute dai documenti**
+  esaminati, con importo, fonte e criterio violato.
+- Ciò che **non è ancora scaduto** alla data di riferimento non è un rilievo:
+  va annotato come scadenza da seguire.
+- Ciò che **non si è potuto verificare** perché manca un documento non è un
+  rilievo con importo: va in «documenti richiesti» e in «aree su cui non è
+  stato possibile concludere».
+
+### 9.3 Documenti mancanti
+
+Richiedi il documento, **non concludere** su quell'area e non scrivere frasi
+rassicuranti altrove nel report («regolare salvo…», «nel complesso
+corretto»). Un'area non verificata resta non verificata in ogni sezione,
+sintesi compresa.
+
+### 9.4 Importi mancanti ma stimabili
+
+Se un importo manca ma si può ricavare dai documenti con un metodo esplicito,
+dai la **stima, etichettata come stima**, con il calcolo e i dati usati
+(«stima: 3 mensilità × canone 1.200 = 3.600; fonte D-007»). Senza metodo
+dichiarabile: `N.d.`.
+
+### 9.5 Due mandati, due elenchi
+
+Se l'organo ha vigilanza e revisione, i rilievi restano distinguibili: due
+elenchi o una colonna «funzione» (`vigilanza` / `revisione`). Lo stesso
+fatto può generare due rilievi con conseguenze diverse.
+
 
 <!-- ===== FILE: core/06-controlli-sostanza.md ===== -->
 
@@ -1765,7 +1824,17 @@ Soglie indicative:
 - χ²(8) ≈ 20,09 a p = 0,01; ≈ 15,51 a p = 0,05.
 - |Z| > 2,5 → cifra anomala.
 - **Flag** se χ² supera la soglia **oppure** almeno due cifre hanno |Z| > 2,5.
-- Popolazione minima consigliata: 100–300 importi; sotto, conclusioni prudenti.
+- Popolazione minima consigliata: 100–300 importi; sotto, conclusioni prudenti
+  [fonte: da verificare].
+
+**Condizioni di applicabilità (regola dura).** Dichiara sempre la numerosità
+`n` della popolazione e come è stata costruita. Se le condizioni non sono
+soddisfatte (popolazione piccola, importi su pochi ordini di grandezza,
+valori con minimi o massimi imposti, prezzi fissi) **non eseguire il test e
+non interpretarlo**: scrivi «test non applicabile: n = …, motivo …» e usa
+altri controlli. Lo stesso vale per i test sulle cifre di §7.2. Soglie di χ²,
+di Z e di numerosità sono in attesa del registro delle analitiche
+[fonte: da verificare].
 
 ### 7.2 Pattern complementari
 
@@ -1833,6 +1902,45 @@ verificabile: non si passa alla relazione finché resta aperto.
 - [ ] Anomalie collegate a finding.
 - [ ] Conclusione proporzionata alle evidenze.
 - [ ] Conferma utente prima della chiusura.
+
+---
+
+## 11. Italia: titolo allo schema e controlli sugli schemi
+
+Soglie e controlli dal registro (`docs/research/03-oic-e-bilancio.md`).
+
+| Schema | Condizione: non superare due limiti su tre, nel primo esercizio o per due esercizi consecutivi | Fonte |
+|---|---|---|
+| Abbreviato (art. 2435-bis c.c.) | attivo 5.500.000 euro · ricavi 11.000.000 euro · 50 dipendenti medi | [fonte: OIC-001] |
+| Micro (art. 2435-ter c.c.) | attivo 220.000 euro · ricavi 440.000 euro · 5 dipendenti medi | [fonte: OIC-002] |
+| Esonero dal consolidato (art. 27 D.Lgs. 127/1991) | su base consolidata, due esercizi consecutivi: attivo 25.000.000 euro · ricavi 50.000.000 euro · 250 dipendenti medi | [fonte: OIC-003] |
+
+**Da quale esercizio valgono in Italia queste soglie non è verificato**
+(limiti precedenti: 4.400.000 / 8.800.000 per l'abbreviato, 175.000 / 350.000
+per le micro): non dichiararlo, segnala il punto e fallo controllare
+[fonte: OIC-004 — da verificare]. Le soglie di nomina dell'organo di controllo
+nelle s.r.l. sono un'altra cosa: `core/11` §1.1.
+
+Controlli di schema:
+
+- [ ] La società ha titolo allo schema adottato (tabella sopra) [fonte: OIC-001, OIC-002].
+- [ ] Abbreviato senza rendiconto finanziario: corretto; ordinario senza rendiconto: anomalia [fonte: OIC-005, OIC-023].
+- [ ] Abbreviato: crediti e debiti esigibili oltre l'esercizio successivo indicati separatamente [fonte: OIC-006].
+- [ ] Nota integrativa abbreviata: presenti le informazioni minime richieste [fonte: OIC-007].
+- [ ] Niente relazione sulla gestione: informazioni su azioni proprie e di controllanti presenti in nota integrativa (in calce allo stato patrimoniale per le micro) [fonte: OIC-008, OIC-009].
+- [ ] Micro senza nota integrativa: informazioni richieste in calce allo stato patrimoniale [fonte: OIC-009].
+- [ ] Comparativi per ogni voce; nessuna compensazione di partite; non comparabilità commentata in nota [fonte: OIC-025].
+- [ ] Irrilevanza invocata: criteri illustrati in nota integrativa [fonte: OIC-023].
+- [ ] Prudenza, continuità, sostanza dell'operazione [fonte: OIC-026].
+- [ ] Rendiconto finanziario, se dovuto: disponibilità iniziali e finali, flussi operativi, di investimento e di finanziamento, operazioni con i soci [fonte: OIC-024].
+- [ ] Ricavi: politica contabile OIC 34 (dal 2024) e scelta di prima applicazione descritte in nota [fonte: OIC-010, OIC-011, OIC-014]; ricavo da vendita di beni rilevato al trasferimento sostanziale di rischi e benefici con ammontare determinabile [fonte: OIC-013].
+- [ ] Titoli del circolante valutati in deroga (esercizi 2025 e 2026): effetto sul risultato indicato in nota [fonte: OIC-016].
+- [ ] Emendamenti OIC dell'8 dicembre 2025 (OIC 13, 16, 24, 25, 31): si applicano dagli esercizi che iniziano dal 1° gennaio 2026, anticipabili al 2025; contenuto non letto nel registro, leggilo prima di trarre conclusioni [fonte: OIC-015].
+- [ ] Sospensione degli ammortamenti e altri regimi derogatori: non affermare che siano o non siano utilizzabili senza riaprire la norma [fonte: OIC-022 — da verificare].
+
+La base di legge della quadratura (attivo = passivo e netto; utile del conto
+economico = utile dello stato patrimoniale) non è stata letta nel registro
+[fonte: da verificare]: il controllo aritmetico di §1 si esegue comunque.
 
 
 <!-- ===== FILE: core/07-relazione-finale.md ===== -->
@@ -2018,6 +2126,53 @@ rigenera.
 5. Proponi il follow-up (verifiche successive, scadenze, finding aperti).
 6. Non modificare la relazione consegnata: una nuova versione è un nuovo file.
 
+---
+
+## 8. Italia: contenuto di legge della relazione di revisione
+
+La relazione di revisione legale comprende (art. 14, c. 2, D.Lgs. 39/2010)
+[fonte: ISA-004]:
+
+- paragrafo introduttivo: bilancio revisionato e quadro normativo applicato;
+- portata della revisione e principi di revisione osservati;
+- giudizio sul bilancio;
+- richiami di informativa;
+- giudizio di coerenza della relazione sulla gestione con il bilancio e di
+  conformità alle norme di legge (esclusa la sezione di sostenibilità), e
+  dichiarazione su eventuali errori significativi nella relazione sulla
+  gestione;
+- dichiarazione su eventuali incertezze significative sulla continuità
+  aziendale.
+
+Giudizio con rilievi, negativo o impossibilità di esprimerlo: i motivi vanno
+illustrati analiticamente; la relazione è firmata dal responsabile
+dell'incarico [fonte: ISA-004]. L'attestazione sulla comunicazione delle
+imposte sul reddito riguarda solo gruppi molto grandi, non le PMI
+[fonte: ISA-005]. La rendicontazione di sostenibilità ha una relazione
+separata, con «conclusioni» a sicurezza limitata, non un giudizio
+[fonte: ISA-006, ISA-007].
+
+**Quali principi citare.** La legge rinvia ai principi adottati dalla
+Commissione europea e, in mancanza, a quelli adottati dal MEF
+[fonte: ISA-001]. La skill **non dichiara** quale versione degli ISA Italia è
+in vigore: l'elenco delle determine MEF/RGS non è stato verificato
+[fonte: ISA-019 — da verificare]. Chiedi all'utente di controllare la
+determina applicabile all'esercizio e riporta ciò che trova, con data.
+
+**Principi IAASB rivisti: fatti a livello IAASB, non regole italiane.**
+ISA 570 (Revised 2024) e ISA 240 (Revised) sono efficaci, per lo IAASB, per i
+periodi che iniziano dal 15 dicembre 2026 [fonte: ISA-015, ISA-016]; l'ISA for
+LCE dal 15 dicembre 2025 solo dove una giurisdizione lo adotta
+[fonte: ISA-017]. La loro adozione in Italia **non è verificata**: non
+scrivere che sono applicabili o adottati [fonte: ISA-020 — da verificare]. Lo
+stesso per la gestione della qualità [fonte: ISA-021 — da verificare]. La
+guida CNDCEC 2018 sull'approccio metodologico per il collegio sindacale è
+marcata «superata»: non citarla come riferimento corrente [fonte: ISA-022].
+
+Incarico: assemblea su proposta motivata dell'organo di controllo, tre
+esercizi (art. 13 D.Lgs. 39/2010) [fonte: ISA-002]; indipendenza (art. 10)
+[fonte: ISA-008]. Rilievi e severità: `core/05-carte-lavoro.md` §9.
+
 
 <!-- ===== FILE: core/08-output-universali.md ===== -->
 
@@ -2159,6 +2314,21 @@ Non serve alcun software aggiuntivo.
 - [ ] I numeri sono formattati in modo uniforme.
 - [ ] Le fonti sono citate.
 - [ ] Il file è nella cartella output concordata.
+
+---
+
+## 9. Documenti per il cliente: niente note di processo
+
+Un documento destinato al cliente, ai soci o a un organo sociale **non
+contiene** il funzionamento interno della skill: nomi di cartelle e di file
+di lavoro, percorsi, fasi della macchina a stati, banner di avanzamento, ID
+tecnici non spiegati, riferimenti a moduli `core/`, marcatori di fonte tra
+parentesi quadre.
+Le fonti si citano in chiaro («estratto conto al 30 settembre», «art. … c.c.,
+consultato il …»). Tutto il resto resta nella Wiki e nel registro attività.
+
+Prima di consegnare, rileggi il documento con gli occhi del destinatario: se
+una riga ha senso solo per chi usa la skill, toglila.
 
 
 <!-- ===== FILE: core/09-guida-utente.md ===== -->
@@ -2397,7 +2567,7 @@ file o da un'abitudine.
 
 | Giurisdizione | Contabilità | Revisione | Fonti ufficiali |
 |---|---|---|---|
-| Italia | OIC, IFRS se obbligatorio | ISA Italia, principi CNDCEC | Normattiva, Gazzetta Ufficiale, CNDCEC, MEF |
+| Italia | OIC (elenco in vigore: registro), IFRS se obbligatorio | principi adottati ex art. 11 D.Lgs. 39/2010 (ISA Italia: versione vigente da controllare sulle determine MEF/RGS), norme CNDCEC come prassi | Normattiva, Gazzetta Ufficiale, MEF/RGS, Fondazione OIC, CNDCEC |
 | Germania | HGB, IFRS per quotate | ISA, IDW PS | BGBl, Bundesanzeiger, IDW, BaFin |
 | Francia | PCG, IFRS per quotate | NEP, ISA | Légifrance, JORF, CNCC, AMF |
 | USA | US GAAP | PCAOB / AICPA | SEC EDGAR, FASB, PCAOB, AICPA |
@@ -2407,6 +2577,28 @@ file o da un'abitudine.
 
 Questa tabella è un orientamento, non una consulenza legale. Verifica sempre la
 versione vigente e l'applicabilità all'ente.
+
+### 2.1 Italia: che cosa è verificato nel registro (2026-12-24)
+
+- Revisione legale: principi applicabili [fonte: ISA-001], incarico
+  [fonte: ISA-002], relazione [fonte: ISA-004], indipendenza [fonte: ISA-008].
+- **Non verificato, da non dichiarare:** versioni vigenti degli ISA Italia
+  [fonte: ISA-019 — da verificare]; adozione italiana di ISA 570 (Revised
+  2024), ISA 240 (Revised) e ISA for LCE [fonte: ISA-020 — da verificare];
+  ISQM Italia [fonte: ISA-021 — da verificare]. Le date IAASB sono fatti a
+  livello IAASB [fonte: ISA-015, ISA-016, ISA-017]; rimanda l'utente alla
+  determina MEF/RGS.
+- Principi contabili: OIC in vigore dal 2 al 35, senza 6, 7, 22, 27
+  [fonte: OIC-021]; OIC 34 Ricavi dagli esercizi che iniziano dal 1° gennaio
+  2024 [fonte: OIC-010]; emendamenti dell'8 dicembre 2025 dagli esercizi
+  2026 [fonte: OIC-015]; Documento Interpretativo 12 per i titoli del
+  circolante 2025–2026 [fonte: OIC-016].
+- Schemi e soglie di bilancio: `core/06` §11. Organo di controllo e crisi:
+  `core/11`.
+- Sostenibilità: calendario italiano e soglie transitorie
+  [fonte: ISA-011, ISA-012]; direttiva (UE) 2025/794 [fonte: ISA-013];
+  direttiva Omnibus (UE) 2026/470, da recepire entro il 19 marzo 2027
+  [fonte: ISA-014 — una sola lettura].
 
 ---
 
@@ -2509,7 +2701,8 @@ verbalizzare, rispettare le scadenze e riferire ai soci.
 
 > **Regola delle fonti.** Ogni articolo, soglia e termine porta un marcatore
 > `[fonte: <ID>]` che rinvia al registro in `docs/research/` (`SOC-` diritto
-> societario, `CCII-` codice della crisi; in arrivo `ISA-`, `OIC-`, `TAX-`).
+> societario, `CCII-` codice della crisi, `ISA-` revisione legale, `OIC-` bilancio; in
+> arrivo `TAX-`, `ANA-`, `AI-`, `GIU-`).
 > Registro verificato il **2026-12-24** da due lettori indipendenti.
 > `[fonte: da verificare]` significa: **non affidarti a questa riga** finché
 > non l'hai controllata sulla fonte ufficiale con
@@ -2623,7 +2816,35 @@ se sono passati i termini di `core/12` §5.
 | Ineleggibilità e decadenza | art. 2399, c. 1, c.c. | art. 2396-septies c.c. | SOC-012 | 2026-12-24 |
 | Durata: tre esercizi, fino all'assemblea sul bilancio del terzo | stesso articolo | art. 2400 c.c. | SOC-013 | 2026-12-24 |
 
-Ciò che non è in questa tabella o nel registro **non si cita con il numero
+### Revisione legale, bilancio, sostenibilità
+
+Norme non toccate dal D.Lgs. 47/2026: una sola colonna. Per le soglie di
+bilancio la decorrenza per esercizio in Italia è un punto aperto.
+
+| Regola | Riferimento | Record | Verificato |
+|---|---|---|---|
+| Principi con cui si svolge la revisione legale (adottati dalla Commissione UE; in mancanza, quelli adottati dal MEF) | art. 11 D.Lgs. 39/2010 | ISA-001 | 2026-12-24 |
+| Incarico di revisione: assemblea su proposta motivata dell'organo di controllo; tre esercizi; revoca per giusta causa | art. 13, c. 1-3, D.Lgs. 39/2010 | ISA-002 | 2026-12-24 |
+| Contenuto della relazione di revisione (giudizio, richiami, coerenza e conformità della relazione sulla gestione, errori significativi, continuità) | art. 14, c. 2, D.Lgs. 39/2010 | ISA-004 | 2026-12-24 |
+| Indipendenza del revisore | art. 10 D.Lgs. 39/2010 | ISA-008 | 2026-12-24 |
+| Controllo della qualità anche per il collegio che esercita la revisione | art. 20 D.Lgs. 39/2010 | ISA-010 | 2026-12-24 |
+| Responsabilità del revisore esterno: nessun tetto | art. 15 D.Lgs. 39/2010 | SOC-020 | 2026-12-24 |
+| Versione degli ISA Italia in vigore; adozione italiana di ISA 570 (Revised 2024), ISA 240 (Revised), ISA for LCE | determine MEF/RGS: **non verificato, non citare** | ISA-019, ISA-020 (da verificare) | — |
+| Bilancio abbreviato: due limiti su tre tra attivo 5.500.000 euro, ricavi 11.000.000 euro, 50 dipendenti medi (primo esercizio o due consecutivi) | art. 2435-bis, c. 1, c.c. | OIC-001 | 2026-12-24 |
+| Micro-imprese: due limiti su tre tra attivo 220.000 euro, ricavi 440.000 euro, 5 dipendenti medi | art. 2435-ter, c. 1, c.c. | OIC-002 | 2026-12-24 |
+| Da quale esercizio valgono in Italia le nuove soglie | **non verificato**: nessuna norma di decorrenza espressa letta | OIC-004 (da verificare) | — |
+| Esonero dal consolidato: due limiti su tre tra 25.000.000 euro di attivo, 50.000.000 euro di ricavi, 250 dipendenti medi, per due esercizi consecutivi | art. 27, c. 1, D.Lgs. 127/1991 | OIC-003 | 2026-12-24 |
+| Composizione del bilancio e principio di irrilevanza | art. 2423, c. 1 e 4, c.c. | OIC-023 | 2026-12-24 |
+| Comparativi per ogni voce; divieto di compensazione | art. 2423-ter c.c. | OIC-025 | 2026-12-24 |
+| OIC 34 Ricavi: bilanci degli esercizi che iniziano dal 1° gennaio 2024 | OIC 34, par. 43 | OIC-010 | 2026-12-24 |
+| Titoli dell'attivo circolante, esercizi 2025 e 2026: valutazione in deroga con effetto indicato in nota integrativa | Documento Interpretativo OIC 12 | OIC-016 | 2026-12-24 |
+| Attestazione della rendicontazione di sostenibilità: relazione separata con conclusioni; sicurezza limitata | art. 14-bis D.Lgs. 39/2010; art. 8 D.Lgs. 125/2024 | ISA-006, ISA-007 | 2026-12-24 |
+| Incarico di attestazione della sostenibilità: assemblea su proposta motivata dell'organo di controllo; tre esercizi | art. 13, c. 2-ter e 2-quater, D.Lgs. 39/2010 | ISA-003 | 2026-12-24 |
+| Sostenibilità, calendario italiano: esercizi dal 1° gennaio 2024 (grandi EIP oltre 500 dipendenti), dal 1° gennaio 2027 (altre grandi imprese), dal 1° gennaio 2028 (PMI quotate) | art. 17, c. 1, D.Lgs. 125/2024 | ISA-011 | 2026-12-24 |
+| Sostenibilità, esercizi che iniziano tra il 1° gennaio 2026 e il 31 dicembre 2027: esclusione sotto 450.000.000 euro di ricavi netti ovvero 1.000 dipendenti medi | art. 17, c. 3-bis, D.Lgs. 125/2024 | ISA-012 | 2026-12-24 |
+| Direttiva Omnibus (UE) 2026/470: nuovo perimetro, da recepire entro il 19 marzo 2027; cambierà il calendario sopra | direttiva (UE) 2026/470 | ISA-014 (una sola lettura) | 2026-12-24 |
+
+Ciò che non è in queste tabelle o nel registro **non si cita con il numero
 di articolo**: si descrive e si scrive `da verificare`.
 
 ---
@@ -2653,7 +2874,7 @@ con la prossima scadenza (§8) senza avviare altro.
 | Codice | Mandato | Base | Cosa fai | Cosa NON fai |
 |---|---|---|---|---|
 | `VIG` | Sola vigilanza | art. 2396-quinquies c.c. (già art. 2403 c.c., prima del D.Lgs. 47/2026) [fonte: SOC-002] | legalità, corretta amministrazione, adeguatezza e funzionamento degli assetti; relazione ex art. 2429 c.c. [fonte: SOC-025] | non esprimi il giudizio sul bilancio: lo fa il revisore, con cui scambi informazioni [fonte: da verificare] |
-| `REV` | Sola revisione legale | art. 2396-novies c.c. [fonte: SOC-023]; D.Lgs. 39/2010 [fonte: da verificare] | ciclo di revisione (moduli 02–07), regolare tenuta della contabilità, relazione di revisione | non svolgi la vigilanza sull'amministrazione; non firmi la relazione ex art. 2429 c.c. |
+| `REV` | Sola revisione legale | art. 2396-novies c.c. [fonte: SOC-023]; D.Lgs. 39/2010: principi (art. 11), incarico (art. 13), relazione (art. 14) [fonte: ISA-001, ISA-002, ISA-004] | ciclo di revisione (moduli 02–07), regolare tenuta della contabilità, relazione di revisione | non svolgi la vigilanza sull'amministrazione; non firmi la relazione ex art. 2429 c.c. |
 | `VIG+REV` | Entrambe nello stesso organo | art. 2409-bis c.c. (comma residuo) e art. 2403 c.c. vigente [fonte: SOC-023, SOC-003]; s.r.l.: art. 2477 c.c. [fonte: SOC-032] | tutte e due le funzioni, in un'unica seduta ma con **rilievi separati**; relazione unitaria in due sezioni | non mescoli le conclusioni: un rilievo di vigilanza non è un rilievo di revisione |
 
 - Lo statuto può affidare la revisione al collegio solo se la società non è
@@ -2666,7 +2887,9 @@ con la prossima scadenza (§8) senza avviare altro.
   medi [fonte: SOC-030]. L'obbligo dimensionale cessa dopo tre esercizi
   consecutivi senza superamenti; la nomina va fatta entro trenta giorni
   dall'assemblea che approva il bilancio [fonte: SOC-031]. Non confondere con
-  i limiti del bilancio abbreviato.
+  i limiti del bilancio abbreviato (art. 2435-bis c.c.: due su tre tra attivo
+  5.500.000 euro, ricavi 11.000.000 euro, 50 dipendenti medi)
+  [fonte: OIC-001].
 - S.r.l.: salvo diversa previsione statutaria l'organo è monocratico e gli si
   applicano le disposizioni sul collegio sindacale delle s.p.a.
   [fonte: SOC-032]. Che il rinvio copra anche i nuovi artt. 2396-quinquies
@@ -2684,11 +2907,12 @@ Checklist (carta `CL-ODC-00`):
 - [ ] Cause di ineleggibilità e decadenza verificate: condizioni dell'art. 2382; coniuge, parte dell'unione civile, parenti entro il quarto grado, affini entro il secondo e conviventi degli amministratori della società e del gruppo; rapporti di lavoro, consulenza continuativa, prestazione d'opera retribuita o altri rapporti patrimoniali che compromettano l'indipendenza (art. 2396-septies c.c., già art. 2399, c. 1) [fonte: SOC-012].
 - [ ] Composizione: tre o cinque effettivi e due supplenti; almeno un effettivo e un supplente revisori legali iscritti (art. 2397 c.c.) [fonte: SOC-011]; tutti revisori se `VIG+REV` [fonte: SOC-023].
 - [ ] Incarichi di amministrazione e controllo in altre società resi noti all'assemblea prima dell'accettazione (art. 2400 c.c.) [fonte: SOC-013].
-- [ ] Indipendenza e obiettività se c'è revisione (D.Lgs. 39/2010; principi di revisione e di gestione della qualità) [fonte: da verificare].
+- [ ] Indipendenza se c'è revisione: dalla società revisionata, per il periodo del bilancio e per quello della revisione; nessun incarico con rischi di autoriesame, interesse personale, patrocinio legale, familiarità o intimidazione (art. 10 D.Lgs. 39/2010) [fonte: ISA-008]; scetticismo professionale (art. 9) [fonte: ISA-009].
+- [ ] Il sindaco-revisore è soggetto al controllo della qualità (art. 20 D.Lgs. 39/2010) [fonte: ISA-010]; sistema di gestione della qualità dello studio: regole italiane non verificate, controlla la determina MEF/RGS [fonte: ISA-021 — da verificare].
 - [ ] Cumulo degli incarichi e impegno di tempo valutati (Norme CNDCEC dicembre 2024, Norma 1.3) [fonte: SOC-036].
 - [ ] Compenso determinato dall'assemblea all'atto della nomina per l'intera durata, se non è nello statuto (art. 2402 c.c.) [fonte: SOC-015]; importo annotato agli atti dell'incarico.
 - [ ] Durata: tre esercizi, scadenza all'assemblea sul bilancio del terzo; nomina e cessazione iscritte nel registro delle imprese entro trenta giorni (art. 2400 c.c.) [fonte: SOC-013].
-- [ ] Se `REV`/`VIG+REV`: termini dell'incarico di revisione documentati secondo i principi di revisione [fonte: da verificare].
+- [ ] Se `REV`/`VIG+REV`: incarico conferito dall'assemblea su proposta motivata dell'organo di controllo, corrispettivo fissato per l'intera durata, tre esercizi con scadenza all'assemblea sul bilancio del terzo; revoca solo per giusta causa (art. 13 D.Lgs. 39/2010) [fonte: ISA-002]. Lettera di incarico secondo i principi di revisione [fonte: da verificare].
 - [ ] Passaggio di consegne con l'organo o il revisore uscente: verbali, rilievi aperti, carte rilevanti, saldi di apertura [fonte: da verificare].
 - [ ] Antiriciclaggio: obblighi del professionista valutati per l'incarico [fonte: da verificare].
 - [ ] Agenda degli incontri e traccia degli argomenti concordate a inizio incarico (Norma CNDCEC 2.1: opportunità, non obbligo di legge) [fonte: SOC-039].
@@ -2907,7 +3131,9 @@ capitale (un cinquantesimo nelle società che fanno ricorso al mercato del
 capitale di rischio; lo statuto può ridurre le percentuali) deve indagare
 senza ritardo e presentare conclusioni e proposte all'assemblea
 [fonte: SOC-021]. Francesco non decide la reazione: espone fatti, norma,
-opzioni e conseguenze, e fa scegliere l'organo.
+opzioni e conseguenze, e fa scegliere l'organo. Severità dei rilievi, cosa
+entra in tabella e cosa no, e separazione tra rilievi di vigilanza e di
+revisione: regole in `core/05-carte-lavoro.md` §9.
 
 ### 6.1 Responsabilità dei sindaci
 
@@ -2994,8 +3220,13 @@ Altri punti:
   del 2019: nel testo vigente non compaiono [fonte: CCII-023 — da verificare];
 - perdite che intaccano il capitale: obblighi degli amministratori e, in caso
   di inerzia, dell'organo [fonte: da verificare];
-- continuità aziendale, se c'è revisione: principio di revisione dedicato
-  [fonte: da verificare].
+- continuità aziendale, se c'è revisione: la relazione contiene una
+  dichiarazione sulle incertezze significative (art. 14, c. 2, D.Lgs.
+  39/2010) [fonte: ISA-004]. Quale versione del principio sulla continuità
+  si applichi in Italia **non è verificato**: a livello IAASB l'ISA 570
+  (Revised 2024) è efficace per i periodi che iniziano dal 15 dicembre 2026
+  [fonte: ISA-015], ma in Italia vale solo la versione adottata con determina
+  MEF/RGS: falla controllare all'utente [fonte: ISA-020 — da verificare].
 
 Ogni segnale trovato: fatto, importo, soglia, fonte, data. Poi la scala di §6.
 
@@ -3035,7 +3266,7 @@ incidere sul termine dell'assemblea: leggilo.
 | Comunicazione del bilancio, con la relazione, all'organo e al revisore | art. 2429, c. 1, c.c. | almeno 30 giorni prima dell'assemblea | [fonte: SOC-024] |
 | Deposito di bilancio e relazioni presso la sede | art. 2429, c. 3, c.c. | nei 15 giorni che precedono l'assemblea | [fonte: SOC-025] |
 | Relazione dell'organo ai soci | art. 2429, c. 2, c.c. | pronta per il deposito: di fatto 15 giorni dal ricevimento del progetto | [fonte: SOC-025] |
-| Relazione di revisione (`REV`, `VIG+REV`) | disciplina della revisione legale | stesso deposito | [fonte: da verificare] |
+| Relazione di revisione (`REV`, `VIG+REV`) | art. 14, c. 2, D.Lgs. 39/2010 (contenuto) [fonte: ISA-004] | stesso deposito: termine non in registro | [fonte: da verificare] |
 | Deposito al registro delle imprese | art. 2435, c. 1, c.c.; s.r.l.: art. 2478-bis, c. 2, c.c. | entro 30 giorni dall'approvazione | [fonte: SOC-027, SOC-029] |
 
 Esempio di calcolo (date inventate): assemblea il 2027-04-28 → progetto
@@ -3056,9 +3287,13 @@ La rinuncia ai termini da parte dei sindaci è prassi, non testo di legge
   esercizi (art. 2477 c.c.) [fonte: SOC-030, SOC-031];
 - se crisi nota: sessanta giorni dalla conoscenza per la segnalazione; termine
   dato agli amministratori, fino a trenta giorni [fonte: CCII-011, CCII-012];
-- se `REV`/`VIG+REV`: pianificazione, interim, inventario fisico, conferme
-  esterne, attestazioni della direzione, eventuale sottoscrizione delle
-  dichiarazioni fiscali [fonte: da verificare].
+- se `REV`/`VIG+REV`: scadenza dell'incarico di revisione all'assemblea sul
+  bilancio del terzo esercizio [fonte: ISA-002]; pianificazione, interim,
+  inventario fisico, conferme esterne, attestazioni della direzione,
+  eventuale sottoscrizione delle dichiarazioni fiscali [fonte: da verificare];
+- rendicontazione di sostenibilità: riguarda solo imprese grandi; verifica il
+  perimetro sull'esercizio prima di metterla in calendario
+  [fonte: ISA-011, ISA-012].
 
 ### 8.4 Controllo dello scadenziario
 
@@ -3104,8 +3339,12 @@ Costruzione:
 Con `VIG`: sul bilancio non esprimi il giudizio di revisione; richiami la
 relazione del revisore e riferisci della vigilanza sulla formazione del
 bilancio. Con `VIG+REV`: **relazione unitaria in due sezioni** — A) relazione
-di revisione secondo la disciplina della revisione legale e i principi di
-revisione [fonte: da verificare]; B) relazione ex art. 2429, c. 2, c.c. Le
+di revisione con il contenuto dell'art. 14, c. 2, D.Lgs. 39/2010
+[fonte: ISA-004] (dettaglio in `core/07` §8); B) relazione ex art. 2429,
+c. 2, c.c. **Non dichiarare a memoria quale versione degli ISA Italia è in
+vigore**: nel paragrafo sui principi osservati indica la versione adottata
+con determina MEF/RGS per l'esercizio, dopo averla fatta controllare
+[fonte: ISA-019 — da verificare]. Le
 Norme CNDCEC valgono per i sindaci non incaricati della revisione: per il
 sindaco-revisore servono anche i principi di revisione [fonte: SOC-036]. Il
 giudizio di revisione si costruisce con `core/07-relazione-finale.md` e le
@@ -3176,12 +3415,13 @@ paese; questo modulo dice **come ci si fida di una regola**.
 
 | Registro | Dove | Cosa contiene | Chi lo aggiorna |
 |---|---|---|---|
-| **Di serie** | `docs/research/` nel repository della skill: indice in `README.md`; `01-diritto-societario-organo-di-controllo.md` (SOC-001 … SOC-039); `04-codice-della-crisi.md` (CCII-001 … CCII-025). Ultima verifica: **2026-12-24** | regole lette su fonti ufficiali e rilette da un verificatore indipendente, con ID stabili | i manutentori della skill, a ogni rilascio |
+| **Di serie** | `docs/research/` nel repository della skill: indice in `README.md`; `01-diritto-societario-organo-di-controllo.md` (SOC-001 … SOC-039); `02-principi-di-revisione.md` (ISA-001 … ISA-022); `03-oic-e-bilancio.md` (OIC-001 … OIC-026); `04-codice-della-crisi.md` (CCII-001 … CCII-025). Ultima verifica: **2026-12-24** | regole lette su fonti ufficiali e rilette da un verificatore indipendente, con ID stabili | i manutentori della skill, a ogni rilascio |
 | **Dell'incarico** | `wiki/normativa/` nel workspace (o sezione `WIKI › normativa` in chat) | le sole regole che servono a questo ente, ricontrollate, più quelle non coperte dal registro di serie | Francesco, durante il lavoro |
 
-Prefissi degli ID del registro di serie (oggi sono pubblicati `SOC-` e
-`CCII-`; gli altri registri sono in verifica e i loro marcatori restano
-`da verificare`): `SOC-` diritto societario, `ISA-`
+Prefissi degli ID del registro di serie (oggi sono pubblicati `SOC-`,
+`CCII-`, `ISA-`, `OIC-`; in verifica `TAX-` fisco e previdenza, `ANA-`
+analitiche di revisione, `AI-` intelligenza artificiale nella professione,
+`GIU-` altre giurisdizioni: i loro marcatori restano `da verificare`): `SOC-` diritto societario, `ISA-`
 principi di revisione, `OIC-` principi contabili, `CCII-` codice della crisi,
 `TAX-` fisco e previdenza. I moduli `core/` citano le regole così:
 `[fonte: SOC-012]`. Un marcatore `[fonte: da verificare]` è un debito: la
@@ -3235,7 +3475,9 @@ Stati, con la **regola dei due lettori**:
 - **`da verificare`** — tutto il resto: ricordato a memoria, letto su fonte
   non ufficiale, fonte non raggiungibile, controllo scaduto (§5), oppure
   testo confermato ma conseguenza giuridica aperta (oggi: SOC-034, CCII-018,
-  CCII-023).
+  CCII-023, ISA-018 … ISA-021, OIC-004, OIC-018, OIC-020, OIC-022). Per
+  queste la skill **non afferma la regola**: dice che non è verificata e
+  indica all'utente la fonte da aprire.
 
 ### 2.1 Regola dura: mai un articolo a memoria
 
@@ -4482,7 +4724,8 @@ owner: agente
 ## 3. Dopo la seduta
 
 - [ ] Verbale redatto dal modello `verbale-verifica-trimestrale.md`
-- [ ] Rilievi registrati in `anomalie-findings.md`, vigilanza e revisione separati
+- [ ] Rilievi registrati in `anomalie-findings.md`, vigilanza e revisione separati, severità motivata con il parametro usato (`core/05` §9)
+- [ ] In tabella rilievi solo eccezioni provate dai documenti; il resto in «documenti richiesti» o «aree su cui non è stato possibile concludere»
 - [ ] Limitazioni scritte per ogni sezione non eseguita
 - [ ] Scadenziario aggiornato: prossima data limite = [AAAA-MM-GG]
 - [ ] Numeri delle tabelle ricontrollati sui documenti d'origine
@@ -4534,15 +4777,18 @@ Ai soci di {{ENTE}}
 
 ## Sezione A — Relazione di revisione (solo `VIG+REV`)
 
-**ai sensi dell'art. 14 del D.Lgs. 39/2010** [fonte: da verificare]
+**ai sensi dell'art. 14 del D.Lgs. 39/2010** [fonte: ISA-004]
+
+- **Principi di revisione osservati:** [versione ISA Italia adottata con determina MEF/RGS per l'esercizio — da controllare sulla fonte, non a memoria] [fonte: ISA-019 — da verificare]
 
 - **Giudizio:** senza modifica / con rilievi / negativo / impossibilità di esprimere un giudizio
 - **Elementi alla base del giudizio:** [testo — carte `CL-###`]
-- **Continuità aziendale:** [nessuna incertezza significativa / paragrafo dedicato]
+- **Dichiarazione su incertezze significative sulla continuità aziendale:** [nessuna / testo] [fonte: ISA-004]
 - **Richiami di informativa / altri aspetti:** [testo o "nessuno"]
 - **Responsabilità degli amministratori e dell'organo per il bilancio:** [testo standard del modello vigente]
 - **Responsabilità del revisore:** [testo standard del modello vigente]
-- **Giudizio sulla coerenza della relazione sulla gestione e conformità alle norme di legge:** [testo / non applicabile]
+- **Giudizio di coerenza della relazione sulla gestione con il bilancio e di conformità alle norme di legge; dichiarazione su eventuali errori significativi:** [testo / non applicabile: relazione sulla gestione non redatta] [fonte: ISA-004]
+- **Se giudizio con rilievi, negativo o impossibilità:** motivi illustrati analiticamente [fonte: ISA-004]
 
 Costruzione del giudizio: `core/07-relazione-finale.md`.
 
@@ -4691,6 +4937,7 @@ Stati: `pianificata → documenti richiesti → documenti ricevuti → eseguita 
 | Attestazioni della direzione | | `REV` / `VIG+REV` | | |
 | Sottoscrizione dichiarazioni fiscali | | se prevista | | [fonte: da verificare] |
 | Scadenza del mandato (assemblea sul bilancio del terzo esercizio) [fonte: SOC-013] | | sempre | | |
+| Scadenza dell'incarico di revisione (tre esercizi) e proposta motivata per il nuovo conferimento [fonte: ISA-002] | | `REV` / `VIG+REV` / revisore esterno | | |
 | S.r.l.: verifica delle soglie di nomina [fonte: SOC-030, SOC-031] | | s.r.l. | | |
 | Crisi nota: 60 giorni dalla conoscenza per la segnalazione [fonte: CCII-012] | | se crisi | | |
 
@@ -4835,9 +5082,9 @@ Esito: [testo]. F24 attesi e non reperiti: [elenco]
 |---|---|---|---|---|
 | F-### | | D-### | | |
 
-## 7. Limitazioni
+## 7. Aree su cui non è stato possibile concludere
 
-[Verifiche non svolte o svolte parzialmente, con il motivo.]
+[Verifiche non svolte o svolte parzialmente, con il motivo e il documento richiesto. Nessuna conclusione, nemmeno rassicurante, su queste aree nel resto del verbale. Poste non ancora scadute alla data di riferimento: qui o nella prossima verifica, non tra i rilievi.]
 
 ## 8. Prossima verifica
 
@@ -5124,11 +5371,15 @@ in `core/12-normativa-aggiornamento.md`).
 | File | Ambito | Record | Consultato | Stato della verifica |
 |---|---|---|---|---|
 | [01-diritto-societario-organo-di-controllo.md](01-diritto-societario-organo-di-controllo.md) | Codice civile: organo di controllo di s.p.a. e s.r.l. non quotate, responsabilità dei sindaci, termini di bilancio, soglie dell'art. 2477, Norme di comportamento CNDCEC | SOC-001 … SOC-039 | 2026-12-24 | due lettori: 38 `confermato` (uno corretto in verifica: SOC-001), 1 `da verificare` (SOC-034) |
+| [02-principi-di-revisione.md](02-principi-di-revisione.md) | D.Lgs. 39/2010 (principi, incarico, relazione, indipendenza, qualità), attestazione di sostenibilità e calendario CSRD, principi IAASB rivisti, guida CNDCEC | ISA-001 … ISA-022 | 2026-12-24 | due lettori: 17 `confermato`; ISA-014 `confermato in verifica (una sola lettura)`; 4 `da verificare` (ISA-018 … ISA-021: sito MEF/RGS non raggiungibile, versioni ISA Italia in vigore e adozione italiana dei principi rivisti **non verificate**) |
+| [03-oic-e-bilancio.md](03-oic-e-bilancio.md) | Soglie di abbreviato, micro e consolidato; esoneri; OIC 34; emendamenti e documenti interpretativi 2022-2026; norme generali sugli schemi | OIC-001 … OIC-026 | 2026-12-24 | due lettori: 22 `confermato`; 4 `da verificare` (OIC-004 decorrenza delle soglie in Italia, OIC-018, OIC-020, OIC-022) |
 | [04-codice-della-crisi.md](04-codice-della-crisi.md) | Art. 2086 c.c. e D.Lgs. 14/2019: assetti adeguati, segnali, segnalazioni, composizione negoziata | CCII-001 … CCII-025 | 2026-12-24 | due lettori: 23 `confermato`, 2 `da verificare` (CCII-018, CCII-023) |
 
-Non ancora pubblicati (in verifica): principi di revisione (`ISA-`), principi
-contabili (`OIC-`), fisco e previdenza (`TAX-`). Finché mancano, i moduli
-riportano `[fonte: da verificare]` su quelle regole.
+Non ancora pubblicati (in verifica): verifiche fiscali e previdenziali
+(`TAX-`, file 05), analitiche di revisione (`ANA-`, file 06), intelligenza
+artificiale nella professione (`AI-`, file 07), altre giurisdizioni (`GIU-`,
+file 08). Finché mancano, i moduli riportano `[fonte: da verificare]` su
+quelle regole.
 
 ## Stati
 
@@ -5147,8 +5398,11 @@ riportano `[fonte: da verificare]` su quelle regole.
   del documento: vedi `core/11-organo-di-controllo.md` §0.
 - Punti aperti dichiarati: SOC-034 (rinvio dell'art. 2477 a un articolo
   abrogato), CCII-018 (rinvio dell'art. 25-octies CCII al vecchio art. 2403),
-  CCII-023 (storia degli indici di allerta), più le tabelle «Da verificare»
-  in fondo a ciascun registro.
+  CCII-023 (storia degli indici di allerta), ISA-018 … ISA-021 (ISA Italia in
+  vigore e adozione dei principi IAASB rivisti: controllare le determine
+  MEF/RGS), OIC-004 (esercizio di decorrenza delle nuove soglie), OIC-018,
+  OIC-020, OIC-022, più le tabelle «Da verificare» in fondo a ciascun
+  registro.
 - Il registro riporta il testo vigente alla data di consultazione; il
   contenuto delle versioni anteriori non è stato riletto.
 

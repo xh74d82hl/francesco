@@ -140,7 +140,7 @@ test("every legal reference line in the supervisory body module carries a source
   assert.match(text, /\[fonte: /);
   // Paragraph-level check: a block citing an article must contain a marker.
   const blocks = text.split(/\n\s*\n/).filter((b) => /\bart(t)?\. \d/.test(b) && !b.startsWith("```"));
-  const missing = blocks.filter((b) => !/\[fonte: [^\]]+\]/.test(b) && !/\| (SOC|CCII)-\d{3}/.test(b) && !/^#+ /.test(b.trim()));
+  const missing = blocks.filter((b) => !/\[fonte: [^\]]+\]/.test(b) && !/\| (SOC|CCII|ISA|OIC)-\d{3}/.test(b) && !/^#+ /.test(b.trim()));
   assert.deepEqual(missing.map((b) => b.slice(0, 80)), []);
 });
 
@@ -173,7 +173,7 @@ function mdFiles(dir) {
 test("every [fonte: ID] marker resolves to a record in docs/research", () => {
   const ids = new Set();
   for (const file of mdFiles(path.join(ROOT, "docs", "research"))) {
-    for (const m of fs.readFileSync(file, "utf8").matchAll(/^### ((?:SOC|CCII|ISA|OIC|TAX)-\d{3})\b/gm)) ids.add(m[1]);
+    for (const m of fs.readFileSync(file, "utf8").matchAll(/^### ((?:SOC|CCII|ISA|OIC|TAX|ANA|AI|GIU)-\d{3})\b/gm)) ids.add(m[1]);
   }
   assert.ok(ids.size >= 60, "register records found: " + ids.size);
   const unknown = [];
@@ -181,7 +181,7 @@ test("every [fonte: ID] marker resolves to a record in docs/research", () => {
   const files = [...mdFiles(path.join(ROOT, "core")), ...mdFiles(path.join(ROOT, "templates")), path.join(ROOT, "SKILL.md")];
   for (const file of files) {
     for (const m of fs.readFileSync(file, "utf8").matchAll(/\[fonte: ([^\]]+)\]/g)) {
-      const found = m[1].match(/\b(?:SOC|CCII|ISA|OIC|TAX)-\d{3}\b/g) || [];
+      const found = m[1].match(/\b(?:SOC|CCII|ISA|OIC|TAX|ANA|AI|GIU)-\d{3}\b/g) || [];
       if (found.length === 0) assert.match(m[1], /da verificare|<ID/, path.basename(file) + ": " + m[0]);
       for (const id of found) (ids.has(id) ? resolved++ : unknown.push(path.basename(file) + ":" + id));
     }

@@ -183,3 +183,62 @@ Non serve Word. Il browser stampa in PDF con "Stampa → Salva come PDF".
 - Conclusione "OK" con eccezioni aperte.
 - Sign-off mancante.
 - Carta chiusa senza conferma.
+
+---
+
+## 9. Rilievi: cosa entra in tabella e con quale severità
+
+Regole generali, valide per carte di lavoro, verbali e relazioni.
+
+### 9.1 Severità per criteri dichiarati, non a istinto
+
+Prima di classificare, **dichiara il parametro di riferimento** (es.
+materialità del piano, oppure una percentuale motivata di attivo, patrimonio
+netto, ricavi o risultato) e scrivilo nel documento. Poi valuta tre cose:
+
+| Criterio | Domanda |
+|---|---|
+| Importo | quanto pesa rispetto al parametro dichiarato? |
+| Natura | è un'irregolarità fiscale o contributiva, la violazione di un dovere di legge o di statuto, un indicatore di frode, un fatto che tocca la continuità? |
+| Pervasività | è un caso isolato o il sintomo di qualcosa di sistematico (ripetuto, più conti, più periodi, controllo che non funziona)? |
+
+| Severità | Quando |
+|---|---|
+| `alta` | importo rilevante rispetto al parametro, **oppure** natura grave a prescindere dall'importo (indicatore di frode, omesso versamento fiscale o contributivo, violazione di un dovere di legge, segnale di crisi), **oppure** errore pervasivo |
+| `media` | importo non trascurabile ma sotto il parametro, o debolezza di controllo che può produrre errori rilevanti, senza gli elementi di gravità sopra |
+| `bassa` | importo trascurabile, isolato, senza implicazioni di natura; errori formali |
+
+Un piccolo addebito bancario non contabilizzato è `bassa`, salvo che riveli
+qualcosa di sistematico. Le scale più fini della skill si raccordano così:
+`critico` è un `alta` che incide sul giudizio; `osservazione` sta sotto
+`bassa`. Per ogni rilievo scrivi in una riga **perché** ha quella severità.
+
+### 9.2 Solo eccezioni provate
+
+- La tabella dei rilievi contiene **solo eccezioni sostenute dai documenti**
+  esaminati, con importo, fonte e criterio violato.
+- Ciò che **non è ancora scaduto** alla data di riferimento non è un rilievo:
+  va annotato come scadenza da seguire.
+- Ciò che **non si è potuto verificare** perché manca un documento non è un
+  rilievo con importo: va in «documenti richiesti» e in «aree su cui non è
+  stato possibile concludere».
+
+### 9.3 Documenti mancanti
+
+Richiedi il documento, **non concludere** su quell'area e non scrivere frasi
+rassicuranti altrove nel report («regolare salvo…», «nel complesso
+corretto»). Un'area non verificata resta non verificata in ogni sezione,
+sintesi compresa.
+
+### 9.4 Importi mancanti ma stimabili
+
+Se un importo manca ma si può ricavare dai documenti con un metodo esplicito,
+dai la **stima, etichettata come stima**, con il calcolo e i dati usati
+(«stima: 3 mensilità × canone 1.200 = 3.600; fonte D-007»). Senza metodo
+dichiarabile: `N.d.`.
+
+### 9.5 Due mandati, due elenchi
+
+Se l'organo ha vigilanza e revisione, i rilievi restano distinguibili: due
+elenchi o una colonna «funzione» (`vigilanza` / `revisione`). Lo stesso
+fatto può generare due rilievi con conseguenze diverse.
