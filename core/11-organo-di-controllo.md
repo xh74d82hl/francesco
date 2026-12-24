@@ -170,12 +170,13 @@ bilancio la decorrenza per esercizio in Italia è un punto aperto.
 | Direttiva Omnibus (UE) 2026/470: nuovo perimetro, da recepire entro il 19 marzo 2027; cambierà il calendario sopra | direttiva (UE) 2026/470 | ISA-014 (una sola lettura) | 2026-12-24 |
 
 Sanzioni tributarie: **scegli per data della violazione** e dichiaralo. Il
-testo unico si applica dal 1° gennaio 2027 [fonte: TAX-012, TAX-013]; della
-colonna «Dal 1-1-2027» sono state lette le rubriche, non le misure.
+testo unico si applica dal 1° gennaio 2027 [fonte: TAX-012, TAX-013]; gli
+articoli della colonna «Dal 1-1-2027» sono stati letti nel testo in vigore
+dal 7-8-2026: riaprili prima di citarli per un fatto del 2027.
 
 | Regola | Fino al 31-12-2026 | Dal 1-1-2027 | Record | Verificato |
 |---|---|---|---|---|
-| Omesso o ritardato versamento (misure in §4 B.2; violazioni dal 1-9-2024) | art. 13, c. 1, D.Lgs. 471/1997 | art. 38 del testo unico allegato al D.Lgs. 173/2024 — misure non rilette: `da verificare` | TAX-011, TAX-012, TAX-024 | 2026-12-24 |
+| Omesso o ritardato versamento (misure in §4 B.2; violazioni dal 1-9-2024) | art. 13, c. 1, D.Lgs. 471/1997 | art. 38, c. 1, del testo unico allegato al D.Lgs. 173/2024 — stesse misure | TAX-011, TAX-012, TAX-024 | 2026-12-24 |
 | Ravvedimento | art. 13 D.Lgs. 472/1997 | art. 14 del testo unico | TAX-014, TAX-012 | 2026-12-24 |
 | Reato di omesso versamento di ritenute certificate (oltre 150.000 euro per periodo d'imposta) | art. 10-bis D.Lgs. 74/2000 | art. 82 del testo unico | TAX-015, TAX-012 | 2026-12-24 |
 | Reato di omesso versamento IVA (oltre 250.000 euro per periodo d'imposta) | art. 10-ter D.Lgs. 74/2000 | art. 83 del testo unico | TAX-016, TAX-012 | 2026-12-24 |
@@ -369,8 +370,9 @@ logica di §0):
   ridotta alla metà se il ritardo non supera novanta giorni; entro quindici
   giorni ulteriore riduzione a un quindicesimo per ciascun giorno di ritardo
   [fonte: TAX-011]. Vale per le violazioni commesse dal 1° settembre 2024;
-  per quelle anteriori valgono le misure previgenti, non rilette nel
-  registro [fonte: TAX-024];
+  per quelle anteriori valgono le misure previgenti [fonte: TAX-024]: la
+  misura base era il 30% [fonte: TAX-011], il resto del vecchio articolo non
+  è stato riletto;
 - ravvedimento: per i tributi amministrati dall'Agenzia delle entrate è
   ammesso anche dopo l'inizio di accessi e verifiche; lo impedisce la
   notifica di atti di liquidazione o di accertamento, comprese le
@@ -387,9 +389,9 @@ logica di §0):
   hanno una regola propria: leggi il record. L'applicabilità ai contributi INPS
   e il tasso degli interessi legali non sono verificati [fonte: TAX-014];
 - **dal 1° gennaio 2027** il testo unico riproduce le due norme in altri
-  articoli (tabella in §0-bis); le misure del nuovo articolo sugli omessi
-  versamenti non sono state rilette e il regime delle violazioni commesse
-  prima e contestate dopo non è nel registro: riapri la fonte. A inizio 2027
+  articoli (tabella in §0-bis); per gli omessi versamenti le misure sono le
+  stesse. Il regime delle violazioni commesse prima e contestate dopo non è
+  nel registro: riapri la fonte. A inizio 2027
   verifica che non sia intervenuto un altro rinvio [fonte: TAX-012, TAX-013].
 
 Soglie penali per gli omessi versamenti: sono un segnale da verbalizzare e
