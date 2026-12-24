@@ -18,9 +18,9 @@ sources: []
 ## 1. Obiettivo
 {{obiettivo}}
 
-## 2. Perimetro e assertioni
+## 2. Perimetro e asserzioni
 - Periodo:
-- Assertioni:
+- Asserzioni:
 - Rischio collegato: [[R-001]]
 - Controllo collegato: [[C-001]]
 

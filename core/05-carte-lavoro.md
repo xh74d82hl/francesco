@@ -31,9 +31,9 @@ sources: [D-003, D-007]
 ## 1. Obiettivo
 Verificare che i ricavi 2025 siano registrati nel periodo di competenza.
 
-## 2. Perimetro e assertioni
+## 2. Perimetro e asserzioni
 - Periodo: 01/01/2025–31/12/2025
-- Assertioni: occorrenza, cut-off
+- Asserzioni: occorrenza, cut-off
 - Rischio collegato: R-001
 - Controllo collegato: C-001
 
@@ -77,7 +77,7 @@ Verificare che i ricavi 2025 siano registrati nel periodo di competenza.
 - Conferma utente: sì/no, data
 ```
 
-Campi minimi: ID, ente, periodo, area, assertioni, rischio, fonti, procedura,
+Campi minimi: ID, ente, periodo, area, asserzioni, rischio, fonti, procedura,
 risultati, eccezioni, conclusione, stato, firme.
 
 ---

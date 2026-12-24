@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="characters/francesco.svg" width="100%" alt="Francesco — il revisore contabile">
+  <img src="characters/francesco.svg" width="100%" alt="Francesco — il revisore legale">
 </p>
 
 > **35 anni. Occhialetti tondi. Sguardo assente. Precisione maniacale.**
@@ -154,7 +154,7 @@ Prossimo: quadratura SP/CE
 |---|---|---|
 | 0 | Intake: ente, periodo, obiettivo, documenti | sintesi perimetro |
 | 1 | Incarico: profilo, mandato, indipendenza, materialità | `contesto-ente`, `piano-revisione` |
-| 2 | Rischi: cicli, assertioni, frode, controlli, risposte | `rischi-controlli` |
+| 2 | Rischi: cicli, asserzioni, frode, controlli, risposte | `rischi-controlli` |
 | 3 | Evidenze: lettura fonti, estrazione fatti, mappa | `mappa-documentale` |
 | 4 | Carte di lavoro: procedure, campioni, risultati, conclusioni | `wiki/carte-lavoro/CL-*` |
 | 5 | Sostanza: quadrature, riconciliazioni, analitiche, Benford | `CL-*` + CSV |

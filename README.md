@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="characters/francesco.svg" width="100%" alt="Francesco — il revisore contabile">
+  <img src="characters/francesco.svg" width="100%" alt="Francesco — il revisore legale">
 </p>
 
 > **35 years old. Round glasses. Distant stare. Maniacal precision.**

@@ -32,7 +32,7 @@ Revisore: {{REVISORE}}
 ## Carte di lavoro
 
 - [ ] Ogni area significativa ha una carta
-- [ ] Obiettivo, assertioni, rischio presenti
+- [ ] Obiettivo, asserzioni, rischio presenti
 - [ ] Procedura eseguita e documentata
 - [ ] Risultati ricalcolati
 - [ ] Eccezioni quantificate

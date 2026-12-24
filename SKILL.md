@@ -216,7 +216,7 @@ non è disponibile, il bundle cloud contiene già tutti i moduli.
 2. **Incarico** — profilo ente, mandato, framework, indipendenza, perimetro,
    materialità, calendario. Output: `contesto-ente`, `piano-revisione`,
    `richieste-documenti`.
-3. **Rischi** — cicli, assertioni, rischio inerente, frode, controlli chiave,
+3. **Rischi** — cicli, asserzioni, rischio inerente, frode, controlli chiave,
    risposte. Output: `rischi-controlli`.
 4. **Evidenze** — leggi i documenti, estrai fatti, aggiorna mappa e Wiki.
 5. **Carte di lavoro** — una carta per area/asserzione, con procedura,
