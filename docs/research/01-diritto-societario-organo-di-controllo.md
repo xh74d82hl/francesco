@@ -349,15 +349,15 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Stato: confermato
 - Note: Dopo il D.Lgs. 47/2026 le regole su doveri, poteri e riunioni sono nel § 1 "Disposizioni generali" riferite all'"organo di controllo": si ritiene che il rinvio le comprenda, ma è un'interpretazione (vedi SOC-034).
 
-### SOC-033 — Storia delle soglie (D.Lgs. 14/2019, L. 55/2019)
-- Affermazione: Le soglie sarebbero state abbassate a 2 milioni / 2 milioni / 10 dipendenti dall'art. 379 del D.Lgs. 14/2019 e poi fissate a 4 milioni / 4 milioni / 20 dalla legge di conversione del D.L. 32/2019 (L. 55/2019), con successive proroghe del termine di prima nomina.
-- Fonte: D.Lgs. 12 gennaio 2019, n. 14, art. 379; L. 14 giugno 2019, n. 55 (non aperti).
-- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-14;14~art379
-- In vigore dal / versione: da accertare.
-- Consultato: 2026-12-24 (solo testo vigente dell'art. 2477)
-- Estratto: — (nessun testo letto per la parte storica)
-- Stato: da verificare (atti modificativi non aperti; l'unico dato confermato è che la versione vigente decorre dal 18-6-2019)
-- Note: Ricostruzione a memoria: non usarla in output verso l'utente finché non è verificata.
+### SOC-033 — Storia delle soglie dell'art. 2477
+- Affermazione: Versioni dell'art. 2477 su Normattiva: (v. 7) dal 21-8-2014 al 15-3-2019 obbligo se per due esercizi consecutivi erano superati due dei limiti dell'art. 2435-bis, primo comma, con cessazione dopo due esercizi; (v. 8) dal 16-3-2019 al 17-6-2019 almeno uno tra attivo 2 milioni, ricavi 2 milioni, 10 dipendenti, con cessazione dopo tre esercizi; (v. 9) dal 18-6-2019 soglie 4 milioni / 4 milioni / 20.
+- Fonte: Codice civile, art. 2477, versioni 7, 8 e 9 (Normattiva, multivigenza).
+- URL: https://www.normattiva.it/atto/caricaArticolo?art.versione=8&art.idGruppo=321&art.flagTipoArticolo=2&art.codiceRedazionale=042U0262&art.idArticolo=2477&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1942-04-04&art.progressivo=0&art.imUpdate=true&
+- In vigore dal / versione: vedi affermazione; fino al 20-8-2014 (v. 6) l'obbligo scattava anche se il capitale non era inferiore al minimo delle s.p.a.
+- Consultato: 2026-12-24
+- Estratto: "1) totale dell'attivo dello stato patrimoniale: 2 milioni di euro; 2) ricavi delle vendite e delle prestazioni: 2 milioni di euro; 3) dipendenti occupati in media durante l'esercizio: 10 unità"
+- Stato: confermato
+- Note: L'URL apre la versione 8 e richiede i cookie di sessione (vedi "Come riverificare"). Le date coincidono con l'art. 379 del D.Lgs. 14/2019 (16-3-2019) e con la conversione del D.L. 32/2019 nella L. 55/2019 (18-6-2019), ma i due atti non sono stati aperti: l'attribuzione resta non verificata, come il termine per la prima nomina e le sue proroghe.
 
 ### SOC-034 — Rinvio dell'art. 2477 a un articolo abrogato
 - Affermazione: L'ultimo comma dell'art. 2477 dice ancora che "si applicano le disposizioni dell'articolo 2409 anche se la società è priva di organo di controllo", ma l'art. 2409 è abrogato dal 29-4-2026 e la denunzia al tribunale è nell'art. 2396-quater.
@@ -382,24 +382,34 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Note: Alla data di consultazione la pagina non elenca versioni 2025 o 2026.
 
 ### SOC-036 — Decorrenza e norme chiave della versione dicembre 2024
-- Affermazione: Le Norme dicembre 2024 si applicano dal 1° gennaio 2025 e sostituiscono quelle del 2023. Norme chiave: 1.3 nomina, accettazione e cumulo; 1.5 retribuzione; 2.1 funzionamento; 2.3 dipendenti e ausiliari; 2.4 libro delle adunanze; 3.1 modalità della vigilanza; 3.2 legge e statuto; 3.3 corretta amministrazione; 3.5 assetto organizzativo; 3.6 controllo interno; 3.7 sistema amministrativo-contabile; 3.8 bilancio; sezione 7 relazione all'assemblea; sezione 11 crisi d'impresa (11.1–11.4).
+- Affermazione: Le Norme dicembre 2024 (PDF di 214 pagine) si applicano dal 1° gennaio 2025 e sostituiscono le precedenti. Norme chiave: 1.3 nomina, accettazione e cumulo; 2.1 funzionamento (include i criteri "Pianificazione e organizzazione dell'attività" e la riunione almeno ogni novanta giorni); 2.4 libro delle adunanze e verbali; 3.1 modalità della vigilanza; 3.5 assetto organizzativo; 3.6 controllo interno; 3.7 sistema amministrativo-contabile; 7.1 relazione all'assemblea; 11.1-11.4 crisi d'impresa.
 - Fonte: CNDCEC, Norme di comportamento del collegio sindacale di società non quotate, dicembre 2024, Premessa e indice.
 - URL: https://commercialisti.it/wp-content/uploads/2025/01/non-Quotate_A4.pdf
 - In vigore dal / versione: applicazione dal 1° gennaio 2025.
 - Consultato: 2026-12-24
 - Estratto: "Le presenti Norme sostituiscono quelle precedentemente emanate dal Consiglio Nazionale e si applicano a partire dal 1° gennaio 2025."
-- Stato: da verificare (testo letto nell'estratto del PDF restituito dallo strumento di ricerca; il PDF non è stato aperto direttamente e i numeri di pagina non sono controllati)
-- Note: La Premessa dice che le Norme valgono per i sindaci di s.p.a. e s.r.l. non quotate e per il sindaco unico "che non siano stati incaricati dalla società di effettuare anche la revisione legale". La norma sulla pianificazione non è stata individuata per numero.
+- Stato: confermato
+- Note: PDF scaricato e convertito in testo in questa sessione. La Premessa dice che le Norme valgono per i sindaci di s.p.a. e s.r.l. non quotate e per il sindaco unico "che non siano stati incaricati dalla società di effettuare anche la revisione legale": per il sindaco-revisore servono anche i principi di revisione. Sono norme deontologiche, non legge. I numeri di pagina dell'indice non sono stati controllati.
 
 ### SOC-037 — Le Norme CNDCEC non sono allineate alle riforme 2025 e 2026
-- Affermazione: La versione dicembre 2024 è anteriore alla L. 35/2025 e al D.Lgs. 47/2026 e richiama l'art. 2403 c.c. come fonte dei doveri di vigilanza. Non risulta, sulla pagina CNDCEC, una versione successiva.
-- Fonte: CNDCEC, pagina delle norme (elenco) e Premessa della versione dicembre 2024.
-- URL: https://commercialisti.it/norme-per-la-professione/norme-tecniche/norme-di-comportamento-del-collegio-sindacale-verbali-e-procedure/
-- In vigore dal / versione: —
+- Affermazione: La versione dicembre 2024 è anteriore alla L. 35/2025 e al D.Lgs. 47/2026: richiama l'art. 2403 c.c. per i doveri di vigilanza e l'art. 2404 c.c. per le riunioni, e nel testo non compaiono né la L. 35/2025 né l'art. 2396-quinquies. La pagina CNDCEC non elenca una versione successiva.
+- Fonte: CNDCEC, Norme dicembre 2024, Premessa e Norma 2.1 (riferimenti normativi); pagina CNDCEC delle norme.
+- URL: https://commercialisti.it/wp-content/uploads/2025/01/non-Quotate_A4.pdf
+- In vigore dal / versione: versione dicembre 2024.
 - Consultato: 2026-12-24
 - Estratto: "al collegio sindacale, e al sindaco unico di s.r.l., è attribuito, ai sensi dell'art. 2403 c.c., il dovere di vigilare sull'osservanza della legge e dello statuto"
-- Stato: da verificare (estratto dal PDF non aperto direttamente; una fonte secondaria, revilaw.it del 31/03/2026, parla di "nuove Norme" approvate, in contrasto con la pagina CNDCEC)
-- Note: Esiste una commissione CNDCEC "Aggiornamento e revisione dei principi di comportamento" per il mandato 2026-2030: un aggiornamento è plausibile. Ricontrollare la pagina CNDCEC prima di ogni rilascio.
+- Stato: confermato
+- Note: Una fonte secondaria (revilaw.it, 31/03/2026) parla di "nuove Norme" approvate in via definitiva: non trova riscontro sulla pagina CNDCEC alla data di consultazione e resta da verificare (tabella finale). Esiste una commissione CNDCEC di aggiornamento per il mandato 2026-2030. Finché le Norme non sono aggiornate, i contenuti restano utilizzabili ma i riferimenti di legge vanno tradotti nei nuovi articoli.
+
+### SOC-039 — Norme CNDCEC: pianificazione, verbale, relazione, segnalazione
+- Affermazione: Norma 2.1: è opportuno che all'inizio dell'incarico il collegio concordi l'agenda degli incontri e una traccia degli argomenti. Norma 2.4: di riunioni, attività e accertamenti si redige verbale trascritto nel libro e sottoscritto dagli intervenuti. Norma 7.1: obbligo di riferire all'assemblea con una relazione. Norma 11.3: segnalazione scritta all'organo amministrativo, dopo scambio di informazioni con il revisore, con termine non superiore a trenta giorni.
+- Fonte: CNDCEC, Norme dicembre 2024, Norme 2.1 (criteri applicativi), 2.4, 7.1, 11.3 (principi).
+- URL: https://commercialisti.it/wp-content/uploads/2025/01/non-Quotate_A4.pdf
+- In vigore dal / versione: applicazione dal 1° gennaio 2025.
+- Consultato: 2026-12-24
+- Estratto: "È opportuno che all'inizio dell'incarico il collegio concordi, in primis internamente e, successivamente, con i vari soggetti interessati della società, l'agenda degli incontri e una traccia degli argomenti da approfondire."
+- Stato: confermato
+- Note: Nel PDF le parole spezzate a fine riga hanno il trattino ("succes-sivamente"): l'estratto le ricompone. Letti solo i "Principi" e l'inizio dei criteri applicativi delle norme citate, non i commenti.
 
 ### SOC-038 — Verbali e schema di relazione CNDCEC
 - Affermazione: La pagina CNDCEC elenca, tra "Verbali, procedure e schemi di relazione", il documento "Verbali del Collegio sindacale di società non quotate" e lo schema di relazione ex art. 2429, co. 2, c.c. per il bilancio chiuso al 31 dicembre 2025.
@@ -421,9 +431,8 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 | SOC-016 | Tetto per sindaco / evento / esercizio; valori di confine; compenso non pagato | Lavori preparatori L. 35/2025; documenti CNDCEC; giurisprudenza |
 | SOC-019 | Applicazione della L. 35/2025 ai fatti anteriori al 12/04/2025 | Giurisprudenza di legittimità e di merito 2025-2026 |
 | SOC-020 | Estensione del tetto dell'art. 2407 al sindaco unico che svolge anche la revisione | Dottrina, documenti CNDCEC, giurisprudenza |
-| SOC-033 | Storia delle soglie dell'art. 2477 e proroghe | Art. 379 D.Lgs. 14/2019; L. 55/2019; versioni storiche dell'art. 2477 su Normattiva (versioni 6-8) |
+| SOC-033 | Atti che hanno modificato le soglie; termine per la prima nomina e proroghe | Art. 379 D.Lgs. 14/2019; L. 55/2019 |
 | SOC-034 | Rinvio dell'art. 2477 all'art. 2409 abrogato: conseguenze | Relazione illustrativa del D.Lgs. 47/2026; eventuali correttivi successivi |
-| SOC-036 | Testo e numerazione delle Norme CNDCEC dicembre 2024; norma sulla pianificazione | PDF CNDCEC aperto direttamente |
 | SOC-037 | Eventuale versione 2026 delle Norme CNDCEC | Pagina CNDCEC; comunicati e informative 2026 |
 | — | Regole CNDCEC per il sindaco-revisore e per il sindaco unico (Linee guida 2015 in archivio) | Pagina CNDCEC "Revisione legale dei conti" |
 | — | Artt. 2398 (presidenza), 2409-ter … 2409-septies vigenti, 2428, 2423 | Normattiva |
