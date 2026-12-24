@@ -774,7 +774,9 @@ soli fini della conservazione del patrimonio (art. 2486 c.c.)
    (7-bis.4); procedure del codice della crisi (elenco nel record), dove sono
    sospesi gli stessi commi ma non i primi: i passi 3, 4 e 5 restano dovuti.
    Nella composizione negoziata la sospensione non è automatica: servono
-   dichiarazione e pubblicazione [fonte: SOC-058].
+   dichiarazione e pubblicazione [fonte: SOC-058]. Domanda «con riserva» e
+   piano di ristrutturazione soggetto a omologazione
+   [fonte: SOC-058 — una sola lettura].
 3. **Chiedi per iscritto agli amministratori** la convocazione senza indugio e
    la relazione. Un termine per rispondere lo sceglie l'organo: non è di legge.
 4. **Scrivi le osservazioni.** Contenuto secondo la Norma 10.2 (prassi):
@@ -793,7 +795,9 @@ soli fini della conservazione del patrimonio (art. 2486 c.c.)
 7. **Metti in scadenziario** l'assemblea che approva il bilancio
    dell'esercizio successivo; se non riduce il capitale, passa al tribunale.
 8. **Scioglimento non accertato:** per la prassi CNDCEC i sindaci presentano
-   l'istanza solo se non c'è alcun dubbio sulla causa [fonte: SOC-056].
+   l'istanza solo se non c'è alcun dubbio sulla causa
+   [fonte: SOC-056 — una sola lettura]. Cooperative: sciolte per perdita del
+   capitale, non per la discesa sotto il minimo [fonte: SOC-051 — una sola lettura].
 
 La perdita può essere anche un segnale di crisi: la segnalazione di §7 è un
 dovere distinto e riguarda anche il revisore [fonte: CCII-011].
@@ -828,14 +832,14 @@ Ogni anno ha la sua scadenza: nella primavera 2027 scadono **solo** le perdite
   opera: orientamento notarile T.A.9 (Tre Venezie), non testo di legge
   [fonte: SOC-060].
 - **Alla scadenza:** se la perdita non è scesa sotto il terzo l'assemblea deve
-  ridurre il capitale; se era stata rinviata la decisione sotto il minimo,
-  deve prendere le delibere degli artt. 2447 o 2482-ter [fonte: SOC-052]. Che
-  la riduzione copra tutte le perdite residue non sospese a quella data, anche
+  ridurre il capitale [fonte: SOC-052]; se era stata rinviata la decisione
+  sotto il minimo, deve prendere le delibere degli artt. 2447 o 2482-ter
+  [fonte: SOC-052 — una sola lettura]. Che la riduzione copra tutte le perdite residue non sospese a quella data, anche
   di altri esercizi, è un orientamento notarile (T.A.5)
   [fonte: SOC-060 — una sola lettura].
 - **Se alla scadenza l'assemblea non riduce:** l'art. 6 non dice se torni il
   ricorso al tribunale. Scrivi che il punto è aperto e chiedi un parere
-  [fonte: da verificare].
+  [fonte: SOC-052 — una sola lettura].
 - **Nota integrativa:** perdite indicate distintamente, con prospetti di
   origine e movimentazioni dell'esercizio (art. 6, c. 4) [fonte: SOC-054].
 - **Quali perdite contare: gli orientamenti non concordano.** Consiglio
@@ -849,8 +853,9 @@ Ogni anno ha la sua scadenza: nella primavera 2027 scadono **solo** le perdite
 - **Perdite nuove accanto a perdite sospese:** rifai il confronto di 7-bis.1
   anche senza le perdite sospese. Per entrambi gli orientamenti notarili,
   finché dura la sospensione, non si contano per vedere se le nuove superano
-  il terzo; per T.A.13, se il terzo è superato solo sommandole, vale ancora
-  l'art. 6. È prassi, non legge [fonte: SOC-060].
+  il terzo [fonte: SOC-060]; per T.A.13, se il terzo è superato solo
+  sommandole, vale ancora l'art. 6 [fonte: SOC-060 — una sola lettura]. È
+  prassi, non legge.
 - La Norma CNDCEC 10.2 riporta l'art. 6 con la sola data del 2020, superata:
   per gli anni coperti usa la tabella qui sopra [fonte: SOC-056].
 
