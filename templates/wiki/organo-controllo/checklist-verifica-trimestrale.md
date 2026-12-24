@@ -96,7 +96,7 @@ owner: agente
 - [ ] Budget di tesoreria a dodici mesi: flussi adeguati alle obbligazioni [fonte: CCII-004, CCII-009] — esito:
 - [ ] Patrimonio netto e perdite rispetto al capitale — esito:
 - [ ] Segnalazioni di creditori pubblici e comunicazioni delle banche ricevute dall'organo [fonte: CCII-017, CCII-019] — esito:
-- [ ] Se crisi o insolvenza: data di conoscenza verbalizzata; segnalazione scritta entro 60 giorni [fonte: CCII-011, CCII-012] — esito:
+- [ ] Se crisi o insolvenza: data di conoscenza verbalizzata; segnalazione scritta e motivata all'organo amministrativo [fonte: CCII-011]. Per la sola crisi la segnalazione è sempre tempestiva se interviene entro 60 giorni dalla conoscenza: soglia di sicurezza, non termine; oltre, la tempestività si valuta in concreto; per l'insolvenza la legge non indica i sessanta giorni [fonte: CCII-012] — esito:
 - [ ] Se segnali presenti: scala di reazione valutata (`core/11` §6–7) — esito:
 
 ### G. Follow-up

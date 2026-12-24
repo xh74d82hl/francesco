@@ -593,8 +593,12 @@ La rinuncia ai termini da parte dei sindaci è prassi, non testo di legge
   (art. 2400 c.c.) [fonte: SOC-013];
 - s.r.l.: verifica annuale delle soglie di nomina sugli ultimi due e tre
   esercizi (art. 2477 c.c.) [fonte: SOC-030, SOC-031];
-- se crisi nota: sessanta giorni dalla conoscenza per la segnalazione; termine
-  dato agli amministratori, fino a trenta giorni [fonte: CCII-011, CCII-012];
+- se crisi o insolvenza nota: segnalazione scritta e motivata, con termine
+  agli amministratori non superiore a trenta giorni [fonte: CCII-011]; per la
+  **sola crisi** la segnalazione è sempre tempestiva se interviene entro
+  sessanta giorni dalla conoscenza — soglia di sicurezza, non termine: oltre,
+  la tempestività si valuta in concreto; per l'insolvenza la legge non indica
+  i sessanta giorni [fonte: CCII-012];
 - se `REV`/`VIG+REV`: scadenza dell'incarico di revisione all'assemblea sul
   bilancio del terzo esercizio [fonte: ISA-002]; pianificazione, interim,
   inventario fisico, conferme esterne, attestazioni della direzione,
