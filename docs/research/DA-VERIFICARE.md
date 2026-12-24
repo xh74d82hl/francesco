@@ -12,8 +12,8 @@ di `core/12-normativa-aggiornamento.md`.
 |---|---|---|
 | senza record | affermazione che nessun record del registro copre | 21 |
 | record aperto | il record esiste ma il suo stato è `da verificare` | 31 |
-| una sola lettura | record letto da un solo lettore | 3 |
-| **Totale** | | **55** |
+| una sola lettura | record letto da un solo lettore | 4 |
+| **Totale** | | **56** |
 
 ## 1. Marcatori aperti nella skill
 
@@ -51,6 +51,7 @@ di `core/12-normativa-aggiornamento.md`.
 | `core/11-organo-di-controllo.md:305` | senza record | — | in §7), uso del contante rispetto ai limiti di legge. |
 | `core/11-organo-di-controllo.md:323` | senza record | — | - compensazioni: esistenza del credito, limiti, eventuale visto di conformità; |
 | `core/11-organo-di-controllo.md:339` | una sola lettura | TAX-028 | / Saldo di IRES e IRAP / **non** segue il giorno 16: entro l'ultimo giorno del **sesto mese** successivo alla chiusura del periodo d'imposta (eserc… |
+| `core/11-organo-di-controllo.md:388` | una sola lettura | TAX-014 | chiesta o comunicata l'adesione. Per i tributi non amministrati dall'Agenzia delle |
 | `core/11-organo-di-controllo.md:471` | senza record | — | ; libro delle adunanze e deliberazioni del collegio |
 | `core/11-organo-di-controllo.md:475` | senza record | — | , coerenza tra delibere e informazioni ricevute. |
 | `core/11-organo-di-controllo.md:481` | senza record | — | - informativa periodica degli organi delegati ricevuta; |

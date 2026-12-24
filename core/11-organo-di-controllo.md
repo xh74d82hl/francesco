@@ -385,7 +385,7 @@ logica di §0):
   verbale di constatazione; 1/5 dopo il verbale di constatazione e prima dello
   schema di atto; 1/4 dopo lo schema di atto relativo alla violazione
   constatata con verbale; in tutti e tre i casi solo se non è già stata
-  chiesta o comunicata l'adesione. Per i tributi non amministrati dall'Agenzia delle
+  chiesta o comunicata l'adesione [fonte: TAX-014 — una sola lettura]. Per i tributi non amministrati dall'Agenzia delle
   entrate il ravvedimento è precluso se la violazione è già constatata o i
   controlli sono iniziati e formalmente conosciuti; tributi doganali e accise
   hanno una regola propria: leggi il record. L'applicabilità ai contributi INPS
