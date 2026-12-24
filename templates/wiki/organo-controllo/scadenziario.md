@@ -71,17 +71,27 @@ Stati: `pianificata → documenti richiesti → documenti ricevuti → eseguita 
 | Verifiche interim | | `REV` / `VIG+REV` | | |
 | Inventario fisico e conferme esterne | | `REV` / `VIG+REV` | | |
 | Attestazioni della direzione | | `REV` / `VIG+REV` | | |
-| Versamenti con F24 (ritenute, contributi INPS, IVA mensile): giorno 16; sabato o festivo al primo giorno lavorativo successivo; dal 1° al 20 agosto entro il 20 agosto [fonte: TAX-001, TAX-002, TAX-004, TAX-005, TAX-007] | | sempre | | |
-| IVA trimestrale per opzione: 16 maggio, 20 agosto, 16 novembre; quarto trimestre 16 marzo [fonte: TAX-008] | | liquidazione trimestrale | | |
-| Comunicazioni delle liquidazioni periodiche IVA: 31 maggio, 30 settembre, 30 novembre, fine febbraio [fonte: TAX-009] | | soggetti IVA | | |
-| Acconto IVA: 27 dicembre [fonte: TAX-010] | | soggetti IVA | | |
-| INAIL, autoliquidazione: 16 febbraio [fonte: TAX-006] | | datori di lavoro | | |
-| Dichiarazioni: IVA annuale 1° febbraio–30 aprile; Certificazione Unica 16 marzo; Redditi SC, IRAP e modello 770 31 ottobre (esercizio solare) [fonte: TAX-018, TAX-019, TAX-020, TAX-021] | | sempre | | |
-| Sottoscrizione dichiarazioni fiscali | | se prevista | | [fonte: da verificare] |
 | Scadenza del mandato (assemblea sul bilancio del terzo esercizio) [fonte: SOC-013] | | sempre | | |
 | Scadenza dell'incarico di revisione (tre esercizi) e proposta motivata per il nuovo conferimento [fonte: ISA-002] | | `REV` / `VIG+REV` / revisore esterno | | |
 | S.r.l.: verifica delle soglie di nomina [fonte: SOC-030, SOC-031] | | s.r.l. | | |
 | Crisi nota: segnalazione tempestiva; in ogni caso tempestiva se entro 60 giorni dalla conoscenza della crisi (soglia di sicurezza ai fini della responsabilità, non scadenza; non prevista per l'insolvenza) [fonte: CCII-012] | | se crisi | | l'obbligo di segnalare riguarda anche l'insolvenza [fonte: CCII-011] |
+
+## Scadenze fiscali e previdenziali
+
+Vale per tutti i termini fiscali di questa sezione, versamenti e comunicazioni: se cadono di sabato o in un giorno festivo slittano al primo giorno lavorativo successivo; dal 1° al 20 agosto, al 20 agosto [fonte: TAX-004, TAX-005]. Applica il rinvio prima di scrivere «tardivo».
+
+| Scadenza | Data | Applicabile se | Stato | Note |
+|---|---|---|---|---|
+| Versamenti con F24 di ritenute, contributi INPS e IVA mensile: giorno 16 [fonte: TAX-001, TAX-002, TAX-007] | | sempre | | |
+| IVA trimestrale per opzione: 16 maggio, 20 agosto, 16 novembre; quarto trimestre 16 marzo, oppure nei termini del saldo delle imposte da dichiarazione con maggiorazione [fonte: TAX-008] | | liquidazione trimestrale | | |
+| Importi IVA fino a 100 euro: si versano con il periodo successivo, comunque entro il 16 dicembre (mensile) o il 16 novembre (trimestrale) [fonte: TAX-007, TAX-008] | | soggetti IVA | | non è un omesso versamento |
+| Comunicazioni delle liquidazioni periodiche IVA: 31 maggio, 30 settembre, 30 novembre, fine febbraio (quarto trimestre anche con la dichiarazione IVA annuale presentata entro febbraio) [fonte: TAX-009] | | soggetti IVA | | |
+| Acconto IVA: 27 dicembre [fonte: TAX-010]; nel 2026 è domenica, quindi lunedì 28 dicembre [fonte: TAX-004] | | soggetti IVA | | |
+| Saldo di IRES e IRAP: ultimo giorno del sesto mese dopo la chiusura (esercizio solare: 30 giugno) [fonte: TAX-028]; bilancio approvato oltre quattro mesi: ultimo giorno del mese successivo all'approvazione; entro i trenta giorni successivi con lo 0,40% [fonte: TAX-028 — una sola lettura] | | soggetti IRES / IRAP | | termini propri, non il giorno 16; controlla le proroghe dell'anno |
+| Acconti di IRES e IRAP: seconda rata a novembre (esercizio solare) [fonte: TAX-028]; prima rata nel termine del saldo [fonte: TAX-028 — una sola lettura] | | soggetti IRES / IRAP | | termini propri, non il giorno 16 |
+| INAIL, autoliquidazione: 16 febbraio; se rateizzata anche 16 maggio, 20 agosto, 16 novembre [fonte: TAX-005, TAX-006] | | datori di lavoro | | |
+| Dichiarazioni: IVA annuale 1° febbraio–30 aprile; Certificazione Unica 16 marzo (30 aprile per le CU con soli redditi di lavoro autonomo abituale o provvigioni); Redditi SC, IRAP e modello 770 31 ottobre (esercizio solare) [fonte: TAX-018, TAX-019, TAX-020, TAX-021] | | sempre | | |
+| Sottoscrizione dichiarazioni fiscali | | se prevista | | [fonte: da verificare] |
 
 ## Controllo dello scadenziario — [AAAA-MM-GG]
 
