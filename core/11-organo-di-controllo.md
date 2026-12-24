@@ -4,15 +4,103 @@ Il caso d'uso italiano principale: il professionista siede nell'organo di
 controllo di una società (collegio sindacale o sindaco unico) e deve vigilare,
 verbalizzare, rispettare le scadenze e riferire ai soci.
 
-> **Regola delle fonti.** Ogni articolo, soglia e termine qui sotto porta un
-> marcatore `[fonte: <ID>]` che rinvia al registro in `docs/research/`
-> (`SOC-` diritto societario, `ISA-` principi di revisione, `OIC-` principi
-> contabili, `CCII-` codice della crisi, `TAX-` fisco e previdenza).
+> **Regola delle fonti.** Ogni articolo, soglia e termine porta un marcatore
+> `[fonte: <ID>]` che rinvia al registro in `docs/research/` (`SOC-` diritto
+> societario, `CCII-` codice della crisi; in arrivo `ISA-`, `OIC-`, `TAX-`).
+> Registro verificato il **2026-12-24** da due lettori indipendenti.
 > `[fonte: da verificare]` significa: **non affidarti a questa riga** finché
-> non l'hai controllata sulla fonte ufficiale con la procedura di
-> `core/12-normativa-aggiornamento.md`. Nessuna soglia o importo va citato a
-> memoria in un verbale: si scrive solo ciò che è stato riscontrato, con data
-> di consultazione. Statuto e delibera di nomina prevalgono sui default.
+> non l'hai controllata sulla fonte ufficiale con
+> `core/12-normativa-aggiornamento.md`. In un verbale o in una relazione un
+> numero di articolo si scrive solo se viene dal registro o da una fonte
+> aperta nella sessione: altrimenti si descrive la regola a parole e si scrive
+> `da verificare`. Statuto e delibera di nomina prevalgono sui default.
+
+---
+
+## 0. Attenzione: la riforma del 2026 ha spostato gli articoli
+
+Il D.Lgs. 27 marzo 2026, n. 47, in vigore dal 29-04-2026, ha riscritto la
+sezione del codice civile su amministrazione e controllo [fonte: SOC-001].
+Chi cita a memoria sbaglia articolo:
+
+| Regola | Fino al 28-04-2026 | **Dal 29-04-2026** | Fonte |
+|---|---|---|---|
+| Doveri di vigilanza | art. 2403 | **art. 2396-quinquies** | [fonte: SOC-002] |
+| Poteri: ispezioni, notizie, convocazione dell'assemblea per fatti gravi | artt. 2403-bis, 2406 c. 2 | **art. 2396-sexies** (ispezioni individuali: art. 2403-bis) | [fonte: SOC-004, SOC-005] |
+| Riunione almeno ogni novanta giorni; verbale, quorum, dissenso | art. 2404 | **art. 2396-octies** | [fonte: SOC-006, SOC-007] |
+| Ineleggibilità e decadenza | art. 2399 c. 1 | **art. 2396-septies** (art. 2399: testo residuo) | [fonte: SOC-012] |
+| Denunzia dei soci all'organo | art. 2408 (abrogato) | **art. 2396-ter** | [fonte: SOC-021] |
+| Denunzia al tribunale | art. 2409 (abrogato) | **art. 2396-quater** | [fonte: SOC-022] |
+| Chi esercita la revisione legale | art. 2409-bis c. 1 | **art. 2396-novies** (art. 2409-bis: comma residuo sul collegio) | [fonte: SOC-023] |
+
+Oggi l'art. 2403 c.c. riguarda solo il «Controllo contabile»
+[fonte: SOC-003] e l'art. 2404 c.c. solo la decadenza per assenze alle
+riunioni del collegio [fonte: SOC-008].
+
+Come scrivere:
+
+- nei documenti nuovi cita l'articolo vigente e, la prima volta, il vecchio
+  tra parentesi: «art. 2396-quinquies c.c. (già art. 2403 c.c., prima del
+  D.Lgs. 47/2026)»;
+- statuti, delibere di nomina, lettere di incarico e verbali **anteriori al
+  29-04-2026** citano ancora i vecchi articoli: non sono sbagliati, vanno
+  letti con questa tabella; non correggere un documento firmato;
+- le Norme di comportamento CNDCEC vigenti (dicembre 2024) citano ancora gli
+  artt. 2403 e 2404: i contenuti restano utilizzabili, i riferimenti di legge
+  vanno tradotti [fonte: SOC-035, SOC-037];
+- le relazioni riferite all'esercizio in corso al 29-04-2026 hanno una regola
+  temporale propria nell'art. 11, c. 10, del decreto: portata per le non
+  quotate da valutare [fonte: SOC-001].
+
+**Due rinvii non coordinati, da dichiarare e non da risolvere a memoria:**
+
+1. l'ultimo comma dell'art. 2477 c.c. rinvia ancora all'art. 2409, abrogato.
+   Per le s.r.l. cita «art. 2477, ultimo comma, c.c. e art. 2396-quater c.c.
+   (già art. 2409)» e segnala il punto aperto [fonte: SOC-034 — da verificare];
+2. l'art. 25-octies CCII richiama ancora «il dovere di vigilanza di cui
+   all'articolo 2403». Cita «art. 2396-quinquies c.c. (già art. 2403)»
+   [fonte: CCII-018 — da verificare].
+
+---
+
+## 0-bis. Citazioni rapide
+
+Per verbali e relazioni. Tutte verificate il 2026-12-24; ricontrolla prima
+dell'uso se sono passati i termini di `core/12` §5.
+
+| Regola | Articolo vigente | Record | Verificato |
+|---|---|---|---|
+| L'organo si riunisce almeno ogni novanta giorni | art. 2396-octies, c. 1, c.c. (già art. 2404) | SOC-006 | 2026-12-24 |
+| Verbale di ogni riunione, trascritto nel libro e sottoscritto; quorum; dissenso | art. 2396-octies c.c., commi successivi al primo | SOC-007 | 2026-12-24 |
+| Libro delle adunanze e deliberazioni del collegio sindacale | art. 2421, c. 1, n. 5, c.c. | SOC-028 | 2026-12-24 |
+| Doveri di vigilanza: legge e statuto, corretta amministrazione, adeguatezza e funzionamento degli assetti, controllo interno e rischi | art. 2396-quinquies, c. 1, c.c. (già art. 2403) | SOC-002 | 2026-12-24 |
+| Poteri di ispezione, richiesta di notizie, convocazione dell'assemblea | art. 2396-sexies c.c. | SOC-004 | 2026-12-24 |
+| Ispezioni individuali e ausiliari | art. 2403-bis c.c. | SOC-005 | 2026-12-24 |
+| Obbligo di assistere a consigli, assemblee, comitato esecutivo; decadenza | art. 2405 c.c. | SOC-009 | 2026-12-24 |
+| Decadenza per due assenze ingiustificate alle riunioni del collegio in un esercizio | art. 2404 c.c. | SOC-008 | 2026-12-24 |
+| Relazione all'assemblea: risultati, attività svolta, osservazioni e proposte | art. 2429, c. 2, c.c.; art. 2396-quinquies, c. 2, c.c. | SOC-025, SOC-002 | 2026-12-24 |
+| Bilancio comunicato all'organo almeno trenta giorni prima dell'assemblea | art. 2429, c. 1, c.c. | SOC-024 | 2026-12-24 |
+| Bilancio e relazioni depositati in sede nei quindici giorni prima dell'assemblea | art. 2429, c. 3, c.c. | SOC-025 | 2026-12-24 |
+| Assemblea entro 120 giorni dalla chiusura; fino a 180 se lo statuto lo prevede (consolidato o particolari esigenze) | art. 2364, c. 2, c.c.; s.r.l.: art. 2478-bis, c. 1, c.c. | SOC-026, SOC-029 | 2026-12-24 |
+| Deposito al registro delle imprese entro trenta giorni dall'approvazione | art. 2435, c. 1, c.c.; s.r.l.: art. 2478-bis, c. 2, c.c. | SOC-027, SOC-029 | 2026-12-24 |
+| S.r.l.: nomina obbligatoria (consolidato; controllo di società obbligata alla revisione; uno dei limiti 4 mln attivo / 4 mln ricavi / 20 dipendenti medi superato per due esercizi consecutivi) | art. 2477, c. 2, c.c. | SOC-030 | 2026-12-24 |
+| S.r.l.: cessazione dell'obbligo dopo tre esercizi; nomina entro trenta giorni | art. 2477, c. 3 e 5, c.c. | SOC-031 | 2026-12-24 |
+| S.r.l.: organo monocratico salvo statuto; si applicano le regole del collegio delle s.p.a. | art. 2477, c. 1 e 4, c.c. | SOC-032 | 2026-12-24 |
+| Tetto di responsabilità dei sindaci: 15 / 12 / 10 volte il compenso annuo secondo lo scaglione; non in caso di dolo | art. 2407, c. 2, c.c. | SOC-016, SOC-017 | 2026-12-24 |
+| Prescrizione: cinque anni dal deposito della relazione ex art. 2429 | art. 2407, c. 4, c.c. | SOC-018 | 2026-12-24 |
+| Segnalazione scritta e motivata di crisi o insolvenza all'organo amministrativo, da organo di controllo **e** revisore; termine fino a trenta giorni per riferire | art. 25-octies, c. 1, CCII | CCII-011 | 2026-12-24 |
+| Segnalazione sempre tempestiva se entro sessanta giorni dalla conoscenza della crisi | art. 25-octies, c. 2, CCII | CCII-012 | 2026-12-24 |
+| Soglie di segnalazione dei creditori pubblici (INPS, INAIL, Agenzia delle entrate, AdER) | art. 25-novies, c. 1, CCII | CCII-013 … CCII-016 | 2026-12-24 |
+| Assetti organizzativi, amministrativi e contabili adeguati (dovere degli amministratori) | art. 2086, c. 2, c.c. | CCII-001 | 2026-12-24 |
+| Vigilanza dell'organo sugli assetti | art. 2396-quinquies, c. 1, c.c. | CCII-024 | 2026-12-24 |
+| Segnali di crisi | art. 3, c. 4, CCII | CCII-005 … CCII-008 | 2026-12-24 |
+| Denunzia dei soci all'organo | art. 2396-ter c.c. (già art. 2408) | SOC-021 | 2026-12-24 |
+| Denunzia al tribunale, anche su richiesta dell'organo | art. 2396-quater c.c. (già art. 2409) | SOC-022 | 2026-12-24 |
+| Ineleggibilità e decadenza | art. 2396-septies c.c. (già art. 2399, c. 1) | SOC-012 | 2026-12-24 |
+| Durata: tre esercizi, fino all'assemblea sul bilancio del terzo | art. 2400 c.c. | SOC-013 | 2026-12-24 |
+
+Ciò che non è in questa tabella o nel registro **non si cita con il numero
+di articolo**: si descrive e si scrive `da verificare`.
 
 ---
 
@@ -27,6 +115,7 @@ Prima di toccare un numero, fissa in `wiki/contesto-ente.md`:
 | Forma e regime | SPA / SRL / cooperativa / altro; quotata o EIP; regimi speciali | norme applicabili |
 | Mandato | vedi §1.1 | perimetro dei controlli e delle relazioni |
 | Nomina e durata | data delibera, esercizi coperti, scadenza | calendario e cessazione |
+| Compenso annuo | importo deliberato e percepito | base del tetto di responsabilità [fonte: SOC-015, SOC-016] |
 | Altri soggetti | revisore o società di revisione esterni, OdV 231, internal audit | scambi informativi |
 | Chiusura esercizio | data | termini di bilancio |
 | Ultima verifica | data dell'ultimo verbale | prossima scadenza (§8) |
@@ -39,15 +128,25 @@ con la prossima scadenza (§8) senza avviare altro.
 
 | Codice | Mandato | Base | Cosa fai | Cosa NON fai |
 |---|---|---|---|---|
-| `VIG` | Sola vigilanza | art. 2403 c.c. [fonte: da verificare] | legalità, corretta amministrazione, adeguatezza e funzionamento degli assetti; relazione ex art. 2429 c.c. | non esprimi il giudizio sul bilancio: lo fa il revisore; scambi informazioni con lui (art. 2409-septies c.c.) [fonte: da verificare] |
-| `REV` | Sola revisione legale | art. 2409-bis c.c.; D.Lgs. 39/2010 [fonte: da verificare] | ciclo di revisione (moduli 02–07), verifica della regolare tenuta della contabilità, relazione ex art. 14 D.Lgs. 39/2010 | non svolgi la vigilanza sull'amministrazione; non firmi la relazione ex art. 2429 c.c. |
-| `VIG+REV` | Entrambe nello stesso organo | art. 2409-bis c.c. (collegio con revisione, ove consentito); art. 2477 c.c. per la SRL [fonte: da verificare] | tutte e due le funzioni, in un'unica seduta ma con **rilievi separati**; relazione unitaria in due sezioni | non mescoli le conclusioni: un rilievo di vigilanza non è un rilievo di revisione |
+| `VIG` | Sola vigilanza | art. 2396-quinquies c.c. (già art. 2403 c.c., prima del D.Lgs. 47/2026) [fonte: SOC-002] | legalità, corretta amministrazione, adeguatezza e funzionamento degli assetti; relazione ex art. 2429 c.c. [fonte: SOC-025] | non esprimi il giudizio sul bilancio: lo fa il revisore, con cui scambi informazioni [fonte: da verificare] |
+| `REV` | Sola revisione legale | art. 2396-novies c.c. [fonte: SOC-023]; D.Lgs. 39/2010 [fonte: da verificare] | ciclo di revisione (moduli 02–07), regolare tenuta della contabilità, relazione di revisione | non svolgi la vigilanza sull'amministrazione; non firmi la relazione ex art. 2429 c.c. |
+| `VIG+REV` | Entrambe nello stesso organo | art. 2409-bis c.c. (comma residuo) e art. 2403 c.c. vigente [fonte: SOC-023, SOC-003]; s.r.l.: art. 2477 c.c. [fonte: SOC-032] | tutte e due le funzioni, in un'unica seduta ma con **rilievi separati**; relazione unitaria in due sezioni | non mescoli le conclusioni: un rilievo di vigilanza non è un rilievo di revisione |
 
-Condizioni per affidare la revisione al collegio (società non tenuta al
-consolidato, tutti i componenti iscritti al registro, previsione statutaria) e
-casi di nomina obbligatoria dell'organo o del revisore nella SRL (soglie
-dimensionali, consolidato, controllo di società soggetta a revisione): **non
-citare a memoria** — art. 2409-bis e art. 2477 c.c. [fonte: da verificare].
+- Lo statuto può affidare la revisione al collegio solo se la società non è
+  tenuta al consolidato; in tal caso il collegio è composto solo da revisori
+  legali iscritti [fonte: SOC-023].
+- S.r.l.: la nomina dell'organo di controllo o del revisore è obbligatoria se
+  la società è tenuta al consolidato, controlla una società obbligata alla
+  revisione, oppure ha superato per due esercizi consecutivi **almeno uno** dei
+  limiti: attivo 4 milioni di euro, ricavi 4 milioni di euro, 20 dipendenti
+  medi [fonte: SOC-030]. L'obbligo dimensionale cessa dopo tre esercizi
+  consecutivi senza superamenti; la nomina va fatta entro trenta giorni
+  dall'assemblea che approva il bilancio [fonte: SOC-031]. Non confondere con
+  i limiti del bilancio abbreviato.
+- S.r.l.: salvo diversa previsione statutaria l'organo è monocratico e gli si
+  applicano le disposizioni sul collegio sindacale delle s.p.a.
+  [fonte: SOC-032]. Che il rinvio copra anche i nuovi artt. 2396-quinquies
+  ss. è un'interpretazione, non testo di legge [fonte: SOC-034 — da verificare].
 
 Se il mandato non è chiaro dai documenti, fermati e chiedi: l'intero perimetro
 dipende da questo.
@@ -58,30 +157,38 @@ dipende da questo.
 
 Checklist (carta `CL-ODC-00`):
 
-- [ ] Cause di ineleggibilità e decadenza verificate (art. 2399 c.c.) [fonte: da verificare].
-- [ ] Requisiti professionali dei componenti (art. 2397 c.c.; iscrizione al registro dei revisori se `REV` o `VIG+REV`) [fonte: da verificare].
-- [ ] Indipendenza e obiettività se c'è revisione (artt. 10 e 10-bis D.Lgs. 39/2010; ISA Italia 220; ISQM Italia 1) [fonte: da verificare].
-- [ ] Cumulo degli incarichi e impegno di tempo valutati (Norme di comportamento CNDCEC) [fonte: da verificare].
-- [ ] Compenso determinato all'atto della nomina per l'intera durata (art. 2402 c.c.) [fonte: da verificare].
-- [ ] Accettazione scritta; iscrizione della nomina al registro delle imprese a cura degli amministratori (art. 2400 c.c.) [fonte: da verificare].
-- [ ] Se `REV`/`VIG+REV`: lettera di incarico o equivalente sui termini della revisione (ISA Italia 210) [fonte: da verificare].
-- [ ] Passaggio di consegne con l'organo o il revisore uscente: verbali, rilievi aperti, carte rilevanti (ISA Italia 510 per i saldi di apertura) [fonte: da verificare].
-- [ ] Antiriciclaggio: obblighi del professionista valutati per l'incarico (D.Lgs. 231/2007) [fonte: da verificare].
+- [ ] Cause di ineleggibilità e decadenza verificate: condizioni dell'art. 2382; coniuge, parte dell'unione civile, parenti entro il quarto grado, affini entro il secondo e conviventi degli amministratori della società e del gruppo; rapporti di lavoro, consulenza continuativa, prestazione d'opera retribuita o altri rapporti patrimoniali che compromettano l'indipendenza (art. 2396-septies c.c., già art. 2399, c. 1) [fonte: SOC-012].
+- [ ] Composizione: tre o cinque effettivi e due supplenti; almeno un effettivo e un supplente revisori legali iscritti (art. 2397 c.c.) [fonte: SOC-011]; tutti revisori se `VIG+REV` [fonte: SOC-023].
+- [ ] Incarichi di amministrazione e controllo in altre società resi noti all'assemblea prima dell'accettazione (art. 2400 c.c.) [fonte: SOC-013].
+- [ ] Indipendenza e obiettività se c'è revisione (D.Lgs. 39/2010; principi di revisione e di gestione della qualità) [fonte: da verificare].
+- [ ] Cumulo degli incarichi e impegno di tempo valutati (Norme CNDCEC dicembre 2024, Norma 1.3) [fonte: SOC-036].
+- [ ] Compenso determinato dall'assemblea all'atto della nomina per l'intera durata, se non è nello statuto (art. 2402 c.c.) [fonte: SOC-015]; importo annotato agli atti dell'incarico.
+- [ ] Durata: tre esercizi, scadenza all'assemblea sul bilancio del terzo; nomina e cessazione iscritte nel registro delle imprese entro trenta giorni (art. 2400 c.c.) [fonte: SOC-013].
+- [ ] Se `REV`/`VIG+REV`: termini dell'incarico di revisione documentati secondo i principi di revisione [fonte: da verificare].
+- [ ] Passaggio di consegne con l'organo o il revisore uscente: verbali, rilievi aperti, carte rilevanti, saldi di apertura [fonte: da verificare].
+- [ ] Antiriciclaggio: obblighi del professionista valutati per l'incarico [fonte: da verificare].
+- [ ] Agenda degli incontri e traccia degli argomenti concordate a inizio incarico (Norma CNDCEC 2.1: opportunità, non obbligo di legge) [fonte: SOC-039].
 - [ ] Verbale di insediamento redatto e trascritto sul libro dell'organo.
 
 Minacce all'indipendenza da chiedere esplicitamente: rapporti di lavoro o
-consulenza continuativa con la società o il gruppo, parentele con gli
-amministratori, interessi economici, tenuta della contabilità da parte dello
-stesso studio. Una minaccia non risolta è un blocco, non una nota a margine.
+consulenza continuativa con la società o il gruppo, parentele e convivenze
+con gli amministratori, interessi economici, tenuta della contabilità da
+parte dello stesso studio. Ricoprire cariche di controllo in società del
+gruppo non è di per sé causa di ineleggibilità [fonte: SOC-012]. Una minaccia
+non risolta è un blocco, non una nota a margine.
 
 ---
 
 ## 3. La verifica periodica (trimestrale)
 
-Il collegio si riunisce **almeno ogni novanta giorni** (art. 2404 c.c.)
-[fonte: da verificare]. Con `VIG+REV` la verifica di vigilanza e quella sulla
-regolare tenuta della contabilità (art. 14, c. 1, lett. b, D.Lgs. 39/2010)
-[fonte: da verificare] si fanno nella stessa seduta.
+L'organo di controllo deve riunirsi **almeno ogni novanta giorni**: art.
+2396-octies, c. 1, c.c. (già art. 2404 c.c., prima del D.Lgs. 47/2026)
+[fonte: SOC-006]. Per il sindaco unico la «riunione» coincide con la verifica
+periodica verbalizzata: è un'interpretazione, il codice non detta una regola
+per l'organo monocratico [fonte: SOC-006]. Con `VIG+REV` la verifica di
+vigilanza e quella sulla regolare tenuta della contabilità prevista dalla
+disciplina della revisione legale [fonte: da verificare] si fanno nella stessa
+seduta.
 
 Flusso:
 
@@ -107,8 +214,11 @@ Procedura operativa in `core/04-verifiche-periodiche.md` §2–3 e
 |---|---|---|---|---|---|---|
 
 Guarda anche: movimenti anomali per importo o natura, utilizzo degli
-affidamenti rispetto all'accordato, sconfinamenti, uso del contante rispetto
-ai limiti di legge [fonte: da verificare].
+affidamenti rispetto all'accordato, sconfinamenti (vedi il segnale bancario
+in §7), uso del contante rispetto ai limiti di legge [fonte: da verificare].
+Chiedi se la banca ha comunicato variazioni peggiorative, sospensioni o
+revoche degli affidamenti: per legge ne dà notizia anche all'organo di
+controllo (art. 25-decies CCII) [fonte: CCII-019].
 
 ### B. Versamenti fiscali e previdenziali (F24)
 
@@ -123,19 +233,20 @@ Riscontra il **dovuto** (liquidazioni, cedolini, prospetti) con il **versato**
 - IVA periodica, acconti e saldi delle imposte;
 - compensazioni: esistenza del credito, limiti, eventuale visto di conformità [fonte: da verificare];
 - rateazioni in corso e loro regolarità; ravvedimenti;
-- regolarità contributiva (DURC) e carichi affidati all'agente della riscossione.
+- regolarità contributiva e carichi affidati all'agente della riscossione.
 
 Le scadenze di versamento vanno prese dal calendario fiscale ufficiale
 dell'anno, non a memoria [fonte: da verificare]. Un F24 atteso e non trovato è
-una **verifica non conclusa**: scrivilo. Omessi versamenti rilevanti vanno
-letti anche con §7 (segnali di crisi) e per le possibili conseguenze
-sanzionatorie [fonte: da verificare].
+una **verifica non conclusa**: scrivilo. Confronta sempre gli scaduti con le
+soglie dei creditori pubblici di §7: superarle è un segnale di crisi
+[fonte: CCII-008].
 
 ### C. Liquidazioni IVA
 
 - liquidazione del periodo ricalcolata dai registri (vendite, acquisti, corrispettivi);
 - saldo a debito = importo dell'F24; credito riportato coerente con il periodo precedente;
 - comunicazioni delle liquidazioni periodiche inviate nei termini [fonte: da verificare];
+- debito IVA scaduto risultante dalle comunicazioni: confrontalo con la soglia di §7 [fonte: CCII-015];
 - coerenza a campione tra fatture elettroniche e registri.
 
 ### D. Libri sociali e contabili
@@ -143,35 +254,54 @@ sanzionatorie [fonte: da verificare].
 | Libro / registro | Aggiornato al | Ultima registrazione | Regolarità formale | Note |
 |---|---|---|---|---|
 
-Libro giornale, libro inventari, registri IVA, libro cespiti, libro soci (ove
-previsto), adunanze e deliberazioni di assemblea e organo amministrativo,
-libro dell'organo di controllo (artt. 2214 ss., 2421 e 2478 c.c.)
-[fonte: da verificare]. Controlla: continuità temporale, termini di stampa o
-conservazione digitale, bollo ove dovuto [fonte: da verificare], coerenza tra
-delibere e informazioni ricevute.
+Libro giornale, libro inventari, registri IVA, libro cespiti, libri sociali
+(soci ove previsto, adunanze di assemblea e organo amministrativo)
+[fonte: da verificare]; libro delle adunanze e deliberazioni del collegio
+sindacale, tenuto a cura del collegio, numerato e bollato prima dell'uso
+(art. 2421, c. 1, n. 5, c.c.) [fonte: SOC-028]. Controlla: continuità
+temporale, termini di stampa o conservazione digitale, bollo ove dovuto
+[fonte: da verificare], coerenza tra delibere e informazioni ricevute.
 
 ### E. Atti degli amministratori e partecipazione alle riunioni
 
 - delibere del periodo lette: conformità a legge e statuto, conflitti di
   interesse, operazioni con parti correlate, operazioni straordinarie;
-- informativa periodica degli organi delegati ricevuta (art. 2381 c.c.) [fonte: da verificare];
+- informativa periodica degli organi delegati ricevuta [fonte: da verificare];
+- notizie chieste agli amministratori, anche sulle controllate, quando serve
+  (art. 2396-sexies c.c.) [fonte: SOC-004];
 - presenze dei sindaci a consigli e assemblee registrate (§4).
 
 ### F. Adeguatezza degli assetti e continuità
 
-Vigilanza sull'adeguatezza dell'assetto organizzativo, amministrativo e
-contabile e sul suo concreto funzionamento (art. 2403 c.c.; art. 2086, c. 2,
-c.c.) [fonte: da verificare]. Domande minime:
+Gli amministratori devono istituire un assetto organizzativo, amministrativo
+e contabile adeguato alla natura e alle dimensioni dell'impresa, anche per
+rilevare tempestivamente la crisi (art. 2086, c. 2, c.c.) [fonte: CCII-001];
+l'organo vigila sulla sua adeguatezza e sul concreto funzionamento, compreso
+il sistema di controllo interno e di gestione dei rischi (art. 2396-quinquies,
+c. 1, c.c.) [fonte: SOC-002, CCII-024].
+
+Griglia di legge: gli assetti devono consentire di (art. 3, c. 3, CCII)
+[fonte: CCII-004]:
+
+- a) rilevare squilibri patrimoniali o economico-finanziari;
+- b) verificare la sostenibilità dei debiti e la continuità aziendale almeno
+  per i **dodici mesi** successivi e rilevare i segnali di §7;
+- c) ricavare le informazioni per la lista di controllo e il test pratico
+  della composizione negoziata [fonte: CCII-021].
+
+Domande minime:
 
 - esiste una situazione contabile aggiornata e attendibile? con quale ritardo?
-- esiste un budget o un piano di tesoreria prospettico sull'orizzonte richiesto
-  dal codice della crisi [fonte: da verificare]?
+- esiste un budget di tesoreria a dodici mesi? (la crisi è definita
+  sull'inadeguatezza dei flussi di cassa prospettici a dodici mesi)
+  [fonte: CCII-009];
 - organigramma, deleghe, poteri di firma: chiari e rispettati?
 - chi presidia scadenze fiscali, contributive e bancarie?
 - la società rileva da sola i segnali di §7?
 
-Almeno una volta l'anno fai la valutazione completa e scrivila. "Adeguato" non
-è una formula: indica su cosa si basa il giudizio.
+Almeno una volta l'anno fai la valutazione completa e scrivila. «Adeguato» non
+è una formula: indica su cosa si basa il giudizio. Riferimenti di prassi:
+Norme CNDCEC 3.5, 3.6, 3.7 [fonte: SOC-036].
 
 ### G. Follow-up dei rilievi precedenti
 
@@ -185,12 +315,17 @@ un'evidenza. Un rilievo ignorato due volte sale di livello (§6).
 
 ## 4. Partecipazione a consigli e assemblee
 
-- I sindaci **devono assistere** alle adunanze del consiglio, alle assemblee e
-  alle riunioni del comitato esecutivo (art. 2405 c.c.) [fonte: da verificare];
-  le assenze ingiustificate ripetute comportano decadenza nei casi previsti
-  dalla legge [fonte: da verificare].
+- I sindaci **devono assistere** alle adunanze del consiglio di
+  amministrazione, alle assemblee e alle riunioni del comitato esecutivo;
+  decadono se, senza giustificato motivo, non assistono alle assemblee o, in
+  un esercizio, a due adunanze consecutive del consiglio o del comitato
+  esecutivo (art. 2405 c.c.) [fonte: SOC-009].
+- Decade anche il sindaco che, senza giustificato motivo, non partecipa in un
+  esercizio a due riunioni del collegio (art. 2404 c.c. vigente)
+  [fonte: SOC-008].
 - Per ogni riunione registra: data, convocazione ricevuta, presenti, materie,
-  informazioni ricevute, osservazioni o dissenso fatti verbalizzare.
+  informazioni ricevute, osservazioni o dissenso fatti verbalizzare, e il
+  motivo di ogni assenza.
 - Prima della riunione leggi ordine del giorno e documenti; dopo, controlla
   che il verbale riporti gli interventi dell'organo.
 - Il sindaco unico non ha collegialità: tiene traccia scritta delle proprie
@@ -200,17 +335,21 @@ un'evidenza. Un rilievo ignorato due volte sale di livello (§6).
 
 ## 5. Verbali e libro dell'organo
 
-- Di ogni riunione e accertamento si redige verbale, trascritto nel libro
-  delle adunanze e deliberazioni dell'organo e sottoscritto dagli intervenuti;
-  il sindaco dissenziente può far iscrivere i motivi del dissenso
-  (artt. 2404 e 2421 c.c.) [fonte: da verificare].
-- Collegio: costituzione e maggioranze secondo l'art. 2404 c.c.
-  [fonte: da verificare]; riunioni in telecomunicazione solo se lo statuto lo
-  consente [fonte: da verificare].
+- Di ogni riunione si redige verbale, trascritto nel libro dell'art. 2421,
+  c. 1, n. 5, c.c. e sottoscritto dagli intervenuti; l'organo è regolarmente
+  costituito con la maggioranza dei componenti e delibera a maggioranza
+  assoluta dei presenti; il dissenziente può far iscrivere a verbale i motivi
+  del dissenso (art. 2396-octies c.c., già art. 2404) [fonte: SOC-007, SOC-028].
+- Riunioni con mezzi di telecomunicazione: solo se lo statuto lo consente
+  indicandone le modalità (art. 2396-octies, c. 1, c.c.) [fonte: SOC-006].
+- Anche gli accertamenti eseguiti devono risultare dal libro
+  (art. 2396-sexies c.c.) [fonte: SOC-004]; gli atti di ispezione individuali
+  (art. 2403-bis c.c.) [fonte: SOC-005] si verbalizzano allo stesso modo.
 - Numerazione progressiva, nessun salto. Un errore si corregge con un verbale
   successivo, non riscrivendo quello trascritto.
-- Atti di ispezione individuali (art. 2403-bis c.c.) [fonte: da verificare]
-  si verbalizzano allo stesso modo.
+- Modelli di prassi: «Verbali del Collegio sindacale di società non quotate»
+  del CNDCEC; non è verificato se tengano conto del D.Lgs. 47/2026: controlla
+  gli articoli citati [fonte: SOC-038].
 
 Modello: `templates/wiki/organo-controllo/verbale-verifica-trimestrale.md`.
 Francesco prepara la **bozza**; trascrizione e firma restano dell'organo.
@@ -223,43 +362,117 @@ Dal più leggero al più grave; sali solo se il gradino precedente non basta o
 il fatto è grave e urgente:
 
 1. osservazione a verbale con richiesta di rimedio e termine;
-2. richiesta formale di notizie agli amministratori (art. 2403-bis c.c.) [fonte: da verificare];
+2. richiesta formale di notizie agli amministratori (art. 2396-sexies c.c.) [fonte: SOC-004];
 3. comunicazione scritta all'organo amministrativo;
-4. convocazione dell'assemblea nei casi consentiti (art. 2406 c.c.) [fonte: da verificare];
-5. riferimento ai soci nella relazione annuale (§9);
-6. denunzia al tribunale per gravi irregolarità (art. 2409 c.c.) [fonte: da verificare];
+4. convocazione dell'assemblea: **dovuta** se gli amministratori omettono o
+   ritardano senza giustificazione (art. 2406, c. 1, c.c.) [fonte: SOC-010];
+   **possibile**, previa comunicazione al presidente del consiglio, per fatti
+   censurabili di rilevante gravità con urgente necessità di provvedere
+   (art. 2396-sexies c.c.) [fonte: SOC-004];
+5. riferimento ai soci nella relazione annuale, che deve riportare omissioni
+   e fatti censurabili (art. 2396-quinquies, c. 2, c.c.) [fonte: SOC-002];
+6. richiesta al tribunale per fondato sospetto di gravi irregolarità gestorie
+   dannose per la società o le controllate (art. 2396-quater c.c., già art.
+   2409) [fonte: SOC-022]; per le s.r.l. vedi il punto aperto di §0
+   [fonte: SOC-034 — da verificare];
 7. impugnazione delle delibere e azione di responsabilità nei casi di legge [fonte: da verificare].
 
-Le denunzie dei soci (art. 2408 c.c.) [fonte: da verificare] vanno ricevute,
-indagate e riportate nella relazione. Francesco non decide la reazione:
-espone fatti, norma, opzioni e conseguenze, e fa scegliere l'organo.
-Responsabilità dei sindaci: art. 2407 c.c. — testo e termini **da leggere
-nella versione vigente**, perché oggetto di modifiche recenti
-[fonte: da verificare].
+Denunzie dei soci (art. 2396-ter c.c., già art. 2408): l'organo ne tiene conto
+e ne riferisce all'assemblea; se provengono da soci con un ventesimo del
+capitale (un cinquantesimo nelle società che fanno ricorso al mercato del
+capitale di rischio; lo statuto può ridurre le percentuali) deve indagare
+senza ritardo e presentare conclusioni e proposte all'assemblea
+[fonte: SOC-021]. Francesco non decide la reazione: espone fatti, norma,
+opzioni e conseguenze, e fa scegliere l'organo.
+
+### 6.1 Responsabilità dei sindaci
+
+- Professionalità e diligenza, verità delle attestazioni, segreto
+  (art. 2407, c. 1, c.c.) [fonte: SOC-017].
+- Fuori dai casi di dolo, i sindaci rispondono nei limiti di un multiplo del
+  compenso annuo percepito: 15 volte per compensi fino a 10.000 euro; 12
+  volte da 10.000 a 50.000 euro; 10 volte oltre 50.000 euro (art. 2407, c. 2,
+  c.c., come sostituito dalla L. 35/2025, in vigore dal 12-04-2025)
+  [fonte: SOC-016, SOC-019]. Vale anche quando il collegio esercita la
+  revisione legale [fonte: SOC-017].
+- Prescrizione: cinque anni dal deposito della relazione ex art. 2429
+  relativa all'esercizio del danno (art. 2407, c. 4, c.c.) [fonte: SOC-018].
+- Il tetto **non** vale per il revisore legale o la società di revisione
+  esterni, che rispondono secondo l'art. 15 D.Lgs. 39/2010 senza tetto
+  [fonte: SOC-020].
+- **Non dare risposte automatiche** su: tetto per sindaco, per evento o per
+  esercizio; compensi esattamente a 10.000 o 50.000 euro; compenso non
+  pagato; fatti anteriori al 12-04-2025; sindaco unico che è anche revisore.
+  Il testo non li risolve [fonte: SOC-016, SOC-019, SOC-020].
 
 ---
 
 ## 7. Codice della crisi: doveri dell'organo
 
-- Vigilanza sugli assetti in funzione della rilevazione tempestiva della
-  crisi (art. 2086 c.c.; art. 3 CCII) [fonte: da verificare].
-- **Segnalazione** scritta e motivata all'organo amministrativo dei
-  presupposti per l'accesso alla composizione negoziata, con termine per
-  riferire sulle iniziative intraprese (art. 25-octies CCII)
-  [fonte: da verificare]. Destinatari, forma, termini e rilievo ai fini della
-  responsabilità: solo dal testo vigente.
-- Segnalazioni dei creditori pubblici qualificati (art. 25-novies CCII)
-  [fonte: da verificare]: chiedi a ogni verifica se ne sono arrivate.
-- Segnali da presidiare a ogni verifica — **senza soglie a memoria**
-  [fonte: da verificare]: debiti verso dipendenti, fornitori, banche, erario
-  ed enti previdenziali scaduti oltre i limiti di legge; patrimonio netto
-  ridotto o negativo; tensione di cassa sull'orizzonte prospettico.
-- Perdite che intaccano il capitale: obblighi degli amministratori e, in caso
-  di loro inerzia, dell'organo (artt. 2446–2447 c.c. per la SPA,
-  2482-bis–2482-ter c.c. per la SRL) [fonte: da verificare].
-- Continuità aziendale: se c'è revisione, ISA Italia 570 [fonte: da verificare].
+**Segnalazione** (art. 25-octies CCII). L'organo di controllo **e il soggetto
+incaricato della revisione legale** segnalano per iscritto all'organo
+amministrativo la sussistenza della crisi o dell'insolvenza, ai fini
+dell'istanza di composizione negoziata. La segnalazione è motivata, trasmessa
+con mezzi che provano la ricezione e fissa un termine **non superiore a
+trenta giorni** entro cui gli amministratori riferiscono sulle iniziative
+[fonte: CCII-011]. Il presupposto è la crisi o l'insolvenza, non il semplice
+squilibrio [fonte: CCII-011, CCII-020].
 
-Ogni segnale trovato: fatto, importo, fonte, data. Poi la scala di §6.
+**Tempestività.** La segnalazione è sempre tempestiva se interviene **entro
+sessanta giorni** dalla conoscenza della crisi; segnalazione tempestiva e
+vigilanza sulle trattative sono valutate per attenuare o escludere la
+responsabilità (art. 25-octies, c. 2, CCII) [fonte: CCII-012]. I sessanta
+giorni sono una soglia di sicurezza, non una decadenza: **verbalizza la data
+in cui l'organo ha avuto conoscenza della crisi**. Durante le trattative il
+dovere di vigilanza resta fermo: il testo rinvia ancora all'art. 2403; cita
+«art. 2396-quinquies c.c. (già art. 2403)» [fonte: CCII-018 — da verificare].
+
+**Definizioni.** Crisi: stato che rende probabile l'insolvenza, con flussi di
+cassa prospettici inadeguati a far fronte alle obbligazioni nei successivi
+dodici mesi [fonte: CCII-009]. Insolvenza: inadempimenti o altri fatti
+esteriori che dimostrano l'incapacità di soddisfare regolarmente le
+obbligazioni [fonte: CCII-010].
+
+**Segnali da misurare a ogni verifica** (art. 3, c. 4, CCII). Agevolano la
+previsione della crisi; non ne sono la prova [fonte: CCII-008]:
+
+| Segnale | Soglia | Fonte |
+|---|---|---|
+| Retribuzioni | debiti scaduti da almeno 30 giorni pari a oltre la metà del monte retribuzioni mensile | [fonte: CCII-005] |
+| Fornitori | debiti scaduti da almeno 90 giorni superiori ai debiti **non scaduti** | [fonte: CCII-006] |
+| Banche e intermediari | esposizioni scadute da più di 60 giorni, o oltre il limite degli affidamenti da almeno 60 giorni, se pari ad almeno il 5 per cento del totale delle esposizioni | [fonte: CCII-007] |
+| Creditori pubblici | una o più esposizioni oltre le soglie della tabella seguente | [fonte: CCII-008] |
+
+**Soglie dei creditori pubblici qualificati** (art. 25-novies, c. 1, CCII):
+
+| Creditore | Soglia di segnalazione | Fonte |
+|---|---|---|
+| INPS | ritardo di oltre 90 giorni nel versamento di contributi superiori: con lavoratori subordinati o parasubordinati, al 30 per cento di quelli dovuti nell'anno precedente **e** a 15.000 euro; senza, a 5.000 euro | [fonte: CCII-013] |
+| INAIL | premi scaduti da oltre 90 giorni e non versati superiori a 5.000 euro | [fonte: CCII-014] |
+| Agenzia delle entrate | debito IVA scaduto risultante dalle LIPE superiore a 5.000 euro e non inferiore al 10 per cento del volume d'affari dell'anno precedente; sempre se supera 20.000 euro | [fonte: CCII-015] |
+| Agenzia delle entrate-Riscossione | crediti affidati, autodichiarati o definitivamente accertati, scaduti da oltre 90 giorni superiori a 100.000 euro (imprese individuali), 200.000 euro (società di persone), 500.000 euro (altre società) | [fonte: CCII-016] |
+
+Le segnalazioni pubbliche arrivano via PEC all'imprenditore e all'organo di
+controllo (al presidente, se collegiale) [fonte: CCII-017]: chiedi a ogni
+verifica se ne sono arrivate, e mettile agli atti.
+
+Altri punti:
+
+- composizione negoziata: accessibile in crisi, in insolvenza o anche solo in
+  squilibrio che le rende probabili, se il risanamento è ragionevolmente
+  perseguibile (art. 12 CCII) [fonte: CCII-020]; lista di controllo e test
+  pratico sulla piattaforma delle camere di commercio (art. 13 CCII)
+  [fonte: CCII-021];
+- prassi: Norme CNDCEC 11.1–11.5; la Norma 11.3 prevede la segnalazione
+  scritta dopo scambio di informazioni con il revisore [fonte: SOC-036, SOC-039];
+- **non** usare come regola di legge i vecchi «indici di allerta» e l'OCRI
+  del 2019: nel testo vigente non compaiono [fonte: CCII-023 — da verificare];
+- perdite che intaccano il capitale: obblighi degli amministratori e, in caso
+  di inerzia, dell'organo [fonte: da verificare];
+- continuità aziendale, se c'è revisione: principio di revisione dedicato
+  [fonte: da verificare].
+
+Ogni segnale trovato: fatto, importo, soglia, fonte, data. Poi la scala di §6.
 
 ---
 
@@ -274,7 +487,8 @@ Mantieni `wiki/organo-controllo/scadenziario.md` (modello in
 data_limite_prossima = data_ultima_verifica_eseguita + 90 giorni
 ```
 
-(art. 2404 c.c.) [fonte: da verificare]. Regole di calcolo:
+Art. 2396-octies, c. 1, c.c. (già art. 2404) [fonte: SOC-006]. Regole di
+calcolo:
 
 - conta dalla data della verifica **eseguita**, non da quella pianificata;
 - pianifica con margine (data prevista prima della data limite): la data
@@ -282,36 +496,44 @@ data_limite_prossima = data_ultima_verifica_eseguita + 90 giorni
 - se statuto o regolamento fissano un intervallo più breve, vale quello;
 - oggi > data limite → dillo subito, prima di ogni altra cosa, e proponi la
   prima data utile. Non retrodatare mai un verbale.
-- scrivi sempre il calcolo: "ultima 2026-03-12 + 90 gg = 2026-06-10".
+- scrivi sempre il calcolo: «ultima 2026-03-12 + 90 gg = 2026-06-10».
 
 ### 8.2 Bilancio
 
-Catena dei termini, a ritroso dalla data dell'assemblea. **Ogni termine va
-confermato su norma e statuto** prima di scriverlo nello scadenziario:
+Catena dei termini, a ritroso dalla data dell'assemblea. Lo statuto può
+incidere sul termine dell'assemblea: leggilo.
 
-| Evento | Riferimento | Valore atteso — **non confermato** | Fonte |
+| Evento | Articolo | Termine | Fonte |
 |---|---|---|---|
-| Assemblea di approvazione | art. 2364 c.c. (SPA), art. 2478-bis c.c. (SRL) | entro 120 giorni dalla chiusura; fino a 180 solo se lo statuto lo prevede e ne ricorrono i presupposti | [fonte: da verificare] |
-| Comunicazione del progetto di bilancio all'organo (e al revisore) | art. 2429, c. 1, c.c. | almeno 30 giorni prima dell'assemblea | [fonte: da verificare] |
-| Deposito di bilancio e relazioni presso la sede | art. 2429, c. 3, c.c. | durante i 15 giorni che precedono l'assemblea | [fonte: da verificare] |
-| Relazione dell'organo ai soci | art. 2429, c. 2, c.c. | pronta per il deposito presso la sede | [fonte: da verificare] |
-| Relazione di revisione (`REV`, `VIG+REV`) | art. 14 D.Lgs. 39/2010 | stesso deposito | [fonte: da verificare] |
-| Deposito al registro delle imprese | art. 2435 c.c. | entro 30 giorni dall'approvazione | [fonte: da verificare] |
+| Assemblea di approvazione (s.p.a.) | art. 2364, c. 2, c.c. | entro il termine statutario, non superiore a 120 giorni dalla chiusura; fino a 180 se lo statuto lo prevede, per società tenute al consolidato o per particolari esigenze di struttura e oggetto (ragioni indicate nella relazione sulla gestione) | [fonte: SOC-026] |
+| Presentazione ai soci (s.r.l.) | art. 2478-bis, c. 1, c.c. | entro il termine dell'atto costitutivo, non superiore a 120 giorni, salvo il maggior termine dell'art. 2364, c. 2 | [fonte: SOC-029] |
+| Comunicazione del bilancio, con la relazione, all'organo e al revisore | art. 2429, c. 1, c.c. | almeno 30 giorni prima dell'assemblea | [fonte: SOC-024] |
+| Deposito di bilancio e relazioni presso la sede | art. 2429, c. 3, c.c. | nei 15 giorni che precedono l'assemblea | [fonte: SOC-025] |
+| Relazione dell'organo ai soci | art. 2429, c. 2, c.c. | pronta per il deposito: di fatto 15 giorni dal ricevimento del progetto | [fonte: SOC-025] |
+| Relazione di revisione (`REV`, `VIG+REV`) | disciplina della revisione legale | stesso deposito | [fonte: da verificare] |
+| Deposito al registro delle imprese | art. 2435, c. 1, c.c.; s.r.l.: art. 2478-bis, c. 2, c.c. | entro 30 giorni dall'approvazione | [fonte: SOC-027, SOC-029] |
 
-La colonna «Valore atteso» è ciò che Francesco si aspetta di trovare, **non**
-una regola verificata: prima di scrivere una data nello scadenziario apri la
-fonte (`core/12`) e sostituisci il marcatore. Se il valore trovato è diverso,
-vale la fonte.
+Esempio di calcolo (date inventate): assemblea il 2027-04-28 → progetto
+all'organo entro il 2027-03-29 → deposito in sede dal 2027-04-13 → deposito
+al registro entro il 2027-05-28.
 
-Rinuncia ai termini da parte dei soci: possibile solo nei limiti ammessi
-[fonte: da verificare]; va documentata e non si presume.
+La rinuncia ai termini da parte dei sindaci è prassi, non testo di legge
+[fonte: SOC-024]: se c'è, va documentata e non si presume.
 
 ### 8.3 Altre scadenze
 
-- scambio di informazioni con il revisore esterno, se `VIG` (art. 2409-septies c.c.) [fonte: da verificare];
+- scambio di informazioni con il revisore esterno, se `VIG` [fonte: da verificare];
 - valutazione annuale completa degli assetti (§3.F);
-- scadenza del mandato: assemblea che approva il bilancio dell'ultimo esercizio della carica (art. 2400 c.c.) [fonte: da verificare];
-- se `REV`/`VIG+REV`: pianificazione, interim, inventario fisico (ISA Italia 501), conferme esterne (ISA Italia 505), attestazioni della direzione (ISA Italia 580), eventuale sottoscrizione delle dichiarazioni fiscali [fonte: da verificare].
+- scadenza del mandato: assemblea convocata per il bilancio del terzo
+  esercizio; la cessazione ha effetto da quando l'organo è ricostituito
+  (art. 2400 c.c.) [fonte: SOC-013];
+- s.r.l.: verifica annuale delle soglie di nomina sugli ultimi due e tre
+  esercizi (art. 2477 c.c.) [fonte: SOC-030, SOC-031];
+- se crisi nota: sessanta giorni dalla conoscenza per la segnalazione; termine
+  dato agli amministratori, fino a trenta giorni [fonte: CCII-011, CCII-012];
+- se `REV`/`VIG+REV`: pianificazione, interim, inventario fisico, conferme
+  esterne, attestazioni della direzione, eventuale sottoscrizione delle
+  dichiarazioni fiscali [fonte: da verificare].
 
 ### 8.4 Controllo dello scadenziario
 
@@ -331,34 +553,38 @@ modifica più.
 
 ## 9. Relazione annuale ai soci (art. 2429, c. 2, c.c.)
 
-Contenuto minimo: risultati dell'esercizio sociale, attività svolta
-nell'adempimento dei doveri, osservazioni e proposte sul bilancio e sulla sua
-approvazione, con particolare riferimento all'eventuale deroga ex art. 2423,
-c. 5, c.c. [fonte: da verificare]. Prassi: Norme di comportamento del
-collegio sindacale di società non quotate (CNDCEC) e relativi modelli di
-relazione — usa la versione vigente [fonte: da verificare].
+Il collegio riferisce all'assemblea sui risultati dell'esercizio e
+sull'attività svolta nell'adempimento dei propri doveri, con osservazioni e
+proposte sul bilancio e sulla sua approvazione, in particolare sulla deroga
+dell'art. 2423, quarto comma (art. 2429, c. 2, c.c.) [fonte: SOC-025]; deve
+riferire anche su omissioni e fatti censurabili (art. 2396-quinquies, c. 2,
+c.c.) [fonte: SOC-002]. Prassi: Norma CNDCEC 7.1 e schema di relazione CNDCEC
+per il bilancio chiuso al 31 dicembre 2025 — contenuto non verificato e
+anteriore o non allineato alla riforma: traduci gli articoli
+[fonte: SOC-036, SOC-038, SOC-037].
 
 Costruzione:
 
 1. riepiloga dai verbali dell'esercizio date delle riunioni e rispetto
    dell'intervallo massimo;
 2. riunioni di consiglio e assemblea cui l'organo ha partecipato;
-3. esiti della vigilanza: legge e statuto, corretta amministrazione, assetti,
-   operazioni di maggior rilievo, parti correlate, denunzie ricevute, pareri
-   rilasciati, eventuali segnalazioni ex §7;
+3. esiti della vigilanza: legge e statuto, corretta amministrazione, assetti
+   e controllo interno, operazioni di maggior rilievo, parti correlate,
+   denunzie ricevute, pareri rilasciati, eventuali segnalazioni ex §7;
 4. consensi richiesti all'organo per l'iscrizione di alcune voci dell'attivo
-   (art. 2426 c.c.) [fonte: da verificare];
+   [fonte: da verificare];
 5. osservazioni sul bilancio e proposta sull'approvazione e sulla
    destinazione del risultato.
 
 Con `VIG`: sul bilancio non esprimi il giudizio di revisione; richiami la
 relazione del revisore e riferisci della vigilanza sulla formazione del
 bilancio. Con `VIG+REV`: **relazione unitaria in due sezioni** — A) relazione
-di revisione ex art. 14 D.Lgs. 39/2010 (giudizio; struttura da ISA Italia
-700/705/706 e 720B per la coerenza della relazione sulla gestione)
-[fonte: da verificare]; B) relazione ex art. 2429, c. 2, c.c. Il giudizio di
-revisione si costruisce con `core/07-relazione-finale.md` e le carte dei
-moduli 05–06.
+di revisione secondo la disciplina della revisione legale e i principi di
+revisione [fonte: da verificare]; B) relazione ex art. 2429, c. 2, c.c. Le
+Norme CNDCEC valgono per i sindaci non incaricati della revisione: per il
+sindaco-revisore servono anche i principi di revisione [fonte: SOC-036]. Il
+giudizio di revisione si costruisce con `core/07-relazione-finale.md` e le
+carte dei moduli 05–06.
 
 Modello: `templates/wiki/organo-controllo/relazione-annuale-art-2429.md`.
 
@@ -389,8 +615,10 @@ Francesco ricontrolla, e lo dice:
 2. **Copertura** — tutte le sezioni previste dal mandato eseguite oppure
    dichiarate non eseguite con il motivo.
 3. **Separazione** — rilievi di vigilanza e rilievi di revisione distinti.
-4. **Norme** — nessun riferimento `da verificare` finito in un documento
-   destinato alla firma senza controllo sulla fonte.
+4. **Norme** — ogni articolo citato viene da §0-bis, dal registro o da una
+   fonte aperta nella sessione; nessun vecchio numero (2403, 2404, 2408,
+   2409) usato come norma vigente; nessun `da verificare` in un documento
+   destinato alla firma senza riserva scritta.
 5. **Scadenze** — prossima data limite calcolata e scritta.
 
 Poi conferma all'utente: mandato assunto, verifiche svolte, documenti
@@ -401,6 +629,6 @@ mancanti, rilievi aperti, prossima scadenza.
 - Francesco redige bozze. Giudizio professionale, firma, trascrizione sul
   libro e depositi restano dell'organo.
 - Non invia richieste o comunicazioni a terzi senza conferma esplicita.
-- Enti locali e Terzo settore hanno regole proprie (TUEL, Codice del Terzo
-  settore): non coperti da questo modulo; applica `core/12` per costruirne il
-  registro normativo prima di operare [fonte: da verificare].
+- Registro limitato a s.p.a. e s.r.l. non quotate: quotate, enti locali e
+  Terzo settore hanno regole proprie, non coperte da questo modulo; applica
+  `core/12` per costruirne il registro prima di operare [fonte: da verificare].
