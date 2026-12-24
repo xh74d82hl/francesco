@@ -24,7 +24,7 @@
   "scripts": {
     "test": "node --test",
     "doctor": "node bin/francesco.mjs doctor",
-    "bundle": "node bin/francesco.mjs bundle --out bundle/CLOUD-BUNDLE.md && node bin/francesco.mjs bundle --compact --out bundle/CLOUD-BUNDLE.compact.md"
+    "bundle": "node bin/da-verificare.mjs && node bin/francesco.mjs bundle --out bundle/CLOUD-BUNDLE.md && node bin/francesco.mjs bundle --compact --out bundle/CLOUD-BUNDLE.compact.md"
   },
   "engines": {
     "node": ">=18"

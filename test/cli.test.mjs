@@ -140,7 +140,7 @@ test("every legal reference line in the supervisory body module carries a source
   assert.match(text, /\[fonte: /);
   // Paragraph-level check: a block citing an article must contain a marker.
   const blocks = text.split(/\n\s*\n/).filter((b) => /\bart(t)?\. \d/.test(b) && !b.startsWith("```"));
-  const missing = blocks.filter((b) => !/\[fonte: [^\]]+\]/.test(b) && !/\| (SOC|CCII|ISA|OIC)-\d{3}/.test(b) && !/^#+ /.test(b.trim()));
+  const missing = blocks.filter((b) => !/\[fonte: [^\]]+\]/.test(b) && !/\| (SOC|CCII|ISA|OIC|TAX|ANA|AI|GIU)-\d{3}/.test(b) && !/^#+ /.test(b.trim()));
   assert.deepEqual(missing.map((b) => b.slice(0, 80)), []);
 });
 
@@ -326,4 +326,29 @@ test("templates restate the sixty-day crisis rule only as record CCII-012 states
   const module11 = fs.readFileSync(path.join(ROOT, "core", "11-organo-di-controllo.md"), "utf8");
   assert.doesNotMatch(module11, /sessanta giorni dalla conoscenza per la segnalazione/);
   assert.match(module11, /soglia di sicurezza, non termine/);
+});
+
+test("docs/research/DA-VERIFICARE.md is in sync with the open markers of the skill", async () => {
+  const { buildOpenList, collectOpenMarkers, collectOpenRecords } = await import("../bin/da-verificare.mjs");
+  const onDisk = fs.readFileSync(path.join(ROOT, "docs", "research", "DA-VERIFICARE.md"), "utf8");
+  assert.equal(onDisk, buildOpenList(), "run: npm run bundle");
+  const entries = collectOpenMarkers();
+  assert.ok(entries.length > 0);
+  for (const e of entries) assert.match(e.where, /^(core|templates)\/.+\.md:\d+$|^SKILL\.md:\d+$/);
+  const openIds = new Set(collectOpenRecords().map((r) => r.id));
+  for (const id of ["ANA-001", "AI-007", "GIU-010", "GIU-012"]) assert.ok(openIds.has(id), id);
+  for (const e of entries.filter((x) => x.kind === "record aperto")) {
+    for (const id of e.ids.split(", ")) assert.ok(openIds.has(id), e.where + " cites " + id + " as open but the record is not");
+  }
+});
+
+test("tax rules carry their record and the sanction article depends on the date of the violation", () => {
+  const m11 = fs.readFileSync(path.join(ROOT, "core", "11-organo-di-controllo.md"), "utf8");
+  assert.match(m11, /\| Fino al 31-12-2026 \| Dal 1-1-2027 \|/);
+  assert.match(m11, /dal 1° gennaio 2027\*\*, non dal 2026\s+\[fonte: TAX-012, TAX-013\]/);
+  assert.match(m11, /solo nelle note di aggiornamento di Normattiva/);
+  assert.match(m11, /nessun calcolo di sanzioni/);
+  const m10 = fs.readFileSync(path.join(ROOT, "core", "10-principi-e-normativa.md"), "utf8");
+  assert.match(m10, /\[fonte: GIU-010 — da verificare\]/);
+  assert.match(m10, /\[fonte: GIU-012 — da verificare\]/);
 });
