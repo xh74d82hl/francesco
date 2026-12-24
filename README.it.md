@@ -85,7 +85,8 @@ node bin/francesco.mjs init ../mio-incarico --entity "Casa di Riposo Esempio" --
 ```
 
 Requisiti: Node.js 18 o successivo, solo per la CLI. Senza Node, copia a mano
-`SKILL.md`, `core/` e `templates/` nella cartella delle skill del tuo agente:
+`SKILL.md`, `core/`, `templates/` e `docs/research/` (il registro a cui
+rinviano i marcatori `[fonte: …]`) nella cartella delle skill del tuo agente:
 la skill è semplice Markdown.
 
 > **Non ancora su npm.** Il nome `francesco-audit` è riservato in
@@ -100,7 +101,7 @@ la skill è semplice Markdown.
 ```
 wiki/                 # stato incrementale, template già compilati
 output/               # deliverable (Markdown, CSV, HTML)
-.francesco/skill/     # SKILL.md + core/ + templates/, letti dall'agente
+.francesco/skill/     # SKILL.md + core/ + templates/ + docs/research/, letti dall'agente
 .francesco/config.json
 ```
 
@@ -255,7 +256,8 @@ node bin/francesco.mjs info
 
 - `init` non sovrascrive pagine Wiki esistenti senza `--force`.
 - `bundle` è deterministico: stesse fonti, stesso file.
-- `install` copia `SKILL.md`, `core/`, `templates/` e il manifest.
+- `install` copia `SKILL.md`, `core/`, `templates/`, `docs/research/` e il
+  manifest.
 - `doctor` verifica file richiesti, frontmatter, zero dipendenze, CSS di stampa,
   assenza di asset esterni e aggiornamento dei bundle.
 

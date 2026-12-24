@@ -84,7 +84,8 @@ node bin/francesco.mjs init ../my-engagement --entity "Casa di Riposo Esempio" -
 ```
 
 Requirements: Node.js 18 or later for the CLI only. Without Node, copy
-`SKILL.md`, `core/` and `templates/` into your agent's skills folder by hand:
+`SKILL.md`, `core/`, `templates/` and `docs/research/` (the register that the
+`[fonte: …]` markers point to) into your agent's skills folder by hand:
 the skill itself is plain Markdown.
 
 > **Not on npm yet.** The package name `francesco-audit` is reserved in
@@ -98,7 +99,7 @@ the skill itself is plain Markdown.
 ```
 wiki/                 # the incremental state (templates pre-filled)
 output/               # deliverables (Markdown, CSV, HTML)
-.francesco/skill/     # SKILL.md + core/ + templates/, read by the agent
+.francesco/skill/     # SKILL.md + core/ + templates/ + docs/research/, read by the agent
 .francesco/config.json
 ```
 
@@ -254,7 +255,8 @@ node bin/francesco.mjs info
 
 - `init` never overwrites existing wiki pages unless `--force`.
 - `bundle` is deterministic: the same sources produce the same file.
-- `install` copies `SKILL.md`, `core/`, `templates/` and the manifest.
+- `install` copies `SKILL.md`, `core/`, `templates/`, `docs/research/` and the
+  manifest.
 - `doctor` validates required files, frontmatter, zero dependencies, print CSS,
   absence of external assets and bundle freshness.
 
