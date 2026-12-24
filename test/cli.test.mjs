@@ -546,6 +546,7 @@ test("capital losses: net equity is compared with the legal minimum, and small s
     assert.match(text, /\(s\.p\.a\.: (patrimonio netto )?senza la riserva di copertura dei flussi finanziari attesi[^)]*; s\.r\.l\.: punto aperto/, "case h, " + name);
   }
   assert.match(part.replace(/\s+/g, " "), /ne approva il bilancio \*\*deve\*\* deliberare ai sensi degli artt\. 2447 o 2482-ter/, "case g, core/11");
+  assert.match(part.replace(/\s+/g, " "), /per start-up e PMI innovative non è scritto se il ricorso torni dovuto/, "case g, court application");
   assert.match(read(...T, "verbale-verifica-trimestrale.md"), /il patrimonio netto è inferiore al minimo di legge/);
   assert.match(read(...T, "relazione-annuale-art-2429.md"), /patrimonio netto inferiore al minimo di legge/);
   for (const dir of ["core", "templates"]) {
