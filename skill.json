@@ -126,7 +126,7 @@
   ],
   "regulationRegister": {
     "lastVerified": "2026-12-24",
-    "rule": "two independent readers",
+    "rule": "two independent readers, except entries marked as read once (una sola lettura)",
     "prefixes": [
       "SOC",
       "ISA",

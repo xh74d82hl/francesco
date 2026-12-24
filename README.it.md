@@ -44,8 +44,8 @@ per la stampa da browser.
   Il registro di serie ([`docs/research/`](docs/research/README.md): otto
   file su diritto societario, principi di revisione, OIC, codice della crisi,
   fisco e previdenza, analitiche di revisione, IA nella professione e altre
-  giurisdizioni; verificato il 2026-12-24 da due lettori indipendenti; ciò
-  che resta aperto è elencato, con file e riga, in
+  giurisdizioni; verificato il 2026-12-24 da due lettori indipendenti, salvo le voci
+  segnate «una sola lettura»; ciò che resta aperto è elencato, con file e riga, in
   [`docs/research/DA-VERIFICARE.md`](docs/research/DA-VERIFICARE.md)) recepisce già il
   D.Lgs. 47/2026, che dal 29-04-2026 ha rinumerato gli articoli del codice
   civile sull'organo di controllo; Francesco sceglie la numerazione in base

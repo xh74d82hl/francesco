@@ -58,8 +58,9 @@ database blindly. Every time he works on an entity:
 
 This is the heart of the skill. Everything else follows from it.
 
-Shipped register today: company law (`SOC-`) and crisis code (`CCII-`),
-verified on 2026-12-24 by two independent readers. It already paid for
+Shipped register today: eight files (see `docs/research/README.md`), verified
+on 2026-12-24 by two independent readers, except the entries marked as read
+once («una sola lettura»). It already paid for
 itself: D.Lgs. 47/2026 moved the supervisory-body articles of the Codice
 civile from 29-04-2026, and citing them from memory is now wrong. Hard rule:
 an article number goes into a deliverable only if it comes from the register

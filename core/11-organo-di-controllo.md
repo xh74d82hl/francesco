@@ -9,7 +9,8 @@ verbalizzare, rispettare le scadenze e riferire ai soci.
 > societario, `CCII-` codice della crisi, `ISA-` revisione legale, `OIC-` bilancio, `ANA-`
 > analitiche, `AI-` uso dell'IA, `TAX-` fisco e previdenza, `GIU-` altre
 > giurisdizioni).
-> Registro verificato il **2026-12-24** da due lettori indipendenti.
+> Registro verificato il **2026-12-24** da due lettori indipendenti, salvo le
+> voci segnate «una sola lettura».
 > `[fonte: da verificare]` significa: **non affidarti a questa riga** finché
 > non l'hai controllata sulla fonte ufficiale con
 > `core/12-normativa-aggiornamento.md`. In un verbale o in una relazione un
