@@ -338,7 +338,7 @@ footer p { margin-bottom: 0.4rem; }
   <span class="ok">PASS</span>  file presente: core/00-motore-wiki.md
   <span class="ok">PASS</span>  file presente: core/01-ingestione.md</pre>
         <details>
-          <summary>Mostra gli altri 35 controlli</summary>
+          <summary>Mostra gli altri 38 controlli</summary>
           <pre class="out" tabindex="0" role="region" aria-labelledby="t-doctor">  <span class="ok">PASS</span>  file presente: core/02-onboarding-incarico.md
   <span class="ok">PASS</span>  file presente: core/03-analisi-rischi.md
   <span class="ok">PASS</span>  file presente: core/04-verifiche-periodiche.md
@@ -355,6 +355,7 @@ footer p { margin-bottom: 0.4rem; }
   <span class="ok">PASS</span>  file presente: templates/wiki/organo-controllo/relazione-annuale-art-2429.md
   <span class="ok">PASS</span>  file presente: templates/wiki/organo-controllo/scadenziario.md
   <span class="ok">PASS</span>  file presente: templates/wiki/organo-controllo/checklist-verifica-trimestrale.md
+  <span class="ok">PASS</span>  file presente: docs/research/README.md
   <span class="ok">PASS</span>  file presente: templates/wiki/contesto-ente.md
   <span class="ok">PASS</span>  file presente: templates/wiki/rischi-controlli.md
   <span class="ok">PASS</span>  file presente: templates/wiki/anomalie-findings.md
@@ -364,6 +365,8 @@ footer p { margin-bottom: 0.4rem; }
   <span class="ok">PASS</span>  frontmatter: name
   <span class="ok">PASS</span>  frontmatter: description
   <span class="ok">PASS</span>  frontmatter: license
+  <span class="ok">PASS</span>  registro normativo: record presenti in docs/research
+  <span class="ok">PASS</span>  marcatori [fonte: ID] risolti nel registro
   <span class="ok">PASS</span>  package.json: zero dependencies
   <span class="ok">PASS</span>  package.json: zero devDependencies
   <span class="ok">PASS</span>  package.json: bin definito
@@ -375,7 +378,7 @@ footer p { margin-bottom: 0.4rem; }
   <span class="ok">PASS</span>  bundle full aggiornato
   <span class="ok">PASS</span>  bundle compact aggiornato</pre>
         </details>
-        <pre class="out total" tabindex="0" role="region" aria-labelledby="t-doctor">41/41 controlli superati</pre>
+        <pre class="out total" tabindex="0" role="region" aria-labelledby="t-doctor">44/44 controlli superati</pre>
         <!-- cli:doctor:end -->
       </div>
       <details class="more">
@@ -401,7 +404,8 @@ Comandi:
 Opzioni init:
   --entity NOME     Nome ente (default: nome cartella)
   --period 2025     Periodo (default: anno corrente)
-  --state DIR       Cartella stato Wiki (default: wiki)
+  --state DIR       Cartella stato Wiki (default: wiki), dentro la cartella dell'incarico
+  --allow-outside   Consente a --state di puntare fuori dalla cartella dell'incarico
   --force           Sovrascrive i file esistenti
 
 Opzioni bundle:
