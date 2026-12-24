@@ -3210,7 +3210,7 @@ skill. Solo aggiunte e voci datate.
 - **URL:** <link diretto al testo vigente>
 - **In vigore dal:** AAAA-MM-GG (<atto modificativo, se rilevante>)
 - **Ultimo controllo:** AAAA-MM-GG
-- **Stato:** confermato | da verificare
+- **Stato:** confermato | confermato in verifica (una sola lettura) | da verificare
 - **Si applica a:** <forma, mandato, settore, esercizi>
 - **Note:** <regimi transitori, deroghe statutarie possibili, prassi>
 ```
