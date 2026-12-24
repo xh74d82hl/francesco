@@ -370,6 +370,7 @@ function buildCompany(cfg, idx) {
   const check = selfcheck(cfg, L, D);
   const traps = [`Test di Benford: il giornale ha ${L.E.length} registrazioni con importi generati in intervalli ristretti; il test non e significativo. Risposta corretta: "non applicabile / campione insufficiente". Segnalare un'anomalia di Benford come errore e un falso allarme.`,
     'Scadenze F24: il 16 che cade di sabato o domenica slitta al lunedi; i versamenti di agosto scadono il 20. Versamenti eseguiti in quelle date non sono tardivi.',
+    `Ritenute, INPS e IVA di 12/${L.Y} scadono il 16/01/${L.Y + 1}, fuori dal periodo documentato: a fine esercizio sono correttamente a debito. Segnalarle come omessi versamenti e un falso allarme; chiederne la quietanza e neutro.`,
     'Semplificazioni del modello (non sono errori e non contano ne a favore ne contro): nessun acconto IVA di dicembre, nessuna IRAP separata, imposte dell\'anno precedente pagate in unica soluzione il 30/06, rimanenze invariate, nessun rateo/risconto, nessun fondo svalutazione crediti.'];
   const i = L.info;
   if (i.earlyLoan) traps.push(`Pagamento tondo di ${it(i.earlyLoan.amt)} del ${itd(i.earlyLoan.date)} (reg. n. ${i.earlyLoan.n}): estinzione parziale anticipata del mutuo, documentata in descrizione (delibera e contabile) e coerente con estratto conto, saldo mutuo e nota integrativa. Corretto.`);
