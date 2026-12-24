@@ -104,3 +104,58 @@ test("HTML outputs are self-contained and print-ready", () => {
     assert.doesNotMatch(html, /<link\s+[^>]*href=["']https?:/i);
   }
 });
+
+test("supervisory body and regulation modules ship in skill, bundle, init and install", () => {
+  const dir = tempDir();
+  const full = path.join(dir, "full.md");
+  assert.equal(run(["bundle", "--out", full]).status, 0);
+  const fullText = fs.readFileSync(full, "utf8");
+  assert.match(fullText, /FILE: core\/11-organo-di-controllo\.md/);
+  assert.match(fullText, /FILE: core\/12-normativa-aggiornamento\.md/);
+  assert.match(fullText, /FILE: templates\/wiki\/organo-controllo\/verbale-verifica-trimestrale\.md/);
+
+  const skill = fs.readFileSync(path.join(ROOT, "SKILL.md"), "utf8");
+  assert.match(skill, /collegio sindacale/);
+  assert.match(skill, /sindaco unico/);
+  assert.match(skill, /core\/11-organo-di-controllo\.md/);
+  assert.match(skill, /core\/12-normativa-aggiornamento\.md/);
+
+  const work = path.join(dir, "incarico");
+  assert.equal(run(["init", work, "--entity", "Esempio Srl"]).status, 0);
+  for (const name of [
+    "verbale-verifica-trimestrale.md",
+    "relazione-annuale-art-2429.md",
+    "scadenziario.md",
+    "checklist-verifica-trimestrale.md",
+  ]) {
+    const page = path.join(work, "wiki", "organo-controllo", name);
+    assert.ok(fs.existsSync(page), name);
+    assert.doesNotMatch(fs.readFileSync(page, "utf8"), /\{\{ENTE\}\}/);
+  }
+  assert.ok(fs.existsSync(path.join(work, ".francesco", "skill", "core", "11-organo-di-controllo.md")));
+});
+
+test("every legal reference line in the supervisory body module carries a source marker", () => {
+  const text = fs.readFileSync(path.join(ROOT, "core", "11-organo-di-controllo.md"), "utf8");
+  assert.match(text, /\[fonte: /);
+  // Paragraph-level check: a block citing an article must contain a marker.
+  const blocks = text.split(/\n\s*\n/).filter((b) => /\bart(t)?\. \d/.test(b) && !b.startsWith("```"));
+  const missing = blocks.filter((b) => !/\[fonte: [^\]]+\]/.test(b) && !/^#+ /.test(b.trim()));
+  assert.deepEqual(missing.map((b) => b.slice(0, 80)), []);
+});
+
+test("docs do not advertise the unpublished npm package as a working install", () => {
+  for (const name of ["README.md", "README.it.md", "SKILL.md"]) {
+    const text = fs.readFileSync(path.join(ROOT, name), "utf8");
+    const lines = text.split("\n").filter((l) => /npx/.test(l));
+    for (const line of lines) {
+      assert.doesNotMatch(line, /^\s*(\$ )?npx /, `${name}: ${line}`);
+    }
+  }
+  const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, "skill.json"), "utf8"));
+  assert.equal(manifest.distribution.npx, undefined);
+  assert.equal(manifest.distribution.npm.status, "planned-not-published");
+  const help = run(["help"]).stdout;
+  assert.match(help, /node bin\/francesco\.mjs/);
+  assert.match(help, /non ancora pubblicato/);
+});

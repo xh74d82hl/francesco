@@ -59,7 +59,7 @@ repository: la rimozione riguarda solo istruzioni, script e installer.
 ```
 SKILL.md                     entry point universale (frontmatter standard)
 skill.json                   manifest per registry / portali
-package.json                 pacchetto npx zero-dependency
+package.json                 manifest zero-dependency (npm: previsto, non pubblicato)
 bin/francesco.mjs            CLI: init | bundle | install | doctor | info
 core/                        moduli di lavoro caricati on demand
 templates/wiki/              pagine Wiki incrementale (stato del lavoro)
@@ -82,8 +82,8 @@ o file locali e costruisce la mappa documentale da ciò che trova.
 | Wiki incrementale | `core/00-motore-wiki.md`; `templates/wiki/*`; ID `R-`, `C-`, `F-`, `CL-`, `D-`; log append-only |
 | Zero dipendenze / VL | `package.json` senza `dependencies`; nessun OCR/DOCX/XLSX; `core/08-output-universali.md` |
 | UX non tecnica | `core/09-guida-utente.md`; gate di conferma; banner di avanzamento |
-| Portabilità cloud | `bundle/CLOUD-BUNDLE.md` + `bundle/CLOUD-BUNDLE.compact.md`; `npx ... bundle` |
-| Distribuzione npx | `bin/francesco.mjs`; `init`, `bundle`, `install`, `doctor`; `test/` |
+| Portabilità cloud | `bundle/CLOUD-BUNDLE.md` + `bundle/CLOUD-BUNDLE.compact.md`; `node bin/francesco.mjs bundle` |
+| Distribuzione CLI (npm previsto, non pubblicato) | `bin/francesco.mjs`; `init`, `bundle`, `install`, `doctor`; `test/` |
 
 Comandi di verifica eseguiti:
 
