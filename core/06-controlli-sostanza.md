@@ -29,7 +29,8 @@ chiarezza e rappresentazione veritiera e corretta (art. 2423, c. 2, c.c.)
 [fonte: OIC-027] e sull'ordinata contabilità (art. 2219 c.c.) [fonte: OIC-039].
 
 Quando il patrimonio netto quadra, confrontalo con il capitale sociale: una
-perdita di oltre un terzo fa scattare obblighi precisi, anche per il solo
+perdita di oltre un terzo (misurata sul patrimonio netto, non sulla sola
+perdita dell'esercizio) fa scattare obblighi precisi, anche per il solo
 revisore di s.r.l. (Italia: `core/11` §7-bis) [fonte: SOC-044, SOC-047].
 
 Agganci nota → schemi da non dimenticare: immobilizzazioni nette, TFR,

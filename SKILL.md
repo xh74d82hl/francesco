@@ -326,7 +326,7 @@ tabella come fallback, non come parser.
 | sapere a che punto siamo | `wiki/INDEX.md` + banner |
 | normativa / framework del paese | `core/10-principi-e-normativa.md` |
 | lavorare come collegio sindacale / sindaco unico (verifica trimestrale, verbale, relazione ai soci) | `core/11-organo-di-controllo.md` |
-| capire una perdita rilevante: patrimonio netto sotto i due terzi del capitale, negativo, o capitale sotto il minimo (anche da solo revisore) | `core/11-organo-di-controllo.md` §7-bis |
+| capire una perdita rilevante: patrimonio netto sotto i due terzi del capitale, sotto il minimo di legge o negativo (anche da solo revisore) | `core/11-organo-di-controllo.md` §7-bis |
 | sapere quando scade la prossima verifica o il bilancio | `core/11-organo-di-controllo.md` §8 |
 | controllare se una norma è vigente / aggiornare la normativa | `core/12-normativa-aggiornamento.md` |
 
