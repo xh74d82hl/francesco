@@ -27,7 +27,7 @@ Chi cita a memoria sbaglia articolo:
 
 | Regola | Fino al 28-04-2026 | **Dal 29-04-2026** | Fonte |
 |---|---|---|---|
-| Doveri di vigilanza (il testo nuovo aggiunge controllo interno e gestione dei rischi) | art. 2403 | **art. 2396-quinquies** | [fonte: SOC-002] |
+| Doveri di vigilanza (controllo interno e gestione dei rischi: menzione espressa solo nel nuovo articolo) | art. 2403 | **art. 2396-quinquies** | [fonte: SOC-002] |
 | Poteri: ispezioni, notizie, convocazione dell'assemblea per fatti gravi | art. 2406, c. 2 (convocazione); per il resto collocazione anteriore non riportata nel registro: `da verificare` | **art. 2396-sexies** (ispezioni individuali: art. 2403-bis) | [fonte: SOC-004, SOC-005] |
 | Riunione almeno ogni novanta giorni; verbale, quorum, dissenso | art. 2404 | **art. 2396-octies** | [fonte: SOC-006, SOC-007] |
 | Ineleggibilità e decadenza | art. 2399 c. 1 | **art. 2396-septies** (art. 2399: testo residuo) | [fonte: SOC-012] |
@@ -63,10 +63,13 @@ esaminando, non alla data di oggi, e scrivi quale hai usato.**
   numero è quello della colonna «fino al», ma prima di citarne il *contenuto*
   apri la versione dell'epoca (multivigenza di Normattiva, `core/12` §4).
 - **Questioni transitorie non risolte dal registro: non scegliere, scrivi
-  `da verificare`.** In particolare: la regola dell'art. 11, c. 10, del
-  decreto sulle relazioni riferite all'esercizio in corso al 29-04-2026 e la
-  sua portata per le società non quotate [fonte: SOC-001]; i due rinvii qui
-  sotto.
+  `da verificare`.** In particolare: l'art. 11, c. 10, del decreto dispone
+  che le informazioni dovute per i doveri dell'organo di controllo ai sensi
+  dell'art. 2396-quinquies siano fornite nelle relazioni riferite
+  all'esercizio in corso al 29-04-2026 [fonte: SOC-040 — una sola lettura];
+  se valga anche per le società non quotate, e se i nuovi articoli regolino
+  gli incarichi in corso, non è verificato [fonte: SOC-041 — da verificare];
+  restano aperti anche i due rinvii qui sotto [fonte: SOC-001].
 - Le Norme di comportamento CNDCEC vigenti (dicembre 2024) citano ancora gli
   artt. 2403 e 2404: i contenuti restano utilizzabili, i riferimenti di legge
   vanno tradotti [fonte: SOC-035, SOC-037].
@@ -91,7 +94,8 @@ documenta lo spostamento; «stesso articolo» significa che la riforma del
 versione dell'epoca). **La data in «Verificato» riguarda la sola colonna
 «Dal 29-04-2026»**: il registro non ha riletto i testi anteriori, quindi la
 colonna «Fino al» dà il numero dell'articolo, non la garanzia del suo
-contenuto. Ricontrolla prima dell'uso se sono passati i termini di `core/12`
+contenuto; fanno eccezione i vecchi artt. 2403 e 2404, letti una volta
+[fonte: SOC-042, SOC-043 — una sola lettura]. Ricontrolla prima dell'uso se sono passati i termini di `core/12`
 §5.
 
 | Regola | Fino al 28-04-2026 | Dal 29-04-2026 | Record | Verificato |
@@ -99,11 +103,11 @@ contenuto. Ricontrolla prima dell'uso se sono passati i termini di `core/12`
 | L'organo si riunisce almeno ogni novanta giorni | art. 2404 c.c. | art. 2396-octies, c. 1, c.c. | SOC-006 | 2026-12-24 |
 | Verbale di ogni riunione, trascritto nel libro e sottoscritto; quorum; dissenso | art. 2404 c.c. | art. 2396-octies c.c., commi successivi al primo | SOC-007 | 2026-12-24 |
 | Libro delle adunanze e deliberazioni del collegio sindacale | stesso articolo | art. 2421, c. 1, n. 5, c.c. | SOC-028 | 2026-12-24 |
-| Doveri di vigilanza: legge e statuto, corretta amministrazione, adeguatezza e funzionamento degli assetti; dal 29-04-2026 anche sistema di controllo interno e di gestione dei rischi | art. 2403 c.c. — senza controllo interno e gestione dei rischi, novità del testo nuovo; resto del testo dell'epoca non riletto nel registro: `da verificare` | art. 2396-quinquies, c. 1, c.c. | SOC-002 | 2026-12-24 |
+| Doveri di vigilanza: legge e statuto, corretta amministrazione, adeguatezza e concreto funzionamento dell'assetto organizzativo, amministrativo e contabile; dal 29-04-2026 il testo nomina anche il sistema di controllo interno e di gestione dei rischi e il coordinamento delle sue funzioni (menzione espressa solo nel nuovo articolo) | art. 2403 c.c. | art. 2396-quinquies, c. 1, c.c. | SOC-002, SOC-042 (una sola lettura) | 2026-12-24 |
 | Poteri di ispezione, richiesta di notizie, convocazione dell'assemblea | convocazione per fatti gravi: art. 2406, c. 2, c.c.; resto: `da verificare` | art. 2396-sexies c.c. | SOC-004 | 2026-12-24 |
 | Ispezioni individuali e ausiliari | stesso articolo | art. 2403-bis c.c. | SOC-005 | 2026-12-24 |
 | Obbligo di assistere a consigli, assemblee, comitato esecutivo; decadenza | stesso articolo | art. 2405 c.c. | SOC-009 | 2026-12-24 |
-| Decadenza per due assenze ingiustificate alle riunioni del collegio in un esercizio | `da verificare` (collocazione anteriore non nel registro) | art. 2404 c.c. | SOC-008 | 2026-12-24 |
+| Decadenza per due assenze ingiustificate alle riunioni del collegio in un esercizio | art. 2404 c.c. (testo dell'epoca, con i novanta giorni) | art. 2404 c.c. | SOC-008, SOC-043 (una sola lettura) | 2026-12-24 |
 | Relazione all'assemblea: risultati, attività svolta, osservazioni e proposte | art. 2429, c. 2, c.c. | art. 2429, c. 2, c.c.; art. 2396-quinquies, c. 2, c.c. | SOC-025, SOC-002 | 2026-12-24 |
 | Bilancio comunicato all'organo almeno trenta giorni prima dell'assemblea | stesso articolo | art. 2429, c. 1, c.c. | SOC-024 | 2026-12-24 |
 | Bilancio e relazioni depositati in sede nei quindici giorni prima dell'assemblea | stesso articolo | art. 2429, c. 3, c.c. | SOC-025 | 2026-12-24 |
@@ -118,7 +122,7 @@ contenuto. Ricontrolla prima dell'uso se sono passati i termini di `core/12`
 | La legge non fissa una scadenza per segnalare; segnalazione in ogni caso considerata tempestiva se interviene entro sessanta giorni dalla conoscenza della crisi (soglia di sicurezza, non scadenza; non prevista per l'insolvenza) | stesso articolo dal 28-09-2024; prima: `da verificare` (CCII-027) | art. 25-octies, c. 2, CCII | CCII-012 | 2026-12-24 |
 | Soglie di segnalazione dei creditori pubblici (INPS, INAIL, Agenzia delle entrate, AdER) | stesso articolo | art. 25-novies, c. 1, CCII | CCII-013 … CCII-016 | 2026-12-24 |
 | Assetti organizzativi, amministrativi e contabili adeguati (dovere degli amministratori) | stesso articolo | art. 2086, c. 2, c.c. | CCII-001 | 2026-12-24 |
-| Vigilanza dell'organo sugli assetti (dal 29-04-2026 compreso il sistema di controllo interno e di gestione dei rischi) | art. 2403 c.c. — testo dell'epoca non riletto nel registro: `da verificare` | art. 2396-quinquies, c. 1, c.c. | CCII-024 | 2026-12-24 |
+| Vigilanza dell'organo sugli assetti | art. 2403 c.c. | art. 2396-quinquies, c. 1, c.c. | CCII-024 | 2026-12-24 |
 | Segnali di crisi | stesso articolo | art. 3, c. 4, CCII | CCII-005 … CCII-008 | 2026-12-24 |
 | Denunzia dei soci all'organo | art. 2408 c.c. | art. 2396-ter c.c. | SOC-021 | 2026-12-24 |
 | Denunzia al tribunale, anche su richiesta dell'organo | art. 2409 c.c. | art. 2396-quater c.c. | SOC-022 | 2026-12-24 |
