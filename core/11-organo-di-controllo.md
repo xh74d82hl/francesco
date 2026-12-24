@@ -148,6 +148,11 @@ bilancio la decorrenza per esercizio in Italia è un punto aperto.
 | Principi con cui si svolge la revisione legale (adottati dalla Commissione UE; in mancanza, quelli adottati dal MEF) | art. 11 D.Lgs. 39/2010 | ISA-001 | 2026-12-24 |
 | Incarico di revisione: assemblea su proposta motivata dell'organo di controllo; tre esercizi; revoca per giusta causa | art. 13, c. 1-3, D.Lgs. 39/2010 | ISA-002 | 2026-12-24 |
 | Contenuto della relazione di revisione (giudizio, richiami, coerenza e conformità della relazione sulla gestione, errori significativi, continuità) | art. 14, c. 2, D.Lgs. 39/2010 | ISA-004 | 2026-12-24 |
+| Giudizio sul bilancio: conformità alle norme, rappresentazione veritiera e corretta | art. 14, c. 1, lett. a), e c. 2, lett. c), D.Lgs. 39/2010 | ISA-023 | 2026-12-24 |
+| Regolare tenuta della contabilità, verificata dal revisore nel corso dell'esercizio: nessuna cadenza di legge | art. 14, c. 1, lett. b), D.Lgs. 39/2010 | ISA-024 | 2026-12-24 |
+| Diritto del revisore a documenti e notizie dagli amministratori | art. 14, c. 6, D.Lgs. 39/2010 | ISA-025 | 2026-12-24 |
+| Scambio tempestivo di informazioni tra collegio e revisore | art. 2409-septies c.c. | ISA-026 | 2026-12-24 |
+| Relazione di revisione: deposito in sede nei quindici giorni prima dell'assemblea, poi al registro delle imprese | art. 14, c. 5, D.Lgs. 39/2010 | ISA-027 | 2026-12-24 |
 | Indipendenza del revisore | art. 10 D.Lgs. 39/2010 | ISA-008 | 2026-12-24 |
 | Controllo della qualità anche per il collegio che esercita la revisione | art. 20 D.Lgs. 39/2010 | ISA-010 | 2026-12-24 |
 | Responsabilità del revisore esterno: nessun tetto | art. 15 D.Lgs. 39/2010 | SOC-020 | 2026-12-24 |
@@ -157,6 +162,10 @@ bilancio la decorrenza per esercizio in Italia è un punto aperto.
 | Da quale esercizio valgono in Italia le nuove soglie | **non verificato**: nessuna norma di decorrenza espressa letta | OIC-004 (da verificare) | — |
 | Esonero dal consolidato: due limiti su tre tra 25.000.000 euro di attivo, 50.000.000 euro di ricavi, 250 dipendenti medi, per due esercizi consecutivi | art. 27, c. 1, D.Lgs. 127/1991 | OIC-003 | 2026-12-24 |
 | Composizione del bilancio e principio di irrilevanza | art. 2423, c. 1 e 4, c.c. | OIC-023 | 2026-12-24 |
+| Chiarezza, rappresentazione veritiera e corretta; deroga eccezionale motivata in nota (non per le micro) | art. 2423, c. 2, 3 e **5**, c.c. (l'art. 2429 la chiama ancora «quarto comma») | OIC-027 | 2026-12-24 |
+| Principi di redazione: prudenza, sostanza, competenza, criteri costanti | art. 2423-bis c.c. | OIC-028 | 2026-12-24 |
+| Consenso del collegio sindacale: impianto e ampliamento, sviluppo, avviamento | art. 2426, nn. 5 e 6, c.c. | OIC-044 | 2026-12-24 |
+| Quota annua e rivalutazione del TFR | art. 2120 c.c. | OIC-037, OIC-038 | 2026-12-24 |
 | Comparativi per ogni voce; divieto di compensazione | art. 2423-ter c.c. | OIC-025 | 2026-12-24 |
 | OIC 34 Ricavi: bilanci degli esercizi che iniziano dal 1° gennaio 2024 | OIC 34, par. 43 | OIC-010 | 2026-12-24 |
 | Titoli dell'attivo circolante, esercizi 2025 e 2026: valutazione in deroga con effetto indicato in nota integrativa | Documento Interpretativo OIC 12 | OIC-016 | 2026-12-24 |
@@ -188,7 +197,8 @@ dal 7-8-2026: riaprili prima di citarli per un fatto del 2027.
 | Ravvedimento | art. 13 D.Lgs. 472/1997 | art. 14 del testo unico | TAX-014, TAX-012 | 2026-12-24 |
 | Reato di omesso versamento di ritenute certificate (oltre 150.000 euro per periodo d'imposta) | art. 10-bis D.Lgs. 74/2000 | art. 82 del testo unico | TAX-015, TAX-012 | 2026-12-24 |
 | Reato di omesso versamento IVA (oltre 250.000 euro per periodo d'imposta) | art. 10-ter D.Lgs. 74/2000 | art. 83 del testo unico | TAX-016, TAX-012 | 2026-12-24 |
-| Decorrenza del testo unico: 1° gennaio 2027 (rinviata dal 1° gennaio 2026) | art. 4 D.L. 200/2025 | art. 102, c. 1, del testo unico | TAX-013, TAX-012 | 2026-12-24 |
+| IVA: momento dell'operazione; fattura entro dodici giorni o differita entro il 15 del mese successivo (autotrasportatori: `core/06` §8) | artt. 6 e 21 D.P.R. 633/1972 | artt. 24 e 72 del testo unico IVA, D.Lgs. 10/2026 | OIC-040, OIC-041, OIC-042, OIC-043 | 2026-12-24 |
+| Decorrenza del testo unico sulle sanzioni: 1° gennaio 2027 (rinviata dal 1° gennaio 2026) | art. 4 D.L. 200/2025 | art. 102, c. 1, del testo unico | TAX-013, TAX-012 | 2026-12-24 |
 
 Ciò che non è in queste tabelle o nel registro **non si cita con il numero
 di articolo**: si descrive e si scrive `da verificare`.
@@ -279,10 +289,12 @@ L'organo di controllo deve riunirsi **almeno ogni novanta giorni**: art.
 2396-octies, c. 1, c.c. (già art. 2404 c.c., prima del D.Lgs. 47/2026)
 [fonte: SOC-006]. Per il sindaco unico la «riunione» coincide con la verifica
 periodica verbalizzata: è un'interpretazione, il codice non detta una regola
-per l'organo monocratico [fonte: SOC-006]. Con `VIG+REV` la verifica di
-vigilanza e quella sulla regolare tenuta della contabilità prevista dalla
-disciplina della revisione legale [fonte: da verificare] si fanno nella stessa
-seduta.
+per l'organo monocratico [fonte: SOC-006]. Con `VIG+REV` nella stessa seduta
+si verifica anche la regolare tenuta della contabilità e la corretta
+rilevazione dei fatti di gestione (art. 14, c. 1, lett. b, D.Lgs. 39/2010). È
+una scelta pratica: per quella verifica la legge dice «nel corso
+dell'esercizio» e **non fissa una cadenza**; i novanta giorni riguardano le
+riunioni dell'organo [fonte: ISA-024].
 
 Flusso:
 
@@ -482,8 +494,9 @@ Libro giornale, libro inventari, registri IVA, libro cespiti, libri sociali
 (soci ove previsto, adunanze di assemblea e organo amministrativo)
 [fonte: da verificare]; libro delle adunanze e deliberazioni del collegio
 sindacale, tenuto a cura del collegio, numerato e bollato prima dell'uso
-(art. 2421, c. 1, n. 5, c.c.) [fonte: SOC-028]. Controlla: continuità
-temporale, termini di stampa o conservazione digitale, bollo ove dovuto
+(art. 2421, c. 1, n. 5, c.c.) [fonte: SOC-028]. Controlla: ordinata
+contabilità, niente spazi in bianco o abrasioni (art. 2219 c.c., scritto per i
+registri cartacei) [fonte: OIC-039]; continuità temporale, termini di stampa o conservazione digitale, bollo ove dovuto
 [fonte: da verificare], coerenza tra delibere e informazioni ricevute.
 
 ### E. Atti degli amministratori e partecipazione alle riunioni
@@ -896,7 +909,7 @@ incidere sul termine dell'assemblea: leggilo.
 | Comunicazione del bilancio, con la relazione, all'organo e al revisore | art. 2429, c. 1, c.c. | almeno 30 giorni prima dell'assemblea | [fonte: SOC-024] |
 | Deposito di bilancio e relazioni presso la sede | art. 2429, c. 3, c.c. | nei 15 giorni che precedono l'assemblea | [fonte: SOC-025] |
 | Relazione dell'organo ai soci | art. 2429, c. 2, c.c. | pronta per il deposito: di fatto 15 giorni dal ricevimento del progetto | [fonte: SOC-025] |
-| Relazione di revisione (`REV`, `VIG+REV`) | art. 14, c. 2, D.Lgs. 39/2010 (contenuto) [fonte: ISA-004] | stesso deposito: termine non in registro | [fonte: da verificare] |
+| Relazione di revisione (`REV`, `VIG+REV`) | art. 14, c. 5 (deposito) e c. 2 (contenuto), D.Lgs. 39/2010 [fonte: ISA-004] | in sede con il bilancio nei 15 giorni che precedono l'assemblea e finché non è approvato; poi al registro delle imprese entro 30 giorni dall'approvazione. Nessuna data di legge per la firma, ma deve essere datata e sottoscritta quando il deposito inizia (deduzione) | [fonte: ISA-027] |
 | Deposito al registro delle imprese | art. 2435, c. 1, c.c.; s.r.l.: art. 2478-bis, c. 2, c.c. | entro 30 giorni dall'approvazione | [fonte: SOC-027, SOC-029] |
 
 Esempio di calcolo (date inventate): assemblea il 2027-04-28 → progetto
@@ -908,7 +921,9 @@ La rinuncia ai termini da parte dei sindaci è prassi, non testo di legge
 
 ### 8.3 Altre scadenze
 
-- scambio di informazioni con il revisore esterno, se `VIG` [fonte: da verificare];
+- scambio di informazioni con il revisore esterno, se `VIG`: reciproco e
+  «tempestivo», senza cadenza di legge (art. 2409-septies c.c., non toccato
+  dal D.Lgs. 47/2026) [fonte: ISA-026];
 - valutazione annuale completa degli assetti (§3.F);
 - scadenza del mandato: assemblea convocata per il bilancio del terzo
   esercizio; la cessazione ha effetto da quando l'organo è ricostituito
@@ -951,7 +966,11 @@ modifica più.
 Il collegio riferisce all'assemblea sui risultati dell'esercizio e
 sull'attività svolta nell'adempimento dei propri doveri, con osservazioni e
 proposte sul bilancio e sulla sua approvazione, in particolare sulla deroga
-dell'art. 2423, quarto comma (art. 2429, c. 2, c.c.) [fonte: SOC-025]; deve
+eccezionale dell'art. 2423 (art. 2429, c. 2, c.c.) [fonte: SOC-025]. **Il comma
+giusto è il quinto:** l'art. 2429 dice ancora «quarto», ma nel testo vigente il
+quarto è l'irrilevanza. Scrivi «art. 2423, quinto comma, c.c. (richiamato
+dall'art. 2429 come quarto comma)»; la deroga non si applica alle
+micro-imprese [fonte: OIC-027]. L'organo deve
 riferire anche su omissioni e fatti censurabili (art. 2396-quinquies, c. 2,
 c.c.) [fonte: SOC-002]. Prassi: Norma CNDCEC 7.1 e schema di relazione CNDCEC
 per il bilancio chiuso al 31 dicembre 2025 — contenuto non verificato e
@@ -966,8 +985,11 @@ Costruzione:
 3. esiti della vigilanza: legge e statuto, corretta amministrazione, assetti
    e controllo interno, operazioni di maggior rilievo, parti correlate,
    denunzie ricevute, pareri rilasciati, eventuali segnalazioni ex §7;
-4. consensi richiesti all'organo per l'iscrizione di alcune voci dell'attivo
-   [fonte: da verificare];
+4. consenso del collegio sindacale (non del revisore) a iscrivere nell'attivo
+   **tre** voci: costi di impianto e ampliamento, costi di sviluppo, avviamento
+   acquisito a titolo oneroso (art. 2426, nn. 5 e 6, c.c.). Il limite ai
+   dividendi finché non sono ammortizzati vale **solo per le prime due**. Forma
+   e data non sono nella legge: verbalizzarlo è buona pratica [fonte: OIC-044];
 5. osservazioni sul bilancio e proposta sull'approvazione e sulla
    destinazione del risultato.
 
