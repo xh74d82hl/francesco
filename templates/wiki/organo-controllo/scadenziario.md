@@ -28,7 +28,7 @@ owner: agente
 - **Nomina:** [AAAA-MM-GG] — **scadenza:** assemblea di approvazione del bilancio [AAAA]
 - **Chiusura esercizio:** [MM-GG]
 - **Intervallo tra verifiche:** [90] giorni — massimo di legge: art. 2396-octies, c. 1, c.c. (già art. 2404 c.c.); [fonte: SOC-006]; un intervallo statutario più breve prevale (deduzione della skill, non testo di legge)
-- **Termine dell'assemblea di bilancio:** [120 giorni / fino a 180 se previsto dallo statuto e ne ricorrono i presupposti] [fonte: SOC-026, SOC-029]
+- **Termine dell'assemblea di bilancio:** [120 giorni / fino a 180 se previsto dallo statuto, per società tenute al consolidato o per particolari esigenze di struttura e oggetto] [fonte: SOC-026, SOC-029]
 - **Compenso annuo deliberato:** [importo] (base del tetto di responsabilità) [fonte: SOC-015, SOC-016]
 - **Referente per i documenti:** [ruolo — contatto fornito dall'utente]
 
@@ -51,7 +51,7 @@ Stati: `pianificata → documenti richiesti → documenti ricevuti → eseguita 
 | Relazione dell'organo ai soci | art. 2429, c. 2, c.c. | pronta per il deposito in sede [fonte: SOC-025] | | | |
 | Relazione di revisione (se `REV` / `VIG+REV`) | disciplina della revisione legale | stesso deposito [fonte: da verificare] | | | |
 | Deposito presso la sede | art. 2429, c. 3, c.c. | nei 15 giorni che precedono l'assemblea [fonte: SOC-025] | | | |
-| Assemblea di approvazione | art. 2364, c. 2, c.c.; s.r.l.: art. 2478-bis, c. 1, c.c. | entro 120 giorni dalla chiusura; fino a 180 se lo statuto lo prevede [fonte: SOC-026, SOC-029] | | | |
+| Assemblea di approvazione | art. 2364, c. 2, c.c.; s.r.l.: art. 2478-bis, c. 1, c.c. | entro 120 giorni dalla chiusura; fino a 180 se lo statuto lo prevede, per società tenute al consolidato o per particolari esigenze di struttura e oggetto [fonte: SOC-026, SOC-029] | | | |
 | Deposito al registro delle imprese | art. 2435, c. 1, c.c.; s.r.l.: art. 2478-bis, c. 2, c.c. | entro 30 giorni dall'approvazione [fonte: SOC-027, SOC-029] | | | |
 
 ## Riunioni di consiglio e assemblee
