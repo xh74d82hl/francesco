@@ -1708,6 +1708,13 @@ formule esplicite, dati tracciabili, risultati ricalcolabili.
 Per ogni scarto: importo esatto, voci coinvolte, fonte, possibile causa.
 Non arrotondare per far quadrare.
 
+Italia: non scrivere «l'art. 2424 dispone che attivo e passivo coincidano».
+L'articolo impone lo schema, senza totale generale né frase sull'uguaglianza
+[fonte: OIC-034]; che l'utile sia lo stesso nei due schemi si ricava dal nome
+delle voci (A.IX e n. 21) [fonte: OIC-035]. Se non quadra, fonda il rilievo su
+chiarezza e rappresentazione veritiera e corretta (art. 2423, c. 2, c.c.)
+[fonte: OIC-027] e sull'ordinata contabilità (art. 2219 c.c.) [fonte: OIC-039].
+
 Quando il patrimonio netto quadra, confrontalo con il capitale sociale: una
 perdita di oltre un terzo fa scattare obblighi precisi, anche per il solo
 revisore di s.r.l. (Italia: `core/11` §7-bis) [fonte: SOC-044, SOC-047].
@@ -1731,6 +1738,21 @@ precedente + applicazione effettiva**:
 
 Esito per voce: `OK` / `CAMBIATA: [effetto quantificato]` /
 `NON DOCUMENTATA`. Un cambio di criterio non spiegato in nota è un finding.
+
+Italia, codice civile:
+
+- i criteri restano costanti; deroga solo in casi eccezionali, motivata in nota
+  con gli effetti [fonte: OIC-028];
+- immobilizzazioni al costo [fonte: OIC-029]; ammortamento secondo la residua
+  possibilità di utilizzazione, non secondo l'aliquota fiscale
+  [fonte: OIC-030]; svalutazione se il valore è durevolmente inferiore al costo
+  al netto degli ammortamenti, ripristino se i motivi cessano, salvo
+  l'avviamento [fonte: OIC-031];
+- crediti al presumibile realizzo **anche** nel bilancio abbreviato; la legge
+  non dà percentuali di svalutazione [fonte: OIC-032];
+- rimanenze al minore tra costo e valore di mercato [fonte: OIC-033];
+- riserva legale: almeno il 5% degli utili netti fino al 20% del capitale;
+  s.r.l. con capitale sotto 10.000 euro: regola diversa [fonte: OIC-036].
 
 ---
 
@@ -1987,6 +2009,27 @@ importi_tondi,importi_mastri,420,quota,0.63,da_approfondire_estratte_25_registra
 - personale: competenze, premi, ferie;
 - imposte: competenza dell'esercizio.
 
+**Italia: il momento IVA non decide la competenza.** Proventi e oneri seguono
+la competenza, non l'incasso o il pagamento; rischi e perdite di competenza
+contano anche se conosciuti dopo la chiusura (art. 2423-bis, nn. 3 e 4, c.c.)
+[fonte: OIC-028]. Per leggere le date delle fatture:
+
+- beni mobili: consegna o spedizione [fonte: OIC-040]; servizi: pagamento. Una
+  fattura o un pagamento anticipati spostano la data, per quell'importo. Un
+  servizio di dicembre pagato e fatturato a febbraio resta di dicembre: cercalo
+  tra le fatture da emettere o da ricevere [fonte: OIC-041];
+- fattura entro dodici giorni, o differita entro il 15 del mese successivo: una
+  fattura di gennaio può riguardare, regolarmente, consegne di dicembre. Guarda
+  la data dell'operazione o il documento di trasporto [fonte: OIC-042];
+- **dal 1° gennaio 2027** cambiano gli articoli: 24 e 72 del testo unico IVA
+  (D.Lgs. 10/2026) al posto di 6 e 21 del D.P.R. 633/1972. Termini di fattura
+  uguali; cita secondo la data dell'operazione e a inizio 2027 controlla che la
+  decorrenza non sia stata rinviata [fonte: OIC-043];
+- **autotrasportatori per conto terzi:** nel testo unico la regola sull'imposta
+  esigibile al pagamento non è stata trovata. Non dare per scontato che
+  continui, né che sia abolita: punto aperto, fallo controllare
+  [fonte: OIC-043].
+
 Documenta il test e l'eventuale aggiustamento proposto.
 
 ---
@@ -2058,9 +2101,9 @@ Controlli di schema:
 - [ ] Emendamenti OIC dell'8 dicembre 2025 (OIC 13, 16, 24, 25, 31): si applicano dagli esercizi che iniziano dal 1° gennaio 2026, anticipabili al 2025; contenuto non letto nel registro, leggilo prima di trarre conclusioni [fonte: OIC-015].
 - [ ] Sospensione degli ammortamenti e altri regimi derogatori: non affermare che siano o non siano utilizzabili senza riaprire la norma [fonte: OIC-022 — da verificare].
 
-La base di legge della quadratura (attivo = passivo e netto; utile del conto
-economico = utile dello stato patrimoniale) non è stata letta nel registro
-[fonte: da verificare]: il controllo aritmetico di §1 si esegue comunque.
+- [ ] Costi di impianto e ampliamento, sviluppo, avviamento nell'attivo: consenso del collegio sindacale, se esiste [fonte: OIC-044]; vedi `core/11` §9.
+
+Base di legge della quadratura: §1.
 
 
 <!-- ===== FILE: core/07-relazione-finale.md ===== -->
@@ -2255,7 +2298,10 @@ La relazione di revisione legale comprende (art. 14, c. 2, D.Lgs. 39/2010)
 
 - paragrafo introduttivo: bilancio revisionato e quadro normativo applicato;
 - portata della revisione e principi di revisione osservati;
-- giudizio sul bilancio;
+- giudizio sul bilancio: se è conforme alle norme che ne disciplinano la
+  redazione e se rappresenta in modo veritiero e corretto situazione
+  patrimoniale e finanziaria e risultato economico; lo esprime chi ha
+  l'incarico di revisione, non il collegio con sola vigilanza [fonte: ISA-023];
 - richiami di informativa;
 - giudizio di coerenza della relazione sulla gestione con il bilancio e di
   conformità alle norme di legge (esclusa la sezione di sostenibilità), e
@@ -2807,7 +2853,10 @@ versione vigente e l'applicabilità all'ente.
 ### 2.1 Italia: che cosa è verificato nel registro (2026-12-24)
 
 - Revisione legale: principi applicabili [fonte: ISA-001], incarico
-  [fonte: ISA-002], relazione [fonte: ISA-004], indipendenza [fonte: ISA-008].
+  [fonte: ISA-002], giudizio sul bilancio [fonte: ISA-023], verifica della
+  contabilità nel corso dell'esercizio, senza cadenza di legge
+  [fonte: ISA-024], documenti e notizie dagli amministratori [fonte: ISA-025],
+  relazione [fonte: ISA-004], indipendenza [fonte: ISA-008].
 - **Non verificato, da non dichiarare:** versioni vigenti degli ISA Italia
   [fonte: ISA-019 — da verificare]; adozione italiana di ISA 570 (Revised
   2024), ISA 240 (Revised) e ISA for LCE [fonte: ISA-020 — da verificare];
@@ -3085,6 +3134,11 @@ bilancio la decorrenza per esercizio in Italia è un punto aperto.
 | Principi con cui si svolge la revisione legale (adottati dalla Commissione UE; in mancanza, quelli adottati dal MEF) | art. 11 D.Lgs. 39/2010 | ISA-001 | 2026-12-24 |
 | Incarico di revisione: assemblea su proposta motivata dell'organo di controllo; tre esercizi; revoca per giusta causa | art. 13, c. 1-3, D.Lgs. 39/2010 | ISA-002 | 2026-12-24 |
 | Contenuto della relazione di revisione (giudizio, richiami, coerenza e conformità della relazione sulla gestione, errori significativi, continuità) | art. 14, c. 2, D.Lgs. 39/2010 | ISA-004 | 2026-12-24 |
+| Giudizio sul bilancio: conformità alle norme, rappresentazione veritiera e corretta | art. 14, c. 1, lett. a), e c. 2, lett. c), D.Lgs. 39/2010 | ISA-023 | 2026-12-24 |
+| Regolare tenuta della contabilità, verificata dal revisore nel corso dell'esercizio: nessuna cadenza di legge | art. 14, c. 1, lett. b), D.Lgs. 39/2010 | ISA-024 | 2026-12-24 |
+| Diritto del revisore a documenti e notizie dagli amministratori | art. 14, c. 6, D.Lgs. 39/2010 | ISA-025 | 2026-12-24 |
+| Scambio tempestivo di informazioni tra collegio e revisore | art. 2409-septies c.c. | ISA-026 | 2026-12-24 |
+| Relazione di revisione: deposito in sede nei quindici giorni prima dell'assemblea, poi al registro delle imprese | art. 14, c. 5, D.Lgs. 39/2010 | ISA-027 | 2026-12-24 |
 | Indipendenza del revisore | art. 10 D.Lgs. 39/2010 | ISA-008 | 2026-12-24 |
 | Controllo della qualità anche per il collegio che esercita la revisione | art. 20 D.Lgs. 39/2010 | ISA-010 | 2026-12-24 |
 | Responsabilità del revisore esterno: nessun tetto | art. 15 D.Lgs. 39/2010 | SOC-020 | 2026-12-24 |
@@ -3094,6 +3148,10 @@ bilancio la decorrenza per esercizio in Italia è un punto aperto.
 | Da quale esercizio valgono in Italia le nuove soglie | **non verificato**: nessuna norma di decorrenza espressa letta | OIC-004 (da verificare) | — |
 | Esonero dal consolidato: due limiti su tre tra 25.000.000 euro di attivo, 50.000.000 euro di ricavi, 250 dipendenti medi, per due esercizi consecutivi | art. 27, c. 1, D.Lgs. 127/1991 | OIC-003 | 2026-12-24 |
 | Composizione del bilancio e principio di irrilevanza | art. 2423, c. 1 e 4, c.c. | OIC-023 | 2026-12-24 |
+| Chiarezza, rappresentazione veritiera e corretta; deroga eccezionale motivata in nota (non per le micro) | art. 2423, c. 2, 3 e **5**, c.c. (l'art. 2429 la chiama ancora «quarto comma») | OIC-027 | 2026-12-24 |
+| Principi di redazione: prudenza, sostanza, competenza, criteri costanti | art. 2423-bis c.c. | OIC-028 | 2026-12-24 |
+| Consenso del collegio sindacale: impianto e ampliamento, sviluppo, avviamento | art. 2426, nn. 5 e 6, c.c. | OIC-044 | 2026-12-24 |
+| Quota annua e rivalutazione del TFR | art. 2120 c.c. | OIC-037, OIC-038 | 2026-12-24 |
 | Comparativi per ogni voce; divieto di compensazione | art. 2423-ter c.c. | OIC-025 | 2026-12-24 |
 | OIC 34 Ricavi: bilanci degli esercizi che iniziano dal 1° gennaio 2024 | OIC 34, par. 43 | OIC-010 | 2026-12-24 |
 | Titoli dell'attivo circolante, esercizi 2025 e 2026: valutazione in deroga con effetto indicato in nota integrativa | Documento Interpretativo OIC 12 | OIC-016 | 2026-12-24 |
@@ -3125,7 +3183,8 @@ dal 7-8-2026: riaprili prima di citarli per un fatto del 2027.
 | Ravvedimento | art. 13 D.Lgs. 472/1997 | art. 14 del testo unico | TAX-014, TAX-012 | 2026-12-24 |
 | Reato di omesso versamento di ritenute certificate (oltre 150.000 euro per periodo d'imposta) | art. 10-bis D.Lgs. 74/2000 | art. 82 del testo unico | TAX-015, TAX-012 | 2026-12-24 |
 | Reato di omesso versamento IVA (oltre 250.000 euro per periodo d'imposta) | art. 10-ter D.Lgs. 74/2000 | art. 83 del testo unico | TAX-016, TAX-012 | 2026-12-24 |
-| Decorrenza del testo unico: 1° gennaio 2027 (rinviata dal 1° gennaio 2026) | art. 4 D.L. 200/2025 | art. 102, c. 1, del testo unico | TAX-013, TAX-012 | 2026-12-24 |
+| IVA: momento dell'operazione; fattura entro dodici giorni o differita entro il 15 del mese successivo (autotrasportatori: `core/06` §8) | artt. 6 e 21 D.P.R. 633/1972 | artt. 24 e 72 del testo unico IVA, D.Lgs. 10/2026 | OIC-040, OIC-041, OIC-042, OIC-043 | 2026-12-24 |
+| Decorrenza del testo unico sulle sanzioni: 1° gennaio 2027 (rinviata dal 1° gennaio 2026) | art. 4 D.L. 200/2025 | art. 102, c. 1, del testo unico | TAX-013, TAX-012 | 2026-12-24 |
 
 Ciò che non è in queste tabelle o nel registro **non si cita con il numero
 di articolo**: si descrive e si scrive `da verificare`.
@@ -3216,10 +3275,12 @@ L'organo di controllo deve riunirsi **almeno ogni novanta giorni**: art.
 2396-octies, c. 1, c.c. (già art. 2404 c.c., prima del D.Lgs. 47/2026)
 [fonte: SOC-006]. Per il sindaco unico la «riunione» coincide con la verifica
 periodica verbalizzata: è un'interpretazione, il codice non detta una regola
-per l'organo monocratico [fonte: SOC-006]. Con `VIG+REV` la verifica di
-vigilanza e quella sulla regolare tenuta della contabilità prevista dalla
-disciplina della revisione legale [fonte: da verificare] si fanno nella stessa
-seduta.
+per l'organo monocratico [fonte: SOC-006]. Con `VIG+REV` nella stessa seduta
+si verifica anche la regolare tenuta della contabilità e la corretta
+rilevazione dei fatti di gestione (art. 14, c. 1, lett. b, D.Lgs. 39/2010). È
+una scelta pratica: per quella verifica la legge dice «nel corso
+dell'esercizio» e **non fissa una cadenza**; i novanta giorni riguardano le
+riunioni dell'organo [fonte: ISA-024].
 
 Flusso:
 
@@ -3419,8 +3480,9 @@ Libro giornale, libro inventari, registri IVA, libro cespiti, libri sociali
 (soci ove previsto, adunanze di assemblea e organo amministrativo)
 [fonte: da verificare]; libro delle adunanze e deliberazioni del collegio
 sindacale, tenuto a cura del collegio, numerato e bollato prima dell'uso
-(art. 2421, c. 1, n. 5, c.c.) [fonte: SOC-028]. Controlla: continuità
-temporale, termini di stampa o conservazione digitale, bollo ove dovuto
+(art. 2421, c. 1, n. 5, c.c.) [fonte: SOC-028]. Controlla: ordinata
+contabilità, niente spazi in bianco o abrasioni (art. 2219 c.c., scritto per i
+registri cartacei) [fonte: OIC-039]; continuità temporale, termini di stampa o conservazione digitale, bollo ove dovuto
 [fonte: da verificare], coerenza tra delibere e informazioni ricevute.
 
 ### E. Atti degli amministratori e partecipazione alle riunioni
@@ -3711,7 +3773,9 @@ soli fini della conservazione del patrimonio (art. 2486 c.c.)
    (7-bis.4); procedure del codice della crisi (elenco nel record), dove sono
    sospesi gli stessi commi ma non i primi: i passi 3, 4 e 5 restano dovuti.
    Nella composizione negoziata la sospensione non è automatica: servono
-   dichiarazione e pubblicazione [fonte: SOC-058].
+   dichiarazione e pubblicazione [fonte: SOC-058]. Domanda «con riserva» e
+   piano di ristrutturazione soggetto a omologazione
+   [fonte: SOC-058 — una sola lettura].
 3. **Chiedi per iscritto agli amministratori** la convocazione senza indugio e
    la relazione. Un termine per rispondere lo sceglie l'organo: non è di legge.
 4. **Scrivi le osservazioni.** Contenuto secondo la Norma 10.2 (prassi):
@@ -3730,7 +3794,9 @@ soli fini della conservazione del patrimonio (art. 2486 c.c.)
 7. **Metti in scadenziario** l'assemblea che approva il bilancio
    dell'esercizio successivo; se non riduce il capitale, passa al tribunale.
 8. **Scioglimento non accertato:** per la prassi CNDCEC i sindaci presentano
-   l'istanza solo se non c'è alcun dubbio sulla causa [fonte: SOC-056].
+   l'istanza solo se non c'è alcun dubbio sulla causa
+   [fonte: SOC-056 — una sola lettura]. Cooperative: sciolte per perdita del
+   capitale, non per la discesa sotto il minimo [fonte: SOC-051 — una sola lettura].
 
 La perdita può essere anche un segnale di crisi: la segnalazione di §7 è un
 dovere distinto e riguarda anche il revisore [fonte: CCII-011].
@@ -3765,14 +3831,14 @@ Ogni anno ha la sua scadenza: nella primavera 2027 scadono **solo** le perdite
   opera: orientamento notarile T.A.9 (Tre Venezie), non testo di legge
   [fonte: SOC-060].
 - **Alla scadenza:** se la perdita non è scesa sotto il terzo l'assemblea deve
-  ridurre il capitale; se era stata rinviata la decisione sotto il minimo,
-  deve prendere le delibere degli artt. 2447 o 2482-ter [fonte: SOC-052]. Che
-  la riduzione copra tutte le perdite residue non sospese a quella data, anche
+  ridurre il capitale [fonte: SOC-052]; se era stata rinviata la decisione
+  sotto il minimo, deve prendere le delibere degli artt. 2447 o 2482-ter
+  [fonte: SOC-052 — una sola lettura]. Che la riduzione copra tutte le perdite residue non sospese a quella data, anche
   di altri esercizi, è un orientamento notarile (T.A.5)
   [fonte: SOC-060 — una sola lettura].
 - **Se alla scadenza l'assemblea non riduce:** l'art. 6 non dice se torni il
   ricorso al tribunale. Scrivi che il punto è aperto e chiedi un parere
-  [fonte: da verificare].
+  [fonte: SOC-052 — una sola lettura].
 - **Nota integrativa:** perdite indicate distintamente, con prospetti di
   origine e movimentazioni dell'esercizio (art. 6, c. 4) [fonte: SOC-054].
 - **Quali perdite contare: gli orientamenti non concordano.** Consiglio
@@ -3786,8 +3852,9 @@ Ogni anno ha la sua scadenza: nella primavera 2027 scadono **solo** le perdite
 - **Perdite nuove accanto a perdite sospese:** rifai il confronto di 7-bis.1
   anche senza le perdite sospese. Per entrambi gli orientamenti notarili,
   finché dura la sospensione, non si contano per vedere se le nuove superano
-  il terzo; per T.A.13, se il terzo è superato solo sommandole, vale ancora
-  l'art. 6. È prassi, non legge [fonte: SOC-060].
+  il terzo [fonte: SOC-060]; per T.A.13, se il terzo è superato solo
+  sommandole, vale ancora l'art. 6 [fonte: SOC-060 — una sola lettura]. È
+  prassi, non legge.
 - La Norma CNDCEC 10.2 riporta l'art. 6 con la sola data del 2020, superata:
   per gli anni coperti usa la tabella qui sopra [fonte: SOC-056].
 
@@ -3828,7 +3895,7 @@ incidere sul termine dell'assemblea: leggilo.
 | Comunicazione del bilancio, con la relazione, all'organo e al revisore | art. 2429, c. 1, c.c. | almeno 30 giorni prima dell'assemblea | [fonte: SOC-024] |
 | Deposito di bilancio e relazioni presso la sede | art. 2429, c. 3, c.c. | nei 15 giorni che precedono l'assemblea | [fonte: SOC-025] |
 | Relazione dell'organo ai soci | art. 2429, c. 2, c.c. | pronta per il deposito: di fatto 15 giorni dal ricevimento del progetto | [fonte: SOC-025] |
-| Relazione di revisione (`REV`, `VIG+REV`) | art. 14, c. 2, D.Lgs. 39/2010 (contenuto) [fonte: ISA-004] | stesso deposito: termine non in registro | [fonte: da verificare] |
+| Relazione di revisione (`REV`, `VIG+REV`) | art. 14, c. 5 (deposito) e c. 2 (contenuto), D.Lgs. 39/2010 [fonte: ISA-004] | in sede con il bilancio nei 15 giorni che precedono l'assemblea e finché non è approvato; poi al registro delle imprese entro 30 giorni dall'approvazione. Nessuna data di legge per la firma, ma deve essere datata e sottoscritta quando il deposito inizia (deduzione) | [fonte: ISA-027] |
 | Deposito al registro delle imprese | art. 2435, c. 1, c.c.; s.r.l.: art. 2478-bis, c. 2, c.c. | entro 30 giorni dall'approvazione | [fonte: SOC-027, SOC-029] |
 
 Esempio di calcolo (date inventate): assemblea il 2027-04-28 → progetto
@@ -3840,7 +3907,9 @@ La rinuncia ai termini da parte dei sindaci è prassi, non testo di legge
 
 ### 8.3 Altre scadenze
 
-- scambio di informazioni con il revisore esterno, se `VIG` [fonte: da verificare];
+- scambio di informazioni con il revisore esterno, se `VIG`: reciproco e
+  «tempestivo», senza cadenza di legge (art. 2409-septies c.c., non toccato
+  dal D.Lgs. 47/2026) [fonte: ISA-026];
 - valutazione annuale completa degli assetti (§3.F);
 - scadenza del mandato: assemblea convocata per il bilancio del terzo
   esercizio; la cessazione ha effetto da quando l'organo è ricostituito
@@ -3883,7 +3952,11 @@ modifica più.
 Il collegio riferisce all'assemblea sui risultati dell'esercizio e
 sull'attività svolta nell'adempimento dei propri doveri, con osservazioni e
 proposte sul bilancio e sulla sua approvazione, in particolare sulla deroga
-dell'art. 2423, quarto comma (art. 2429, c. 2, c.c.) [fonte: SOC-025]; deve
+eccezionale dell'art. 2423 (art. 2429, c. 2, c.c.) [fonte: SOC-025]. **Il comma
+giusto è il quinto:** l'art. 2429 dice ancora «quarto», ma nel testo vigente il
+quarto è l'irrilevanza. Scrivi «art. 2423, quinto comma, c.c. (richiamato
+dall'art. 2429 come quarto comma)»; la deroga non si applica alle
+micro-imprese [fonte: OIC-027]. L'organo deve
 riferire anche su omissioni e fatti censurabili (art. 2396-quinquies, c. 2,
 c.c.) [fonte: SOC-002]. Prassi: Norma CNDCEC 7.1 e schema di relazione CNDCEC
 per il bilancio chiuso al 31 dicembre 2025 — contenuto non verificato e
@@ -3898,8 +3971,11 @@ Costruzione:
 3. esiti della vigilanza: legge e statuto, corretta amministrazione, assetti
    e controllo interno, operazioni di maggior rilievo, parti correlate,
    denunzie ricevute, pareri rilasciati, eventuali segnalazioni ex §7;
-4. consensi richiesti all'organo per l'iscrizione di alcune voci dell'attivo
-   [fonte: da verificare];
+4. consenso del collegio sindacale (non del revisore) a iscrivere nell'attivo
+   **tre** voci: costi di impianto e ampliamento, costi di sviluppo, avviamento
+   acquisito a titolo oneroso (art. 2426, nn. 5 e 6, c.c.). Il limite ai
+   dividendi finché non sono ammortizzati vale **solo per le prime due**. Forma
+   e data non sono nella legge: verbalizzarlo è buona pratica [fonte: OIC-044];
 5. osservazioni sul bilancio e proposta sull'approvazione e sulla
    destinazione del risultato.
 
@@ -3982,7 +4058,7 @@ paese; questo modulo dice **come ci si fida di una regola**.
 
 | Registro | Dove | Cosa contiene | Chi lo aggiorna |
 |---|---|---|---|
-| **Di serie** | `docs/research/` nel repository della skill: indice in `README.md`; `01-diritto-societario-organo-di-controllo.md` (SOC-001 … SOC-060); `02-principi-di-revisione.md` (ISA-001 … ISA-022); `03-oic-e-bilancio.md` (OIC-001 … OIC-026); `04-codice-della-crisi.md` (CCII-001 … CCII-027); `06-audit-analytics.md` (ANA-001 … ANA-024); `07-ai-nella-professione.md` (AI-001 … AI-018); `05-verifiche-fiscali-previdenziali.md` (TAX-001 … TAX-029); `08-altre-giurisdizioni.md` (GIU-001 … GIU-012); elenco generato di ciò che resta da verificare: `DA-VERIFICARE.md`. Ultima verifica: **2026-12-24** | regole lette su fonti ufficiali e rilette da un verificatore indipendente, salvo le voci segnate «una sola lettura» o `da verificare`, con ID stabili | i manutentori della skill, a ogni rilascio |
+| **Di serie** | `docs/research/` nel repository della skill: indice in `README.md`; `01-diritto-societario-organo-di-controllo.md` (SOC-001 … SOC-060); `02-principi-di-revisione.md` (ISA-001 … ISA-027); `03-oic-e-bilancio.md` (OIC-001 … OIC-044); `04-codice-della-crisi.md` (CCII-001 … CCII-027); `06-audit-analytics.md` (ANA-001 … ANA-024); `07-ai-nella-professione.md` (AI-001 … AI-018); `05-verifiche-fiscali-previdenziali.md` (TAX-001 … TAX-029); `08-altre-giurisdizioni.md` (GIU-001 … GIU-012); elenco generato di ciò che resta da verificare: `DA-VERIFICARE.md`. Ultima verifica: **2026-12-24** | regole lette su fonti ufficiali e rilette da un verificatore indipendente, salvo le voci segnate «una sola lettura» o `da verificare`, con ID stabili | i manutentori della skill, a ogni rilascio |
 | **Dell'incarico** | `wiki/normativa/` nel workspace (o sezione `WIKI › normativa` in chat) | le sole regole che servono a questo ente, ricontrollate, più quelle non coperte dal registro di serie | Francesco, durante il lavoro |
 
 Prefissi degli ID del registro di serie (oggi sono pubblicati `SOC-`,
@@ -4426,9 +4502,16 @@ Verificare completezza, competenza e corretta classificazione di costi e debiti.
 ## Procedura
 1. Riconcilia costo del bilancio con registro fatture e partite aperte.
 2. Testa il cut-off: fatture di competenza non registrate, merce ricevuta.
+   Italia: conta la competenza, non la data della fattura [fonte: OIC-028].
+   Merce: documento di trasporto [fonte: OIC-040]; la fattura differita arriva
+   regolarmente entro il 15 del mese dopo [fonte: OIC-042]; servizi ricevuti e
+   non pagati: fatture da ricevere [fonte: OIC-041]. Articoli IVA dal 2027:
+   `core/06` §8 [fonte: OIC-043].
 3. Verifica fatture duplicate, note di credito, sconti.
 4. Testa fornitori significativi e parti correlate.
-5. Verifica capitalizzazioni improprie (costi patrimonializzati).
+5. Verifica capitalizzazioni improprie (costi patrimonializzati). Italia:
+   impianto e ampliamento, sviluppo e avviamento richiedono il consenso del
+   collegio sindacale, se esiste [fonte: OIC-044].
 6. Verifica debiti non registrati tramite pagamenti successivi e solleciti.
 7. Analizza costi per natura e variazioni.
 8. Applica Benford/pattern se adatto.
@@ -4675,8 +4758,12 @@ Verificare esistenza, completezza e valutazione delle rimanenze.
 3. Confronta conteggio fisico e contabilità a campione.
 4. Verifica obsolescenza, lento movimento, scorte invendute.
 5. Verifica criteri di valutazione (costo, FIFO, media ponderata, LIFO se
-   ammesso) e coerenza anno/anno.
-6. Verifica svalutazioni e valore netto realizzo.
+   ammesso) e coerenza anno/anno. Italia: minore tra costo e valore di
+   realizzazione di mercato, senza costi di distribuzione; se il costo dei beni
+   fungibili differisce in misura apprezzabile dai costi correnti, differenza
+   per categoria in nota integrativa [fonte: OIC-033].
+6. Verifica svalutazioni e valore netto realizzo. Italia: la svalutazione non
+   si mantiene se ne sono venuti meno i motivi [fonte: OIC-033].
 7. Verifica ubicazioni e beni presso terzi.
 8. Verifica eventuali pegni o garanzie.
 
@@ -4800,7 +4887,19 @@ corretti.
 3. Testa contributi e ritenute: calcolo, versamento, scadenze.
 4. Verifica dipendenti: assunzioni, cessazioni, dimissioni, "fantasma".
 5. Verifica benefit, auto, alloggi, pagamenti a familiari/parti correlate.
-6. Verifica fondi (TFR, premi, contenzioso) e relativa valutazione.
+6. Verifica fondi (TFR, premi, contenzioso) e relativa valutazione. Italia,
+   ricalcolo del TFR con uno strumento:
+   - quota dell'anno = retribuzione dovuta per l'anno / 13,5; frazioni di mese
+     di almeno 15 giorni = mese intero; per malattia, infortunio, maternità e
+     integrazione salariale conta la retribuzione che sarebbe spettata
+     [fonte: OIC-037];
+   - rivalutazione = TFR al 31 dicembre precedente (con le rivalutazioni già
+     maturate, senza la quota dell'anno) × (1,5% + 75% dell'aumento
+     dell'indice ISTAT); le anticipazioni pagate riducono la base. Indice
+     dall'ISTAT per quell'anno, mai a memoria [fonte: OIC-038];
+   - trattenuta contributiva, fondi pensione e Tesoreria INPS possono far
+     differire il conto e non sono nel registro: chiedi il dettaglio al
+     consulente del lavoro prima di aprire un rilievo [fonte: OIC-037].
 7. Confronta numero dipendenti e costo medio con il settore.
 8. Verifica disclosure.
 
@@ -4860,6 +4959,11 @@ Verificare che i ricavi siano reali, completi e registrati nel periodo corretto.
 1. Ottieni la popolazione delle fatture/ricavi e riconcilia con il bilancio.
 2. Analizza per categoria, cliente, periodo e canale.
 3. Testa il cut-off: fatture emesse prima/dopo la chiusura, servizi resi.
+   Italia: conta la competenza, non la data della fattura [fonte: OIC-028].
+   Beni: data di consegna o spedizione dal documento di trasporto
+   [fonte: OIC-040]; una fattura di gennaio può riguardare consegne di dicembre
+   [fonte: OIC-042]; servizi resi e non incassati: fatture da emettere
+   [fonte: OIC-041]. Articoli IVA dal 2027: `core/06` §8 [fonte: OIC-043].
 4. Verifica resi, sconti, note di credito e competenza.
 5. Testa contratti significativi e riconoscimento (IFRS 15 / OIC / locale).
 6. Verifica parti correlate e operazioni non ordinarie.
@@ -5297,7 +5401,7 @@ Vale per tutti i versamenti con F24, contributi compresi [fonte: TAX-001, TAX-00
 
 ### H. Solo `REV` / `VIG+REV`
 
-- [ ] Regolare tenuta della contabilità e corretta rilevazione dei fatti di gestione — esito:
+- [ ] Regolare tenuta della contabilità e corretta rilevazione dei fatti di gestione, nel corso dell'esercizio (la legge non fissa una cadenza) [fonte: ISA-024] — esito:
 - [ ] Campione di scritture verificato su documento e autorizzazione (conti scelti con l'utente) — esito:
 - [ ] Aggiornamento di rischi e pianificazione se emergono fatti nuovi — esito:
 
@@ -5410,8 +5514,8 @@ Vigilanza svolta ai sensi dell'art. 2396-quinquies c.c. (già art. 2403 c.c., pr
 - **Formazione e struttura del bilancio:** [osservazioni]
 - **Perdite che intaccano il capitale (se presenti):** patrimonio netto [importo], capitale sociale [importo]; [perdita non superiore a un terzo / superiore a un terzo, misurata secondo la prassi CNDCEC] [fonte: SOC-055]; assemblea, relazione e osservazioni: [date] [fonte: SOC-044, SOC-047]; se questo è il bilancio dell'esercizio successivo, riduzione del capitale [proposta / non proposta] [fonte: SOC-045, SOC-048]; destinazione del risultato: nessun utile distribuibile finché il capitale non è reintegrato o ridotto [fonte: SOC-059]
 - **Perdite 2020, 2021 o 2022 (se presenti):** importi per anno e scadenza [fonte: SOC-053]; **non** sono sospesi convocazione, relazione, osservazioni e deposito: [svolti / non svolti, con date] [fonte: SOC-052]; prospetto in nota integrativa [presente / assente] [fonte: SOC-054]
-- **Deroga dell'art. 2423, quarto comma, c.c.:** [nessuna / dettaglio] [fonte: SOC-025]
-- **Consensi dell'organo all'iscrizione di voci dell'attivo:** [non richiesti / dettaglio] [fonte: da verificare]
+- **Deroga ai sensi dell'art. 2423, quinto comma, c.c. (richiamata dall'art. 2429 come quarto comma):** [nessuna / dettaglio / non applicabile: micro-impresa] [fonte: SOC-025, OIC-027]
+- **Consenso dell'organo all'iscrizione nell'attivo** di costi di impianto e ampliamento, costi di sviluppo, avviamento: [voci non presenti / rilasciato il AAAA-MM-GG, importo / non richiesto]; costi di impianto, ampliamento e sviluppo non ammortizzati: riserve disponibili [sufficienti / non sufficienti] per distribuire dividendi (limite non previsto per l'avviamento) [fonte: OIC-044]
 - **Relazione del revisore (solo `VIG`):** emessa il [AAAA-MM-GG], giudizio [tipo]; rilievi: [testo]
 
 ### B3. Osservazioni e proposte sull'approvazione
@@ -5498,7 +5602,7 @@ Stati: `pianificata → documenti richiesti → documenti ricevuti → eseguita 
 | Approvazione del progetto da parte degli amministratori | | | | | |
 | Comunicazione del progetto all'organo e al revisore | art. 2429, c. 1, c.c. | almeno 30 giorni prima dell'assemblea [fonte: SOC-024] | | | |
 | Relazione dell'organo ai soci | art. 2429, c. 2, c.c. | pronta per il deposito in sede [fonte: SOC-025] | | | |
-| Relazione di revisione (se `REV` / `VIG+REV`) | disciplina della revisione legale | stesso deposito [fonte: da verificare] | | | |
+| Relazione di revisione (se `REV` / `VIG+REV`) | art. 14, c. 5, D.Lgs. 39/2010 | datata e firmata prima che inizi il deposito in sede (deduzione): nei 15 giorni che precedono l'assemblea [fonte: ISA-027] | | | |
 | Deposito presso la sede | art. 2429, c. 3, c.c. | nei 15 giorni che precedono l'assemblea [fonte: SOC-025] | | | |
 | Assemblea di approvazione | art. 2364, c. 2, c.c.; s.r.l.: art. 2478-bis, c. 1, c.c. | entro 120 giorni dalla chiusura; fino a 180 solo se lo statuto lo prevede e la società è tenuta al consolidato o lo richiedono particolari esigenze di struttura e oggetto (ragioni nella relazione sulla gestione) [fonte: SOC-026, SOC-029] | | | |
 | Deposito al registro delle imprese | art. 2435, c. 1, c.c.; s.r.l.: art. 2478-bis, c. 2, c.c. | entro 30 giorni dall'approvazione [fonte: SOC-027, SOC-029] | | | |
@@ -5513,7 +5617,7 @@ Stati: `pianificata → documenti richiesti → documenti ricevuti → eseguita 
 
 | Scadenza | Data | Applicabile se | Stato | Note |
 |---|---|---|---|---|
-| Scambio di informazioni con il revisore | | `VIG` | | |
+| Scambio di informazioni con il revisore: «tempestivo», nessuna cadenza di legge [fonte: ISA-026] | | `VIG` | | |
 | Valutazione annuale completa degli assetti | | sempre | | |
 | Pianificazione e indipendenza | | `REV` / `VIG+REV` | | |
 | Verifiche interim | | `REV` / `VIG+REV` | | |
@@ -5522,7 +5626,7 @@ Stati: `pianificata → documenti richiesti → documenti ricevuti → eseguita 
 | Scadenza del mandato (assemblea sul bilancio del terzo esercizio) [fonte: SOC-013] | | sempre | | |
 | Scadenza dell'incarico di revisione (tre esercizi) e proposta motivata per il nuovo conferimento [fonte: ISA-002] | | `REV` / `VIG+REV` / revisore esterno | | |
 | S.r.l.: verifica delle soglie di nomina [fonte: SOC-030, SOC-031] | | s.r.l. | | |
-| Perdite 2021 sospese: assemblea che approva il bilancio 2026, **primavera 2027** (esercizio solare) [fonte: SOC-053]: se la perdita non è scesa sotto il terzo deve ridurre il capitale; se era sotto il minimo con delibera di rinvio, riduzione e aumento o trasformazione. Fino ad allora **non** sono sospesi convocazione, relazione, osservazioni e deposito [fonte: SOC-052] | | se perdite 2021 | | perdite 2022: primavera 2028; perdite 2020: assemblea del 2026 già passata, controlla la delibera [fonte: SOC-053] |
+| Perdite 2021 sospese: assemblea che approva il bilancio 2026, **primavera 2027** (esercizio solare) [fonte: SOC-053]: se la perdita non è scesa sotto il terzo deve ridurre il capitale [fonte: SOC-052]; se era sotto il minimo con delibera di rinvio, riduzione e aumento o trasformazione [fonte: SOC-052 — una sola lettura]. Fino ad allora **non** sono sospesi convocazione, relazione, osservazioni e deposito [fonte: SOC-052] | | se perdite 2021 | | perdite 2022: primavera 2028; perdite 2020: assemblea del 2026 già passata, controlla la delibera [fonte: SOC-053] |
 | Crisi nota: segnalazione tempestiva; in ogni caso tempestiva se entro 60 giorni dalla conoscenza della crisi (soglia di sicurezza ai fini della responsabilità, non scadenza; non prevista per l'insolvenza) [fonte: CCII-012] | | se crisi | | l'obbligo di segnalare riguarda anche l'insolvenza [fonte: CCII-011] |
 
 ## Scadenze fiscali e previdenziali
@@ -5986,9 +6090,9 @@ in `core/12-normativa-aggiornamento.md`).
 
 | File | Ambito | Record | Consultato | Stato della verifica |
 |---|---|---|---|---|
-| [01-diritto-societario-organo-di-controllo.md](01-diritto-societario-organo-di-controllo.md) | Codice civile: organo di controllo di s.p.a. e s.r.l. non quotate, responsabilità dei sindaci, termini di bilancio, soglie dell'art. 2477, perdite che intaccano il capitale (comprese quelle 2020-2022), Norme di comportamento CNDCEC | SOC-001 … SOC-060 | 2026-12-24 | due lettori: 58 `confermato` (uno corretto in verifica: SOC-001; SOC-040, SOC-042 e SOC-043 aggiunti dopo la confutazione dei rilievi e riletti; SOC-055, SOC-056 e SOC-060 sono prassi, non legge; una sola lettura per due casi di SOC-058 e per la lettera ministeriale e T.A.5 in SOC-060), 2 `da verificare` (SOC-034, SOC-041) |
-| [02-principi-di-revisione.md](02-principi-di-revisione.md) | D.Lgs. 39/2010 (principi, incarico, relazione, indipendenza, qualità), attestazione di sostenibilità e calendario CSRD, principi IAASB rivisti, guida CNDCEC | ISA-001 … ISA-022; ISA-023 … ISA-027 letti una volta, seconda lettura in corso: la skill non li usa ancora | 2026-12-24 | due lettori: 18 `confermato`; 4 `da verificare` (ISA-018 … ISA-021: sito MEF/RGS non raggiungibile, versioni ISA Italia in vigore e adozione italiana dei principi rivisti **non verificate**) |
-| [03-oic-e-bilancio.md](03-oic-e-bilancio.md) | Soglie di abbreviato, micro e consolidato; esoneri; OIC 34; emendamenti e documenti interpretativi 2022-2026; norme generali sugli schemi | OIC-001 … OIC-026; OIC-027 … OIC-044 letti una volta, seconda lettura in corso: la skill non li usa ancora | 2026-12-24 | due lettori: 22 `confermato`; 4 `da verificare` (OIC-004 decorrenza delle soglie in Italia, OIC-018, OIC-020, OIC-022) |
+| [01-diritto-societario-organo-di-controllo.md](01-diritto-societario-organo-di-controllo.md) | Codice civile: organo di controllo di s.p.a. e s.r.l. non quotate, responsabilità dei sindaci, termini di bilancio, soglie dell'art. 2477, perdite che intaccano il capitale (comprese quelle 2020-2022), Norme di comportamento CNDCEC | SOC-001 … SOC-060 | 2026-12-24 | due lettori: 58 `confermato` (uno corretto in verifica: SOC-001; SOC-040, SOC-042 e SOC-043 aggiunti dopo la confutazione dei rilievi e riletti; SOC-055, SOC-056 e SOC-060 sono prassi, non legge; una sola lettura per parti di SOC-045, SOC-051, SOC-052, SOC-056, SOC-058 e SOC-060, indicate nei record), 2 `da verificare` (SOC-034, SOC-041) |
+| [02-principi-di-revisione.md](02-principi-di-revisione.md) | D.Lgs. 39/2010 (principi, incarico, relazione, indipendenza, qualità), attestazione di sostenibilità e calendario CSRD, principi IAASB rivisti, guida CNDCEC | ISA-001 … ISA-027 | 2026-12-24 | due lettori: 23 `confermato`; 4 `da verificare` (ISA-018 … ISA-021: sito MEF/RGS non raggiungibile, versioni ISA Italia in vigore e adozione italiana dei principi rivisti **non verificate**) |
+| [03-oic-e-bilancio.md](03-oic-e-bilancio.md) | Soglie di abbreviato, micro e consolidato; esoneri; OIC 34; emendamenti e documenti interpretativi 2022-2026; norme generali sugli schemi; principi di redazione e criteri di valutazione; TFR; momento IVA e fattura (articoli del 2026 e testo unico dal 1° gennaio 2027) | OIC-001 … OIC-044 | 2026-12-24 | due lettori: 40 `confermato` (cinque corretti in verifica nella seconda sessione: OIC-027, OIC-031, OIC-032, OIC-042, OIC-043; una sola lettura per il termine della fattura trimestrale degli autotrasportatori in OIC-042 e per le rubriche degli artt. 149 e 150 in OIC-043); 4 `da verificare` (OIC-004 decorrenza delle soglie in Italia, OIC-018, OIC-020, OIC-022) |
 | [05-verifiche-fiscali-previdenziali.md](05-verifiche-fiscali-previdenziali.md) | Versamenti F24, saldo e acconti IRES e IRAP, rinvii per sabato, festivi e agosto, IVA periodica e comunicazioni, INAIL, sanzioni e ravvedimento (regole del 2026 e testo unico dal 1° gennaio 2027), soglie penali degli omessi versamenti, dichiarazioni, scritture contabili | TAX-001 … TAX-029 | 2026-12-24 | due lettori; nessun record `da verificare`; TAX-028 e TAX-029 aggiunti dopo la seconda revisione e riletti; una sola lettura per la proroga 2026 del saldo (note di TAX-028) e per le condizioni sull'adesione nel ravvedimento (TAX-014); tre regole vigenti solo nelle note di aggiornamento di Normattiva (TAX-006, TAX-010, TAX-026) |
 | [08-altre-giurisdizioni.md](08-altre-giurisdizioni.md) | Soglie e obbligo di revisione: direttiva contabile UE, Germania, Regno Unito, Svizzera, Spagna; Francia e USA | GIU-001 … GIU-012 | 2026-12-24 | due lettori; `da verificare`: GIU-010 (Francia), GIU-012 (USA) |
 | [06-audit-analytics.md](06-audit-analytics.md) | Legge di Benford e test sulle cifre, campionamento, test sulle scritture, significatività, analisi comparativa, conferme esterne | ANA-001 … ANA-024 | 2026-12-24 | due lettori; `da verificare`: ANA-001 (classi MAD attribuite a Nigrini: solo fonti secondarie), ANA-008, ANA-009 (la vecchia regola Benford della skill non ha fonte) |
