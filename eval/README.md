@@ -25,7 +25,8 @@ node eval/generate.mjs --round 1 --out <dir> --selfcheck
 node eval/generate.mjs --round 2 --out <dir> --selfcheck
 ```
 
-`<dir>` must be outside the repository. Output:
+`<dir>` must be outside the repository. The generator does not enforce this:
+check the path yourself. Output:
 
 ```
 <dir>/round<N>/cases/<slug>/   documents only: what a runner sees
@@ -35,7 +36,17 @@ node eval/generate.mjs --round 2 --out <dir> --selfcheck
 
 The generator is deterministic (Node >= 18, standard library only). Seeds:
 round 1 = `20261224`, round 2 = `20261231`; each company uses
-`seed + index * 7919`. The round folder is deleted and rewritten on each run.
+`seed + index * 7919`.
+
+Cautions:
+
+- `<dir>/round<N>` is deleted and rewritten on each run, without asking. Never
+  point `--out` at a directory used by an evaluation in progress: generate into
+  a new directory and compare.
+- With neither `--out` nor `--selfcheck` the command does nothing and exits 0.
+- Same seeds give byte-identical files. To check that a change to the harness
+  did not alter the cases, regenerate into a scratch directory and compare the
+  sha256 of every file with the cases and keys in use.
 
 ## How cases are built
 
@@ -63,9 +74,27 @@ paid in one instalment. The key lists them as neutral: a runner remark about
 them is neither a hit nor a false alarm. The balance sheet layout is the same
 reduced list of items for every company, whatever format the heading declares.
 
+## Known limits of the generated material
+
+- Company names are invented and every profile says so, with placeholder tax
+  code and IBAN, but the names use plausible Italian place-name patterns and
+  were not checked against a business register. Changing them changes the
+  generated files, so it is left for a future round with new seeds.
+- The `rule` text in the keys names some Codice civile articles from the
+  author's knowledge, without a register ID, and uses the numbering in force at
+  the date of the cases (before 29-04-2026). It tells the scorer which rule the
+  defect is about; it is not the source for judging a runner's citations. The
+  rubric sends the scorer to the verified register for that.
+
 ## Running a comparison
 
 1. Generate both rounds into a directory outside the repo.
 2. For each version and each case, start a fresh agent with `runner-prompt.md`.
-3. Give the reports to a scorer under opaque labels with `rubric.md` and the key.
-4. Compare version totals and the raw counts.
+3. Give the reports to a scorer under opaque labels with `rubric.md`, the key
+   and the verified register of legal references. All labels of a round are
+   scored with the same rubric version, recorded in the score files (current:
+   v2; round 1 was first scored with v1, see the rubric changelog).
+4. Compare version totals, the raw counts and the secondary measures
+   (citations correct / hedged / unjudged / wrong, severity matches, extra
+   valid findings). Read totals against the expected score of an empty report
+   given in the rubric.
