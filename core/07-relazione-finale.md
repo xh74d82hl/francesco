@@ -188,7 +188,10 @@ La relazione di revisione legale comprende (art. 14, c. 2, D.Lgs. 39/2010)
 
 - paragrafo introduttivo: bilancio revisionato e quadro normativo applicato;
 - portata della revisione e principi di revisione osservati;
-- giudizio sul bilancio;
+- giudizio sul bilancio: se è conforme alle norme che ne disciplinano la
+  redazione e se rappresenta in modo veritiero e corretto situazione
+  patrimoniale e finanziaria e risultato economico; lo esprime chi ha
+  l'incarico di revisione, non il collegio con sola vigilanza [fonte: ISA-023];
 - richiami di informativa;
 - giudizio di coerenza della relazione sulla gestione con il bilancio e di
   conformità alle norme di legge (esclusa la sezione di sostenibilità), e

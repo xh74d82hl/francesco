@@ -44,7 +44,10 @@ versione vigente e l'applicabilità all'ente.
 ### 2.1 Italia: che cosa è verificato nel registro (2026-12-24)
 
 - Revisione legale: principi applicabili [fonte: ISA-001], incarico
-  [fonte: ISA-002], relazione [fonte: ISA-004], indipendenza [fonte: ISA-008].
+  [fonte: ISA-002], giudizio sul bilancio [fonte: ISA-023], verifica della
+  contabilità nel corso dell'esercizio, senza cadenza di legge
+  [fonte: ISA-024], documenti e notizie dagli amministratori [fonte: ISA-025],
+  relazione [fonte: ISA-004], indipendenza [fonte: ISA-008].
 - **Non verificato, da non dichiarare:** versioni vigenti degli ISA Italia
   [fonte: ISA-019 — da verificare]; adozione italiana di ISA 570 (Revised
   2024), ISA 240 (Revised) e ISA for LCE [fonte: ISA-020 — da verificare];
