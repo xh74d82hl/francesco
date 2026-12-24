@@ -162,7 +162,7 @@ bilancio la decorrenza per esercizio in Italia è un punto aperto.
 | Saldo di IRES e IRAP: ultimo giorno del sesto mese successivo alla chiusura; seconda rata di acconto a novembre (esercizio solare) — termini propri, non il giorno 16 | art. 17, c. 1 e 3, D.P.R. 435/2001 | TAX-028 | 2026-12-24 |
 | Scadenze dal 1° al 20 agosto: entro il 20 agosto | art. 37, c. 11-bis, D.L. 223/2006 | TAX-005 | 2026-12-24 |
 | Comunicazione delle liquidazioni periodiche IVA | art. 21-bis, c. 1 e 3, D.L. 78/2010 | TAX-009 | 2026-12-24 |
-| Ritenuta sui compensi di lavoro autonomo: 20% — aliquota nelle note di aggiornamento, non nel corpo dell'articolo | art. 25 D.P.R. 600/1973; art. 21, c. 11, L. 449/1997 | TAX-026 | 2026-12-24 |
+| Ritenuta sui compensi di lavoro autonomo: 20% — aliquota nelle note di aggiornamento, non nel corpo dell'articolo; esonero per i fornitori in regime forfetario | art. 25 D.P.R. 600/1973; art. 21, c. 11, L. 449/1997; esonero: art. 1, c. 67, L. 190/2014 | TAX-026, TAX-029 | 2026-12-24 |
 | Acconto IVA: 27 dicembre, 88% — misura nelle note di aggiornamento | art. 6, c. 2, L. 405/1990; art. 15, c. 1, D.L. 155/1993 | TAX-010 | 2026-12-24 |
 | INAIL, autoliquidazione: 16 febbraio — termine nelle note di aggiornamento | art. 44 D.P.R. 1124/1965; art. 55, c. 5, L. 144/1999 | TAX-006 | 2026-12-24 |
 | Omesso versamento di ritenute previdenziali: reato oltre 10.000 euro annui | art. 2, c. 1-bis, D.L. 463/1983 | TAX-017 | 2026-12-24 |
@@ -336,7 +336,7 @@ soglie dei creditori pubblici di §7: superarle è un segnale di crisi
 | Saldo di IRES e IRAP | **non** segue il giorno 16: entro l'ultimo giorno del **sesto mese** successivo alla chiusura del periodo d'imposta (esercizio solare: 30 giugno) [fonte: TAX-028]. Se per legge il bilancio si approva oltre quattro mesi dalla chiusura: ultimo giorno del mese successivo all'approvazione o, se manca, alla scadenza del termine. In ogni caso è ammesso entro i trenta giorni successivi con lo 0,40% in più. Eventuali proroghe dell'anno non sono nel registro: controllale prima di scrivere «tardivo» | [fonte: TAX-028 — una sola lettura] |
 | Acconti di IRES e IRAP | **non** seguono il giorno 16: seconda rata nel mese di **novembre** (esercizio solare) [fonte: TAX-028]; prima rata nel termine del saldo dell'anno precedente; esercizio non solare: seconda rata entro l'ultimo giorno dell'undicesimo mese del periodo | [fonte: TAX-028 — una sola lettura] |
 | Ritenute operate (lavoro dipendente e autonomo) | nel mese successivo a quello in cui sono operate; il testo della norma dice «primi quindici giorni», per i versamenti unitari il giorno è il 16 (lettura combinata: dichiarala) | [fonte: TAX-003] |
-| Ritenuta d'acconto sui compensi di lavoro autonomo a residenti | **20%**, all'atto del pagamento | [fonte: TAX-026] |
+| Ritenuta d'acconto sui compensi di lavoro autonomo a residenti | **20%**, all'atto del pagamento, salvo esoneri: per esempio i fornitori in regime forfetario [fonte: TAX-029], che rilasciano un'apposita dichiarazione [fonte: TAX-029 — una sola lettura] | [fonte: TAX-026] |
 | Scadenza di sabato o festiva: versamenti, comunicazioni e dichiarazioni | primo giorno lavorativo successivo: applica il rinvio prima di scrivere «tardivo» | [fonte: TAX-001, TAX-004] |
 | Scadenze dal 1° al 20 agosto | eseguibili entro il **20 agosto** senza maggiorazione | [fonte: TAX-005] |
 | IVA mensile | liquidazione e versamento entro il 16 del mese, riferiti al mese precedente | [fonte: TAX-007] |
