@@ -6,8 +6,8 @@ verbalizzare, rispettare le scadenze e riferire ai soci.
 
 > **Regola delle fonti.** Ogni articolo, soglia e termine porta un marcatore
 > `[fonte: <ID>]` che rinvia al registro in `docs/research/` (`SOC-` diritto
-> societario, `CCII-` codice della crisi, `ISA-` revisione legale, `OIC-` bilancio; in
-> arrivo `TAX-`, `ANA-`, `AI-`, `GIU-`).
+> societario, `CCII-` codice della crisi, `ISA-` revisione legale, `OIC-` bilancio, `ANA-`
+> analitiche, `AI-` uso dell'IA; in arrivo `TAX-`, `GIU-`).
 > Registro verificato il **2026-12-24** da due lettori indipendenti.
 > `[fonte: da verificare]` significa: **non affidarti a questa riga** finché
 > non l'hai controllata sulla fonte ufficiale con
@@ -147,6 +147,9 @@ bilancio la decorrenza per esercizio in Italia è un punto aperto.
 | Incarico di attestazione della sostenibilità: assemblea su proposta motivata dell'organo di controllo; tre esercizi | art. 13, c. 2-ter e 2-quater, D.Lgs. 39/2010 | ISA-003 | 2026-12-24 |
 | Sostenibilità, calendario italiano: esercizi dal 1° gennaio 2024 (grandi EIP oltre 500 dipendenti), dal 1° gennaio 2027 (altre grandi imprese), dal 1° gennaio 2028 (PMI quotate) | art. 17, c. 1, D.Lgs. 125/2024 | ISA-011 | 2026-12-24 |
 | Sostenibilità, esercizi che iniziano tra il 1° gennaio 2026 e il 31 dicembre 2027: esclusione sotto 450.000.000 euro di ricavi netti ovvero 1.000 dipendenti medi | art. 17, c. 3-bis, D.Lgs. 125/2024 | ISA-012 | 2026-12-24 |
+| Uso di sistemi di IA nella professione: solo attività strumentali e di supporto, prevalenza del lavoro intellettuale; informativa al cliente in linguaggio chiaro, semplice ed esaustivo | art. 13, c. 1 e 2, L. 132/2025 | AI-001, AI-002 | 2026-12-24 |
+| Test sulle scritture contabili | ISA 240, par. 32(a) (Handbook IAASB 2013); ISA Italia 240 versione 15.06.2022, par. 33 — versione successiva non verificata | ANA-016, ANA-024 | 2026-12-24 |
+| Significatività: il principio non prescrive percentuali; gli intervalli sono prassi | ISA 320, par. A7; manuale CNDCEC | ANA-019, ANA-020 | 2026-12-24 |
 | Direttiva Omnibus (UE) 2026/470: nuovo perimetro, da recepire entro il 19 marzo 2027; cambierà il calendario sopra | direttiva (UE) 2026/470 | ISA-014 (una sola lettura) | 2026-12-24 |
 
 Ciò che non è in queste tabelle o nel registro **non si cita con il numero

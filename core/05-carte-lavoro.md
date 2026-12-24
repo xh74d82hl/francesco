@@ -132,6 +132,32 @@ Metodi:
 Documenta sempre: popolazione, dimensione, metodo, criteri, risultato,
 proiezione (se applicabile). Non dichiarare un campione statistico se non lo è.
 
+Regole dal principio (ISA 530, Handbook IAASB 2013; numerazione ISA Italia
+non verificata):
+
+- è **campionamento** solo se tutte le unità possono essere selezionate; è
+  **statistico** solo con selezione casuale e valutazione probabilistica dei
+  risultati (par. 5). Una selezione mirata non è campionamento e non consente
+  proiezioni sulla popolazione [fonte: ANA-010];
+- la dimensione deve ridurre il rischio di campionamento a un livello
+  accettabilmente basso (par. 7–8); **il principio non fissa numeri minimi**:
+  ogni tabella con numeri di elementi è prassi o metodologia, e va chiamata
+  così [fonte: ANA-011];
+- la dimensione cresce con il rischio valutato, la sicurezza desiderata e
+  l'errore atteso; diminuisce con altre procedure sulla stessa asserzione,
+  con un errore tollerabile più alto e con la stratificazione (Appendice 3)
+  [fonte: ANA-012];
+- l'errore tollerabile deriva dalla significatività operativa, non da quella
+  complessiva (par. A3) [fonte: ANA-013];
+- nelle verifiche di dettaglio gli errori del campione si **proiettano**
+  sulla popolazione; se errore proiettato più errore anomalo supera l'errore
+  tollerabile, il campione non regge la conclusione (par. 14, A22)
+  [fonte: ANA-014];
+- la selezione accidentale non è appropriata nel campionamento statistico;
+  per il campionamento per unità monetarie il principio non dà formule: ogni
+  fattore numerico usato è «metodologia, fonte non verificata»
+  [fonte: ANA-015].
+
 ---
 
 ## 5. Revisione interna
@@ -194,7 +220,14 @@ Regole generali, valide per carte di lavoro, verbali e relazioni.
 
 Prima di classificare, **dichiara il parametro di riferimento** (es.
 materialità del piano, oppure una percentuale motivata di attivo, patrimonio
-netto, ricavi o risultato) e scrivilo nel documento. Poi valuta tre cose:
+netto, ricavi o risultato) e scrivilo nel documento. Il principio non
+prescrive percentuali: quelle che cita sono esempi (ISA 320, par. A7)
+[fonte: ANA-019]. Intervalli **di prassi** (manuale CNDCEC, che li attribuisce
+alla Guida IFAC; non soglie di sicurezza): risultato operativo o ante imposte
+3%–7%; ricavi o costi 1%–3%; totale attivo 1%–3%; patrimonio netto 3%–5%
+[fonte: ANA-020]; significatività operativa tra il 60% e l'85% di quella
+complessiva [fonte: ANA-021]. Scrivi «prassi» accanto alla percentuale
+scelta e il motivo della scelta. Poi valuta tre cose:
 
 | Criterio | Domanda |
 |---|---|

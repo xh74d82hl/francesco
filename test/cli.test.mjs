@@ -227,3 +227,18 @@ test("cloud bundles carry the register index and quick citations, not the full r
   assert.ok(fs.existsSync(path.join(dir, "docs", "research", "01-diritto-societario-organo-di-controllo.md")));
   assert.ok(fs.existsSync(path.join(dir, "docs", "research", "04-codice-della-crisi.md")));
 });
+
+test("digit tests are risk indicators with sourced applicability conditions, never a verdict", () => {
+  const text = fs.readFileSync(path.join(ROOT, "core", "06-controlli-sostanza.md"), "utf8");
+  assert.doesNotMatch(text, /20,09|15,51/);
+  assert.doesNotMatch(text, /\|Z\| > 2,5 → cifra anomala/);
+  assert.match(text, /non eseguibile/);
+  assert.match(text, /\*\*110\*\* record/);
+  assert.match(text, /\*\*1\.146\*\*/);
+  assert.match(text, /\[fonte: ANA-001 — da verificare\]/);
+  assert.match(text, /Regola ritirata/);
+  const guide = fs.readFileSync(path.join(ROOT, "core", "09-guida-utente.md"), "utf8");
+  assert.match(guide, /\[fonte: AI-001\]/);
+  assert.match(guide, /\[fonte: AI-002\]/);
+  assert.match(guide, /Bozza per la lettera di incarico/);
+});

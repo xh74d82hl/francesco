@@ -61,6 +61,13 @@ Classificazione movimenti:
 - **solo contabilità** — assegni emessi, bonifici in transito, effetti;
 - **discorde** — importo o segno diverso.
 
+Attendibilità della fonte: sono più attendibili gli elementi da fonti esterne
+indipendenti e quelli acquisiti direttamente dal revisore (ISA 505, par. 2)
+[fonte: ANA-023]. Un estratto conto consegnato dal cliente è un documento di
+terzi ricevuto tramite la società, meno attendibile di una conferma bancaria
+ricevuta direttamente: nel verbale descrivi la riconciliazione così
+(deduzione della skill dal principio).
+
 Differenza ≠ 0: quantifica, elenca le voci sospette, chiedi conferma.
 Attenzione a: duplicati, storni, valuta estera, giroconti, conti di transito.
 
@@ -89,10 +96,19 @@ Costruisci tabelle comparative:
 | Voce | 2025 | 2024 | Δ assoluto | Δ % | Spiegazione | Fonte |
 |---|---|---|---|---|---|---|
 
-Soglie di indagine (da concordare in `piano-revisione.md`):
+Requisiti del principio (ISA 520, par. 5 e 7, Handbook IAASB 2013)
+[fonte: ANA-022]: procedura idonea all'asserzione; dati attendibili;
+**aspettativa sufficientemente precisa sviluppata prima di guardare il
+dato**; scostamenti significativi indagati con indagini presso la direzione
+**sostenute da elementi probativi**. Un confronto anno su anno senza
+aspettativa e senza soglia non basta, e la sola risposta della direzione
+nemmeno.
 
-- variazione assoluta > materialità di performance;
-- variazione % > 10–15% su voci significative;
+Soglie di indagine: sono scelte di lavoro da concordare in
+`piano-revisione.md` e da dichiarare, non numeri del principio:
+
+- variazione assoluta > significatività operativa;
+- variazione % oltre la soglia concordata sulle voci significative;
 - margini fuori range storico;
 - rapporto anomalo con driver (ricavi, ore, test, posti letto, contratti).
 
@@ -146,93 +162,128 @@ ammortamenti, fondo manutenzione, contenzioso.
 
 ---
 
-## 6. Journal entry testing
+## 6. Test sulle scritture contabili
 
-Obiettivi: frode, override, errori di chiusura.
+**Principio.** A prescindere dal rischio valutato, il revisore verifica
+l'appropriatezza delle scritture e delle rettifiche: indagini presso chi
+partecipa al processo di informativa, selezione delle scritture di fine
+periodo, valutazione della necessità di testare l'intero periodo (ISA 240,
+par. 32(a), Handbook IAASB 2013) [fonte: ANA-016]. Nel testo ISA Italia 240
+versione 15.06.2022 l'obbligo è al par. 33, lett. a); se esista una versione
+successiva non è verificato: controllala prima di citare il paragrafo in un
+documento [fonte: ANA-024]. L'ISA 240 (Revised) aggiunge, a livello IAASB e
+per i periodi che iniziano dal 15 dicembre 2026, la prova della completezza
+della popolazione delle scritture; il recepimento italiano non è verificato
+[fonte: ANA-018].
 
-Seleziona scritture per:
+**Prima di tutto: completezza della popolazione.** Quadra il libro giornale
+con il bilancio di verifica e dichiara l'esito; senza quadratura il test è
+parziale e va scritto [fonte: ANA-018].
 
-- importo tondo o appena sotto soglia;
-- data fuori orario/festivi;
-- utenti con privilegi elevati;
-- descrizioni generiche ("giroconto", "rettifica", "altro");
-- reverse e repost;
-- conti insoliti;
-- parti correlate.
+Criteri di selezione, **etichettati per origine**:
 
-Per ogni scrittura: documento, autorizzazione, giustificazione, impatto.
-Non è una prova di frode: è un test di anomalia.
+| Origine | Criteri | Fonte |
+|---|---|---|
+| Principio (ISA 240, par. A43; ISA Italia 240, par. A44) | conti non correlati, inusuali o poco usati; autori che di norma non registrano scritture; scritture di fine periodo o post-chiusura con descrizione scarsa o assente; scritture senza numero di conto; importi a cifra tonda o con cifre finali ripetute; conti con stime, non riconciliati, infragruppo | [fonte: ANA-017, ANA-024] |
+| Prassi (non richiesti dal principio) | registrazioni nel fine settimana, nei festivi o fuori orario; parole chiave nelle descrizioni («giroconto», «rettifica», «altro»); importi appena sotto le soglie di autorizzazione; storni e riregistrazioni; utenti con privilegi elevati | [fonte: ANA-017] |
+
+Nella carta di lavoro scrivi «criterio di principio» o «criterio di prassi».
+Per ogni scrittura selezionata: documento, autorizzazione, giustificazione,
+impatto. Non è una prova di frode: è un test di anomalia.
 
 ---
 
-## 7. Benford e pattern
+## 7. Legge di Benford e test sulle cifre
 
-Usa quando la popolazione è numerosa e adatta (importi eterogenei, più ordini
-di grandezza). Non applicarlo a totali, percentuali, codici o dati con range
-stretto. Prendi solo importi elementari sopra una soglia di significatività
-concordata e dichiarata; escludi subtotali e righe calcolate.
+**Che cos'è e che cosa non è.** Un test sulle cifre è un **indicatore di
+rischio che orienta le verifiche manuali**. Non è un rilievo da solo, non è
+una prova di manipolazione e non produce mai un esito «bloccante»: uno
+scostamento non dimostra una manipolazione, dati veri possono non seguire
+Benford e dati falsi possono seguirla [fonte: ANA-007]. L'esito massimo è
+«da approfondire con estrazione delle registrazioni»
+[fonte: ANA-009 — da verificare].
 
-### 7.1 Prima cifra
+### 7.1 Condizioni di applicabilità (prima di calcolare)
 
-Attesi, `P(d) = log10(1 + 1/d)`:
+1. **Dati adatti.** Numeri che misurano la dimensione di fenomeni simili e
+   senza massimo o minimo incorporato; i numeri assegnati (codici, numeri di
+   conto, CAP) non sono conformi (Nigrini, 1999) [fonte: ANA-005]. Per
+   deduzione della skill, non testo della fonte: escludi anche listini a
+   prezzo fisso, canoni ricorrenti, importi con tetto o soglia, numeri di
+   documento, popolazioni che coprono meno di un ordine di grandezza, totali
+   e subtotali.
+2. **Numerosità minima.** Con la regola di almeno 5 osservazioni attese per
+   classe servono almeno **110** record per la prima cifra e almeno **1.146**
+   per le prime due cifre (Cerqueti e Lupi) [fonte: ANA-004]. È un minimo
+   tecnico per il chi-quadrato, non una soglia di affidabilità.
+3. **Se una condizione manca:** l'esito è «**non eseguibile**: n = …, motivo
+   …», mai «OK»; non calcolare e non interpretare [fonte: ANA-004, ANA-005].
 
-| d | P(d) |
-|---|---|
-| 1 | 30,1% |
-| 2 | 17,6% |
-| 3 | 12,5% |
-| 4 | 9,7% |
-| 5 | 7,9% |
-| 6 | 6,7% |
-| 7 | 5,8% |
-| 8 | 5,1% |
-| 9 | 4,6% |
+Dichiara sempre `n`, come è stata costruita la popolazione e che cosa è
+stato escluso.
 
-Calcoli:
+### 7.2 Calcolo
 
-```
-f_att(d) = P(d) × n
-χ² = Σ (f_obs(d) − f_att(d))² / f_att(d)
-Z(d) = (f_obs(d) − f_att(d)) / sqrt(n × P(d) × (1 − P(d)))
-```
+Frequenze attese con la formula, non con una tabella copiata:
+`P(d) = log10(1 + 1/d)`, da 30,1% per la cifra 1 a 4,6% per la 9; per le
+prime due cifre (10–99) stessa formula, da 4,14% a 0,44% [fonte: ANA-006].
+Ogni conteggio e ogni statistica si calcola con uno strumento e il calcolo si
+conserva (`core/09`, regole di lavoro).
 
-Soglie indicative:
+Che cosa riportare, e come leggerlo:
 
-- χ²(8) ≈ 20,09 a p = 0,01; ≈ 15,51 a p = 0,05.
-- |Z| > 2,5 → cifra anomala.
-- **Flag** se χ² supera la soglia **oppure** almeno due cifre hanno |Z| > 2,5.
-- Popolazione minima consigliata: 100–300 importi; sotto, conclusioni prudenti
-  [fonte: da verificare].
-
-**Condizioni di applicabilità (regola dura).** Dichiara sempre la numerosità
-`n` della popolazione e come è stata costruita. Se le condizioni non sono
-soddisfatte (popolazione piccola, importi su pochi ordini di grandezza,
-valori con minimi o massimi imposti, prezzi fissi) **non eseguire il test e
-non interpretarlo**: scrivi «test non applicabile: n = …, motivo …» e usa
-altri controlli. Lo stesso vale per i test sulle cifre di §7.2. Soglie di χ²,
-di Z e di numerosità sono in attesa del registro delle analitiche
-[fonte: da verificare].
-
-### 7.2 Pattern complementari
-
-| Pattern | Come si rileva | Cosa suggerisce |
+| Misura | Come si usa | Fonte |
 |---|---|---|
-| Round-number bias | % importi con finale `000`/`,00` | arrotondamenti fittizi, soglie |
-| Duplicati | importi+data+descrizione identici | copia/incolla, doppio pagamento |
-| Terminal digit | distribuzione ultima cifra | prezzi manipolati, arrotondamenti |
-| Threshold clustering | picchi appena sotto soglie | aggiramento autorizzazioni |
-| Weekend/festivi | date di registrazione | scritture di comodo |
-| Numerazione | gap o duplicati | fatture mancanti |
+| `n` e frequenze osservate / attese | sempre | [fonte: ANA-006] |
+| MAD (media delle differenze assolute tra proporzioni) | orientamento, con le classi sotto dichiarate come euristica | [fonte: ANA-003] |
+| χ² | solo come informazione, mai come unico motivo di segnalazione: con campioni grandi rigetta anche scostamenti minimi senza rilievo pratico («eccesso di potenza») | [fonte: ANA-002] |
+| Z per cifra | solo per scegliere quali cifre estrarre e guardare; nessuna soglia di Z ha una fonte verificata | [fonte: ANA-009 — da verificare] |
 
-Ogni anomalia: popolazione, numerosità, valore, fonte, spiegazione richiesta.
-**Non accusare.** Scrivi "pattern anomalo, raccomandata verifica manuale".
+**Classi MAD attribuite a Nigrini (2012): riportate da fonti secondarie, non
+verificate sul testo di Nigrini** [fonte: ANA-001 — da verificare]. Usabili
+come orientamento, da etichettare così in ogni carta di lavoro:
 
-### 7.3 Output CSV
+| Test | Conformità stretta | Accettabile | Marginale | Non conformità |
+|---|---|---|---|---|
+| Prima cifra | 0,000–0,006 | 0,006–0,012 | 0,012–0,015 | oltre 0,015 |
+| Prime due cifre | 0,0000–0,0012 | 0,0012–0,0018 | 0,0018–0,0022 | oltre 0,0022 |
+
+Per la seconda cifra i valori non sono certi (le riproduzioni non
+concordano): non usarli. I limiti di non conformità 0,015 e 0,0022 sono
+citati anche da una fonte letta, che però li definisce euristiche senza
+fondamento statistico formale, e avverte che con pochi record la MAD è
+gonfiata dal caso [fonte: ANA-003]. Più utile del confronto con soglie
+assolute è il confronto con la MAD dei periodi precedenti della stessa
+società [fonte: ANA-008 — da verificare].
+
+**Regola ritirata.** Le versioni precedenti della skill segnalavano «χ² oltre
+soglia oppure due cifre con |Z| > 2,5» e davano un verdetto. Quella regola non
+ha fonte in letteratura e non va usata [fonte: ANA-009 — da verificare].
+
+### 7.3 Pattern complementari
+
+Stessa natura: indicatori che orientano l'estrazione, non rilievi.
+
+| Pattern | Come si rileva | Origine |
+|---|---|---|
+| Importi a cifra tonda o con cifre finali ripetute | quota di importi con finale `000` / `,00` o terminazioni ricorrenti | principio [fonte: ANA-017] |
+| Duplicati | importo, data e descrizione identici | prassi |
+| Addensamento sotto soglia | picchi appena sotto i limiti di autorizzazione | prassi [fonte: ANA-017] |
+| Fine settimana e festivi | date di registrazione | prassi [fonte: ANA-017] |
+| Numerazione | salti o duplicati nei numeri di documento | prassi |
+
+Ogni anomalia: popolazione, numerosità, valore, fonte, registrazioni
+estratte, spiegazione richiesta. **Non accusare.** Scrivi «pattern anomalo,
+estratte N registrazioni per verifica manuale». Diventa un rilievo solo ciò
+che la verifica manuale sui documenti conferma (`core/05` §9).
+
+### 7.4 Output CSV
 
 ```csv
-test,popolazione,n,valore,soglia,esito,fonte
-benford_prima_cifra,importi_mastri,420,chi2=18.4,20.09,ok,D-012
-round_number,importi_mastri,420,0.63,0.60,flag,D-012
+test,popolazione,n,misura,valore,esito,origine_soglia,fonte
+benford_prima_cifra,importi_mastri,420,MAD,0.009,da_orientamento_accettabile,euristica_non_verificata,D-012
+benford_prime_due_cifre,importi_mastri,420,,,non_eseguibile_n_inferiore_a_1146,,D-012
+importi_tondi,importi_mastri,420,quota,0.63,da_approfondire_estratte_25_registrazioni,prassi,D-012
 ```
 
 ---
@@ -259,7 +310,7 @@ Salva in `wiki/carte-lavoro/CL-###.md` e, se serve, CSV in `output/`:
 - Riconciliazioni: N conti, differenza ...
 - Analitiche: N test, N spiegazioni mancanti
 - Campioni: N, eccezioni N
-- Benford: χ² ..., esito ...
+- Benford e cifre: n ..., eseguibile sì/no, MAD ... (euristica), registrazioni estratte ... — indicatore, non rilievo
 - Pattern: ...
 - Findings aperti: F-...
 - Conclusione: soddisfacente / con eccezioni / non soddisfacente
@@ -267,7 +318,8 @@ Salva in `wiki/carte-lavoro/CL-###.md` e, se serve, CSV in `output/`:
 ```
 
 `BLOCCANTE` = uno scarto di quadratura non spiegato o un'area non
-verificabile: non si passa alla relazione finché resta aperto.
+verificabile: non si passa alla relazione finché resta aperto. I test sulle
+cifre non concorrono mai al verdetto [fonte: ANA-007].
 
 ---
 

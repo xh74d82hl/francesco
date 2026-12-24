@@ -38,6 +38,10 @@ Compila `contesto-ente.md`:
 - Codice fiscale / VAT / registro:
 - Codice attività:
 
+## Uso dell'IA nell'incarico
+- Informativa al cliente sull'uso di sistemi di IA: [data / da fare] — testo proposto e limiti in `core/09-guida-utente.md` [fonte: AI-002]
+- Documenti del cliente caricabili su servizi esterni: [sì, verificati contratto e trattamento / no] [fonte: AI-007 — da verificare]
+
 ## Mandato
 - Tipo incarico:
 - Se organo di controllo italiano: collegio sindacale / sindaco unico —

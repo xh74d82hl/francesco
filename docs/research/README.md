@@ -11,12 +11,12 @@ in `core/12-normativa-aggiornamento.md`).
 | [01-diritto-societario-organo-di-controllo.md](01-diritto-societario-organo-di-controllo.md) | Codice civile: organo di controllo di s.p.a. e s.r.l. non quotate, responsabilità dei sindaci, termini di bilancio, soglie dell'art. 2477, Norme di comportamento CNDCEC | SOC-001 … SOC-039 | 2026-12-24 | due lettori: 38 `confermato` (uno corretto in verifica: SOC-001), 1 `da verificare` (SOC-034) |
 | [02-principi-di-revisione.md](02-principi-di-revisione.md) | D.Lgs. 39/2010 (principi, incarico, relazione, indipendenza, qualità), attestazione di sostenibilità e calendario CSRD, principi IAASB rivisti, guida CNDCEC | ISA-001 … ISA-022 | 2026-12-24 | due lettori: 17 `confermato`; ISA-014 `confermato in verifica (una sola lettura)`; 4 `da verificare` (ISA-018 … ISA-021: sito MEF/RGS non raggiungibile, versioni ISA Italia in vigore e adozione italiana dei principi rivisti **non verificate**) |
 | [03-oic-e-bilancio.md](03-oic-e-bilancio.md) | Soglie di abbreviato, micro e consolidato; esoneri; OIC 34; emendamenti e documenti interpretativi 2022-2026; norme generali sugli schemi | OIC-001 … OIC-026 | 2026-12-24 | due lettori: 22 `confermato`; 4 `da verificare` (OIC-004 decorrenza delle soglie in Italia, OIC-018, OIC-020, OIC-022) |
+| [06-audit-analytics.md](06-audit-analytics.md) | Legge di Benford e test sulle cifre, campionamento, test sulle scritture, significatività, analisi comparativa, conferme esterne | ANA-001 … ANA-024 | 2026-12-24 | due lettori; `da verificare`: ANA-001 (classi MAD attribuite a Nigrini: solo fonti secondarie), ANA-008, ANA-009 (la vecchia regola Benford della skill non ha fonte) |
+| [07-ai-nella-professione.md](07-ai-nella-professione.md) | L. 132/2025 art. 13, date del regolamento UE sull'IA, guide delle autorità di vigilanza, evidenze pubblicate sugli errori dei modelli linguistici, regole pratiche | AI-001 … AI-018 | 2026-12-24 | due lettori; `da verificare`: AI-007 (Garante, segreto professionale, CNDCEC), AI-010, AI-017 |
 | [04-codice-della-crisi.md](04-codice-della-crisi.md) | Art. 2086 c.c. e D.Lgs. 14/2019: assetti adeguati, segnali, segnalazioni, composizione negoziata | CCII-001 … CCII-025 | 2026-12-24 | due lettori: 23 `confermato`, 2 `da verificare` (CCII-018, CCII-023) |
 
 Non ancora pubblicati (in verifica): verifiche fiscali e previdenziali
-(`TAX-`, file 05), analitiche di revisione (`ANA-`, file 06), intelligenza
-artificiale nella professione (`AI-`, file 07), altre giurisdizioni (`GIU-`,
-file 08). Finché mancano, i moduli riportano `[fonte: da verificare]` su
+(`TAX-`, file 05), altre giurisdizioni (`GIU-`, file 08). Finché mancano, i moduli riportano `[fonte: da verificare]` su
 quelle regole.
 
 ## Stati

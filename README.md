@@ -46,6 +46,12 @@ self-contained HTML ready for browser printing.
   which renumbered the supervisory-body articles of the Codice civile from
   29-04-2026; Francesco picks the numbering by the date of the fact under
   review and never cites an article from memory.
+- **A support tool, by law and by design**: under Italian law (L. 132/2025,
+  art. 13) AI in the intellectual professions is for instrumental and support
+  activities only, the professional's own work must prevail, and the client
+  must be told in clear, simple and exhaustive language. Francesco produces
+  drafts for a professional to review and sign, and ships a draft sentence
+  for the engagement letter. See [`core/09-guida-utente.md`](core/09-guida-utente.md).
 - **Cloud + CLI distribution**: a zero-dependency Node CLI run from a local
   copy (`node bin/francesco.mjs`) and a single-file bundle for Claude Projects,
   ChatGPT Projects and Gemini Gems. npm publication is planned, not done.

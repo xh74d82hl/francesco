@@ -91,7 +91,9 @@
       "docs/research/01-diritto-societario-organo-di-controllo.md",
       "docs/research/02-principi-di-revisione.md",
       "docs/research/03-oic-e-bilancio.md",
-      "docs/research/04-codice-della-crisi.md"
+      "docs/research/04-codice-della-crisi.md",
+      "docs/research/06-audit-analytics.md",
+      "docs/research/07-ai-nella-professione.md"
     ],
     "direction": "DIRECTION.md"
   },
@@ -126,12 +128,12 @@
       "SOC",
       "ISA",
       "OIC",
-      "CCII"
+      "CCII",
+      "ANA",
+      "AI"
     ],
     "pending": [
       "TAX",
-      "ANA",
-      "AI",
       "GIU"
     ],
     "inCloudBundle": "index and quick-citation tables only"

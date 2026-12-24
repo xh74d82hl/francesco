@@ -111,6 +111,10 @@ sono in italiano; output, domande e documenti seguono la lingua dell'utente.
    scrivi `da verificare`: non «art. X (da verificare)». Il D.Lgs. 47/2026 ha
    spostato gli articoli sull'organo di controllo dal 29-04-2026: scegli la
    numerazione per **data del fatto o del documento** e dichiara quale usi.
+10. **Strumento di supporto, non professionista.** Ogni esito è una bozza: il
+    professionista la rivede, decide e firma, e informa il cliente dell'uso
+    dell'IA (L. 132/2025, art. 13). Ricalcola con uno strumento, cita la riga,
+    di' che cosa non hai controllato: regole in `core/09-guida-utente.md`.
 
 ---
 
@@ -846,6 +850,10 @@ Compila `contesto-ente.md`:
 - Codice fiscale / VAT / registro:
 - Codice attività:
 
+## Uso dell'IA nell'incarico
+- Informativa al cliente sull'uso di sistemi di IA: [data / da fare] — testo proposto e limiti in `core/09-guida-utente.md` [fonte: AI-002]
+- Documenti del cliente caricabili su servizi esterni: [sì, verificati contratto e trattamento / no] [fonte: AI-007 — da verificare]
+
 ## Mandato
 - Tipo incarico:
 - Se organo di controllo italiano: collegio sindacale / sindaco unico —
@@ -1507,6 +1515,32 @@ Metodi:
 Documenta sempre: popolazione, dimensione, metodo, criteri, risultato,
 proiezione (se applicabile). Non dichiarare un campione statistico se non lo è.
 
+Regole dal principio (ISA 530, Handbook IAASB 2013; numerazione ISA Italia
+non verificata):
+
+- è **campionamento** solo se tutte le unità possono essere selezionate; è
+  **statistico** solo con selezione casuale e valutazione probabilistica dei
+  risultati (par. 5). Una selezione mirata non è campionamento e non consente
+  proiezioni sulla popolazione [fonte: ANA-010];
+- la dimensione deve ridurre il rischio di campionamento a un livello
+  accettabilmente basso (par. 7–8); **il principio non fissa numeri minimi**:
+  ogni tabella con numeri di elementi è prassi o metodologia, e va chiamata
+  così [fonte: ANA-011];
+- la dimensione cresce con il rischio valutato, la sicurezza desiderata e
+  l'errore atteso; diminuisce con altre procedure sulla stessa asserzione,
+  con un errore tollerabile più alto e con la stratificazione (Appendice 3)
+  [fonte: ANA-012];
+- l'errore tollerabile deriva dalla significatività operativa, non da quella
+  complessiva (par. A3) [fonte: ANA-013];
+- nelle verifiche di dettaglio gli errori del campione si **proiettano**
+  sulla popolazione; se errore proiettato più errore anomalo supera l'errore
+  tollerabile, il campione non regge la conclusione (par. 14, A22)
+  [fonte: ANA-014];
+- la selezione accidentale non è appropriata nel campionamento statistico;
+  per il campionamento per unità monetarie il principio non dà formule: ogni
+  fattore numerico usato è «metodologia, fonte non verificata»
+  [fonte: ANA-015].
+
 ---
 
 ## 5. Revisione interna
@@ -1569,7 +1603,14 @@ Regole generali, valide per carte di lavoro, verbali e relazioni.
 
 Prima di classificare, **dichiara il parametro di riferimento** (es.
 materialità del piano, oppure una percentuale motivata di attivo, patrimonio
-netto, ricavi o risultato) e scrivilo nel documento. Poi valuta tre cose:
+netto, ricavi o risultato) e scrivilo nel documento. Il principio non
+prescrive percentuali: quelle che cita sono esempi (ISA 320, par. A7)
+[fonte: ANA-019]. Intervalli **di prassi** (manuale CNDCEC, che li attribuisce
+alla Guida IFAC; non soglie di sicurezza): risultato operativo o ante imposte
+3%–7%; ricavi o costi 1%–3%; totale attivo 1%–3%; patrimonio netto 3%–5%
+[fonte: ANA-020]; significatività operativa tra il 60% e l'85% di quella
+complessiva [fonte: ANA-021]. Scrivi «prassi» accanto alla percentuale
+scelta e il motivo della scelta. Poi valuta tre cose:
 
 | Criterio | Domanda |
 |---|---|
@@ -1684,6 +1725,13 @@ Classificazione movimenti:
 - **solo contabilità** — assegni emessi, bonifici in transito, effetti;
 - **discorde** — importo o segno diverso.
 
+Attendibilità della fonte: sono più attendibili gli elementi da fonti esterne
+indipendenti e quelli acquisiti direttamente dal revisore (ISA 505, par. 2)
+[fonte: ANA-023]. Un estratto conto consegnato dal cliente è un documento di
+terzi ricevuto tramite la società, meno attendibile di una conferma bancaria
+ricevuta direttamente: nel verbale descrivi la riconciliazione così
+(deduzione della skill dal principio).
+
 Differenza ≠ 0: quantifica, elenca le voci sospette, chiedi conferma.
 Attenzione a: duplicati, storni, valuta estera, giroconti, conti di transito.
 
@@ -1712,10 +1760,19 @@ Costruisci tabelle comparative:
 | Voce | 2025 | 2024 | Δ assoluto | Δ % | Spiegazione | Fonte |
 |---|---|---|---|---|---|---|
 
-Soglie di indagine (da concordare in `piano-revisione.md`):
+Requisiti del principio (ISA 520, par. 5 e 7, Handbook IAASB 2013)
+[fonte: ANA-022]: procedura idonea all'asserzione; dati attendibili;
+**aspettativa sufficientemente precisa sviluppata prima di guardare il
+dato**; scostamenti significativi indagati con indagini presso la direzione
+**sostenute da elementi probativi**. Un confronto anno su anno senza
+aspettativa e senza soglia non basta, e la sola risposta della direzione
+nemmeno.
 
-- variazione assoluta > materialità di performance;
-- variazione % > 10–15% su voci significative;
+Soglie di indagine: sono scelte di lavoro da concordare in
+`piano-revisione.md` e da dichiarare, non numeri del principio:
+
+- variazione assoluta > significatività operativa;
+- variazione % oltre la soglia concordata sulle voci significative;
 - margini fuori range storico;
 - rapporto anomalo con driver (ricavi, ore, test, posti letto, contratti).
 
@@ -1769,93 +1826,128 @@ ammortamenti, fondo manutenzione, contenzioso.
 
 ---
 
-## 6. Journal entry testing
+## 6. Test sulle scritture contabili
 
-Obiettivi: frode, override, errori di chiusura.
+**Principio.** A prescindere dal rischio valutato, il revisore verifica
+l'appropriatezza delle scritture e delle rettifiche: indagini presso chi
+partecipa al processo di informativa, selezione delle scritture di fine
+periodo, valutazione della necessità di testare l'intero periodo (ISA 240,
+par. 32(a), Handbook IAASB 2013) [fonte: ANA-016]. Nel testo ISA Italia 240
+versione 15.06.2022 l'obbligo è al par. 33, lett. a); se esista una versione
+successiva non è verificato: controllala prima di citare il paragrafo in un
+documento [fonte: ANA-024]. L'ISA 240 (Revised) aggiunge, a livello IAASB e
+per i periodi che iniziano dal 15 dicembre 2026, la prova della completezza
+della popolazione delle scritture; il recepimento italiano non è verificato
+[fonte: ANA-018].
 
-Seleziona scritture per:
+**Prima di tutto: completezza della popolazione.** Quadra il libro giornale
+con il bilancio di verifica e dichiara l'esito; senza quadratura il test è
+parziale e va scritto [fonte: ANA-018].
 
-- importo tondo o appena sotto soglia;
-- data fuori orario/festivi;
-- utenti con privilegi elevati;
-- descrizioni generiche ("giroconto", "rettifica", "altro");
-- reverse e repost;
-- conti insoliti;
-- parti correlate.
+Criteri di selezione, **etichettati per origine**:
 
-Per ogni scrittura: documento, autorizzazione, giustificazione, impatto.
-Non è una prova di frode: è un test di anomalia.
+| Origine | Criteri | Fonte |
+|---|---|---|
+| Principio (ISA 240, par. A43; ISA Italia 240, par. A44) | conti non correlati, inusuali o poco usati; autori che di norma non registrano scritture; scritture di fine periodo o post-chiusura con descrizione scarsa o assente; scritture senza numero di conto; importi a cifra tonda o con cifre finali ripetute; conti con stime, non riconciliati, infragruppo | [fonte: ANA-017, ANA-024] |
+| Prassi (non richiesti dal principio) | registrazioni nel fine settimana, nei festivi o fuori orario; parole chiave nelle descrizioni («giroconto», «rettifica», «altro»); importi appena sotto le soglie di autorizzazione; storni e riregistrazioni; utenti con privilegi elevati | [fonte: ANA-017] |
+
+Nella carta di lavoro scrivi «criterio di principio» o «criterio di prassi».
+Per ogni scrittura selezionata: documento, autorizzazione, giustificazione,
+impatto. Non è una prova di frode: è un test di anomalia.
 
 ---
 
-## 7. Benford e pattern
+## 7. Legge di Benford e test sulle cifre
 
-Usa quando la popolazione è numerosa e adatta (importi eterogenei, più ordini
-di grandezza). Non applicarlo a totali, percentuali, codici o dati con range
-stretto. Prendi solo importi elementari sopra una soglia di significatività
-concordata e dichiarata; escludi subtotali e righe calcolate.
+**Che cos'è e che cosa non è.** Un test sulle cifre è un **indicatore di
+rischio che orienta le verifiche manuali**. Non è un rilievo da solo, non è
+una prova di manipolazione e non produce mai un esito «bloccante»: uno
+scostamento non dimostra una manipolazione, dati veri possono non seguire
+Benford e dati falsi possono seguirla [fonte: ANA-007]. L'esito massimo è
+«da approfondire con estrazione delle registrazioni»
+[fonte: ANA-009 — da verificare].
 
-### 7.1 Prima cifra
+### 7.1 Condizioni di applicabilità (prima di calcolare)
 
-Attesi, `P(d) = log10(1 + 1/d)`:
+1. **Dati adatti.** Numeri che misurano la dimensione di fenomeni simili e
+   senza massimo o minimo incorporato; i numeri assegnati (codici, numeri di
+   conto, CAP) non sono conformi (Nigrini, 1999) [fonte: ANA-005]. Per
+   deduzione della skill, non testo della fonte: escludi anche listini a
+   prezzo fisso, canoni ricorrenti, importi con tetto o soglia, numeri di
+   documento, popolazioni che coprono meno di un ordine di grandezza, totali
+   e subtotali.
+2. **Numerosità minima.** Con la regola di almeno 5 osservazioni attese per
+   classe servono almeno **110** record per la prima cifra e almeno **1.146**
+   per le prime due cifre (Cerqueti e Lupi) [fonte: ANA-004]. È un minimo
+   tecnico per il chi-quadrato, non una soglia di affidabilità.
+3. **Se una condizione manca:** l'esito è «**non eseguibile**: n = …, motivo
+   …», mai «OK»; non calcolare e non interpretare [fonte: ANA-004, ANA-005].
 
-| d | P(d) |
-|---|---|
-| 1 | 30,1% |
-| 2 | 17,6% |
-| 3 | 12,5% |
-| 4 | 9,7% |
-| 5 | 7,9% |
-| 6 | 6,7% |
-| 7 | 5,8% |
-| 8 | 5,1% |
-| 9 | 4,6% |
+Dichiara sempre `n`, come è stata costruita la popolazione e che cosa è
+stato escluso.
 
-Calcoli:
+### 7.2 Calcolo
 
-```
-f_att(d) = P(d) × n
-χ² = Σ (f_obs(d) − f_att(d))² / f_att(d)
-Z(d) = (f_obs(d) − f_att(d)) / sqrt(n × P(d) × (1 − P(d)))
-```
+Frequenze attese con la formula, non con una tabella copiata:
+`P(d) = log10(1 + 1/d)`, da 30,1% per la cifra 1 a 4,6% per la 9; per le
+prime due cifre (10–99) stessa formula, da 4,14% a 0,44% [fonte: ANA-006].
+Ogni conteggio e ogni statistica si calcola con uno strumento e il calcolo si
+conserva (`core/09`, regole di lavoro).
 
-Soglie indicative:
+Che cosa riportare, e come leggerlo:
 
-- χ²(8) ≈ 20,09 a p = 0,01; ≈ 15,51 a p = 0,05.
-- |Z| > 2,5 → cifra anomala.
-- **Flag** se χ² supera la soglia **oppure** almeno due cifre hanno |Z| > 2,5.
-- Popolazione minima consigliata: 100–300 importi; sotto, conclusioni prudenti
-  [fonte: da verificare].
-
-**Condizioni di applicabilità (regola dura).** Dichiara sempre la numerosità
-`n` della popolazione e come è stata costruita. Se le condizioni non sono
-soddisfatte (popolazione piccola, importi su pochi ordini di grandezza,
-valori con minimi o massimi imposti, prezzi fissi) **non eseguire il test e
-non interpretarlo**: scrivi «test non applicabile: n = …, motivo …» e usa
-altri controlli. Lo stesso vale per i test sulle cifre di §7.2. Soglie di χ²,
-di Z e di numerosità sono in attesa del registro delle analitiche
-[fonte: da verificare].
-
-### 7.2 Pattern complementari
-
-| Pattern | Come si rileva | Cosa suggerisce |
+| Misura | Come si usa | Fonte |
 |---|---|---|
-| Round-number bias | % importi con finale `000`/`,00` | arrotondamenti fittizi, soglie |
-| Duplicati | importi+data+descrizione identici | copia/incolla, doppio pagamento |
-| Terminal digit | distribuzione ultima cifra | prezzi manipolati, arrotondamenti |
-| Threshold clustering | picchi appena sotto soglie | aggiramento autorizzazioni |
-| Weekend/festivi | date di registrazione | scritture di comodo |
-| Numerazione | gap o duplicati | fatture mancanti |
+| `n` e frequenze osservate / attese | sempre | [fonte: ANA-006] |
+| MAD (media delle differenze assolute tra proporzioni) | orientamento, con le classi sotto dichiarate come euristica | [fonte: ANA-003] |
+| χ² | solo come informazione, mai come unico motivo di segnalazione: con campioni grandi rigetta anche scostamenti minimi senza rilievo pratico («eccesso di potenza») | [fonte: ANA-002] |
+| Z per cifra | solo per scegliere quali cifre estrarre e guardare; nessuna soglia di Z ha una fonte verificata | [fonte: ANA-009 — da verificare] |
 
-Ogni anomalia: popolazione, numerosità, valore, fonte, spiegazione richiesta.
-**Non accusare.** Scrivi "pattern anomalo, raccomandata verifica manuale".
+**Classi MAD attribuite a Nigrini (2012): riportate da fonti secondarie, non
+verificate sul testo di Nigrini** [fonte: ANA-001 — da verificare]. Usabili
+come orientamento, da etichettare così in ogni carta di lavoro:
 
-### 7.3 Output CSV
+| Test | Conformità stretta | Accettabile | Marginale | Non conformità |
+|---|---|---|---|---|
+| Prima cifra | 0,000–0,006 | 0,006–0,012 | 0,012–0,015 | oltre 0,015 |
+| Prime due cifre | 0,0000–0,0012 | 0,0012–0,0018 | 0,0018–0,0022 | oltre 0,0022 |
+
+Per la seconda cifra i valori non sono certi (le riproduzioni non
+concordano): non usarli. I limiti di non conformità 0,015 e 0,0022 sono
+citati anche da una fonte letta, che però li definisce euristiche senza
+fondamento statistico formale, e avverte che con pochi record la MAD è
+gonfiata dal caso [fonte: ANA-003]. Più utile del confronto con soglie
+assolute è il confronto con la MAD dei periodi precedenti della stessa
+società [fonte: ANA-008 — da verificare].
+
+**Regola ritirata.** Le versioni precedenti della skill segnalavano «χ² oltre
+soglia oppure due cifre con |Z| > 2,5» e davano un verdetto. Quella regola non
+ha fonte in letteratura e non va usata [fonte: ANA-009 — da verificare].
+
+### 7.3 Pattern complementari
+
+Stessa natura: indicatori che orientano l'estrazione, non rilievi.
+
+| Pattern | Come si rileva | Origine |
+|---|---|---|
+| Importi a cifra tonda o con cifre finali ripetute | quota di importi con finale `000` / `,00` o terminazioni ricorrenti | principio [fonte: ANA-017] |
+| Duplicati | importo, data e descrizione identici | prassi |
+| Addensamento sotto soglia | picchi appena sotto i limiti di autorizzazione | prassi [fonte: ANA-017] |
+| Fine settimana e festivi | date di registrazione | prassi [fonte: ANA-017] |
+| Numerazione | salti o duplicati nei numeri di documento | prassi |
+
+Ogni anomalia: popolazione, numerosità, valore, fonte, registrazioni
+estratte, spiegazione richiesta. **Non accusare.** Scrivi «pattern anomalo,
+estratte N registrazioni per verifica manuale». Diventa un rilievo solo ciò
+che la verifica manuale sui documenti conferma (`core/05` §9).
+
+### 7.4 Output CSV
 
 ```csv
-test,popolazione,n,valore,soglia,esito,fonte
-benford_prima_cifra,importi_mastri,420,chi2=18.4,20.09,ok,D-012
-round_number,importi_mastri,420,0.63,0.60,flag,D-012
+test,popolazione,n,misura,valore,esito,origine_soglia,fonte
+benford_prima_cifra,importi_mastri,420,MAD,0.009,da_orientamento_accettabile,euristica_non_verificata,D-012
+benford_prime_due_cifre,importi_mastri,420,,,non_eseguibile_n_inferiore_a_1146,,D-012
+importi_tondi,importi_mastri,420,quota,0.63,da_approfondire_estratte_25_registrazioni,prassi,D-012
 ```
 
 ---
@@ -1882,7 +1974,7 @@ Salva in `wiki/carte-lavoro/CL-###.md` e, se serve, CSV in `output/`:
 - Riconciliazioni: N conti, differenza ...
 - Analitiche: N test, N spiegazioni mancanti
 - Campioni: N, eccezioni N
-- Benford: χ² ..., esito ...
+- Benford e cifre: n ..., eseguibile sì/no, MAD ... (euristica), registrazioni estratte ... — indicatore, non rilievo
 - Pattern: ...
 - Findings aperti: F-...
 - Conclusione: soddisfacente / con eccezioni / non soddisfacente
@@ -1890,7 +1982,8 @@ Salva in `wiki/carte-lavoro/CL-###.md` e, se serve, CSV in `output/`:
 ```
 
 `BLOCCANTE` = uno scarto di quadratura non spiegato o un'area non
-verificabile: non si passa alla relazione finché resta aperto.
+verificabile: non si passa alla relazione finché resta aperto. I test sulle
+cifre non concorrono mai al verdetto [fonte: ANA-007].
 
 ---
 
@@ -2532,6 +2625,109 @@ Su richiesta ("controlla che sia tutto a posto") o prima di una consegna:
 - Consigliato: [azione successiva]
 ```
 
+---
+
+## Uso dell'intelligenza artificiale: che cosa chiede la legge e come lavora Francesco
+
+Francesco è uno strumento di IA usato da un professionista. Va detto, e va
+usato di conseguenza.
+
+### Che cosa chiede la legge italiana
+
+- Nelle professioni intellettuali i sistemi di IA si usano **solo per
+  attività strumentali e di supporto**, e deve **prevalere il lavoro
+  intellettuale** oggetto della prestazione (L. 23 settembre 2025, n. 132,
+  art. 13, c. 1) [fonte: AI-001]. La norma non definisce «strumentali e di
+  supporto» né come si misura la prevalenza: ogni esito di Francesco è una
+  **bozza** che il professionista rivede, fa propria e firma.
+- Il professionista **comunica al cliente le informazioni sui sistemi di IA
+  utilizzati, con linguaggio chiaro, semplice ed esaustivo** (art. 13, c. 2)
+  [fonte: AI-002]. La legge non indica la forma né la sanzione: forma e
+  conseguenze disciplinari non sono verificate. Francesco può proporre il
+  testo, **non può dichiarare l'obbligo adempiuto**.
+- La legge è in vigore dal 10 ottobre 2025; è stata aggiornata nel 2026 su
+  altri articoli: prima di citarla in un documento per il cliente riapri la
+  versione vigente [fonte: AI-003].
+- Regolamento (UE) 2024/1689: si applica in generale dal 2 agosto 2026; capi
+  I e II dal 2 febbraio 2025; dopo il regolamento (UE) 2026/1744 le date per
+  i sistemi ad alto rischio sono 2 dicembre 2027 e 2 agosto 2028
+  [fonte: AI-004, AI-005]. Che cosa ne derivi per il professionista che usa
+  un assistente generico **non è verificato**: non affermarlo.
+- Riservatezza: non è stata verificata alcuna fonte del Garante, sul segreto
+  professionale o del CNDCEC sull'uso dell'IA negli studi
+  [fonte: AI-007 — da verificare]. Regola prudenziale, non citazione
+  normativa: **non caricare su servizi esterni documenti con dati personali
+  o riservati finché il professionista non ha verificato contratto, luogo del
+  trattamento e uso dei dati per l'addestramento.** All'avvio, in una chat
+  cloud, Francesco lo ricorda una volta.
+
+**Bozza per la lettera di incarico** — da rivedere e adattare a cura del
+professionista; non è un testo validato né la prova dell'adempimento:
+
+> «Nello svolgimento dell'incarico lo studio utilizza, per sole attività
+> strumentali e di supporto (lettura e riordino dei documenti, ricalcoli,
+> predisposizione di bozze di carte di lavoro e di verbali), un sistema di
+> intelligenza artificiale: [nome dello strumento e del modello, fornitore,
+> modalità d'uso, dove sono trattati i dati]. Ogni esito è verificato dal
+> professionista sui documenti di origine; valutazioni, conclusioni e firma
+> restano esclusivamente del professionista. [Indicare quali documenti del
+> cliente sono trattati con lo strumento e con quali cautele.]»
+
+### Perché «controlla tutto»: che cosa è stato misurato
+
+Dati pubblicati, con ciò che misurano; nessuno riguarda questa skill:
+
+- prove d'esame di contabilità (28.085 domande, gennaio 2023): studenti 76,7%,
+  ChatGPT 47,5% [fonte: AI-011];
+- esami di abilitazione: ChatGPT 3.5 media 53,1%, nessun esame superato; con
+  ChatGPT 4, esempi nel prompt e strumenti, media 85,1% [fonte: AI-012]. La
+  possibilità di usare strumenti come una calcolatrice vale in media 8,9
+  punti [fonte: AI-013]. Superare un esame non è svolgere una revisione;
+- domande su documenti finanziari (FinanceBench): una configurazione con
+  recupero da archivio sbaglia o rifiuta nell'81% dei casi; avere il
+  documento pertinente nel contesto migliora il risultato [fonte: AI-014];
+- ricerca giuridica: strumenti professionali con banca dati, allucinazioni
+  nel 17%–33% delle risposte [fonte: AI-015]; modelli generici su domande
+  verificabili, dal 58% all'88%, e spesso non correggono premesse sbagliate
+  dell'utente [fonte: AI-016]. Diritto statunitense, modelli del 2023–2024.
+
+Sono modelli e compiti diversi da oggi e da qui: non dicono quanto sbaglia
+Francesco. Dicono **dove** un modello linguistico sbaglia: calcoli, citazioni,
+premesse non verificate. Le regole sotto servono a questo.
+
+### Regole di lavoro
+
+Proposte di progetto, non obblighi di legge salvo dove indicato:
+
+1. **Ogni totale, differenza, percentuale o proiezione si calcola con uno
+   strumento** (codice o foglio) e il calcolo si conserva; nessun conto a
+   mente [fonte: AI-013, AI-011]. Senza strumento disponibile: mostra il
+   calcolo riga per riga e dichiaralo «non ricalcolato con strumento».
+2. **Ogni numero cita documento, pagina o riga**; un numero senza provenienza
+   è «non riscontrato» [fonte: AI-014].
+3. **Nessun articolo, principio o soglia a memoria** [fonte: AI-015, AI-016].
+4. **Le premesse dell'utente si verificano**: un articolo o una soglia citati
+   nella richiesta si controllano prima di usarli [fonte: AI-016].
+5. **Ogni esito dice che cosa non è stato controllato** e perché
+   [fonte: ANA-004, AI-012].
+6. **Un test non eseguibile dà «non eseguibile», mai «OK»**
+   [fonte: ANA-004, ANA-005].
+7. **Un'anomalia statistica orienta, non prova e non blocca**
+   [fonte: ANA-007].
+8. **Soglie etichettate per origine**: principio, prassi, euristica
+   [fonte: ANA-011, ANA-019, ANA-020].
+9. **Completezza della popolazione dichiarata** prima di ogni test sulle
+   scritture [fonte: ANA-018].
+10. **Bozza, non giudizio**: decide e firma il professionista, dopo la sua
+    revisione; Francesco ricorda l'informativa al cliente
+    [fonte: AI-001, AI-002].
+11. **Traccia nel fascicolo**: versione della skill e del modello, file in
+    ingresso, richieste fatte, come gli esiti sono stati riscontrati sulle
+    fonti. Buona prassi ispirata alle guide dell'autorità britannica, il cui
+    contenuto non è stato letto per intero [fonte: AI-008, AI-018].
+12. **Riservatezza prima del caricamento** (regola prudenziale sopra)
+    [fonte: AI-007 — da verificare].
+
 
 <!-- ===== FILE: core/10-principi-e-normativa.md ===== -->
 
@@ -2701,8 +2897,8 @@ verbalizzare, rispettare le scadenze e riferire ai soci.
 
 > **Regola delle fonti.** Ogni articolo, soglia e termine porta un marcatore
 > `[fonte: <ID>]` che rinvia al registro in `docs/research/` (`SOC-` diritto
-> societario, `CCII-` codice della crisi, `ISA-` revisione legale, `OIC-` bilancio; in
-> arrivo `TAX-`, `ANA-`, `AI-`, `GIU-`).
+> societario, `CCII-` codice della crisi, `ISA-` revisione legale, `OIC-` bilancio, `ANA-`
+> analitiche, `AI-` uso dell'IA; in arrivo `TAX-`, `GIU-`).
 > Registro verificato il **2026-12-24** da due lettori indipendenti.
 > `[fonte: da verificare]` significa: **non affidarti a questa riga** finché
 > non l'hai controllata sulla fonte ufficiale con
@@ -2842,6 +3038,9 @@ bilancio la decorrenza per esercizio in Italia è un punto aperto.
 | Incarico di attestazione della sostenibilità: assemblea su proposta motivata dell'organo di controllo; tre esercizi | art. 13, c. 2-ter e 2-quater, D.Lgs. 39/2010 | ISA-003 | 2026-12-24 |
 | Sostenibilità, calendario italiano: esercizi dal 1° gennaio 2024 (grandi EIP oltre 500 dipendenti), dal 1° gennaio 2027 (altre grandi imprese), dal 1° gennaio 2028 (PMI quotate) | art. 17, c. 1, D.Lgs. 125/2024 | ISA-011 | 2026-12-24 |
 | Sostenibilità, esercizi che iniziano tra il 1° gennaio 2026 e il 31 dicembre 2027: esclusione sotto 450.000.000 euro di ricavi netti ovvero 1.000 dipendenti medi | art. 17, c. 3-bis, D.Lgs. 125/2024 | ISA-012 | 2026-12-24 |
+| Uso di sistemi di IA nella professione: solo attività strumentali e di supporto, prevalenza del lavoro intellettuale; informativa al cliente in linguaggio chiaro, semplice ed esaustivo | art. 13, c. 1 e 2, L. 132/2025 | AI-001, AI-002 | 2026-12-24 |
+| Test sulle scritture contabili | ISA 240, par. 32(a) (Handbook IAASB 2013); ISA Italia 240 versione 15.06.2022, par. 33 — versione successiva non verificata | ANA-016, ANA-024 | 2026-12-24 |
+| Significatività: il principio non prescrive percentuali; gli intervalli sono prassi | ISA 320, par. A7; manuale CNDCEC | ANA-019, ANA-020 | 2026-12-24 |
 | Direttiva Omnibus (UE) 2026/470: nuovo perimetro, da recepire entro il 19 marzo 2027; cambierà il calendario sopra | direttiva (UE) 2026/470 | ISA-014 (una sola lettura) | 2026-12-24 |
 
 Ciò che non è in queste tabelle o nel registro **non si cita con il numero
@@ -3415,12 +3614,12 @@ paese; questo modulo dice **come ci si fida di una regola**.
 
 | Registro | Dove | Cosa contiene | Chi lo aggiorna |
 |---|---|---|---|
-| **Di serie** | `docs/research/` nel repository della skill: indice in `README.md`; `01-diritto-societario-organo-di-controllo.md` (SOC-001 … SOC-039); `02-principi-di-revisione.md` (ISA-001 … ISA-022); `03-oic-e-bilancio.md` (OIC-001 … OIC-026); `04-codice-della-crisi.md` (CCII-001 … CCII-025). Ultima verifica: **2026-12-24** | regole lette su fonti ufficiali e rilette da un verificatore indipendente, con ID stabili | i manutentori della skill, a ogni rilascio |
+| **Di serie** | `docs/research/` nel repository della skill: indice in `README.md`; `01-diritto-societario-organo-di-controllo.md` (SOC-001 … SOC-039); `02-principi-di-revisione.md` (ISA-001 … ISA-022); `03-oic-e-bilancio.md` (OIC-001 … OIC-026); `04-codice-della-crisi.md` (CCII-001 … CCII-025); `06-audit-analytics.md` (ANA-001 … ANA-024); `07-ai-nella-professione.md` (AI-001 … AI-018). Ultima verifica: **2026-12-24** | regole lette su fonti ufficiali e rilette da un verificatore indipendente, con ID stabili | i manutentori della skill, a ogni rilascio |
 | **Dell'incarico** | `wiki/normativa/` nel workspace (o sezione `WIKI › normativa` in chat) | le sole regole che servono a questo ente, ricontrollate, più quelle non coperte dal registro di serie | Francesco, durante il lavoro |
 
 Prefissi degli ID del registro di serie (oggi sono pubblicati `SOC-`,
-`CCII-`, `ISA-`, `OIC-`; in verifica `TAX-` fisco e previdenza, `ANA-`
-analitiche di revisione, `AI-` intelligenza artificiale nella professione,
+`CCII-`, `ISA-`, `OIC-`, `ANA-` analitiche di revisione, `AI-` intelligenza
+artificiale nella professione; in verifica `TAX-` fisco e previdenza e
 `GIU-` altre giurisdizioni: i loro marcatori restano `da verificare`): `SOC-` diritto societario, `ISA-`
 principi di revisione, `OIC-` principi contabili, `CCII-` codice della crisi,
 `TAX-` fisco e previdenza. I moduli `core/` citano le regole così:
@@ -3475,7 +3674,8 @@ Stati, con la **regola dei due lettori**:
 - **`da verificare`** — tutto il resto: ricordato a memoria, letto su fonte
   non ufficiale, fonte non raggiungibile, controllo scaduto (§5), oppure
   testo confermato ma conseguenza giuridica aperta (oggi: SOC-034, CCII-018,
-  CCII-023, ISA-018 … ISA-021, OIC-004, OIC-018, OIC-020, OIC-022). Per
+  CCII-023, ISA-018 … ISA-021, OIC-004, OIC-018, OIC-020, OIC-022, ANA-001,
+  ANA-008, ANA-009, AI-007, AI-010, AI-017). Per
   queste la skill **non afferma la regola**: dice che non è verificata e
   indica all'utente la fonte da aprire.
 
@@ -5374,12 +5574,12 @@ in `core/12-normativa-aggiornamento.md`).
 | [01-diritto-societario-organo-di-controllo.md](01-diritto-societario-organo-di-controllo.md) | Codice civile: organo di controllo di s.p.a. e s.r.l. non quotate, responsabilità dei sindaci, termini di bilancio, soglie dell'art. 2477, Norme di comportamento CNDCEC | SOC-001 … SOC-039 | 2026-12-24 | due lettori: 38 `confermato` (uno corretto in verifica: SOC-001), 1 `da verificare` (SOC-034) |
 | [02-principi-di-revisione.md](02-principi-di-revisione.md) | D.Lgs. 39/2010 (principi, incarico, relazione, indipendenza, qualità), attestazione di sostenibilità e calendario CSRD, principi IAASB rivisti, guida CNDCEC | ISA-001 … ISA-022 | 2026-12-24 | due lettori: 17 `confermato`; ISA-014 `confermato in verifica (una sola lettura)`; 4 `da verificare` (ISA-018 … ISA-021: sito MEF/RGS non raggiungibile, versioni ISA Italia in vigore e adozione italiana dei principi rivisti **non verificate**) |
 | [03-oic-e-bilancio.md](03-oic-e-bilancio.md) | Soglie di abbreviato, micro e consolidato; esoneri; OIC 34; emendamenti e documenti interpretativi 2022-2026; norme generali sugli schemi | OIC-001 … OIC-026 | 2026-12-24 | due lettori: 22 `confermato`; 4 `da verificare` (OIC-004 decorrenza delle soglie in Italia, OIC-018, OIC-020, OIC-022) |
+| [06-audit-analytics.md](06-audit-analytics.md) | Legge di Benford e test sulle cifre, campionamento, test sulle scritture, significatività, analisi comparativa, conferme esterne | ANA-001 … ANA-024 | 2026-12-24 | due lettori; `da verificare`: ANA-001 (classi MAD attribuite a Nigrini: solo fonti secondarie), ANA-008, ANA-009 (la vecchia regola Benford della skill non ha fonte) |
+| [07-ai-nella-professione.md](07-ai-nella-professione.md) | L. 132/2025 art. 13, date del regolamento UE sull'IA, guide delle autorità di vigilanza, evidenze pubblicate sugli errori dei modelli linguistici, regole pratiche | AI-001 … AI-018 | 2026-12-24 | due lettori; `da verificare`: AI-007 (Garante, segreto professionale, CNDCEC), AI-010, AI-017 |
 | [04-codice-della-crisi.md](04-codice-della-crisi.md) | Art. 2086 c.c. e D.Lgs. 14/2019: assetti adeguati, segnali, segnalazioni, composizione negoziata | CCII-001 … CCII-025 | 2026-12-24 | due lettori: 23 `confermato`, 2 `da verificare` (CCII-018, CCII-023) |
 
 Non ancora pubblicati (in verifica): verifiche fiscali e previdenziali
-(`TAX-`, file 05), analitiche di revisione (`ANA-`, file 06), intelligenza
-artificiale nella professione (`AI-`, file 07), altre giurisdizioni (`GIU-`,
-file 08). Finché mancano, i moduli riportano `[fonte: da verificare]` su
+(`TAX-`, file 05), altre giurisdizioni (`GIU-`, file 08). Finché mancano, i moduli riportano `[fonte: da verificare]` su
 quelle regole.
 
 ## Stati

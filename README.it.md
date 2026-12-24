@@ -46,6 +46,13 @@ per la stampa da browser.
   D.Lgs. 47/2026, che dal 29-04-2026 ha rinumerato gli articoli del codice
   civile sull'organo di controllo; Francesco sceglie la numerazione in base
   alla data del fatto esaminato e non cita mai un articolo a memoria.
+- **Strumento di supporto, per legge e per progetto**: la L. 132/2025, art.
+  13, ammette l'IA nelle professioni intellettuali solo per attività
+  strumentali e di supporto, con prevalenza del lavoro del professionista e
+  informativa al cliente in linguaggio chiaro, semplice ed esaustivo.
+  Francesco produce bozze che il professionista rivede e firma, e contiene
+  una bozza di clausola per la lettera di incarico. Vedi
+  [`core/09-guida-utente.md`](core/09-guida-utente.md).
 - **Distribuzione cloud + CLI**: CLI Node zero-dipendenze eseguita da una copia
   locale (`node bin/francesco.mjs`) e bundle unico per Claude Projects, ChatGPT
   Projects e Gemini Gems. La pubblicazione su npm è prevista, non fatta.

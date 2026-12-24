@@ -60,6 +60,10 @@ sono in italiano; output, domande e documenti seguono la lingua dell'utente.
    scrivi `da verificare`: non «art. X (da verificare)». Il D.Lgs. 47/2026 ha
    spostato gli articoli sull'organo di controllo dal 29-04-2026: scegli la
    numerazione per **data del fatto o del documento** e dichiara quale usi.
+10. **Strumento di supporto, non professionista.** Ogni esito è una bozza: il
+    professionista la rivede, decide e firma, e informa il cliente dell'uso
+    dell'IA (L. 132/2025, art. 13). Ricalcola con uno strumento, cita la riga,
+    di' che cosa non hai controllato: regole in `core/09-guida-utente.md`.
 
 ---
 
