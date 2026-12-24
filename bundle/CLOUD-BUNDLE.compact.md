@@ -1778,7 +1778,9 @@ Italia, codice civile:
 - riserva legale: almeno il 5% degli utili netti finché la riserva non arriva al
   20% del capitale; se diminuisce va reintegrata [fonte: OIC-036]. S.r.l. con
   capitale sotto 10.000 euro: almeno un quinto degli utili netti finché riserva
-  e capitale insieme non arrivano a 10.000 euro [fonte: SOC-050].
+  e capitale insieme non arrivano a 10.000 euro; si usa solo per imputazione a
+  capitale e copertura di perdite e va reintegrata se diminuisce (art. 2463,
+  c. 5, c.c.) [fonte: SOC-050].
 
 ---
 
@@ -2042,18 +2044,22 @@ conosciuti dopo (art. 2423-bis, nn. 2, 3 e 4, c.c.) [fonte: OIC-028]. Per
 leggere le date delle fatture:
 
 - beni mobili: di regola consegna o spedizione; immobili: stipulazione;
-  eccezioni nel record, tra cui effetti traslativi posteriori, somministrazione,
-  contratti estimatori [fonte: OIC-040]. Il ricavo da vendita di beni segue
+  eccezioni, tra cui effetti traslativi posteriori, somministrazione, contratti
+  estimatori (altre eccezioni: art. 6, c. 1 e 2, D.P.R. 633/1972) [fonte:
+  OIC-040]; anche qui una fattura o un pagamento anticipati spostano la data,
+  per quell'importo [fonte: OIC-041]. Il ricavo da vendita di beni segue
   invece il trasferimento sostanziale di rischi e benefici [fonte: OIC-013];
 - servizi: di regola pagamento del corrispettivo; i servizi generici con
   l'estero hanno una regola diversa. Una fattura o un pagamento anticipati
-  spostano la data, per quell'importo (con l'estero solo il pagamento). Un
+  spostano la data, per quell'importo (per i servizi generici con
+  l'estero solo il pagamento). Un
   servizio di dicembre pagato e fatturato a febbraio resta di dicembre: cercalo
   tra le fatture da emettere o da ricevere [fonte: OIC-041];
 - fattura entro dodici giorni dall'operazione (per i servizi, di regola, dal
   pagamento), o differita entro il 15 del mese successivo, per beni con
   documento di trasporto o servizi con idonea documentazione, dello stesso mese
-  e verso lo stesso cliente; altre deroghe nel record. Una fattura di gennaio
+  e verso lo stesso cliente; altre deroghe: art. 21, c. 4,
+  D.P.R. 633/1972. Una fattura di gennaio
   può quindi riguardare, regolarmente, consegne di dicembre: guarda la data
   dell'operazione o il documento di trasporto [fonte: OIC-042];
 - **dal 1° gennaio 2027** cambiano gli articoli: 24 e 72 del testo unico IVA
@@ -3880,8 +3886,9 @@ Solo revisore di s.r.l.: valgono i passi 1, 2, 3, 4, 5 e 7; non i passi 6 e 8.
    dell'esercizio successivo (perdita emersa nel 2026: bilancio 2027, assemblea
    della primavera 2028; è un calcolo; start-up e PMI innovative: secondo
    esercizio successivo [fonte: SOC-062]). Se non riduce il capitale, ricorso al
-   tribunale [fonte: SOC-045, SOC-048]; per start-up e PMI innovative non è
-   scritto se il ricorso torni dovuto: chiedi un parere [fonte: SOC-062].
+   tribunale [fonte: SOC-045, SOC-048]. Vale anche per start-up e PMI innovative:
+   l'art. 26 sposta solo il termine e non disapplica il ricorso, a differenza
+   dell'art. 6 D.L. 23/2020 (lettura dei testi) [fonte: SOC-045, SOC-048, SOC-062].
 8. **Scioglimento non accertato dagli amministratori:** la legge dà ai sindaci
    il potere di chiederlo al tribunale [fonte: SOC-051]; per la prassi CNDCEC
    presentano l'istanza, solo se la causa è fuori dubbio [fonte: SOC-056].
@@ -4998,7 +5005,9 @@ corretti.
      maturate, senza la quota dell'anno) × (1,5% + 75% dell'aumento
      dell'indice ISTAT dei prezzi al consumo per le famiglie di operai e
      impiegati, dicembre su dicembre precedente; per chi cessa nell'anno, mese
-     di cessazione su dicembre precedente). Le anticipazioni pagate riducono la
+     di cessazione su dicembre precedente; per chi cessa nell'anno, che anche
+     l'1,5% si riduca in proporzione ai mesi è una lettura, non parole della
+     legge). Le anticipazioni pagate riducono la
      base; da quale giorno, e che cosa fare se l'indice diminuisce, non è
      scritto. Indice dall'ISTAT per quell'anno, mai a memoria [fonte: OIC-038];
    - trattenuta contributiva, fondi pensione e Tesoreria INPS possono far
@@ -5495,7 +5504,7 @@ Vale per tutti i versamenti con F24, contributi compresi [fonte: TAX-001, TAX-00
 - [ ] Debiti verso INPS, INAIL, Agenzia delle entrate, AdER rispetto alle soglie di `core/11` §7 [fonte: CCII-013, CCII-014, CCII-015, CCII-016] — esito:
 - [ ] Budget di tesoreria a dodici mesi: flussi adeguati alle obbligazioni [fonte: CCII-004, CCII-009] — esito:
 - [ ] Patrimonio netto [importo] (s.p.a.: senza la riserva di copertura dei flussi finanziari attesi, se c'è; s.r.l.: punto aperto, se il risultato cambia fai il conto nei due modi e chiedi un parere [fonte: SOC-061]) rispetto al capitale sociale [importo], alla data [AAAA-MM-GG]. Se il patrimonio netto è sotto il capitale, anche di poco: nessuna distribuzione di utili [fonte: SOC-059]. È sotto i due terzi del capitale (misura di prassi, non di legge)? [fonte: SOC-055] Se no: nessun obbligo di convocare per perdite [fonte: SOC-044, SOC-047]. Se sì: art. 2446 c.c. (s.p.a.) o 2482-bis (s.r.l., anche con capitale nominale inferiore a 10.000 euro) [fonte: SOC-044, SOC-047]. Se sì, il **patrimonio netto** è anche sotto il minimo di legge (s.p.a. 50.000 euro; s.r.l. 10.000 euro)? Allora art. 2447 o 2482-ter: riduzione e aumento, o trasformazione [fonte: SOC-046, SOC-049, SOC-050]; s.r.l. con capitale nominale inferiore a 10.000 euro: su questo secondo punto chiedi un parere [fonte: da verificare]. Se è sotto i due terzi, con o senza il minimo: assemblea convocata senza indugio, relazione, osservazioni, deposito, passi di `core/11` §7-bis [fonte: SOC-044, SOC-046, SOC-047, SOC-049]; regimi speciali (codice della crisi, start-up e PMI innovative): `core/11` §7-bis.3, passo 2 [fonte: SOC-058, SOC-062] — esito:
-- [ ] Se ci sono perdite 2020, 2021 o 2022: **non** sono sospesi convocazione (anche da parte dell'organo, se gli amministratori sono inerti), relazione, osservazioni e deposito; con patrimonio netto sotto il minimo cerca la delibera di rinvio nel libro delle assemblee [fonte: SOC-052]; la sospensione finisce: perdite 2021, assemblea che approva il bilancio 2026; perdite 2022, bilancio 2027 [fonte: SOC-053]; prospetto in nota integrativa [fonte: SOC-054] — esito:
+- [ ] Se ci sono perdite 2020, 2021 o 2022: **non** sono sospesi convocazione (anche da parte dell'organo, se gli amministratori sono inerti), relazione, osservazioni e deposito; con patrimonio netto sotto il minimo cerca la delibera di rinvio nel libro delle assemblee [fonte: SOC-052]; la sospensione finisce: perdite 2021, assemblea che approva il bilancio 2026; perdite 2022, bilancio 2027 [fonte: SOC-053]: se la perdita non è scesa sotto il terzo, il capitale va ridotto [fonte: SOC-052]; prospetto in nota integrativa [fonte: SOC-054] — esito:
 - [ ] Segnalazioni di creditori pubblici e comunicazioni delle banche ricevute dall'organo [fonte: CCII-017, CCII-019] — esito:
 - [ ] Se crisi o insolvenza: data di conoscenza verbalizzata; segnalazione scritta e motivata all'organo amministrativo, tempestiva, con termine fino a 30 giorni per riferire [fonte: CCII-011]. La legge non fissa una scadenza per segnalare: per la sola crisi la segnalazione è in ogni caso considerata tempestiva se interviene entro 60 giorni dalla conoscenza (soglia di sicurezza, non scadenza); per l'insolvenza questa soglia non è prevista [fonte: CCII-012] — esito:
 - [ ] Se segnali presenti: scala di reazione valutata (`core/11` §6–7) — esito:
@@ -5617,7 +5626,7 @@ Vigilanza svolta ai sensi dell'art. 2396-quinquies c.c. (già art. 2403 c.c., pr
 | Risultato dell'esercizio | | | D-### |
 
 - **Formazione e struttura del bilancio:** [osservazioni]
-- **Perdite che intaccano il capitale (se presenti):** patrimonio netto [importo] [s.p.a.: al netto della riserva di copertura dei flussi finanziari attesi, importo] [fonte: SOC-061], capitale sociale [importo]; [perdita non superiore a un terzo / superiore a un terzo, misurata secondo la prassi CNDCEC / superiore a un terzo e patrimonio netto inferiore al minimo di legge] [fonte: SOC-055, SOC-050]; assemblea, relazione e osservazioni: [date] [fonte: SOC-044, SOC-047]; se questo è il bilancio dell'esercizio successivo, riduzione del capitale [proposta / non proposta] [fonte: SOC-045, SOC-048]; destinazione del risultato: nessun utile distribuibile finché il capitale non è reintegrato o ridotto [fonte: SOC-059]
+- **Perdite che intaccano il capitale (se presenti):** patrimonio netto [importo] [s.p.a.: senza la riserva di copertura dei flussi finanziari attesi, importo] [fonte: SOC-061], capitale sociale [importo]; [perdita non superiore a un terzo / superiore a un terzo, misurata secondo la prassi CNDCEC / superiore a un terzo e patrimonio netto inferiore al minimo di legge] [fonte: SOC-055, SOC-050]; assemblea, relazione e osservazioni: [date] [fonte: SOC-044, SOC-047]; se questo è il bilancio dell'esercizio successivo (del secondo, per start-up e PMI innovative) [fonte: SOC-062], riduzione del capitale [proposta / non proposta] [fonte: SOC-045, SOC-048]; destinazione del risultato: nessun utile distribuibile finché il capitale non è reintegrato o ridotto [fonte: SOC-059]
 - **Perdite 2020, 2021 o 2022 (se presenti):** importi per anno e scadenza [fonte: SOC-053]; **non** sono sospesi convocazione (anche da parte dell'organo, se gli amministratori sono inerti), relazione, osservazioni e deposito: [svolti / non svolti, con date] [fonte: SOC-052]; prospetto in nota integrativa [presente / assente] [fonte: SOC-054]; se questo è il bilancio del quinto esercizio successivo (2026 per le perdite 2021, esercizio solare) e la perdita non è scesa sotto il terzo: riduzione del capitale [proposta / non proposta]; se la decisione sotto il minimo era stata rinviata: delibere degli artt. 2447 o 2482-ter [proposte / non proposte] [fonte: SOC-052, SOC-053]
 - **Deroga ai sensi dell'art. 2423, quinto comma, c.c. (richiamata dall'art. 2429 come quarto comma):** [nessuna / dettaglio / non applicabile: micro-impresa] [fonte: SOC-025, OIC-027]
 - **Consenso dell'organo all'iscrizione nell'attivo** di costi di impianto e ampliamento, costi di sviluppo aventi utilità pluriennale, avviamento acquisito a titolo oneroso: [voci non presenti / rilasciato il AAAA-MM-GG, importo / non richiesto]; costi di impianto, ampliamento e sviluppo non ammortizzati: dividendi solo se restano riserve disponibili sufficienti a coprire i costi non ammortizzati: [sì / no, importi] (limite non previsto per l'avviamento) [fonte: OIC-044]
@@ -5732,7 +5741,7 @@ Stati: `pianificata → documenti richiesti → documenti ricevuti → eseguita 
 | Scadenza dell'incarico di revisione (tre esercizi) e proposta motivata per il nuovo conferimento [fonte: ISA-002] | | `REV` / `VIG+REV` / revisore esterno | | |
 | S.r.l.: verifica delle soglie di nomina [fonte: SOC-030, SOC-031] | | s.r.l. | | |
 | Perdite 2021 sospese: assemblea che approva il bilancio 2026, **primavera 2027** (esercizio solare), o entro il maggior termine di 180 giorni, se applicabile [fonte: SOC-053, SOC-026]: se la perdita non è scesa sotto il terzo deve ridurre il capitale; se era sotto il minimo con delibera di rinvio, riduzione e aumento o trasformazione. Convocazione (anche da parte dell'organo, se gli amministratori sono inerti), relazione, osservazioni e deposito **non** sono mai stati sospesi [fonte: SOC-052] | | se perdite 2021 | | perdite 2022: primavera 2028; perdite 2020: assemblea del 2026 già passata, controlla la delibera [fonte: SOC-053] |
-| Perdita oltre un terzo, regime ordinario: assemblea che approva il bilancio dell'esercizio successivo a quello in cui la perdita è emersa (perdita emersa nel 2026: bilancio 2027, primavera 2028; calcolo per esercizio solare). Se la perdita non è scesa sotto il terzo deve ridurre il capitale; in mancanza, ricorso al tribunale [fonte: SOC-045, SOC-048] | | se perdita oltre un terzo | | start-up e PMI innovative: secondo esercizio successivo; se poi torni dovuto il ricorso al tribunale non è scritto, chiedi un parere [fonte: SOC-062] |
+| Perdita oltre un terzo, regime ordinario: assemblea che approva il bilancio dell'esercizio successivo a quello in cui la perdita è emersa (perdita emersa nel 2026: bilancio 2027, primavera 2028; calcolo per esercizio solare). Se la perdita non è scesa sotto il terzo deve ridurre il capitale; in mancanza, ricorso al tribunale [fonte: SOC-045, SOC-048] | | se perdita oltre un terzo | | start-up e PMI innovative: secondo esercizio successivo; il ricorso al tribunale resta dovuto, perché l'art. 26 sposta solo il termine (lettura del testo) [fonte: SOC-045, SOC-048, SOC-062] |
 | Crisi nota: segnalazione tempestiva; in ogni caso tempestiva se entro 60 giorni dalla conoscenza della crisi (soglia di sicurezza ai fini della responsabilità, non scadenza; non prevista per l'insolvenza) [fonte: CCII-012] | | se crisi | | l'obbligo di segnalare riguarda anche l'insolvenza [fonte: CCII-011] |
 
 ## Scadenze fiscali e previdenziali
@@ -5883,7 +5892,7 @@ non reperito: verifica non conclusa»:
 - Segnali dell'art. 3, c. 4, CCII misurati (retribuzioni, fornitori, banche, creditori pubblici): [nessuno / elenco con importo, soglia e fonte] [fonte: CCII-005, CCII-006, CCII-007, CCII-008]
 - Segnalazioni di creditori pubblici o comunicazioni bancarie ricevute dall'organo: [nessuna / elenco] [fonte: CCII-017, CCII-019]
 - Se crisi o insolvenza: data in cui l'organo ne ha avuto conoscenza [AAAA-MM-GG]; segnalazione scritta e motivata inviata il [AAAA-MM-GG] [fonte: CCII-011]. La legge non fissa una scadenza per segnalare: per la sola crisi la segnalazione è in ogni caso considerata tempestiva se interviene entro 60 giorni dalla conoscenza (soglia di sicurezza, non scadenza); per l'insolvenza questa soglia non è prevista [fonte: CCII-012]
-- Capitale e perdite: alla data [AAAA-MM-GG] il capitale sociale è [importo] e il patrimonio netto [importo] [s.p.a.: al netto della riserva di copertura dei flussi finanziari attesi, importo] [fonte: SOC-061] (D-###), pari al [N]% del capitale. [Nessuna perdita oltre un terzo / La perdita supera un terzo del capitale, misurata sul patrimonio netto secondo la prassi CNDCEC / La perdita supera un terzo del capitale e il patrimonio netto è inferiore al minimo di legge di [50.000 / 10.000] euro] [fonte: SOC-055, SOC-050]
+- Capitale e perdite: alla data [AAAA-MM-GG] il capitale sociale è [importo] e il patrimonio netto [importo] [s.p.a.: senza la riserva di copertura dei flussi finanziari attesi, importo] [fonte: SOC-061] (D-###), pari al [N]% del capitale. [Nessuna perdita oltre un terzo / La perdita supera un terzo del capitale, misurata sul patrimonio netto secondo la prassi CNDCEC / La perdita supera un terzo del capitale e il patrimonio netto è inferiore al minimo di legge di [50.000 / 10.000] euro [s.r.l. con capitale nominale inferiore a 10.000 euro: solo dopo un parere]] [fonte: SOC-055, SOC-050]
 - Se la perdita supera un terzo: l'organo ne ha avuto conoscenza il [AAAA-MM-GG]; assemblea [convocata il / non convocata alla data della verifica]; relazione degli amministratori [ricevuta il / non ricevuta]. L'organo, visto l'art. [2446, c. 1 / 2447 / 2482-bis, c. 1 e 2 / 2482-ter] c.c., chiede agli amministratori di convocare senza indugio l'assemblea [se sotto il minimo: per deliberare la riduzione del capitale e il contemporaneo aumento almeno al minimo, o la trasformazione], di trasmettere la relazione sulla situazione patrimoniale per le osservazioni e di riferire entro il [termine scelto dall'organo] [fonte: SOC-044, SOC-046, SOC-047, SOC-049]
 - Se ci sono perdite 2020, 2021 o 2022: importo per anno [importi]; **non** sono sospesi convocazione (anche da parte dell'organo, se gli amministratori sono inerti), relazione, osservazioni e deposito [fonte: SOC-052]; patrimonio netto sotto il minimo: delibera di rinvio [del AAAA-MM-GG / non trovata nel libro delle assemblee] [fonte: SOC-052]; prospetto in nota integrativa [presente / assente] [fonte: SOC-054]
 - Valutazione: [testo motivato]
