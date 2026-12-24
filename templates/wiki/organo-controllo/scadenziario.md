@@ -74,6 +74,7 @@ Stati: `pianificata → documenti richiesti → documenti ricevuti → eseguita 
 | Scadenza del mandato (assemblea sul bilancio del terzo esercizio) [fonte: SOC-013] | | sempre | | |
 | Scadenza dell'incarico di revisione (tre esercizi) e proposta motivata per il nuovo conferimento [fonte: ISA-002] | | `REV` / `VIG+REV` / revisore esterno | | |
 | S.r.l.: verifica delle soglie di nomina [fonte: SOC-030, SOC-031] | | s.r.l. | | |
+| Perdite 2021 sospese: assemblea che approva il bilancio 2026, **primavera 2027** (esercizio solare) [fonte: SOC-053]: se la perdita non è scesa sotto il terzo deve ridurre il capitale; se era sotto il minimo con delibera di rinvio, riduzione e aumento o trasformazione. Fino ad allora **non** sono sospesi convocazione, relazione, osservazioni e deposito [fonte: SOC-052] | | se perdite 2021 | | perdite 2022: primavera 2028; perdite 2020: assemblea del 2026 già passata, controlla la delibera [fonte: SOC-053] |
 | Crisi nota: segnalazione tempestiva; in ogni caso tempestiva se entro 60 giorni dalla conoscenza della crisi (soglia di sicurezza ai fini della responsabilità, non scadenza; non prevista per l'insolvenza) [fonte: CCII-012] | | se crisi | | l'obbligo di segnalare riguarda anche l'insolvenza [fonte: CCII-011] |
 
 ## Scadenze fiscali e previdenziali

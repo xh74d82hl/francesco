@@ -113,6 +113,9 @@ non reperito: verifica non conclusa»:
 - Segnali dell'art. 3, c. 4, CCII misurati (retribuzioni, fornitori, banche, creditori pubblici): [nessuno / elenco con importo, soglia e fonte] [fonte: CCII-005, CCII-006, CCII-007, CCII-008]
 - Segnalazioni di creditori pubblici o comunicazioni bancarie ricevute dall'organo: [nessuna / elenco] [fonte: CCII-017, CCII-019]
 - Se crisi o insolvenza: data in cui l'organo ne ha avuto conoscenza [AAAA-MM-GG]; segnalazione scritta e motivata inviata il [AAAA-MM-GG] [fonte: CCII-011]. La legge non fissa una scadenza per segnalare: per la sola crisi la segnalazione è in ogni caso considerata tempestiva se interviene entro 60 giorni dalla conoscenza (soglia di sicurezza, non scadenza); per l'insolvenza questa soglia non è prevista [fonte: CCII-012]
+- Capitale e perdite: alla data [AAAA-MM-GG] il capitale sociale è [importo] e il patrimonio netto [importo] (D-###), pari al [N]% del capitale. [Nessuna perdita oltre un terzo / La perdita supera un terzo del capitale, misurata sul patrimonio netto secondo la prassi CNDCEC] [fonte: SOC-055]
+- Se la perdita supera un terzo: l'organo ne ha avuto conoscenza il [AAAA-MM-GG]; assemblea [convocata il / non convocata alla data della verifica]; relazione degli amministratori [ricevuta il / non ricevuta]. L'organo chiede agli amministratori di convocare senza indugio l'assemblea, di trasmettere la relazione sulla situazione patrimoniale per le osservazioni e di riferire entro il [termine scelto dall'organo] [fonte: SOC-044, SOC-046, SOC-047, SOC-049]
+- Se ci sono perdite 2020, 2021 o 2022: importo per anno [importi]; **non** sono sospesi convocazione, relazione, osservazioni e deposito [fonte: SOC-052]; capitale sotto il minimo: delibera di rinvio [del AAAA-MM-GG / non trovata nel libro delle assemblee] [fonte: SOC-052]; prospetto in nota integrativa [presente / assente] [fonte: SOC-054]
 - Valutazione: [testo motivato]
 
 ### G. Follow-up dei rilievi precedenti

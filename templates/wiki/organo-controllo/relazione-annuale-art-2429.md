@@ -91,6 +91,8 @@ Vigilanza svolta ai sensi dell'art. 2396-quinquies c.c. (già art. 2403 c.c., pr
 | Risultato dell'esercizio | | | D-### |
 
 - **Formazione e struttura del bilancio:** [osservazioni]
+- **Perdite che intaccano il capitale (se presenti):** patrimonio netto [importo], capitale sociale [importo]; [perdita non superiore a un terzo / superiore a un terzo, misurata secondo la prassi CNDCEC] [fonte: SOC-055]; assemblea, relazione e osservazioni: [date] [fonte: SOC-044, SOC-047]; se questo è il bilancio dell'esercizio successivo, riduzione del capitale [proposta / non proposta] [fonte: SOC-045, SOC-048]; destinazione del risultato: nessun utile distribuibile finché il capitale non è reintegrato o ridotto [fonte: SOC-059]
+- **Perdite 2020, 2021 o 2022 (se presenti):** importi per anno e scadenza [fonte: SOC-053]; **non** sono sospesi convocazione, relazione, osservazioni e deposito: [svolti / non svolti, con date] [fonte: SOC-052]; prospetto in nota integrativa [presente / assente] [fonte: SOC-054]
 - **Deroga dell'art. 2423, quarto comma, c.c.:** [nessuna / dettaglio] [fonte: SOC-025]
 - **Consensi dell'organo all'iscrizione di voci dell'attivo:** [non richiesti / dettaglio] [fonte: da verificare]
 - **Relazione del revisore (solo `VIG`):** emessa il [AAAA-MM-GG], giudizio [tipo]; rilievi: [testo]
