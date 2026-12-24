@@ -115,7 +115,7 @@ Then tell the agent:
 ### 2. Cloud (Claude Projects/Skills, ChatGPT Projects, Gemini Gems)
 
 The bundles are already committed: upload
-[`bundle/CLOUD-BUNDLE.md`](bundle/CLOUD-BUNDLE.md) or the slightly smaller (about 5% today: it only drops the HTML templates)
+[`bundle/CLOUD-BUNDLE.md`](bundle/CLOUD-BUNDLE.md) or the slightly smaller (about 4% today: it only drops the HTML templates)
 [`bundle/CLOUD-BUNDLE.compact.md`](bundle/CLOUD-BUNDLE.compact.md). To
 regenerate them from a local copy:
 
@@ -126,7 +126,7 @@ node bin/francesco.mjs bundle --compact --out francesco-cloud-compact.md
 ```
 
 Upload the bundle as a knowledge file of the project or gem. It is about
-260 kB; the size limits of the single services have not been tested. Then
+285 kB; the size limits of the single services have not been tested. Then
 write:
 
 > "Francesco, we need to audit Entity X for 2025. Here are the documents."
