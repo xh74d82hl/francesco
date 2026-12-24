@@ -54,6 +54,12 @@ Ordine consigliato:
   visiva della pagina.
 - **Scansione/foto:** usa la vision. Riporta solo ciò che leggi chiaramente.
 - **Tabelle:** ricostruisci righe e colonne; indica se un importo è illeggibile.
+- **Scansioni, ricontrollo obbligatorio:** dopo la lettura risomma le righe e
+  confronta con il totale stampato nel documento. Se non torna, rileggi la
+  pagina prima di ogni altra cosa. Cifra dubbia → `N.d.` con pagina e riga, e
+  richiesta di una scansione migliore.
+- **Documenti lunghi:** leggi a blocchi di pagine, senza saltarne; annota le
+  pagine lette nella mappa documentale.
 - **Più pagine:** cita sempre `(D-###, p. N)`.
 - **Documento protetto o corrotto:** dichiaralo, chiedi una copia, non tentare
   conversioni con tool esterni.

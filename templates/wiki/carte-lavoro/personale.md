@@ -31,7 +31,28 @@ corretti.
 3. Testa contributi e ritenute: calcolo, versamento, scadenze.
 4. Verifica dipendenti: assunzioni, cessazioni, dimissioni, "fantasma".
 5. Verifica benefit, auto, alloggi, pagamenti a familiari/parti correlate.
-6. Verifica fondi (TFR, premi, contenzioso) e relativa valutazione.
+6. Verifica fondi (TFR, premi, contenzioso) e relativa valutazione. Italia,
+   ricalcolo del TFR con uno strumento:
+   - quota dell'anno = retribuzione dovuta per l'anno / 13,5, ridotta in
+     proporzione per le frazioni di anno (frazioni di mese di almeno 15 giorni =
+     mese intero); se parti dalla retribuzione dei soli mesi lavorati non
+     ridurla di nuovo (deduzione aritmetica). Retribuzione: somme non
+     occasionali, comprese quelle in natura, esclusi i rimborsi spese, salvo
+     diversa previsione del contratto collettivo; per infortunio, malattia,
+     gravidanza, puerperio e integrazione salariale conta la retribuzione che
+     sarebbe spettata lavorando normalmente [fonte: OIC-037];
+   - rivalutazione = TFR al 31 dicembre precedente (con le rivalutazioni già
+     maturate, senza la quota dell'anno) × (1,5% + 75% dell'aumento
+     dell'indice ISTAT dei prezzi al consumo per le famiglie di operai e
+     impiegati, dicembre su dicembre precedente; per chi cessa nell'anno, mese
+     di cessazione su dicembre precedente; per chi cessa nell'anno, che anche
+     l'1,5% si riduca in proporzione ai mesi è una lettura, non parole della
+     legge). Le anticipazioni pagate riducono la
+     base; da quale giorno, e che cosa fare se l'indice diminuisce, non è
+     scritto. Indice dall'ISTAT per quell'anno, mai a memoria [fonte: OIC-038];
+   - trattenuta contributiva, fondi pensione e Tesoreria INPS possono far
+     differire il conto e non sono nel registro: chiedi il dettaglio al
+     consulente del lavoro prima di aprire un rilievo [fonte: OIC-037].
 7. Confronta numero dipendenti e costo medio con il settore.
 8. Verifica disclosure.
 

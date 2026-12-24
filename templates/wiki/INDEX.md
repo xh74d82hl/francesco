@@ -39,6 +39,8 @@ owner: agente
 | [[richieste-documenti]] | bozza | 0% | |
 | [[anomalie-findings]] | vuoto | — | |
 | [[registro-attivita]] | attivo | — | append-only |
+| [[organo-controllo/scadenziario]] | se applicabile | — | solo collegio sindacale / sindaco unico |
+| [[normativa/INDICE]] | da creare | — | registro normativo dell'incarico (`core/12`) |
 
 ## Copertura per area
 

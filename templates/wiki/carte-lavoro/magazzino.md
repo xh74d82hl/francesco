@@ -29,8 +29,13 @@ Verificare esistenza, completezza e valutazione delle rimanenze.
 3. Confronta conteggio fisico e contabilità a campione.
 4. Verifica obsolescenza, lento movimento, scorte invendute.
 5. Verifica criteri di valutazione (costo, FIFO, media ponderata, LIFO se
-   ammesso) e coerenza anno/anno.
-6. Verifica svalutazioni e valore netto realizzo.
+   ammesso) e coerenza anno/anno. Italia: minore tra costo di acquisto o
+   di produzione (nel costo di produzione non entrano i costi di distribuzione)
+   e valore di realizzazione desumibile dall'andamento del mercato; se il costo dei beni
+   fungibili differisce in misura apprezzabile dai costi correnti, differenza
+   per categoria in nota integrativa [fonte: OIC-033].
+6. Verifica svalutazioni e valore netto realizzo. Italia: la svalutazione non
+   si mantiene se ne sono venuti meno i motivi [fonte: OIC-033].
 7. Verifica ubicazioni e beni presso terzi.
 8. Verifica eventuali pegni o garanzie.
 

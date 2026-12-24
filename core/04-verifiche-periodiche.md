@@ -23,6 +23,11 @@ In `piano-revisione.md`:
 Se il mandato prevede verifiche trimestrali, scrivilo. Se non le prevede, non
 inventarle.
 
+**Collegio sindacale / sindaco unico (Italia):** l'intervallo massimo tra le
+riunioni è di legge, non concordato. Sezioni della verifica, verbale e
+scadenziario sono in `core/11-organo-di-controllo.md`; questo modulo resta il
+riferimento su *come* si eseguono cassa, banche e inventario.
+
 ### Esempi di cadenza (da confermare, non imporre)
 
 | Contesto | Cadenza tipica | Note |
@@ -99,7 +104,9 @@ Dettaglio operativo in `core/06-controlli-sostanza.md` e nella carta
 
 - Riconcilia libro unico / payroll vs costo del personale a bilancio.
 - Verifica competenza, ratei, ferie, premi, TFR/fondi.
-- Controlla contributi e ritenute: pagamenti, F24, scadenze.
+- Controlla contributi e ritenute: pagamenti, F24, scadenze. Italia: giorno
+  16 per ritenute e contributi INPS, rinvii per sabato, festivi e agosto,
+  regole verificate in `core/11`, verifica periodica, lettera B [fonte: TAX-001, TAX-002, TAX-003, TAX-004, TAX-005].
 - Testa dipendenti "fantasma", pagamenti a familiari, benefit, parti correlate.
 - Verifica contratti e coerenza con il settore.
 
@@ -107,12 +114,20 @@ Dettaglio operativo in `core/06-controlli-sostanza.md` e nella carta
 
 ## 6. Tributi
 
-- Imposte correnti: calcolo su risultato fiscale, riprese, aliquote.
+- Imposte correnti: calcolo su risultato fiscale, riprese, aliquote. Italia:
+  saldo e acconti di IRES e IRAP hanno termini propri, non il giorno 16
+  (`core/11`, B.1) [fonte: TAX-028].
 - Imposte differite: differenze temporanee, recuperabilità.
-- IVA/VAT: liquidazioni, versamenti, credito, rimborsi.
+- IVA/VAT: liquidazioni, versamenti, credito, rimborsi. Italia: termini di
+  liquidazione, acconto e comunicazioni periodiche in `core/11`, lettere B e C
+  [fonte: TAX-007, TAX-008, TAX-009, TAX-010].
 - Ritenute e contributi.
 - Contestazioni, avvisi, contenzioso: fondi e disclosure.
-- Scadenze e sanzioni potenziali.
+- Scadenze e sanzioni potenziali. Italia: la norma da citare dipende dalla
+  data della violazione (decreti del 1997 e del 2000 per tutto il 2026, testo
+  unico dal 1° gennaio 2027) [fonte: TAX-012, TAX-013]; un versamento tardivo
+  o mancante si descrive come in `core/11`, B.3, senza calcolare sanzioni se
+  non come stima etichettata [fonte: TAX-011, TAX-014].
 
 Non sostituirti al consulente fiscale: verifica coerenza e documenta i limiti.
 
@@ -132,7 +147,26 @@ Non sostituirti al consulente fiscale: verifica coerenza e documenta i limiti.
 
 - Leggi il piano industriale e i flussi di cassa previsti.
 - Verifica covenant, linee di credito, scadenze, garanzie.
-- Analizza perdite, patrimonio netto, liquidità.
+- Analizza perdite, patrimonio netto, liquidità. Italia, società di capitali:
+  **a ogni verifica** confronta patrimonio netto e capitale sociale (s.p.a.:
+  patrimonio netto senza la riserva di copertura dei flussi finanziari attesi;
+  s.r.l.: punto aperto, `core/11` §7-bis.1) [fonte: SOC-061].
+  - Sotto il capitale, ma non sotto i due terzi: nessun obbligo di convocare per
+    perdite [fonte: SOC-044, SOC-047]; nessuna distribuzione di utili
+    [fonte: SOC-059].
+  - Sotto i due terzi del capitale (misura di prassi, non di legge)
+    [fonte: SOC-055] vale l'art. 2446 c.c. (s.p.a.) o 2482-bis (s.r.l., anche
+    con capitale nominale inferiore a 10.000 euro) [fonte: SOC-044, SOC-047].
+    Se il **patrimonio netto** è anche sotto il minimo di legge (50.000 euro
+    s.p.a.; 10.000 euro s.r.l.) vale l'art. 2447 o 2482-ter: riduzione e
+    aumento, o trasformazione [fonte: SOC-046, SOC-049, SOC-050]; con capitale
+    nominale inferiore a 10.000 euro su questo secondo punto chiedi un parere
+    [fonte: da verificare].
+  - Prima di concludere apri `core/11` §7-bis: chi deve agire; start-up e PMI
+    innovative, con termini più lunghi [fonte: SOC-062]; codice della crisi
+    [fonte: SOC-058]; perdite 2020, 2021 e 2022, la cui sospensione finisce: per
+    le perdite 2021 con l'assemblea che approva il bilancio 2026
+    [fonte: SOC-053].
 - Eventi successivi alla chiusura: contratti, cause, danni, ristrutturazioni.
 - Se ci sono dubbi significativi, chiedi rappresentazioni scritte e valuta
   l'impatto sulla relazione.

@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="characters/francesco.svg" width="100%" alt="Francesco — il revisore contabile">
+  <img src="characters/francesco.svg" width="100%" alt="Francesco — il revisore legale">
 </p>
 
 > **35 anni. Occhialetti tondi. Sguardo assente. Precisione maniacale.**
@@ -34,8 +34,33 @@ per la stampa da browser.
   Markdown, CSV e HTML stampabile.
 - **UX guidata**: banner di fase, richieste documenti in linguaggio semplice,
   conferme prima di chiudere carte e relazione.
-- **Distribuzione cloud + CLI**: `npx francesco-audit` e bundle unico per
-  Claude Projects, ChatGPT Projects e Gemini Gems.
+- **Organo di controllo (Italia)**: collegio sindacale e sindaco unico —
+  verifiche trimestrali, verbali, scadenziario, relazione ai soci ex art. 2429
+  c.c., doveri del codice della crisi, per le tre forme di mandato. Vedi
+  [`core/11-organo-di-controllo.md`](core/11-organo-di-controllo.md).
+- **Registro normativo datato**: ogni regola è `confermato` su fonte ufficiale,
+  con URL e data dell'ultimo controllo, oppure `da verificare`. Vedi
+  [`core/12-normativa-aggiornamento.md`](core/12-normativa-aggiornamento.md).
+  Il registro di serie ([`docs/research/`](docs/research/README.md): otto
+  file su diritto societario, principi di revisione, OIC, codice della crisi,
+  fisco e previdenza, analitiche di revisione, IA nella professione e altre
+  giurisdizioni; verificato il 2026-12-24 da due lettori indipendenti, salvo le voci
+  segnate «una sola lettura»; ciò che resta aperto è elencato, con file e riga, in
+  [`docs/research/DA-VERIFICARE.md`](docs/research/DA-VERIFICARE.md)) recepisce già il
+  D.Lgs. 47/2026 (SOC-001), che dal 29-04-2026 ha rinumerato gli articoli del codice
+  civile sull'organo di controllo; Francesco sceglie la numerazione in base
+  alla data del fatto esaminato e non cita mai un articolo a memoria.
+- **Strumento di supporto, per legge e per progetto**: la L. 132/2025, art.
+  13, ammette l'IA nelle professioni intellettuali solo per attività
+  strumentali e di supporto, con prevalenza del lavoro del professionista e
+  informativa al cliente in linguaggio chiaro, semplice ed esaustivo (record
+  AI-001 e AI-002 del registro).
+  Francesco produce bozze che il professionista rivede e firma, e contiene
+  una bozza di clausola per la lettera di incarico. Vedi
+  [`core/09-guida-utente.md`](core/09-guida-utente.md).
+- **Distribuzione cloud + CLI**: CLI Node zero-dipendenze eseguita da una copia
+  locale (`node bin/francesco.mjs`) e bundle unico per Claude Projects, ChatGPT
+  Projects e Gemini Gems. La pubblicazione su npm è prevista, non fatta.
 
 ---
 
@@ -44,23 +69,39 @@ per la stampa da browser.
 ### 1. CLI / IDE agentico (OpenCode, Claude Code, Cursor)
 
 ```bash
-# inizializza la Wiki di lavoro nella cartella corrente
-npx francesco-audit init . --entity "Casa di Riposo Esempio" --period 2025
+# 1. procurati una copia locale (git clone, oppure scarica lo ZIP da GitHub)
+git clone https://github.com/xh74d82hl/francesco.git
+cd francesco
 
-# installa la skill nell'agente
-npx francesco-audit install --agent opencode
+# 2. verifica l'integrità del pacchetto
+node bin/francesco.mjs doctor
+
+# 3. installa la skill nell'agente
+node bin/francesco.mjs install --agent opencode
 # oppure: --agent claude-code / --agent cursor / --target <dir>
 
-# verifica l'integrità del pacchetto
-npx francesco-audit doctor
+# 4. (facoltativo) inizializza la Wiki di lavoro per un incarico
+node bin/francesco.mjs init ../mio-incarico --entity "Casa di Riposo Esempio" --period 2025
 ```
+
+Requisiti: Node.js 18 o successivo, solo per la CLI. Senza Node, copia a mano
+`SKILL.md`, `core/`, `templates/` e `docs/research/` (il registro a cui
+rinviano i marcatori `[fonte: …]`) nella cartella delle skill del tuo agente:
+la skill è semplice Markdown.
+
+> **Non ancora su npm.** `francesco-audit` è il nome previsto, ma il
+> pacchetto non è stato pubblicato: `npx francesco-audit`
+> oggi **non** funziona. Sarà documentato qui quando funzionerà. Se il ramo
+> principale del repository mostra ancora la versione originale multi-skill,
+> usa il ramo che contiene questa versione: i comandi qui sopra funzionano solo
+> lì.
 
 `init` crea solo ciò che serve:
 
 ```
 wiki/                 # stato incrementale, template già compilati
 output/               # deliverable (Markdown, CSV, HTML)
-.francesco/skill/     # SKILL.md + core/ + templates/, letti dall'agente
+.francesco/skill/     # SKILL.md + core/ + templates/ + docs/research/, letti dall'agente
 .francesco/config.json
 ```
 
@@ -75,13 +116,19 @@ Poi scrivi all'agente:
 
 ### 2. Cloud (Claude Projects/Skills, ChatGPT Projects, Gemini Gems)
 
+I bundle sono già nel repository: carica
+[`bundle/CLOUD-BUNDLE.md`](bundle/CLOUD-BUNDLE.md) oppure il poco più piccolo (oggi circa il 4%: toglie solo i template HTML)
+[`bundle/CLOUD-BUNDLE.compact.md`](bundle/CLOUD-BUNDLE.compact.md). Per
+rigenerarli da una copia locale:
+
 ```bash
-npx francesco-audit bundle --out francesco-cloud.md
+node bin/francesco.mjs bundle --out francesco-cloud.md
 # contesto più piccolo:
-npx francesco-audit bundle --compact --out francesco-cloud-compact.md
+node bin/francesco.mjs bundle --compact --out francesco-cloud-compact.md
 ```
 
-Carica il bundle come istruzioni di progetto / skill / conoscenza del gem, poi
+Carica il bundle come file di conoscenza del progetto o del gem. Pesa circa
+300 kB; i limiti di dimensione dei singoli servizi non sono stati provati. Poi
 scrivi:
 
 > "Francesco, dobbiamo revisionare l'ente X per il 2025. Ecco i documenti."
@@ -104,17 +151,20 @@ sessione riprende dalla Wiki e mostra un banner di avanzamento:
 
 ```
 [Francesco · Fase 3/8 · Evidenze]
-Fatto: letto bilancio 2025 (D-003) ed estratto BPER (D-011)
+Fatto: letto bilancio 2025 (D-003) ed estratto Banca Esempio (D-011)
 Ora: aggiorno la mappa documentale
 Mi serve: nota integrativa 2025 (anche scansione)
 Prossimo: quadratura SP/CE
 ```
 
+Le fasi sono nove, numerate da 0 a 8: «Fase 3/8» è il numero della fase, non
+un conteggio.
+
 | Fase | Cosa succede | Output |
 |---|---|---|
 | 0 | Intake: ente, periodo, obiettivo, documenti | sintesi perimetro |
 | 1 | Incarico: profilo, mandato, indipendenza, materialità | `contesto-ente`, `piano-revisione` |
-| 2 | Rischi: cicli, assertioni, frode, controlli, risposte | `rischi-controlli` |
+| 2 | Rischi: cicli, asserzioni, frode, controlli, risposte | `rischi-controlli` |
 | 3 | Evidenze: lettura fonti, estrazione fatti, mappa | `mappa-documentale` |
 | 4 | Carte di lavoro: procedure, campioni, risultati, conclusioni | `wiki/carte-lavoro/CL-*` |
 | 5 | Sostanza: quadrature, riconciliazioni, analitiche, Benford | `CL-*` + CSV |
@@ -122,7 +172,7 @@ Prossimo: quadratura SP/CE
 | 7 | Relazione: giudizio, KAM, continuità, firma | Markdown + HTML |
 | 8 | Chiusura: snapshot, indice, archivio, prossima azione | audit trail |
 
-Il ciclo completo è in [`SKILL.md`](SKILL.md); gli undici moduli operativi sono
+Il ciclo completo è in [`SKILL.md`](SKILL.md); i tredici moduli operativi sono
 in [`core/`](core/). L'agente carica un modulo solo quando la fase lo richiede.
 
 ---
@@ -198,16 +248,17 @@ agenti locali.
 ## Riferimento CLI
 
 ```
-npx francesco-audit init [dir] [--entity NOME] [--period 2025] [--state wiki] [--force]
-npx francesco-audit bundle [--compact] [--out FILE]
-npx francesco-audit install [--agent opencode|claude-code|cursor] [--target DIR]
-npx francesco-audit doctor
-npx francesco-audit info
+node bin/francesco.mjs init [dir] [--entity NOME] [--period 2025] [--state wiki] [--force]
+node bin/francesco.mjs bundle [--compact] [--out FILE]
+node bin/francesco.mjs install [--agent opencode|claude-code|cursor] [--target DIR]
+node bin/francesco.mjs doctor
+node bin/francesco.mjs info
 ```
 
 - `init` non sovrascrive pagine Wiki esistenti senza `--force`.
 - `bundle` è deterministico: stesse fonti, stesso file.
-- `install` copia `SKILL.md`, `core/`, `templates/` e il manifest.
+- `install` copia `SKILL.md`, `core/`, `templates/`, `docs/research/` e il
+  manifest.
 - `doctor` verifica file richiesti, frontmatter, zero dipendenze, CSS di stampa,
   assenza di asset esterni e aggiornamento dei bundle.
 
@@ -238,9 +289,11 @@ l'ha, incolla il testo o fornisci un PDF testuale.
   dichiarazione delle dipendenze.
 - Topic GitHub suggeriti (presenti anche in `skill.json`): `audit`,
   `revisione-legale`, `accounting`, `commercialista`, `revisore`,
-  `agent-skill`, `ai-skill`, `markdown`, `zero-dependency`, `npx`.
-- Il pacchetto è pubblicabile come `francesco-audit` con `npm publish`; nessun
-  build step e nessuna dipendenza runtime.
+  `agent-skill`, `ai-skill`, `markdown`, `zero-dependency`,
+  `collegio-sindacale`, `sindaco-unico`.
+- Il pacchetto npm `francesco-audit` è **previsto e non ancora pubblicato**; il
+  manifest lo indica come `planned-not-published`. Nessun build step e nessuna
+  dipendenza runtime.
 
 ---
 
@@ -249,10 +302,13 @@ l'ha, incolla il testo o fornisci un PDF testuale.
 ```
 SKILL.md                     entry point universale
 skill.json                   manifest per i registry
-package.json                 pacchetto npx zero-dependency
+package.json                 manifest zero-dependency (npm: previsto)
 bin/francesco.mjs            CLI: init | bundle | install | doctor | info
-core/                        undici moduli operativi
+core/                        tredici moduli operativi (00–12)
 templates/wiki/              template della Wiki incrementale
+templates/wiki/organo-controllo/  verbale, relazione annuale, scadenziario, checklist
+docs/research/               registro normativo di serie (ID dei record)
+DIRECTION.md                 direzione di prodotto
 templates/output/            HTML stampabile + checklist
 bundle/                      bundle cloud committati
 test/                        smoke test zero-dependency

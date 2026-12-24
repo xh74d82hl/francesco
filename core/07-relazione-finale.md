@@ -178,3 +178,53 @@ rigenera.
 4. Aggiorna il registro attività.
 5. Proponi il follow-up (verifiche successive, scadenze, finding aperti).
 6. Non modificare la relazione consegnata: una nuova versione è un nuovo file.
+
+---
+
+## 8. Italia: contenuto di legge della relazione di revisione
+
+La relazione di revisione legale comprende (art. 14, c. 2, D.Lgs. 39/2010)
+[fonte: ISA-004]:
+
+- paragrafo introduttivo: bilancio revisionato e quadro normativo applicato;
+- portata della revisione e principi di revisione osservati;
+- giudizio sul bilancio: se è conforme alle norme che ne disciplinano la
+  redazione e se rappresenta in modo veritiero e corretto situazione
+  patrimoniale e finanziaria e risultato economico; lo esprime chi ha
+  l'incarico di revisione, non il collegio con sola vigilanza [fonte: ISA-023];
+- richiami di informativa;
+- giudizio di coerenza della relazione sulla gestione con il bilancio e di
+  conformità alle norme di legge (esclusa la sezione di sostenibilità), e
+  dichiarazione su eventuali errori significativi nella relazione sulla
+  gestione;
+- dichiarazione su eventuali incertezze significative sulla continuità
+  aziendale.
+
+Giudizio con rilievi, negativo o impossibilità di esprimerlo: i motivi vanno
+illustrati analiticamente; la relazione è firmata dal responsabile
+dell'incarico [fonte: ISA-004]. L'attestazione sulla comunicazione delle
+imposte sul reddito riguarda solo gruppi molto grandi, non le PMI
+[fonte: ISA-005]. La rendicontazione di sostenibilità ha una relazione
+separata, con «conclusioni» a sicurezza limitata, non un giudizio
+[fonte: ISA-006, ISA-007].
+
+**Quali principi citare.** La legge rinvia ai principi adottati dalla
+Commissione europea e, in mancanza, a quelli adottati dal MEF
+[fonte: ISA-001]. La skill **non dichiara** quale versione degli ISA Italia è
+in vigore: l'elenco delle determine MEF/RGS non è stato verificato
+[fonte: ISA-019 — da verificare]. Chiedi all'utente di controllare la
+determina applicabile all'esercizio e riporta ciò che trova, con data.
+
+**Principi IAASB rivisti: fatti a livello IAASB, non regole italiane.**
+ISA 570 (Revised 2024) e ISA 240 (Revised) sono efficaci, per lo IAASB, per i
+periodi che iniziano dal 15 dicembre 2026 [fonte: ISA-015, ISA-016]; l'ISA for
+LCE dal 15 dicembre 2025 solo dove una giurisdizione lo adotta
+[fonte: ISA-017]. La loro adozione in Italia **non è verificata**: non
+scrivere che sono applicabili o adottati [fonte: ISA-020 — da verificare]. Lo
+stesso per la gestione della qualità [fonte: ISA-021 — da verificare]. La
+guida CNDCEC 2018 sull'approccio metodologico per il collegio sindacale è
+marcata «superata»: non citarla come riferimento corrente [fonte: ISA-022].
+
+Incarico: assemblea su proposta motivata dell'organo di controllo, tre
+esercizi (art. 13 D.Lgs. 39/2010) [fonte: ISA-002]; indipendenza (art. 10)
+[fonte: ISA-008]. Rilievi e severità: `core/05-carte-lavoro.md` §9.

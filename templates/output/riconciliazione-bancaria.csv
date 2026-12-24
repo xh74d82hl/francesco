@@ -1,0 +1,4 @@
+data,descrizione,importo,valuta,lato,stato,fonte,azione
+2025-12-31,Commissione bancaria,-12.50,EUR,banca,unreconciled,D-011,verificare contabilizzazione
+2025-12-30,Bonifico cliente,41000.00,EUR,match,,D-011,
+2025-12-29,Assegno fornitore,-8200.00,EUR,contabilita,solo_contabilita,D-011,verificare incasso
