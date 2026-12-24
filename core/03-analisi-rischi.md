@@ -17,7 +17,7 @@ Non serve un numero preciso: serve una graduatoria motivata e una risposta.
 
 Per ogni rischio registra:
 
-- ciclo/area e assertioni coinvolte;
+- ciclo/area e asserzioni coinvolte;
 - fattori di rischio inerente;
 - controlli esistenti e loro affidabilità;
 - rischio significativo sì/no;
@@ -50,7 +50,7 @@ manifatturiero, non-profit).
 
 ---
 
-## 3. Assertioni
+## 3. Asserzioni
 
 Per le voci di bilancio:
 

@@ -16,7 +16,8 @@ sources: []
 |---|---|---|---|---|---|---|---|---|---|
 | F-001 | | | | | | | | | aperto |
 
-Severità: critico / alto / medio / basso / osservazione.
+Severità: critico / alto / medio / basso / osservazione — per criteri dichiarati (importo rispetto al parametro indicato, natura, pervasività): `core/05` §9. Scrivi il parametro usato e una riga di motivazione.
+Solo eccezioni provate dai documenti: poste non scadute e aree non verificabili vanno in `richieste-documenti` e in «aree su cui non è stato possibile concludere». Con due mandati indica la funzione: vigilanza / revisione.
 Stato: aperto / in riscontro / chiuso / accettato.
 
 ## Dettaglio

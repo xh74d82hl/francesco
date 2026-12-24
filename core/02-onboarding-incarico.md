@@ -38,8 +38,14 @@ Compila `contesto-ente.md`:
 - Codice fiscale / VAT / registro:
 - Codice attività:
 
+## Uso dell'IA nell'incarico
+- Informativa al cliente sull'uso di sistemi di IA: [data / da fare] — testo proposto e limiti in `core/09-guida-utente.md` [fonte: AI-002]
+- Documenti del cliente caricabili su servizi esterni: [sì, verificati contratto e trattamento / no] [fonte: AI-007 — da verificare]
+
 ## Mandato
 - Tipo incarico:
+- Se organo di controllo italiano: collegio sindacale / sindaco unico —
+  `VIG` / `REV` / `VIG+REV` (vedi `core/11-organo-di-controllo.md` §1)
 - Organo che conferisce:
 - Durata:
 - Norma / statuto di riferimento:
@@ -115,7 +121,11 @@ Definisci in `piano-revisione.md`:
 
 - **Materialità complessiva:** base (utile, ricavi, attivo, patrimonio) e
   percentuale, con motivazione.
-- **Materialità di performance:** 50–75% della complessiva, in base al rischio.
+- **Significatività operativa (materialità di performance):** percentuale
+  motivata della complessiva, più bassa quanto più alto è il rischio. L'ISA
+  320 non fissa percentuali; intervallo di prassi (manuale CNDCEC): 60%–85%
+  [fonte: ANA-021]. Vedi `core/05`. «Materialità» in questa skill corrisponde
+  alla «significatività» dei principi di revisione.
 - **Soglia di rilevazione:** importo sotto il quale non si indaga, salvo pattern.
 - **Soglia di comunicazione:** importo sopra il quale si informa il management.
 - **Rivalutazione:** se cambiano i dati o il rischio.

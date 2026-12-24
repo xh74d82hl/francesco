@@ -2,6 +2,10 @@
 /**
  * Francesco 2.0 — zero-dependency CLI.
  *
+ * Run it from a local copy of the repository: `node bin/francesco.mjs <command>`.
+ * The npm package `francesco-audit` is planned but not published yet, so `npx`
+ * is not a supported way to run it today.
+ *
  * Commands:
  *   init      initialize a working wiki in the current/selected directory
  *   bundle    export the single-file cloud bundle
@@ -35,6 +39,12 @@ const C = process.stdout.isTTY
     }
   : { reset: "", bold: "", dim: "", green: "", red: "", yellow: "", blue: "" };
 
+// Piping into a pager or `head` closes stdout early: exit quietly instead of crashing.
+process.stdout.on("error", (error) => {
+  if (error.code === "EPIPE") process.exit(0);
+  throw error;
+});
+
 function out(line = "") {
   process.stdout.write(line + "\n");
 }
@@ -44,21 +54,36 @@ function fail(message) {
   process.exitCode = 1;
 }
 
+// Usage errors (bad flags, missing values, unsafe paths) exit with code 2.
+function usageError(message) {
+  process.stderr.write(`${C.red}error${C.reset} ${message}\n`);
+  process.stderr.write("Vedi: node bin/francesco.mjs help\n");
+  process.exit(2);
+}
+
+const BOOLEAN_FLAGS = new Set(["help", "version", "force", "compact", "allow-outside"]);
+const VALUE_FLAGS = new Set(["entity", "period", "state", "out", "agent", "target"]);
+
 function parseArgs(argv) {
   const args = { _: [] };
   for (let i = 0; i < argv.length; i++) {
     const token = argv[i];
-    if (token.startsWith("--")) {
-      const key = token.slice(2);
-      if (key === "help" || key === "version" || key === "force" || key === "compact") {
-        args[key] = true;
-      } else if (i + 1 < argv.length && !argv[i + 1].startsWith("--")) {
-        args[key] = argv[++i];
-      } else {
-        args[key] = true;
-      }
-    } else {
+    if (!token.startsWith("--")) {
       args._.push(token);
+      continue;
+    }
+    const key = token.slice(2);
+    if (BOOLEAN_FLAGS.has(key)) {
+      args[key] = true;
+    } else if (VALUE_FLAGS.has(key)) {
+      const value = argv[i + 1];
+      if (value === undefined || value === "" || value.startsWith("--")) {
+        usageError(`l'opzione --${key} richiede un valore`);
+      }
+      args[key] = value;
+      i++;
+    } else {
+      usageError(`opzione sconosciuta: ${token}`);
     }
   }
   return args;
@@ -109,8 +134,10 @@ function today() {
 }
 
 function renderTemplate(text, vars) {
+  // The entity lands inside double-quoted YAML front matter: keep it valid.
+  const entity = vars.entity.replaceAll('"', "'").replace(/[\r\n]+/g, " ");
   return text
-    .replaceAll("{{ENTE}}", vars.entity)
+    .replaceAll("{{ENTE}}", entity)
     .replaceAll("{{PERIODO}}", vars.period)
     .replaceAll("{{DATA}}", vars.date);
 }
@@ -125,6 +152,10 @@ function cmdInit(args) {
   const date = today();
   const stateName = String(args.state || "wiki");
   const stateDir = path.isAbsolute(stateName) ? stateName : path.join(target, stateName);
+  const stateRel = path.relative(target, path.resolve(stateDir));
+  if ((stateRel.startsWith("..") || path.isAbsolute(stateRel)) && !args["allow-outside"]) {
+    usageError(`--state punta fuori dalla cartella dell'incarico (${stateName}); se è voluto aggiungi --allow-outside`);
+  }
 
   ensureDir(target);
   ensureDir(stateDir);
@@ -148,7 +179,7 @@ function cmdInit(args) {
   if (fs.existsSync(kitDir) && force) fs.rmSync(kitDir, { recursive: true, force: true });
   ensureDir(kitDir);
   let kit = 0;
-  for (const entry of ["SKILL.md", "skill.json", "README.md", "README.it.md", "LICENSE", "core", "templates"]) {
+  for (const entry of ["SKILL.md", "skill.json", "README.md", "README.it.md", "LICENSE", "core", "templates", "docs/research"]) {
     const src = path.join(ROOT, entry);
     if (!fs.existsSync(src)) continue;
     if (fs.statSync(src).isDirectory()) kit += copyDir(src, path.join(kitDir, entry), true);
@@ -177,7 +208,7 @@ function cmdInit(args) {
   out("Prossimi passi:");
   out(`   1. Apri l'agente in ${target}`);
   out("   2. Di': \"usa la skill in .francesco/skill e leggi wiki/INDEX.md\"");
-  out("   3. Oppure esporta il bundle cloud: npx francesco-audit bundle --out bundle.md");
+  out(`   3. Oppure esporta il bundle cloud: node ${path.join(ROOT, "bin", "francesco.mjs")} bundle --out bundle.md`);
 }
 
 /* ---------------------------------------------------------------- bundle */
@@ -192,7 +223,7 @@ function bundleBody({ compact }) {
 
 Versione: ${VERSION}
 Licenza: MIT
-Generato da: \`npx francesco-audit bundle${compact ? " --compact" : ""}\`
+Generato da: \`node bin/francesco.mjs bundle${compact ? " --compact" : ""}\`
 
 Questo documento è una skill completa e autosufficiente. Caricalo come
 istruzione di progetto in Claude Projects/Skills, ChatGPT Projects o Gemini Gems.
@@ -212,6 +243,11 @@ Non richiede file esterni, OCR, librerie Office o connessioni obbligatorie.
   contiene tutte, non serve leggerle "da file".
 - Tratta \`templates/wiki/\` come pagine iniziali della Wiki.
 - Tratta \`templates/output/\` come modelli di output.
+- Registro normativo: il bundle contiene solo l'indice (\`docs/research/README.md\`)
+  e la tabella «Citazioni rapide» in \`core/11-organo-di-controllo.md\` §0-bis.
+  I record completi non sono inclusi: ciò che non è in quella tabella o nei
+  marcatori \`[fonte: ID]\` dei moduli si verifica sulla fonte ufficiale oppure
+  si scrive \`da verificare\` (vedi \`core/12-normativa-aggiornamento.md\`).
 - Se un template contiene segnaposto \`{{...}}\`, sostituiscili con i dati reali.
 - Non inventare moduli mancanti: se una sezione non c'è, dichiaralo.
 
@@ -224,6 +260,11 @@ ${walk(path.join(ROOT, "core")).map((f) => `- ${rel(f)}`).join("\n")}
   for (const file of walk(path.join(ROOT, "core"))) add("CORE", file);
 
   for (const file of walk(path.join(ROOT, "templates", "wiki"))) add("WIKI TEMPLATE", file);
+
+  // Regulation register: only the index goes into the bundles (size). The quick
+  // citation table lives in core/11; full records ship with init/install.
+  const registerIndex = path.join(ROOT, "docs", "research", "README.md");
+  if (fs.existsSync(registerIndex)) add("REGULATION REGISTER INDEX", registerIndex);
 
   if (!compact) {
     for (const file of walk(path.join(ROOT, "templates", "output"))) add("OUTPUT TEMPLATE", file);
@@ -274,7 +315,7 @@ function cmdInstall(args) {
     if (!mapped) {
       fail(`agente non supportato per install su disco: ${agent}`);
       out("Usa --target <dir> oppure --agent opencode|claude-code|cursor.");
-      out("Per Claude Web, ChatGPT o Gemini usa: npx francesco-audit bundle");
+      out("Per Claude Web, ChatGPT o Gemini usa: node bin/francesco.mjs bundle");
       return;
     }
     target = expandHome(mapped);
@@ -286,7 +327,7 @@ function cmdInstall(args) {
 
   ensureDir(target);
   let copied = 0;
-  for (const entry of ["SKILL.md", "skill.json", "README.md", "README.it.md", "AUDIT.md", "LICENSE", "core", "templates"]) {
+  for (const entry of ["SKILL.md", "skill.json", "README.md", "README.it.md", "AUDIT.md", "DIRECTION.md", "LICENSE", "core", "templates", "docs/research"]) {
     const src = path.join(ROOT, entry);
     if (!fs.existsSync(src)) continue;
     if (fs.statSync(src).isDirectory()) copied += copyDir(src, path.join(target, entry), true);
@@ -317,7 +358,14 @@ function cmdDoctor() {
     "core/08-output-universali.md",
     "core/09-guida-utente.md",
     "core/10-principi-e-normativa.md",
+    "core/11-organo-di-controllo.md",
+    "core/12-normativa-aggiornamento.md",
     "templates/wiki/INDEX.md",
+    "templates/wiki/organo-controllo/verbale-verifica-trimestrale.md",
+    "templates/wiki/organo-controllo/relazione-annuale-art-2429.md",
+    "templates/wiki/organo-controllo/scadenziario.md",
+    "templates/wiki/organo-controllo/checklist-verifica-trimestrale.md",
+    "docs/research/README.md",
     "templates/wiki/contesto-ente.md",
     "templates/wiki/rischi-controlli.md",
     "templates/wiki/anomalie-findings.md",
@@ -334,6 +382,24 @@ function cmdDoctor() {
   add(/\nname:\s*francesco\s*\n/.test(skill), "frontmatter: name");
   add(/\ndescription:\s*".+"/.test(skill), "frontmatter: description");
   add(/\nlicense:\s*MIT\s*\n/.test(skill), "frontmatter: license");
+
+  // Every [fonte: ID] marker must resolve to a record of the shipped register.
+  const registerDir = path.join(ROOT, "docs", "research");
+  const recordIds = new Set();
+  for (const file of walk(registerDir).filter((f) => f.endsWith(".md"))) {
+    for (const m of read(file).matchAll(/^### ((?:SOC|CCII|ISA|OIC|TAX|ANA|AI|GIU)-\d{3})\b/gm)) recordIds.add(m[1]);
+  }
+  add(recordIds.size > 0, "registro normativo: record presenti in docs/research", String(recordIds.size));
+  const unknown = [];
+  const marked = [...walk(path.join(ROOT, "core")), ...walk(path.join(ROOT, "templates")), path.join(ROOT, "SKILL.md")];
+  for (const file of marked.filter((f) => f.endsWith(".md"))) {
+    for (const m of read(file).matchAll(/\[fonte: ([^\]]+)\]/g)) {
+      for (const id of m[1].match(/\b(?:SOC|CCII|ISA|OIC|TAX|ANA|AI|GIU)-\d{3}\b/g) || []) {
+        if (!recordIds.has(id)) unknown.push(`${rel(file)}:${id}`);
+      }
+    }
+  }
+  add(unknown.length === 0, "marcatori [fonte: ID] risolti nel registro", unknown.slice(0, 6).join(", "));
 
   const deps = pkg.dependencies || {};
   const devDeps = pkg.devDependencies || {};
@@ -393,14 +459,14 @@ function cmdDoctor() {
 /* ------------------------------------------------------------------ info */
 
 function cmdInfo() {
-  out(`${C.bold}Francesco ${VERSION}${C.reset} — revisione legale AI-first, zero dipendenze`);
+  out(`${C.bold}Francesco ${VERSION}${C.reset} — revisione legale e organo di controllo, AI-first, zero dipendenze`);
   out("");
-  out("Comandi:");
-  out("  npx francesco-audit init [dir] [--entity Nome] [--period 2025] [--state wiki] [--force]");
-  out("  npx francesco-audit bundle [--compact] [--out FILE]");
-  out("  npx francesco-audit install [--agent opencode|claude-code|cursor] [--target DIR]");
-  out("  npx francesco-audit doctor");
-  out("  npx francesco-audit info");
+  out("Comandi (dalla cartella del repository; npm non ancora pubblicato):");
+  out("  node bin/francesco.mjs init [dir] [--entity Nome] [--period 2025] [--state wiki] [--force]");
+  out("  node bin/francesco.mjs bundle [--compact] [--out FILE]");
+  out("  node bin/francesco.mjs install [--agent opencode|claude-code|cursor] [--target DIR]");
+  out("  node bin/francesco.mjs doctor");
+  out("  node bin/francesco.mjs info");
   out("");
   out("Percorsi:");
   out(`  package: ${ROOT}`);
@@ -418,11 +484,14 @@ function cmdInfo() {
 function cmdHelp() {
   out(`${C.bold}francesco-audit${C.reset} — CLI zero-dependency per la skill Francesco 2.0
 
-Uso:
-  npx francesco-audit <comando> [opzioni]
+Uso (dalla cartella del repository clonato o scaricato):
+  node bin/francesco.mjs <comando> [opzioni]
+
+Nota: il pacchetto npm "francesco-audit" è previsto ma non ancora pubblicato;
+"npx francesco-audit" oggi non funziona.
 
 Comandi:
-  init [dir]        Inizializza la Wiki e il kit skill nel workspace
+  init <dir>        Inizializza la Wiki e il kit skill nel workspace indicato
   bundle            Esporta il bundle unico per cloud (stdout o --out)
   install           Copia la skill in una cartella agente
   doctor            Verifica integrità, frontmatter e zero dipendenze
@@ -432,7 +501,8 @@ Comandi:
 Opzioni init:
   --entity NOME     Nome ente (default: nome cartella)
   --period 2025     Periodo (default: anno corrente)
-  --state DIR       Cartella stato Wiki (default: wiki)
+  --state DIR       Cartella stato Wiki (default: wiki), dentro la cartella dell'incarico
+  --allow-outside   Consente a --state di puntare fuori dalla cartella dell'incarico
   --force           Sovrascrive i file esistenti
 
 Opzioni bundle:
@@ -444,10 +514,10 @@ Opzioni install:
   --target DIR      Cartella di destinazione esplicita
 
 Esempi:
-  npx francesco-audit init . --entity "Casa di Riposo Esempio" --period 2025
-  npx francesco-audit bundle --out bundle/CLOUD-BUNDLE.md
-  npx francesco-audit install --agent opencode
-  npx francesco-audit doctor
+  node bin/francesco.mjs init ../incarico-esempio --entity "Casa di Riposo Esempio" --period 2025
+  node bin/francesco.mjs bundle --out bundle/CLOUD-BUNDLE.md
+  node bin/francesco.mjs install --agent opencode
+  node bin/francesco.mjs doctor
 `);
 }
 
@@ -456,34 +526,40 @@ Esempi:
 const args = parseArgs(process.argv.slice(2));
 const command = args._.shift() || (args.version ? "version" : "help");
 
-if (args.version) {
-  out(VERSION);
-} else {
+function main() {
+  if (args.version) return out(VERSION);
+  if (args.help) return cmdHelp();
   switch (command) {
     case "init":
-      cmdInit(args);
-      break;
+      return cmdInit(args);
     case "bundle":
-      cmdBundle(args);
-      break;
+      return cmdBundle(args);
     case "install":
-      cmdInstall(args);
-      break;
+      return cmdInstall(args);
     case "doctor":
-      cmdDoctor();
-      break;
+      return cmdDoctor();
     case "info":
-      cmdInfo();
-      break;
+      return cmdInfo();
     case "help":
-    case "--help":
-      cmdHelp();
-      break;
+      return cmdHelp();
     case "version":
-      out(VERSION);
-      break;
+      return out(VERSION);
     default:
       fail(`comando sconosciuto: ${command}`);
       cmdHelp();
   }
+}
+
+try {
+  main();
+} catch (error) {
+  // File-system problems (read-only folder, path is a directory, ...) get one clear line, no stack trace.
+  const fsCodes = new Set(["EACCES", "EPERM", "EROFS", "ENOENT", "EISDIR", "ENOTDIR", "EEXIST", "ENOSPC"]);
+  if (error && fsCodes.has(error.code)) {
+    fail(`operazione sui file non riuscita (${error.code}): ${error.path || error.message}`);
+    process.stderr.write("Controlla che la cartella esista e sia scrivibile.\n");
+  } else {
+    fail(error && error.message ? error.message : String(error));
+  }
+  process.exitCode = 1;
 }

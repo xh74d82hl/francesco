@@ -41,12 +41,12 @@ sub-skill, 1 orchestratore, 1 direzione), 3 entry point skill, 1 server MCP,
 | `commands/bilancio_check.md` | Convertito | `core/06-controlli-sostanza.md` + `templates/wiki/carte-lavoro/bilancio.md` |
 | `commands/estratto_check.md` | Convertito | `core/06-controlli-sostanza.md` + `templates/wiki/carte-lavoro/banche.md` |
 | `commands/normativa.md` | Convertito | `core/10-principi-e-normativa.md` (fonti citate nella Wiki, nessun archivio cablato) |
-| `commands/setup.md` | Rimosso | Nessun setup: zero dipendenze. `npx francesco-audit doctor` verifica solo l'integrità del pacchetto |
+| `commands/setup.md` | Rimosso | Nessun setup: zero dipendenze. `node bin/francesco.mjs doctor` verifica solo l'integrità del pacchetto |
 | `skills/francesco-*` (3) | Rimossi | Un solo `SKILL.md` + moduli `core/` caricati on demand |
 | `scripts/docling-server.py` | Rimosso | Vision/multimodal nativo dei modelli (Claude, Gemini, GPT) |
 | skill `docx` / `xlsx` | Rimossi | Markdown, CSV, HTML self-contained con CSS `@media print` |
-| `install.sh` / `install.ps1` | Rimossi | `bin/francesco.mjs` via `npx francesco-audit` |
-| `DIRECTION.md` | Riscritto | Direzione prodotto 2.0, senza riferimenti legacy |
+| `install.sh` / `install.ps1` | Rimossi | `bin/francesco.mjs` (`node bin/francesco.mjs`; pacchetto npm previsto, non pubblicato) |
+| `DIRECTION.md` | Riscritto | Direzione prodotto 2.0 in `DIRECTION.md` (ripristinato: mancava dall'albero 2.0) |
 | `normative/` | Rimosso dal repo | Conoscenza normativa dentro la Wiki, citata con fonte e data |
 
 Nessun file di dominio (contratti, bilanci, dati cliente) era presente nel
@@ -59,7 +59,7 @@ repository: la rimozione riguarda solo istruzioni, script e installer.
 ```
 SKILL.md                     entry point universale (frontmatter standard)
 skill.json                   manifest per registry / portali
-package.json                 pacchetto npx zero-dependency
+package.json                 manifest zero-dependency (npm: previsto, non pubblicato)
 bin/francesco.mjs            CLI: init | bundle | install | doctor | info
 core/                        moduli di lavoro caricati on demand
 templates/wiki/              pagine Wiki incrementale (stato del lavoro)
@@ -82,8 +82,8 @@ o file locali e costruisce la mappa documentale da ciò che trova.
 | Wiki incrementale | `core/00-motore-wiki.md`; `templates/wiki/*`; ID `R-`, `C-`, `F-`, `CL-`, `D-`; log append-only |
 | Zero dipendenze / VL | `package.json` senza `dependencies`; nessun OCR/DOCX/XLSX; `core/08-output-universali.md` |
 | UX non tecnica | `core/09-guida-utente.md`; gate di conferma; banner di avanzamento |
-| Portabilità cloud | `bundle/CLOUD-BUNDLE.md` + `bundle/CLOUD-BUNDLE.compact.md`; `npx ... bundle` |
-| Distribuzione npx | `bin/francesco.mjs`; `init`, `bundle`, `install`, `doctor`; `test/` |
+| Portabilità cloud | `bundle/CLOUD-BUNDLE.md` + `bundle/CLOUD-BUNDLE.compact.md`; `node bin/francesco.mjs bundle` |
+| Distribuzione CLI (npm previsto, non pubblicato) | `bin/francesco.mjs`; `init`, `bundle`, `install`, `doctor`; `test/` |
 
 Comandi di verifica eseguiti:
 

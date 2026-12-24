@@ -23,6 +23,11 @@ In `piano-revisione.md`:
 Se il mandato prevede verifiche trimestrali, scrivilo. Se non le prevede, non
 inventarle.
 
+**Collegio sindacale / sindaco unico (Italia):** l'intervallo massimo tra le
+riunioni è di legge, non concordato. Sezioni della verifica, verbale e
+scadenziario sono in `core/11-organo-di-controllo.md`; questo modulo resta il
+riferimento su *come* si eseguono cassa, banche e inventario.
+
 ### Esempi di cadenza (da confermare, non imporre)
 
 | Contesto | Cadenza tipica | Note |
@@ -99,7 +104,9 @@ Dettaglio operativo in `core/06-controlli-sostanza.md` e nella carta
 
 - Riconcilia libro unico / payroll vs costo del personale a bilancio.
 - Verifica competenza, ratei, ferie, premi, TFR/fondi.
-- Controlla contributi e ritenute: pagamenti, F24, scadenze.
+- Controlla contributi e ritenute: pagamenti, F24, scadenze. Italia: giorno
+  16, rinvii per sabato, festivi e agosto, regole verificate in `core/11`,
+  verifica periodica, lettera B [fonte: TAX-001, TAX-002, TAX-003, TAX-004, TAX-005].
 - Testa dipendenti "fantasma", pagamenti a familiari, benefit, parti correlate.
 - Verifica contratti e coerenza con il settore.
 
@@ -109,10 +116,16 @@ Dettaglio operativo in `core/06-controlli-sostanza.md` e nella carta
 
 - Imposte correnti: calcolo su risultato fiscale, riprese, aliquote.
 - Imposte differite: differenze temporanee, recuperabilità.
-- IVA/VAT: liquidazioni, versamenti, credito, rimborsi.
+- IVA/VAT: liquidazioni, versamenti, credito, rimborsi. Italia: termini di
+  liquidazione, acconto e comunicazioni periodiche in `core/11`, lettere B e C
+  [fonte: TAX-007, TAX-008, TAX-009, TAX-010].
 - Ritenute e contributi.
 - Contestazioni, avvisi, contenzioso: fondi e disclosure.
-- Scadenze e sanzioni potenziali.
+- Scadenze e sanzioni potenziali. Italia: la norma da citare dipende dalla
+  data della violazione (decreti del 1997 e del 2000 per tutto il 2026, testo
+  unico dal 1° gennaio 2027) [fonte: TAX-012, TAX-013]; un versamento tardivo
+  o mancante si descrive come in `core/11`, B.3, senza calcolare sanzioni se
+  non come stima etichettata [fonte: TAX-011, TAX-014].
 
 Non sostituirti al consulente fiscale: verifica coerenza e documenta i limiti.
 

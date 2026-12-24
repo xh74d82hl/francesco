@@ -104,3 +104,256 @@ test("HTML outputs are self-contained and print-ready", () => {
     assert.doesNotMatch(html, /<link\s+[^>]*href=["']https?:/i);
   }
 });
+
+test("supervisory body and regulation modules ship in skill, bundle, init and install", () => {
+  const dir = tempDir();
+  const full = path.join(dir, "full.md");
+  assert.equal(run(["bundle", "--out", full]).status, 0);
+  const fullText = fs.readFileSync(full, "utf8");
+  assert.match(fullText, /FILE: core\/11-organo-di-controllo\.md/);
+  assert.match(fullText, /FILE: core\/12-normativa-aggiornamento\.md/);
+  assert.match(fullText, /FILE: templates\/wiki\/organo-controllo\/verbale-verifica-trimestrale\.md/);
+
+  const skill = fs.readFileSync(path.join(ROOT, "SKILL.md"), "utf8");
+  assert.match(skill, /collegio sindacale/);
+  assert.match(skill, /sindaco unico/);
+  assert.match(skill, /core\/11-organo-di-controllo\.md/);
+  assert.match(skill, /core\/12-normativa-aggiornamento\.md/);
+
+  const work = path.join(dir, "incarico");
+  assert.equal(run(["init", work, "--entity", "Esempio Srl"]).status, 0);
+  for (const name of [
+    "verbale-verifica-trimestrale.md",
+    "relazione-annuale-art-2429.md",
+    "scadenziario.md",
+    "checklist-verifica-trimestrale.md",
+  ]) {
+    const page = path.join(work, "wiki", "organo-controllo", name);
+    assert.ok(fs.existsSync(page), name);
+    assert.doesNotMatch(fs.readFileSync(page, "utf8"), /\{\{ENTE\}\}/);
+  }
+  assert.ok(fs.existsSync(path.join(work, ".francesco", "skill", "core", "11-organo-di-controllo.md")));
+});
+
+test("every legal reference line in the supervisory body module carries a source marker", () => {
+  const text = fs.readFileSync(path.join(ROOT, "core", "11-organo-di-controllo.md"), "utf8");
+  assert.match(text, /\[fonte: /);
+  // Paragraph-level check: a block citing an article must contain a marker.
+  const blocks = text.split(/\n\s*\n/).filter((b) => /\bart(t)?\. \d/.test(b) && !b.startsWith("```"));
+  const missing = blocks.filter((b) => !/\[fonte: [^\]]+\]/.test(b) && !/\| (SOC|CCII|ISA|OIC|TAX|ANA|AI|GIU)-\d{3}/.test(b) && !/^#+ /.test(b.trim()));
+  assert.deepEqual(missing.map((b) => b.slice(0, 80)), []);
+});
+
+test("docs do not advertise the unpublished npm package as a working install", () => {
+  for (const name of ["README.md", "README.it.md", "SKILL.md"]) {
+    const text = fs.readFileSync(path.join(ROOT, name), "utf8");
+    const lines = text.split("\n").filter((l) => /npx/.test(l));
+    for (const line of lines) {
+      assert.doesNotMatch(line, /^\s*(\$ )?npx /, `${name}: ${line}`);
+    }
+  }
+  const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, "skill.json"), "utf8"));
+  assert.equal(manifest.distribution.npx, undefined);
+  assert.equal(manifest.distribution.npm.status, "planned-not-published");
+  const help = run(["help"]).stdout;
+  assert.match(help, /node bin\/francesco\.mjs/);
+  assert.match(help, /non ancora pubblicato/);
+});
+
+function mdFiles(dir) {
+  const out = [];
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) out.push(...mdFiles(full));
+    else if (entry.name.endsWith(".md")) out.push(full);
+  }
+  return out;
+}
+
+test("every [fonte: ID] marker resolves to a record in docs/research", () => {
+  const ids = new Set();
+  for (const file of mdFiles(path.join(ROOT, "docs", "research"))) {
+    for (const m of fs.readFileSync(file, "utf8").matchAll(/^### ((?:SOC|CCII|ISA|OIC|TAX|ANA|AI|GIU)-\d{3})\b/gm)) ids.add(m[1]);
+  }
+  assert.ok(ids.size >= 60, "register records found: " + ids.size);
+  const unknown = [];
+  let resolved = 0;
+  const files = [...mdFiles(path.join(ROOT, "core")), ...mdFiles(path.join(ROOT, "templates")), path.join(ROOT, "SKILL.md")];
+  for (const file of files) {
+    for (const m of fs.readFileSync(file, "utf8").matchAll(/\[fonte: ([^\]]+)\]/g)) {
+      const found = m[1].match(/\b(?:SOC|CCII|ISA|OIC|TAX|ANA|AI|GIU)-\d{3}\b/g) || [];
+      if (found.length === 0) assert.match(m[1], /da verificare|<ID/, path.basename(file) + ": " + m[0]);
+      for (const id of found) (ids.has(id) ? resolved++ : unknown.push(path.basename(file) + ":" + id));
+    }
+  }
+  assert.deepEqual(unknown, []);
+  assert.ok(resolved > 50, "resolved markers: " + resolved);
+});
+
+test("old article numbers never appear as the law in force", () => {
+  const files = [
+    ...mdFiles(path.join(ROOT, "templates")),
+    path.join(ROOT, "SKILL.md"),
+    path.join(ROOT, "README.md"),
+    path.join(ROOT, "README.it.md"),
+    path.join(ROOT, "DIRECTION.md"),
+  ];
+  const offenders = [];
+  for (const file of files) {
+    for (const line of fs.readFileSync(file, "utf8").split("\n")) {
+      if (!/art\. 240[3489](?![-\d])/.test(line)) continue;
+      if (/già art|fino al 28-04-2026|prima del D\.Lgs\. 47\/2026|vecchi articoli|non è più/.test(line)) continue;
+      offenders.push(path.basename(file) + ": " + line.trim().slice(0, 90));
+    }
+  }
+  assert.deepEqual(offenders, []);
+  const module11 = fs.readFileSync(path.join(ROOT, "core", "11-organo-di-controllo.md"), "utf8");
+  assert.match(module11, /Fino al 28-04-2026 \| Dal 29-04-2026/);
+  assert.match(module11, /art\. 2396-octies/);
+  assert.match(module11, /art\. 2396-quinquies/);
+  assert.match(module11, /SOC-034 — da verificare/);
+  assert.match(module11, /CCII-018 — da verificare/);
+});
+
+test("cloud bundles carry the register index and quick citations, not the full records", () => {
+  for (const name of ["CLOUD-BUNDLE.md", "CLOUD-BUNDLE.compact.md"]) {
+    const text = fs.readFileSync(path.join(ROOT, "bundle", name), "utf8");
+    assert.match(text, /FILE: docs\/research\/README\.md/);
+    assert.match(text, /Citazioni rapide/);
+    assert.doesNotMatch(text, /FILE: docs\/research\/01-/);
+  }
+  const dir = tempDir();
+  assert.equal(run(["install", "--target", dir]).status, 0);
+  assert.ok(fs.existsSync(path.join(dir, "docs", "research", "01-diritto-societario-organo-di-controllo.md")));
+  assert.ok(fs.existsSync(path.join(dir, "docs", "research", "04-codice-della-crisi.md")));
+});
+
+test("digit tests are risk indicators with sourced applicability conditions, never a verdict", () => {
+  const text = fs.readFileSync(path.join(ROOT, "core", "06-controlli-sostanza.md"), "utf8");
+  assert.doesNotMatch(text, /20,09|15,51/);
+  assert.doesNotMatch(text, /\|Z\| > 2,5 → cifra anomala/);
+  assert.match(text, /non eseguibile/);
+  assert.match(text, /\*\*110\*\* record/);
+  assert.match(text, /\*\*1\.146\*\*/);
+  assert.match(text, /\[fonte: ANA-001 — da verificare\]/);
+  assert.match(text, /Regola ritirata/);
+  const guide = fs.readFileSync(path.join(ROOT, "core", "09-guida-utente.md"), "utf8");
+  assert.match(guide, /\[fonte: AI-001\]/);
+  assert.match(guide, /\[fonte: AI-002\]/);
+  assert.match(guide, /Bozza per la lettera di incarico/);
+});
+
+test("a value flag without its value is rejected with exit code 2 and writes nothing", () => {
+  const dir = tempDir();
+  for (const argv of [["install", "--target"], ["bundle", "--out"], ["init", "x", "--state"], ["install", "--target", "--force"], ["init", "x", "--entity", ""]]) {
+    const result = run(argv, { cwd: dir });
+    assert.equal(result.status, 2, argv.join(" ") + " → " + result.status + " " + result.stderr);
+    assert.match(result.stderr, /richiede un valore/);
+    assert.doesNotMatch(result.stderr, /\n\s+at /);
+  }
+  assert.deepEqual(fs.readdirSync(dir), []);
+});
+
+test("an unknown flag is rejected with exit code 2 and does not swallow the positional", () => {
+  const dir = tempDir();
+  const result = run(["init", "--nope", "x1"], { cwd: dir });
+  assert.equal(result.status, 2, result.stderr);
+  assert.match(result.stderr, /opzione sconosciuta: --nope/);
+  assert.deepEqual(fs.readdirSync(dir), []);
+  assert.equal(run(["--help"]).status, 0);
+  assert.equal(run(["init", "--help"], { cwd: dir }).status, 0);
+  assert.deepEqual(fs.readdirSync(dir), []);
+});
+
+test("init refuses a --state path that escapes the target unless --allow-outside is given", () => {
+  const dir = tempDir();
+  const target = path.join(dir, "a", "incarico");
+  const escaped = run(["init", target, "--state", "../../fuori"]);
+  assert.equal(escaped.status, 2, escaped.stderr);
+  assert.match(escaped.stderr, /fuori dalla cartella/);
+  assert.ok(!fs.existsSync(path.join(dir, "fuori")));
+  assert.ok(!fs.existsSync(target));
+  const absolute = run(["init", target, "--state", path.join(dir, "altrove")]);
+  assert.equal(absolute.status, 2);
+  assert.ok(!fs.existsSync(path.join(dir, "altrove")));
+  const allowed = run(["init", target, "--state", "../../fuori", "--allow-outside"]);
+  assert.equal(allowed.status, 0, allowed.stderr);
+  assert.ok(fs.existsSync(path.join(dir, "fuori", "INDEX.md")));
+  const inside = run(["init", path.join(dir, "b"), "--state", "stato/wiki"]);
+  assert.equal(inside.status, 0, inside.stderr);
+  assert.ok(fs.existsSync(path.join(dir, "b", "stato", "wiki", "INDEX.md")));
+});
+
+test("a read-only target gives a one-line error and no stack trace", { skip: typeof process.getuid === "function" && process.getuid() === 0 }, () => {
+  const dir = tempDir();
+  const ro = path.join(dir, "ro");
+  fs.mkdirSync(ro);
+  fs.chmodSync(ro, 0o555);
+  try {
+    for (const argv of [["init", path.join(ro, "x")], ["install", "--target", path.join(ro, "skill")], ["bundle", "--out", ro]]) {
+      const result = run(argv);
+      assert.equal(result.status, 1, argv.join(" ") + " → " + result.status);
+      assert.match(result.stderr, /operazione sui file non riuscita/);
+      assert.doesNotMatch(result.stderr, /\n\s+at /);
+    }
+  } finally {
+    fs.chmodSync(ro, 0o755);
+  }
+});
+
+test("an entity name with a double quote keeps the YAML front matter valid", () => {
+  const dir = tempDir();
+  assert.equal(run(["init", dir, "--entity", 'Alfa "Esempio" Srl']).status, 0);
+  const index = fs.readFileSync(path.join(dir, "wiki", "INDEX.md"), "utf8");
+  assert.match(index, /^entity: "Alfa 'Esempio' Srl"$/m);
+});
+
+test("templates restate the sixty-day crisis rule only as record CCII-012 states it", () => {
+  const files = [...mdFiles(path.join(ROOT, "templates")), path.join(ROOT, "SKILL.md")];
+  let seen = 0;
+  for (const file of files) {
+    for (const line of fs.readFileSync(file, "utf8").split("\n")) {
+      if (!/(sessanta|60) giorni/.test(line) || !/segnalazione/i.test(line) || /INPS|INAIL|creditori pubblici/.test(line)) continue;
+      seen++;
+      const where = path.basename(file) + ": " + line.trim().slice(0, 80);
+      assert.match(line, /\[fonte: [^\]]*CCII-012[^\]]*\]/, where);
+      assert.match(line, /sola crisi|conoscenza della crisi/, where);
+      assert.match(line, /insolvenza/, where);
+      assert.match(line, /non scadenza/, where);
+      assert.doesNotMatch(line, /senza indugio/, where);
+      assert.match(line, /tempestiva/, where);
+      assert.doesNotMatch(line, /scritta entro 60 giorni|60 giorni dalla conoscenza per la segnalazione/, where);
+    }
+  }
+  assert.ok(seen >= 3, "lines checked: " + seen);
+  const module11 = fs.readFileSync(path.join(ROOT, "core", "11-organo-di-controllo.md"), "utf8");
+  assert.doesNotMatch(module11, /sessanta giorni dalla conoscenza per la segnalazione/);
+  assert.match(module11, /soglia di sicurezza, non scadenza/);
+  assert.match(module11, /La legge non fissa una scadenza per segnalare/);
+  assert.doesNotMatch(module11, /senza indugio/);
+});
+
+test("docs/research/DA-VERIFICARE.md is in sync with the open markers of the skill", async () => {
+  const { buildOpenList, collectOpenMarkers, collectOpenRecords } = await import("../bin/da-verificare.mjs");
+  const onDisk = fs.readFileSync(path.join(ROOT, "docs", "research", "DA-VERIFICARE.md"), "utf8");
+  assert.equal(onDisk, buildOpenList(), "run: npm run bundle");
+  const entries = collectOpenMarkers();
+  assert.ok(entries.length > 0);
+  for (const e of entries) assert.match(e.where, /^(core|templates)\/.+\.md:\d+$|^SKILL\.md:\d+$/);
+  const openIds = new Set(collectOpenRecords().map((r) => r.id));
+  for (const id of ["ANA-001", "AI-007", "GIU-010", "GIU-012"]) assert.ok(openIds.has(id), id);
+  for (const e of entries.filter((x) => x.kind === "record aperto")) {
+    for (const id of e.ids.split(", ")) assert.ok(openIds.has(id), e.where + " cites " + id + " as open but the record is not");
+  }
+});
+
+test("tax rules carry their record and the sanction article depends on the date of the violation", () => {
+  const m11 = fs.readFileSync(path.join(ROOT, "core", "11-organo-di-controllo.md"), "utf8");
+  assert.match(m11, /\| Fino al 31-12-2026 \| Dal 1-1-2027 \|/);
+  assert.match(m11, /dal 1° gennaio 2027\*\*, non dal 2026\s+\[fonte: TAX-012, TAX-013\]/);
+  assert.match(m11, /solo nelle note di aggiornamento di Normattiva/);
+  assert.match(m11, /nessun calcolo di sanzioni/);
+  const m10 = fs.readFileSync(path.join(ROOT, "core", "10-principi-e-normativa.md"), "utf8");
+  assert.match(m10, /\[fonte: GIU-010 — da verificare\]/);
+  assert.match(m10, /\[fonte: GIU-012 — da verificare\]/);
+});

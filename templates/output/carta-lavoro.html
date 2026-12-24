@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carta di lavoro {{ID}} — {{ENTE}} — {{PERIODO}}</title>
+<style>
+  :root {
+    --ink: #14181f;
+    --muted: #5b6472;
+    --line: #c9cfd8;
+    --soft: #f3f5f8;
+    --accent: #1f4e79;
+    --warn: #8a4b00;
+  }
+  * { box-sizing: border-box; }
+  html { font-size: 10.5pt; }
+  body {
+    margin: 0;
+    color: var(--ink);
+    background: #fff;
+    font-family: "Source Sans 3", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.45;
+  }
+  .sheet { max-width: 190mm; margin: 18mm auto; padding: 0 2mm; }
+  header.doc {
+    border-bottom: 2px solid var(--accent);
+    padding-bottom: 8px;
+    margin-bottom: 16px;
+  }
+  .kicker { color: var(--muted); font-size: 8.5pt; letter-spacing: .08em; text-transform: uppercase; }
+  h1 { font-size: 19pt; margin: 4px 0 2px; line-height: 1.15; }
+  h2 { font-size: 12pt; margin: 22px 0 6px; color: var(--accent); border-bottom: 1px solid var(--line); padding-bottom: 3px; }
+  h3 { font-size: 10.5pt; margin: 14px 0 4px; }
+  p { margin: 4px 0 8px; }
+  .meta { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px 14px; margin: 10px 0 0; font-size: 9pt; }
+  .meta div { border-top: 1px solid var(--line); padding-top: 3px; }
+  .meta b { display: block; color: var(--muted); font-weight: 600; font-size: 8pt; text-transform: uppercase; letter-spacing: .04em; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0 12px; font-size: 9pt; }
+  th, td { border: 1px solid var(--line); padding: 5px 6px; vertical-align: top; text-align: left; }
+  th { background: var(--soft); font-weight: 600; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  tbody tr:nth-child(even) { background: #fafbfc; }
+  .box { border: 1px solid var(--line); background: var(--soft); padding: 10px 12px; margin: 10px 0; }
+  .box.conclusion { border-left: 4px solid var(--accent); background: #fff; }
+  .tag { display: inline-block; border: 1px solid var(--line); border-radius: 3px; padding: 1px 6px; font-size: 8pt; color: var(--muted); }
+  .signoff { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 26px; }
+  .signoff div { border-top: 1px solid var(--ink); padding-top: 5px; font-size: 8.5pt; color: var(--muted); min-height: 42px; }
+  footer.doc { margin-top: 24px; border-top: 1px solid var(--line); padding-top: 6px; font-size: 7.5pt; color: var(--muted); display: flex; justify-content: space-between; gap: 12px; }
+  .no-print { margin: 10px 0; }
+  @media print {
+    @page { size: A4; margin: 16mm 14mm 18mm; }
+    html { font-size: 10pt; }
+    body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .sheet { max-width: none; margin: 0; padding: 0; }
+    .no-print { display: none !important; }
+    h2 { break-after: avoid; }
+    table { break-inside: auto; }
+    thead { display: table-header-group; }
+    tr { break-inside: avoid; }
+    .box, .signoff { break-inside: avoid; }
+    footer.doc { position: fixed; bottom: 0; left: 0; right: 0; }
+    a { color: inherit; text-decoration: none; }
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <header class="doc">
+    <div class="kicker">Carta di lavoro · {{ID}} · {{AREA}}</div>
+    <h1>{{TITOLO}}</h1>
+    <div class="meta">
+      <div><b>Ente</b>{{ENTE}}</div>
+      <div><b>Periodo</b>{{PERIODO}}</div>
+      <div><b>Stato</b>{{STATO}}</div>
+      <div><b>Rischio</b>{{RISCHIO}}</div>
+      <div><b>Assertioni</b>{{ASSERTIONI}}</div>
+      <div><b>Preparata</b>{{DATA}}</div>
+    </div>
+  </header>
+
+  <h2>1. Obiettivo</h2>
+  <p>{{OBIETTIVO}}</p>
+
+  <h2>2. Perimetro e fonti</h2>
+  <table>
+    <thead><tr><th>Fonte</th><th>Documento</th><th>Pagina / sezione</th></tr></thead>
+    <tbody>
+      <tr><td>D-___</td><td>{{DOCUMENTO}}</td><td>{{PAGINA}}</td></tr>
+    </tbody>
+  </table>
+
+  <h2>3. Procedura</h2>
+  <ol>
+    <li>{{PROCEDURA_1}}</li>
+    <li>{{PROCEDURA_2}}</li>
+    <li>{{PROCEDURA_3}}</li>
+  </ol>
+
+  <h2>4. Risultati</h2>
+  <table>
+    <thead><tr><th>Test</th><th class="num">Atteso</th><th class="num">Rilevato</th><th>Esito</th></tr></thead>
+    <tbody>
+      <tr><td>{{TEST}}</td><td class="num">{{ATTESO}}</td><td class="num">{{RILEVATO}}</td><td>{{ESITO}}</td></tr>
+    </tbody>
+  </table>
+
+  <h2>5. Eccezioni</h2>
+  <table>
+    <thead><tr><th>#</th><th>Descrizione</th><th class="num">Importo</th><th>Fonte</th><th>Finding</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>{{ECCEZIONE}}</td><td class="num">{{IMPORTO}}</td><td>{{FONTE}}</td><td>{{FINDING}}</td></tr>
+    </tbody>
+  </table>
+
+  <h2>6. Conclusione</h2>
+  <div class="box conclusion">
+    <p><span class="tag">{{ESITO_CONCLUSIONE}}</span></p>
+    <p>{{MOTIVAZIONE}}</p>
+    <p><b>Impatto sulla relazione:</b> {{IMPATTO}}</p>
+    <p><b>Follow-up:</b> {{FOLLOW_UP}}</p>
+  </div>
+
+  <div class="signoff">
+    <div>Preparato da: {{PREPARED_BY}} — {{DATA}}</div>
+    <div>Revisionato da: {{REVIEWED_BY}} — {{REVIEWED_AT}}</div>
+  </div>
+
+  <footer class="doc">
+    <span>{{ENTE}} · {{PERIODO}} · {{ID}}</span>
+    <span>Versione {{VERSIONE}} · {{DATA}}</span>
+  </footer>
+</div>
+</body>
+</html>
