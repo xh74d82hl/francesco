@@ -113,7 +113,7 @@ Vale per tutti i versamenti con F24, contributi compresi [fonte: TAX-001, TAX-00
 
 ### H. Solo `REV` / `VIG+REV`
 
-- [ ] Regolare tenuta della contabilità e corretta rilevazione dei fatti di gestione — esito:
+- [ ] Regolare tenuta della contabilità e corretta rilevazione dei fatti di gestione, nel corso dell'esercizio (la legge non fissa una cadenza) [fonte: ISA-024] — esito:
 - [ ] Campione di scritture verificato su documento e autorizzazione (conti scelti con l'utente) — esito:
 - [ ] Aggiornamento di rischi e pianificazione se emergono fatti nuovi — esito:
 

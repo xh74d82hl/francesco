@@ -50,7 +50,7 @@ Stati: `pianificata → documenti richiesti → documenti ricevuti → eseguita 
 | Approvazione del progetto da parte degli amministratori | | | | | |
 | Comunicazione del progetto all'organo e al revisore | art. 2429, c. 1, c.c. | almeno 30 giorni prima dell'assemblea [fonte: SOC-024] | | | |
 | Relazione dell'organo ai soci | art. 2429, c. 2, c.c. | pronta per il deposito in sede [fonte: SOC-025] | | | |
-| Relazione di revisione (se `REV` / `VIG+REV`) | disciplina della revisione legale | stesso deposito [fonte: da verificare] | | | |
+| Relazione di revisione (se `REV` / `VIG+REV`) | art. 14, c. 5, D.Lgs. 39/2010 | datata e firmata prima che inizi il deposito in sede (deduzione): nei 15 giorni che precedono l'assemblea [fonte: ISA-027] | | | |
 | Deposito presso la sede | art. 2429, c. 3, c.c. | nei 15 giorni che precedono l'assemblea [fonte: SOC-025] | | | |
 | Assemblea di approvazione | art. 2364, c. 2, c.c.; s.r.l.: art. 2478-bis, c. 1, c.c. | entro 120 giorni dalla chiusura; fino a 180 solo se lo statuto lo prevede e la società è tenuta al consolidato o lo richiedono particolari esigenze di struttura e oggetto (ragioni nella relazione sulla gestione) [fonte: SOC-026, SOC-029] | | | |
 | Deposito al registro delle imprese | art. 2435, c. 1, c.c.; s.r.l.: art. 2478-bis, c. 2, c.c. | entro 30 giorni dall'approvazione [fonte: SOC-027, SOC-029] | | | |
@@ -65,7 +65,7 @@ Stati: `pianificata → documenti richiesti → documenti ricevuti → eseguita 
 
 | Scadenza | Data | Applicabile se | Stato | Note |
 |---|---|---|---|---|
-| Scambio di informazioni con il revisore | | `VIG` | | |
+| Scambio di informazioni con il revisore: «tempestivo», nessuna cadenza di legge [fonte: ISA-026] | | `VIG` | | |
 | Valutazione annuale completa degli assetti | | sempre | | |
 | Pianificazione e indipendenza | | `REV` / `VIG+REV` | | |
 | Verifiche interim | | `REV` / `VIG+REV` | | |
