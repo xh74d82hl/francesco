@@ -1,5 +1,15 @@
 # 01 — Diritto societario e organo di controllo
 
+## Esito verifica indipendente (2026-12-24)
+
+- Verificatore diverso dall'autore; fonti riaperte da zero (Normattiva, Gazzetta Ufficiale, sito CNDCEC), senza usare il lavoro precedente.
+- Record controllati: 39 su 39. Confermati: 37. Corretti: 1 (SOC-001, nota sulle norme transitorie). Declassati: 0. Già `da verificare` e rimasti tali: 1 (SOC-034, testi confermati ma conseguenza giuridica aperta).
+- **Punto critico confermato su due fonti primarie**: il D.Lgs. 27 marzo 2026, n. 47 esiste (GU Serie Generale n. 86 del 14-04-2026, Suppl. Ordinario n. 14; in vigore dal 29/04/2026) — Normattiva e Gazzetta Ufficiale (https://www.gazzettaufficiale.it/eli/id/2026/04/14/26G00064/sg). Su Normattiva oggi: art. 2403 = "Controllo contabile"; art. 2404 = "Partecipazione alle riunioni del collegio sindacale"; artt. 2408 e 2409 = "ARTICOLO ABROGATO DAL D.LGS. 27 MARZO 2026, N. 47"; artt. 2396-ter … 2396-octies esistono con il contenuto riportato nei record.
+- Correzione di sostanza: l'art. 11 del D.Lgs. 47/2026 ha dieci commi e il comma 10 contiene una regola temporale che cita l'art. 2396-quinquies c.c. (vedi SOC-001). La nota originaria diceva che non c'era alcuna norma transitoria per l'organo di controllo.
+- Correzioni tecniche: parametro `idGruppo` degli artt. 2396-bis … terdecies (303/304, non 305); URN del CCII con la data esatta del decreto (`2019-01-12;14`, non `2019-01-14;14`).
+- Controllo "vigente oggi": per gli artt. 2086, 2364, 2397, 2400, 2405, 2407, 2421, 2429, 2435, 2477, 2478-bis la versione letta è l'ultima elencata nell'indice Normattiva (codice civile: ultimo aggiornamento all'atto pubblicato il 15/12/2026).
+- Non riverificato: artt. 12-17 del D.Lgs. 47/2026; relazione illustrativa; fonti secondarie citate nelle note.
+
 - Ambito: collegio sindacale / organo di controllo di s.p.a. e s.r.l. non quotate (codice civile), responsabilità dei sindaci, termini di bilancio, norme di comportamento CNDCEC.
 - Consultato: 2026-12-24 (tutte le fonti aperte in questa data).
 - Stato dei record: `confermato` solo se il testo citato è stato letto sulla fonte primaria in questa sessione.
@@ -11,7 +21,7 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 ## Come riverificare
 
 - Codice civile su Normattiva: `https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art<N>` (es. `~art2407`, `~art2409bis`, `~art2396quinquies`). In un browser l'articolo si carica da solo. Con `curl` la pagina restituisce solo l'indice: va poi chiamato, con gli stessi cookie, `https://www.normattiva.it/atto/caricaArticolo?art.versione=<V>&art.idGruppo=<G>&art.flagTipoArticolo=2&art.codiceRedazionale=042U0262&art.idArticolo=<N>&art.idSottoArticolo=<S>&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1942-04-04&art.progressivo=0&`.
-- Parametri usati (N / S / V / G): 2364/1/6/301 · 2396-bis…terdecies = 2396 con S da 2 a 13, G 305 · 2397/1/8/305 · 2399/1/5/305 · 2400/1/5/305 · 2401/1/3/305 · 2402/1/2/305 · 2403/1/4/305 · 2403-bis = 2403/2/3/305 · 2404/1/3/305 · 2405/1/2/305 · 2406/1/3/305 · 2407/1/3/305 · 2408/1/3/305 · 2409/1/3/305 · 2409-bis = 2409/2/3/306 · 2421/1/3/310 · 2429/1/6/311 · 2435/1/10/311 · 2477/1/9/321 · 2478-bis = 2478/2/4/321.
+- Parametri usati (N / S / V / G): 2364/1/6/301 · 2396-bis…novies = 2396 con S da 2 a 9, G 303 · 2396-decies…terdecies = 2396 con S da 10 a 13, G 304 (corretto in verifica: l'indice riporta 303/304, non 305) · 2397/1/8/305 · 2399/1/5/305 · 2400/1/5/305 · 2401/1/3/305 · 2402/1/2/305 · 2403/1/4/305 · 2403-bis = 2403/2/3/305 · 2404/1/3/305 · 2405/1/2/305 · 2406/1/3/305 · 2407/1/3/305 · 2408/1/3/305 · 2409/1/3/305 · 2409-bis = 2409/2/3/306 · 2421/1/3/310 · 2429/1/6/311 · 2435/1/10/311 · 2477/1/9/321 · 2478-bis = 2478/2/4/321.
 - La data "In vigore dal" è quella mostrata da Normattiva come "Testo in vigore dal" per la versione vigente dell'articolo.
 - Le doppie parentesi `(( ))` di Normattiva (testo modificato dall'ultimo atto) sono omesse negli estratti.
 
@@ -26,8 +36,9 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - In vigore dal / versione: 29/04/2026 ("Entrata in vigore del provvedimento: 29/04/2026").
 - Consultato: 2026-12-24
 - Estratto: "Attuazione della delega di cui all'articolo 19 della legge 5 marzo 2024, n. 21, per la riforma organica delle disposizioni in materia di mercati dei capitali […] e delle disposizioni in materia di società di capitali contenute nel codice civile"
-- Stato: confermato
-- Note: Le modifiche al codice civile sono nell'art. 9 del decreto ("gli articoli 2408 e 2409 sono abrogati"). L'art. 11 fissa l'entrata in vigore a quindici giorni dalla pubblicazione, "salvo quanto disposto dai commi 2, 3, 4 e 5": i commi 2-4 letti riguardano il TUF (D.Lgs. 58/1998); il comma 5 non è stato letto per intero. Gli artt. 12-16 contengono disposizioni transitorie solo per GEFIA, EuVECA/EuSEF, Sicav/Sicaf, crisi di gestori e OICR, emittenti di nuova quotazione e PMI. Una ricerca testuale nei 17 articoli non ha trovato una norma transitoria per gli organi di controllo in carica né una clausola generale che converta i rinvii ai vecchi articoli: in mancanza, le nuove regole valgono dal 29/04/2026 anche per gli incarichi in corso (deduzione, non testo espresso).
+- Stato: confermato (corretto in verifica: nota sulle norme transitorie)
+- Verifica indipendente (2026-12-24): confermata l'affermazione, **corretta la nota** — decreto riaperto su Normattiva (https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-03-27;47: titolo, GU n. 86 del 14-04-2026 S.O. n. 14, in vigore 29/04/2026) e sulla Gazzetta Ufficiale (https://www.gazzettaufficiale.it/eli/id/2026/04/14/26G00064/sg: stessi estremi); art. 9 lett. ff) letto; artt. 2403, 2404, 2408, 2409 e 2396-bis … 2396-decies c.c. riaperti uno per uno. La nota diceva che non esiste alcuna norma transitoria per l'organo di controllo e che l'art. 11 ha cinque commi: l'art. 11 ha dieci commi e il comma 10 cita l'art. 2396-quinquies (vedi Note)
+- Note: Le modifiche al codice civile sono nell'art. 9 del decreto (lett. ff: "gli articoli 2408 e 2409 sono abrogati"). L'art. 11 ha **dieci commi** (non cinque): il comma 1 fissa l'entrata in vigore a quindici giorni dalla pubblicazione, "salvo quanto disposto dai commi 2, 3, 4 e 5"; i commi 2-9 riguardano il TUF (D.Lgs. 58/1998) e i regolamenti Consob/Banca d'Italia. Il **comma 10** tocca invece anche l'organo di controllo: "Le informazioni di cui all'articolo 123-bis, comma 2, lettere d-ter) e d-quater), del testo unico di cui al decreto legislativo n. 58 del 1998 e quelle dovute in relazione all'espletamento dei doveri dell'organo di controllo ai sensi dell'articolo 2396-quinquies del codice civile e dell'articolo 149 del testo unico […], come introdotti o modificati dal presente decreto, sono fornite nelle relazioni riferite all'esercizio sociale in corso al momento dell'entrata in vigore del presente decreto." Quindi le relazioni riferite all'esercizio in corso al 29/04/2026 devono già dare le informazioni dovute in base all'art. 2396-quinquies; se il comma valga anche per le società non quotate il testo non lo dice espressamente (da valutare). Negli artt. 9, 10 e 11 riletti in verifica non c'è una norma che converta i rinvii ai vecchi articoli o regoli gli incarichi in corso (artt. 12-17 non riaperti in verifica): che le nuove regole valgano dal 29/04/2026 anche per gli incarichi in corso resta una deduzione, non testo espresso. Versione precedente errata della nota: "Le modifiche al codice civile sono nell'art. 9 del decreto ('gli articoli 2408 e 2409 sono abrogati'). L'art. 11 fissa l'entrata in vigore a quindici giorni dalla pubblicazione, 'salvo quanto disposto dai commi 2, 3, 4 e 5': i commi 2-4 letti riguardano il TUF (D.Lgs. 58/1998); il comma 5 non è stato letto per intero. Gli artt. 12-16 contengono disposizioni transitorie solo per GEFIA, EuVECA/EuSEF, Sicav/Sicaf, crisi di gestori e OICR, emittenti di nuova quotazione e PMI. Una ricerca testuale nei 17 articoli non ha trovato una norma transitoria per gli organi di controllo in carica né una clausola generale che converta i rinvii ai vecchi articoli: in mancanza, le nuove regole valgono dal 29/04/2026 anche per gli incarichi in corso (deduzione, non testo espresso)."
 
 ### SOC-002 — Doveri dell'organo di controllo (ex art. 2403)
 - Affermazione: L'organo di controllo vigila su osservanza di legge e statuto, rispetto dei principi di corretta amministrazione, adeguatezza e concreto funzionamento dell'assetto organizzativo, amministrativo e contabile, incluso il sistema di controllo interno e di gestione dei rischi. Riferisce all'assemblea di bilancio sull'attività svolta e su omissioni e fatti censurabili.
@@ -37,6 +48,7 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Consultato: 2026-12-24
 - Estratto: "L'organo di controllo vigila sull'osservanza della legge e dello statuto, sul rispetto dei principi di corretta amministrazione, nonché sull'adeguatezza e sul concreto funzionamento dell'assetto organizzativo, amministrativo e contabile adottato dalla società"
 - Stato: confermato
+- Verifica indipendente (2026-12-24): confermata — testo vigente riaperto su Normattiva (ultima versione presente in indice); estratto e affermazione corrispondono (art. 2396-quinquies, in vigore dal 29-4-2026). Vedi SOC-001 per l'art. 11, comma 10, D.Lgs. 47/2026 sulle relazioni riferite all'esercizio in corso al 29/04/2026
 - Note: Novità testuale rispetto al vecchio art. 2403: menzione espressa del "sistema di controllo interno e di gestione dei rischi e il coordinamento delle sue funzioni". Salve le leggi speciali.
 
 ### SOC-003 — Art. 2403 oggi riguarda solo il controllo contabile
@@ -47,6 +59,7 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Consultato: 2026-12-24
 - Estratto: "Fermo restando quanto previsto dall'articolo 2396-quinquies, il collegio sindacale esercita il controllo contabile nel caso previsto dall'articolo 2409-bis."
 - Stato: confermato
+- Verifica indipendente (2026-12-24): confermata — art. 2403 riaperto su Normattiva: rubrica "Controllo contabile", unico comma, in vigore dal 29-4-2026 (versione 4, ultima in indice)
 - Note: Altre leggi rinviano ancora all'art. 2403 per la vigilanza (es. art. 25-octies CCII, vedi file 04, CCII-018).
 
 ### SOC-004 — Poteri dell'organo di controllo
@@ -57,6 +70,7 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Consultato: 2026-12-24
 - Estratto: "Gli accertamenti eseguiti devono risultare dal libro previsto dall'articolo 2421, primo comma, numero 5)."
 - Stato: confermato
+- Verifica indipendente (2026-12-24): confermata — testo vigente riaperto su Normattiva (ultima versione presente in indice); estratto e affermazione corrispondono
 - Note: Prevede anche lo scambio di informazioni con i corrispondenti organi delle controllate.
 
 ### SOC-005 — Ispezioni individuali e ausiliari
@@ -67,6 +81,7 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Consultato: 2026-12-24
 - Estratto: "I sindaci possono in qualsiasi momento procedere, anche individualmente, ad atti di ispezione e di controllo."
 - Stato: confermato
+- Verifica indipendente (2026-12-24): confermata — testo vigente riaperto su Normattiva (ultima versione presente in indice); estratto e affermazione corrispondono
 - Note: Il rinvio per i requisiti degli ausiliari è ora all'art. 2396-septies (prima art. 2399).
 
 ### SOC-006 — Riunione almeno ogni novanta giorni
@@ -77,6 +92,7 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Consultato: 2026-12-24
 - Estratto: "L'organo di controllo deve riunirsi almeno ogni novanta giorni. La riunione può svolgersi, se lo statuto lo consente indicandone le modalità, anche con mezzi di telecomunicazione."
 - Stato: confermato
+- Verifica indipendente (2026-12-24): confermata — art. 2396-octies riaperto su Normattiva (in vigore dal 29-4-2026); l'art. 2404 vigente non contiene più i novanta giorni
 - Note: Per il sindaco unico la "riunione" coincide con la verifica periodica verbalizzata; il codice non detta una regola specifica per l'organo monocratico (interpretazione, non testo di legge).
 
 ### SOC-007 — Verbale, libro, quorum e dissenso
@@ -87,6 +103,7 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Consultato: 2026-12-24
 - Estratto: "Delle riunioni dell'organo di controllo deve redigersi verbale, che viene trascritto nel libro previsto dall'articolo 2421, primo comma, numero 5), e sottoscritto dagli intervenuti."
 - Stato: confermato
+- Verifica indipendente (2026-12-24): confermata — testo vigente riaperto su Normattiva (ultima versione presente in indice); estratto e affermazione corrispondono
 - Note: —
 
 ### SOC-008 — Decadenza per assenze alle riunioni del collegio
@@ -97,6 +114,7 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Consultato: 2026-12-24
 - Estratto: "Il sindaco che, senza giustificato motivo, non partecipa durante un esercizio sociale a due riunioni del collegio decade dall'ufficio."
 - Stato: confermato
+- Verifica indipendente (2026-12-24): confermata — art. 2404 riaperto su Normattiva: rubrica "Partecipazione alle riunioni del collegio sindacale", unico comma, in vigore dal 29-4-2026
 - Note: L'art. 2404 non contiene più la regola dei novanta giorni (ora art. 2396-octies).
 
 ### SOC-009 — Presenza a consigli e assemblee
@@ -107,6 +125,7 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Consultato: 2026-12-24
 - Estratto: "I sindaci, che non assistono senza giustificato motivo alle assemblee o, durante un esercizio sociale, a due adunanze consecutive del consiglio d'amministrazione o del comitato esecutivo, decadono dall'ufficio."
 - Stato: confermato
+- Verifica indipendente (2026-12-24): confermata — testo vigente riaperto su Normattiva (ultima versione presente in indice); estratto e affermazione corrispondono
 - Note: —
 
 ### SOC-010 — Omissioni degli amministratori
@@ -117,6 +136,7 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Consultato: 2026-12-24
 - Estratto: "In caso di omissione o di ingiustificato ritardo da parte degli amministratori, il collegio sindacale deve convocare l'assemblea ed eseguire le pubblicazioni prescritte dalla legge."
 - Stato: confermato
+- Verifica indipendente (2026-12-24): confermata — testo vigente riaperto su Normattiva (ultima versione presente in indice); estratto e affermazione corrispondono
 - Note: —
 
 ## B. Composizione, nomina, cessazione, compenso
@@ -129,6 +149,7 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Consultato: 2026-12-24
 - Estratto: "Almeno un membro effettivo ed uno supplente devono essere scelti tra i revisori legali iscritti nell'apposito registro."
 - Stato: confermato
+- Verifica indipendente (2026-12-24): confermata — testo vigente riaperto su Normattiva (ultima versione presente in indice); estratto e affermazione corrispondono
 - Note: Se il collegio esercita la revisione legale tutti i membri devono essere revisori (SOC-023).
 
 ### SOC-012 — Ineleggibilità e decadenza
@@ -139,6 +160,7 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Consultato: 2026-12-24
 - Estratto: "non costituisce di per sé causa di ineleggibilità e decadenza il fatto di ricoprire cariche in organi di controllo delle società controllate dalla società, delle società che la controllano e di quelle sottoposte a comune controllo"
 - Stato: confermato
+- Verifica indipendente (2026-12-24): confermata — artt. 2396-septies e 2399 riaperti su Normattiva (primo comma dell'art. 2399: "COMMA ABROGATO DAL D.LGS. 27 MARZO 2026, N. 47")
 - Note: Novità: unione civile, conviventi, e la precisazione sulle cariche di controllo nel gruppo. L'art. 2399 conserva la decadenza per cancellazione o sospensione dal registro dei revisori e la facoltà statutaria di aggiungere cause e limiti al cumulo.
 
 ### SOC-013 — Nomina, durata e cessazione
@@ -149,6 +171,7 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Consultato: 2026-12-24
 - Estratto: "Essi restano in carica per tre esercizi, e scadono alla data dell'assemblea convocata per l'approvazione del bilancio relativo al terzo esercizio della carica."
 - Stato: confermato
+- Verifica indipendente (2026-12-24): confermata — testo vigente riaperto su Normattiva (ultima versione presente in indice); estratto e affermazione corrispondono
 - Note: Ultimo comma: prima dell'accettazione vanno resi noti all'assemblea gli incarichi di amministrazione e controllo ricoperti in altre società.
 
 ### SOC-014 — Sostituzione
@@ -159,6 +182,7 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Consultato: 2026-12-24
 - Estratto: "In caso di morte, di rinunzia o di decadenza di un sindaco, subentrano i supplenti in ordine di età, nel rispetto dell'articolo 2397, secondo comma."
 - Stato: confermato
+- Verifica indipendente (2026-12-24): confermata — testo vigente riaperto su Normattiva (ultima versione presente in indice); estratto e affermazione corrispondono
 - Note: —
 
 ### SOC-015 — Compenso
@@ -169,6 +193,7 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Consultato: 2026-12-24
 - Estratto: "La retribuzione annuale dei sindaci, se non è stabilita nello statuto, deve essere determinata dalla assemblea all'atto della nomina per l'intero periodo di durata del loro ufficio."
 - Stato: confermato
+- Verifica indipendente (2026-12-24): confermata — testo vigente riaperto su Normattiva (ultima versione presente in indice); estratto e affermazione corrispondono
 - Note: Il compenso annuo è ora anche la base del tetto di responsabilità (SOC-016): va rilevato e conservato agli atti dell'incarico.
 
 ## C. Responsabilità dei sindaci (L. 35/2025)
@@ -181,6 +206,7 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Consultato: 2026-12-24
 - Estratto: "per i compensi fino a 10.000 euro, quindici volte il compenso; per i compensi da 10.000 a 50.000 euro, dodici volte il compenso; per i compensi maggiori di 50.000 euro, dieci volte il compenso"
 - Stato: confermato
+- Verifica indipendente (2026-12-24): confermata — art. 2407 (versione 3, in vigore dal 12-4-2025, ultima in indice) e art. 1 L. 35/2025 riaperti su Normattiva: scaglioni 15 / 12 / 10 volte, soglie 10.000 e 50.000 euro
 - Note: Dubbi non risolti dal testo: se il tetto valga per singolo sindaco, per singolo evento o per esercizio; quale scaglione si applichi a un compenso di esattamente 10.000 o 50.000 euro; che cosa sia "compenso annuo percepito" se il compenso non è stato pagato. Non dare una risposta automatica.
 
 ### SOC-017 — Eccezione del dolo, danneggiati e collegio-revisore
@@ -191,6 +217,7 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Consultato: 2026-12-24
 - Estratto: "Al di fuori delle ipotesi in cui hanno agito con dolo, anche nei casi in cui la revisione legale è esercitata dal collegio sindacale a norma dell'articolo 2409-bis, secondo comma, i sindaci che violano i propri doveri sono responsabili"
 - Stato: confermato
+- Verifica indipendente (2026-12-24): confermata — art. 2407, commi 1-3, riaperto su Normattiva (in vigore dal 12-4-2025)
 - Note: Il testo vigente non contiene la parola "solidalmente" né un richiamo ai fatti o alle omissioni degli amministratori; il confronto con il testo anteriore al 12-4-2025 (versione 2 su Normattiva) non è stato fatto in questa sessione. Il terzo comma rinvia, in quanto compatibili, agli artt. 2393, 2393-bis, 2394, 2394-bis e 2395.
 
 ### SOC-018 — Prescrizione quinquennale dal deposito della relazione
@@ -201,6 +228,7 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Consultato: 2026-12-24
 - Estratto: "L'azione di responsabilità verso i sindaci si prescrive nel termine di cinque anni dal deposito della relazione di cui all'articolo 2429 concernente l'esercizio in cui si è verificato il danno"
 - Stato: confermato
+- Verifica indipendente (2026-12-24): confermata — art. 2407, ultimo comma, riaperto su Normattiva: cinque anni dal deposito della relazione ex art. 2429
 - Note: La data di deposito della relazione diventa un dato da conservare con prova. Dubbio: decorrenza quando la relazione non viene depositata.
 
 ### SOC-019 — L. 35/2025: estremi e assenza di norma transitoria
@@ -211,6 +239,7 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Consultato: 2026-12-24
 - Estratto: "L'articolo 2407 del codice civile è sostituito dal seguente: «Art. 2407 (Responsabilità). - I sindaci devono adempiere i loro doveri con la professionalità e la diligenza richieste dalla natura dell'incarico"
 - Stato: confermato
+- Verifica indipendente (2026-12-24): confermata — L. 35/2025 riaperta su Normattiva: un solo articolo, GU n. 73 del 28-03-2025, in vigore 12/04/2025; nessuna disposizione transitoria nel testo
 - Note: L'applicazione del tetto e della nuova prescrizione ai fatti anteriori al 12/04/2025 non è regolata dal testo: è questione rimessa alla giurisprudenza, non verificata qui (tabella finale).
 
 ### SOC-020 — Il tetto non vale per il revisore legale esterno
@@ -221,6 +250,7 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Consultato: 2026-12-24
 - Estratto: "I revisori legali e le società di revisione legale rispondono in solido tra loro e con gli amministratori nei confronti della società che ha conferito l'incarico di revisione legale, dei suoi soci e dei terzi"
 - Stato: confermato
+- Verifica indipendente (2026-12-24): confermata — art. 15 D.Lgs. 39/2010 riaperto su Normattiva (in vigore dal 5-8-2016): solidarietà e prescrizione di cinque anni dalla data della relazione di revisione; nessun tetto nel testo
 - Note: Decorrenze diverse della prescrizione: per i sindaci dal deposito della relazione ex art. 2429 (SOC-018); per il revisore dalla "data della relazione di revisione sul bilancio d'esercizio o consolidato". Per il sindaco unico che è anche revisore della s.r.l. il testo dell'art. 2407 parla di "collegio sindacale" che esercita la revisione "a norma dell'articolo 2409-bis, secondo comma": l'estensione al sindaco unico-revisore passa per il rinvio dell'art. 2477 ed è un'interpretazione.
 
 ## D. Denunzie e revisione legale
@@ -233,6 +263,7 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Consultato: 2026-12-24
 - Estratto: "Ogni socio può denunziare i fatti che ritiene censurabili all'organo di controllo, il quale deve tener conto della denunzia e riferirne all'assemblea."
 - Stato: confermato
+- Verifica indipendente (2026-12-24): confermata — art. 2396-ter riaperto su Normattiva (in vigore dal 29-4-2026); art. 2408: "ARTICOLO ABROGATO DAL D.LGS. 27 MARZO 2026, N. 47"
 - Note: Lo statuto può prevedere percentuali minori.
 
 ### SOC-022 — Denunzia al tribunale (ex art. 2409)
@@ -243,6 +274,7 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Consultato: 2026-12-24
 - Estratto: "I provvedimenti previsti da questo articolo possono essere adottati anche su richiesta dell'organo di controllo nonché, nelle società che fanno ricorso al mercato del capitale di rischio, del pubblico ministero"
 - Stato: confermato
+- Verifica indipendente (2026-12-24): confermata — art. 2396-quater riaperto su Normattiva (in vigore dal 29-4-2026); art. 2409: "ARTICOLO ABROGATO DAL D.LGS. 27 MARZO 2026, N. 47"
 - Note: Per l'applicazione alle s.r.l. vedi SOC-034.
 
 ### SOC-023 — Chi esercita la revisione legale
@@ -253,6 +285,7 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Consultato: 2026-12-24
 - Estratto: "Lo statuto delle società che non siano tenute alla redazione del bilancio consolidato può prevedere che la revisione legale dei conti sia esercitata dal collegio sindacale."
 - Stato: confermato
+- Verifica indipendente (2026-12-24): confermata — artt. 2396-novies e 2409-bis riaperti su Normattiva (primo comma del 2409-bis abrogato dal D.Lgs. 47/2026)
 - Note: L'art. 2407 continua a citare "l'articolo 2409-bis, secondo comma".
 
 ## E. Bilancio: termini e libri
@@ -265,6 +298,7 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Consultato: 2026-12-24
 - Estratto: "Il bilancio deve essere comunicato dagli amministratori al collegio sindacale e al soggetto incaricato della revisione legale dei conti, con la relazione, almeno trenta giorni prima di quello fissato per l'assemblea che deve discuterlo."
 - Stato: confermato
+- Verifica indipendente (2026-12-24): confermata — testo vigente riaperto su Normattiva (ultima versione presente in indice); estratto e affermazione corrispondono
 - Note: La rinuncia ai termini da parte dei sindaci è prassi, non testo di legge.
 
 ### SOC-025 — Relazione dei sindaci e deposito nei quindici giorni
@@ -275,6 +309,7 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Consultato: 2026-12-24
 - Estratto: "Il collegio sindacale deve riferire all'assemblea sui risultati dell'esercizio sociale e sull'attività svolta nell'adempimento dei propri doveri, e fare le osservazioni e le proposte in ordine al bilancio e alla sua approvazione"
 - Stato: confermato
+- Verifica indipendente (2026-12-24): confermata — testo vigente riaperto su Normattiva (ultima versione presente in indice); estratto e affermazione corrispondono
 - Note: Si coordina con l'art. 2396-quinquies, secondo comma (SOC-002). La relazione ha quindi di fatto quindici giorni dal ricevimento del progetto.
 
 ### SOC-026 — Assemblea di bilancio: 120 / 180 giorni
@@ -285,6 +320,7 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Consultato: 2026-12-24
 - Estratto: "Lo statuto può prevedere un maggior termine, comunque non superiore a centottanta giorni, nel caso di società tenute alla redazione del bilancio consolidato ovvero quando lo richiedono particolari esigenze relative alla struttura ed all'oggetto della società"
 - Stato: confermato
+- Verifica indipendente (2026-12-24): confermata — testo vigente riaperto su Normattiva (ultima versione presente in indice); estratto e affermazione corrispondono
 - Note: —
 
 ### SOC-027 — Deposito del bilancio entro trenta giorni
@@ -295,6 +331,7 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Consultato: 2026-12-24
 - Estratto: "Entro trenta giorni dall'approvazione una copia del bilancio, corredata dalle relazioni previste dagli articoli 2428 e 2429 e dal verbale di approvazione dell'assemblea o del consiglio di sorveglianza, deve essere, a cura degli amministratori, depositata"
 - Stato: confermato
+- Verifica indipendente (2026-12-24): confermata — testo vigente riaperto su Normattiva (ultima versione presente in indice); estratto e affermazione corrispondono
 - Note: —
 
 ### SOC-028 — Libro delle adunanze e deliberazioni del collegio sindacale
@@ -305,6 +342,7 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Consultato: 2026-12-24
 - Estratto: "il libro delle adunanze e delle deliberazioni del collegio sindacale ovvero del consiglio di sorveglianza o del comitato per il controllo sulla gestione"
 - Stato: confermato
+- Verifica indipendente (2026-12-24): confermata — testo vigente riaperto su Normattiva (ultima versione presente in indice); estratto e affermazione corrispondono
 - Note: —
 
 ### SOC-029 — S.r.l.: presentazione e deposito del bilancio
@@ -315,6 +353,7 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Consultato: 2026-12-24
 - Estratto: "Entro trenta giorni dalla decisione dei soci di approvazione del bilancio deve essere depositata presso l'ufficio del registro delle imprese, a norma dell'articolo 2435, copia del bilancio approvato."
 - Stato: confermato
+- Verifica indipendente (2026-12-24): confermata — testo vigente riaperto su Normattiva (ultima versione presente in indice); estratto e affermazione corrispondono
 - Note: —
 
 ## F. S.r.l.: obbligo di organo di controllo o revisore (art. 2477)
@@ -327,6 +366,7 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Consultato: 2026-12-24
 - Estratto: "ha superato per due esercizi consecutivi almeno uno dei seguenti limiti: 1) totale dell'attivo dello stato patrimoniale: 4 milioni di euro; 2) ricavi delle vendite e delle prestazioni: 4 milioni di euro; 3) dipendenti occupati in media durante l'esercizio: 20"
 - Stato: confermato
+- Verifica indipendente (2026-12-24): confermata — art. 2477 riaperto su Normattiva (versione 9, in vigore dal 18-6-2019, ultima in indice): almeno **uno** dei limiti 4 milioni / 4 milioni / 20 unità per **due** esercizi consecutivi
 - Note: Basta **un** limite superato per due esercizi consecutivi. Non confondere con i criteri dimensionali del bilancio abbreviato (art. 2435-bis, non letto in questa sessione).
 
 ### SOC-031 — Cessazione dell'obbligo e termine di nomina
@@ -337,6 +377,7 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Consultato: 2026-12-24
 - Estratto: "L'obbligo di nomina dell'organo di controllo o del revisore di cui alla lettera c) del secondo comma cessa quando, per tre esercizi consecutivi, non è superato alcuno dei predetti limiti"
 - Stato: confermato
+- Verifica indipendente (2026-12-24): confermata — art. 2477 riaperto su Normattiva: cessazione dopo tre esercizi consecutivi; nomina entro trenta giorni; tribunale su richiesta o segnalazione del conservatore
 - Note: Normattiva annota (agg. 224, art. 20, co. 8, D.L. 91/2014) che la sopravvenuta insussistenza dell'obbligo costituisce giusta causa di revoca.
 
 ### SOC-032 — Sindaco unico e rinvio alle regole della s.p.a.
@@ -347,6 +388,7 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Consultato: 2026-12-24
 - Estratto: "Nel caso di nomina di un organo di controllo, anche monocratico, si applicano le disposizioni sul collegio sindacale previste per le società per azioni."
 - Stato: confermato
+- Verifica indipendente (2026-12-24): confermata — testo vigente riaperto su Normattiva (ultima versione presente in indice); estratto e affermazione corrispondono
 - Note: Dopo il D.Lgs. 47/2026 le regole su doveri, poteri e riunioni sono nel § 1 "Disposizioni generali" riferite all'"organo di controllo": si ritiene che il rinvio le comprenda, ma è un'interpretazione (vedi SOC-034).
 
 ### SOC-033 — Storia delle soglie dell'art. 2477
@@ -357,7 +399,8 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Consultato: 2026-12-24
 - Estratto: "1) totale dell'attivo dello stato patrimoniale: 2 milioni di euro; 2) ricavi delle vendite e delle prestazioni: 2 milioni di euro; 3) dipendenti occupati in media durante l'esercizio: 10 unità"
 - Stato: confermato
-- Note: L'URL apre la versione 8 e richiede i cookie di sessione (vedi "Come riverificare"). L'art. 379 del D.Lgs. 14/2019 (aperto: `…:decreto.legislativo:2019-01-14;14~art379`) ha introdotto le soglie 2 milioni / 2 milioni / 10 e l'ultimo comma sul rinvio all'art. 2409; il suo comma 3, nel testo vigente, fissa la prima nomina per le società già costituite "entro la data di approvazione dei bilanci relativi all'esercizio 2022". L'atto che ha portato le soglie a 4 / 4 / 20 dal 18-6-2019 (indicato come L. 55/2019) non è stato aperto.
+- Verifica indipendente (2026-12-24): confermata — versioni 7 (21-8-2014 → 15-3-2019), 8 (16-3-2019 → 17-6-2019) e 9 (dal 18-6-2019) dell'art. 2477 riaperte su Normattiva; l'atto che ha fissato le soglie 4/4/20 non è stato riaperto (resta in tabella)
+- Note: L'URL apre la versione 8 e richiede i cookie di sessione (vedi "Come riverificare"). L'art. 379 del D.Lgs. 14/2019 (aperto: `…:decreto.legislativo:2019-01-12;14~art379`) ha introdotto le soglie 2 milioni / 2 milioni / 10 e l'ultimo comma sul rinvio all'art. 2409; il suo comma 3, nel testo vigente, fissa la prima nomina per le società già costituite "entro la data di approvazione dei bilanci relativi all'esercizio 2022". L'atto che ha portato le soglie a 4 / 4 / 20 dal 18-6-2019 (indicato come L. 55/2019) non è stato aperto.
 
 ### SOC-034 — Rinvio dell'art. 2477 a un articolo abrogato
 - Affermazione: L'ultimo comma dell'art. 2477 dice ancora che "si applicano le disposizioni dell'articolo 2409 anche se la società è priva di organo di controllo", ma l'art. 2409 è abrogato dal 29-4-2026 e la denunzia al tribunale è nell'art. 2396-quater.
@@ -367,6 +410,7 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Consultato: 2026-12-24
 - Estratto: "Si applicano le disposizioni dell'articolo 2409 anche se la società è priva di organo di controllo."
 - Stato: da verificare (i testi sono confermati; l'art. 9 del D.Lgs. 47/2026 non contiene la stringa "2477" e l'art. 10 "disposizioni di coordinamento" non cita gli artt. 2403, 2408, 2409: resta aperta la conseguenza giuridica del rinvio a un articolo abrogato)
+- Verifica indipendente (2026-12-24): testi confermati (art. 2477 ultimo comma rinvia ancora all'art. 2409; art. 2409 abrogato; negli artt. 9 e 10 del D.Lgs. 47/2026 la stringa "2477" non compare) — la conseguenza giuridica resta non verificata su fonte primaria: lo stato rimane `da verificare`
 - Note: Finché non è verificato, citare per le s.r.l. "art. 2477, ultimo comma, c.c. e art. 2396-quater c.c. (già art. 2409)".
 
 ## G. Norme di comportamento CNDCEC
@@ -379,6 +423,7 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Consultato: 2026-12-24
 - Estratto: "Norme di comportamento del collegio sindacale di società non quotate - dicembre 2024"
 - Stato: confermato
+- Verifica indipendente (2026-12-24): confermata — pagina CNDCEC riaperta: sotto "NORME DI COMPORTAMENTO IN VIGORE" compaiono le due versioni dicembre 2024; le Norme 2023 sono sotto "ARCHIVIO NORME DI COMPORTAMENTO E DOCUMENTI"; nessuna versione 2025 o 2026 in elenco
 - Note: Alla data di consultazione la pagina non elenca versioni 2025 o 2026.
 
 ### SOC-036 — Decorrenza e norme chiave della versione dicembre 2024
@@ -389,6 +434,7 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Consultato: 2026-12-24
 - Estratto: "Le presenti Norme sostituiscono quelle precedentemente emanate dal Consiglio Nazionale e si applicano a partire dal 1° gennaio 2025."
 - Stato: confermato
+- Verifica indipendente (2026-12-24): confermata — PDF riscaricato (214 pagine, creato 8-1-2025): frase sulla decorrenza dal 1° gennaio 2025 presente; titoli delle Norme 1.3, 2.1, 2.4, 3.1, 3.5, 3.6, 3.7, 7.1, 11.1-11.4 riscontrati nell'indice. Precisazione: la sezione 11 comprende anche la Norma 11.5 "Vigilanza durante la composizione negoziata"
 - Note: PDF scaricato e convertito in testo in questa sessione. La Premessa dice che le Norme valgono per i sindaci di s.p.a. e s.r.l. non quotate e per il sindaco unico "che non siano stati incaricati dalla società di effettuare anche la revisione legale": per il sindaco-revisore servono anche i principi di revisione. Sono norme deontologiche, non legge. I numeri di pagina dell'indice non sono stati controllati.
 
 ### SOC-037 — Le Norme CNDCEC non sono allineate alle riforme 2025 e 2026
@@ -399,16 +445,18 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Consultato: 2026-12-24
 - Estratto: "al collegio sindacale, e al sindaco unico di s.r.l., è attribuito, ai sensi dell'art. 2403 c.c., il dovere di vigilare sull'osservanza della legge e dello statuto"
 - Stato: confermato
+- Verifica indipendente (2026-12-24): confermata — nel testo del PDF "2396", "35/2025" e "14 marzo 2025" non compaiono; l'art. 2403 è citato per i doveri di vigilanza e l'art. 2404 tra i riferimenti; la pagina CNDCEC non elenca versioni successive. Non riverificate: la notizia revilaw.it e la commissione di aggiornamento 2026-2030 (fonti non primarie / non aperte)
 - Note: Una fonte secondaria (revilaw.it, 31/03/2026) parla di "nuove Norme" approvate in via definitiva: non trova riscontro sulla pagina CNDCEC alla data di consultazione e resta da verificare (tabella finale). Esiste una commissione CNDCEC di aggiornamento per il mandato 2026-2030. Finché le Norme non sono aggiornate, i contenuti restano utilizzabili ma i riferimenti di legge vanno tradotti nei nuovi articoli.
 
 ### SOC-038 — Verbali e schema di relazione CNDCEC
 - Affermazione: La pagina CNDCEC elenca, tra "Verbali, procedure e schemi di relazione", il documento "Verbali del Collegio sindacale di società non quotate" e lo schema di relazione ex art. 2429, co. 2, c.c. per il bilancio chiuso al 31 dicembre 2025.
 - Fonte: CNDCEC, pagina "Norme di comportamento del Collegio Sindacale, verbali e procedure".
 - URL: https://commercialisti.it/documenti-studio/verbali-del-collegio-sindacale-di-societa-non-quotate/
-- In vigore dal / versione: verbali: pubblicazione indicata come 24/11/2025 (Informativa n. 171/2025) da fonte non aperta direttamente.
+- In vigore dal / versione: verbali: "Data pubblicazione: 24/11/2025" sulla pagina CNDCEC del documento (letta in verifica); il numero dell'Informativa (n. 171/2025) viene da fonte non aperta direttamente.
 - Consultato: 2026-12-24
 - Estratto: "La relazione del Collegio sindacale all'assemblea dei soci in occasione dell'approvazione del bilancio di esercizio chiuso al 31 dicembre 2025 redatta ai sensi dell'art. 2429, co. 2, c.c."
-- Stato: confermato (solo l'esistenza e il titolo dei due documenti; data e contenuto non verificati)
+- Stato: confermato (esistenza e titolo dei due documenti; data di pubblicazione dei verbali 24/11/2025 letta sulla pagina CNDCEC; contenuto non verificato)
+- Verifica indipendente (2026-12-24): confermata con precisazione — pagina CNDCEC riaperta: i due titoli sono in elenco; la pagina del documento "Verbali…" riporta "Data pubblicazione: 24/11/2025" (data ora confermata su fonte primaria); numero dell'Informativa e contenuto dei modelli non verificati
 - Note: I modelli sono stati rielaborati dopo le Norme 2024; non è verificato se tengano conto del D.Lgs. 47/2026.
 
 ### SOC-039 — Norme CNDCEC: pianificazione, verbale, relazione, segnalazione
@@ -419,6 +467,7 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Consultato: 2026-12-24
 - Estratto: "È opportuno che all'inizio dell'incarico il collegio concordi, in primis internamente e, successivamente, con i vari soggetti interessati della società, l'agenda degli incontri e una traccia degli argomenti da approfondire."
 - Stato: confermato
+- Verifica indipendente (2026-12-24): confermata — PDF riscaricato: criterio "Pianificazione e organizzazione dell'attività" (Norma 2.1), principi delle Norme 2.4, 7.1 e 11.3 letti e corrispondenti
 - Note: Nel PDF le parole spezzate a fine riga hanno il trattino ("succes-sivamente"): l'estratto le ricompone. Letti solo i "Principi" e l'inizio dei criteri applicativi delle norme citate, non i commenti.
 
 ---
@@ -427,7 +476,7 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 
 | Rif. | Punto aperto | Che cosa aprire |
 |---|---|---|
-| SOC-001 | Lettura integrale degli artt. 9, 10 e 11 (comma 5) del D.Lgs. 47/2026: conferma che non esistono norme transitorie per gli organi in carica | D.Lgs. 47/2026 su Normattiva o GU n. 86 del 14-04-2026, S.O. n. 14; relazione illustrativa |
+| SOC-001 | Art. 11 riletto in verifica: dieci commi, il comma 10 cita l'art. 2396-quinquies (portata per le società non quotate da valutare). Restano da leggere per intero gli artt. 9, 10 e 12-17 per escludere altre norme transitorie o di coordinamento | D.Lgs. 47/2026 su Normattiva o GU n. 86 del 14-04-2026, S.O. n. 14; relazione illustrativa |
 | SOC-016 | Tetto per sindaco / evento / esercizio; valori di confine; compenso non pagato | Lavori preparatori L. 35/2025; documenti CNDCEC; giurisprudenza |
 | SOC-019 | Applicazione della L. 35/2025 ai fatti anteriori al 12/04/2025 | Giurisprudenza di legittimità e di merito 2025-2026 |
 | SOC-020 | Estensione del tetto dell'art. 2407 al sindaco unico che svolge anche la revisione | Dottrina, documenti CNDCEC, giurisprudenza |
