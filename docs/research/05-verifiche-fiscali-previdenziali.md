@@ -36,7 +36,7 @@
 - Consultato: 2026-12-24
 - Estratto: "entro i primi quindici giorni del mese successivo a quello in cui è stata operata la ritenuta"
 - Stato: confermato
-- Note: il coordinamento "quindici giorni" → "giorno 16" deriva dalla lettura combinata con TAX-001. L'obbligo di ritenuta è negli artt. 23 (lavoro dipendente) e 25 (lavoro autonomo) del D.P.R. 600/1973: aperto solo l'art. 23 (rubrica "Ritenute sui redditi di lavoro dipendente"), non citato testualmente oltre la rubrica.
+- Note: il coordinamento "quindici giorni" → "giorno 16" deriva dalla lettura combinata con TAX-001. L'obbligo di ritenuta è negli artt. 23 (lavoro dipendente) e 25 (lavoro autonomo) del D.P.R. 600/1973: dell'art. 23 è stata letta solo la rubrica ("Ritenute sui redditi di lavoro dipendente"); per l'art. 25 e l'aliquota vedere TAX-026.
 
 ### TAX-004 — Scadenze di sabato o festive: rinvio generale
 - Affermazione: versamenti e adempimenti verso l'Amministrazione economico-finanziaria, anche solo telematici, che scadono di sabato o in giorno festivo sono rinviati al primo giorno lavorativo successivo.
@@ -67,6 +67,16 @@
 - Estratto: "I termini di pagamento previsti dai commi secondo, terzo e quarto dell'articolo 44 del testo unico […] sono unificati al giorno 16 dei rispettivi mesi di scadenza"
 - Stato: confermato
 - Note: nell'estratto "[…]" sostituisce l'inciso "come integrato dal comma 19, secondo periodo, dell'articolo 59 della legge 27 dicembre 1997, n. 449,". Per effetto dell'unificazione le rate successive cadono il 16 di maggio, agosto e novembre. Il termine per la dichiarazione delle retribuzioni (art. 28: testo "20 febbraio"; prassi INAIL: fine febbraio in via telematica) NON è stato verificato su fonte INAIL.
+
+### TAX-026 — Ritenuta d'acconto sui compensi di lavoro autonomo: 20% (attenzione al testo Normattiva)
+- Affermazione: sui compensi per prestazioni di lavoro autonomo pagati a residenti il sostituto opera, all'atto del pagamento, una ritenuta a titolo di acconto IRPEF del 20%. Il corpo dell'art. 25 su Normattiva riporta ancora "ritenuta del 15 per cento": gli aumenti successivi sono nelle note di aggiornamento (da ultimo L. 449/1997: da 19 a 20%). Per i compensi a non residenti la ritenuta è a titolo d'imposta del 30%.
+- Fonte: D.P.R. 29 settembre 1973, n. 600, art. 25, primo e secondo comma; L. 27 dicembre 1997, n. 449, art. 21, comma 11 (nota di aggiornamento 54)
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1973-09-29;600~art25!vig=2026-12-24
+- In vigore dal / versione: testo in vigore dal 1-1-2026 al 31-12-2026 (rubrica e primo comma modificati dalla L. 30 dicembre 2025, n. 199)
+- Consultato: 2026-12-24
+- Estratto: "al primo comma le parole: "19 per cento" sono sostituite dalle seguenti: "20 per cento";"
+- Stato: confermato
+- Note: non leggere l'aliquota dal corpo dell'articolo. Novità dal 2026: la rubrica è ora "Ritenuta sui redditi di lavoro autonomo, sui redditi d'impresa e su altri redditi" e il primo comma prevede una ritenuta anche sui corrispettivi di cessioni e prestazioni d'impresa verso soggetti che non hanno aderito al concordato preventivo biennale né sono in adempimento collaborativo; nota di aggiornamento (190): "si applicano, nelle percentuali ivi indicate, ai pagamenti effettuati a decorrere dal 1° gennaio 2028" (L. 199/2025, art. 1, comma 115). Le percentuali e i commi 112-114 NON sono stati letti: da verificare prima del 2028.
 
 ## B. IVA
 
@@ -264,7 +274,17 @@
 - Consultato: 2026-12-24
 - Estratto: (nessuno: la pagina Normattiva del codice civile si è aperta senza il testo dell'articolo)
 - Stato: da verificare (fonte primaria aperta ma testo dell'articolo non visualizzato; affermazione da conoscenza pregressa)
-- Note: riaprire da browser la pagina del codice civile su Normattiva e cercare gli artt. 2214, 2215-bis, 2216, 2217, 2220. Per i termini fiscali di tenuta e conservazione vedere anche D.P.R. 600/1973, artt. 14 e 22 (non letti).
+- Note: riaprire da browser la pagina del codice civile su Normattiva e cercare gli artt. 2214, 2215-bis, 2216, 2217, 2220. Per i termini fiscali di tenuta e conservazione vedere TAX-027 (D.P.R. 600/1973, art. 22, che richiama gli artt. 2219 e 2220 c.c.); l'art. 14 dello stesso decreto non è stato letto.
+
+### TAX-027 — Scritture contabili: registrazione entro 60 giorni e conservazione fino alla definizione degli accertamenti
+- Affermazione: le registrazioni nelle scritture cronologiche e nelle scritture ausiliarie di magazzino vanno eseguite non oltre sessanta giorni; le scritture obbligatorie vanno conservate fino a quando non siano definiti gli accertamenti del periodo d'imposta, anche oltre il termine dell'art. 2220 c.c.; i supporti elettronici vanno conservati finché i dati non sono stampati sui libri e registri.
+- Fonte: D.P.R. 29 settembre 1973, n. 600, art. 22, primo e secondo comma
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1973-09-29;600~art22!vig=2026-12-24
+- In vigore dal / versione: testo in vigore dal 25-10-2001 al 31-12-2026 (dal 2027 nuova versione non letta)
+- Consultato: 2026-12-24
+- Estratto: "Le registrazioni nelle scritture cronologiche e nelle scritture ausiliarie di magazzino devono essere eseguite non oltre sessanta giorni"
+- Stato: confermato
+- Note: stessa pagina: "devono essere conservate fino a quando non siano definiti gli accertamenti relativi al corrispondente periodo d'imposta". Il termine di sessanta giorni è il riferimento per giudicare "aggiornato" il libro giornale in una verifica trimestrale; i termini di registrazione IVA seguono il D.P.R. 633/1972 (artt. 23-25, non letti). Leggere insieme a TAX-022 per i registri tenuti con sistemi elettronici.
 
 ## F. Rinvii (nessuna nuova ricerca)
 
@@ -281,7 +301,8 @@
 | TAX-013 | legge di conversione del D.L. 200/2025 | Normattiva / Gazzetta Ufficiale |
 | TAX-014 | lettere successive alla b-ter), cumulo giuridico, tasso legale dell'anno | D.Lgs. 472/1997 art. 13; decreto MEF sul tasso legale |
 | TAX-020 | termine CU lavoro autonomo e CU non rilevanti per la precompilata | D.P.R. 322/1998 art. 4, comma 6-quinquies, periodi successivi |
-| TAX-023 | testo degli artt. 2214-2220 c.c.; D.P.R. 600/1973 artt. 14 e 22 | Normattiva |
+| TAX-023 | testo degli artt. 2214-2220 c.c.; D.P.R. 600/1973 art. 14 | Normattiva |
+| TAX-026 | percentuali e condizioni della nuova ritenuta sui corrispettivi d'impresa (pagamenti dal 1-1-2028) | L. 30 dicembre 2025, n. 199, art. 1, commi 112-115 |
 | TAX-008 | limiti di volume d'affari in euro per l'opzione trimestrale | D.P.R. 542/1999 art. 7 e norme di adeguamento (L. 183/2011 art. 14, da verificare) |
 | Codici tributo F24 (1001, 1040, 6001-6012, 6031-6034, 6099) | nessuna fonte aperta: non usare come confermati | tabelle codici tributo sul sito dell'Agenzia delle entrate |
 | Uniemens / DM10 | termine di trasmissione della denuncia mensile | circolari e messaggi INPS |
