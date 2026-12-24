@@ -4,12 +4,13 @@
 - Data di consultazione: 2026-12-24 (tutte le fonti aperte in questa data).
 - Come riverificare: aprire l'URL del record e cercare la stringa in "Estratto". Per l'OIC 34 il testo è un PDF: cercare il numero di paragrafo indicato.
 - Regola di stato: `confermato` solo se la fonte primaria è stata aperta in sessione e l'estratto è sulla pagina.
-- Nota tecnica Normattiva: il codice civile è l'allegato 2 del R.D. 262/1942, quindi l'URN del singolo articolo è `urn:nir:stato:regio.decreto:1942-03-16;262:2~artNNNN` (senza `:2` si ottiene l'art. 1 del regio decreto). Con questo URN sono stati aperti gli artt. 2423, 2423-bis, 2423-ter, 2424 (solo incipit), 2425-ter, 2428, 2435-bis, 2435-ter. NON aperti: artt. 2424-bis, 2425, 2426, 2427. I record OIC-005/008 citano il testo dell'art. 2435-bis riportato nelle Note all'art. 16 del D.Lgs. 125/2024; gli estratti sono stati ricontrollati sul testo vigente dell'articolo (in vigore dal 10-8-2025).
+- Nota tecnica Normattiva: il codice civile è l'allegato 2 del R.D. 262/1942, quindi l'URN del singolo articolo è `urn:nir:stato:regio.decreto:1942-03-16;262:2~artNNNN` (senza `:2` si ottiene l'art. 1 del regio decreto). Con questo URN sono stati aperti nella prima sessione gli artt. 2423, 2423-bis, 2423-ter, 2425-ter, 2428, 2435-bis, 2435-ter; nella seconda, per intero e da due lettori, gli artt. 2424, 2424-bis, 2425, 2426 e 2430 (sezione F). NON aperto: art. 2427. I record OIC-005/008 citano il testo dell'art. 2435-bis riportato nelle Note all'art. 16 del D.Lgs. 125/2024; gli estratti sono stati ricontrollati sul testo vigente dell'articolo (in vigore dal 10-8-2025).
 
 ## Esito verifica indipendente (2026-12-24)
 
 - Verificatore diverso dal ricercatore; fonti riscaricate e rilette in modo indipendente. Ogni record ha la riga `Verifica indipendente`.
 - Record esaminati: 26. Confermati sulla fonte primaria: 22 (OIC-001, 002, 003, 005…017, 019, 021, 023…026). Corretti: 0. Declassati: 0. Rimasti `da verificare`: 4 (OIC-004, 018, 020, 022). Passati a confermato in verifica: 0.
+- Seconda sessione, stesso giorno: riletti da un secondo lettore i 18 record OIC-027 … OIC-044. Confermati: 14 (OIC-037 e OIC-038 con integrazioni). Corretti: 4 (OIC-027, 031, 032, 043). Fonti non aperte: nessuna.
 - Soglie: art. 2435-bis (5.500.000 / 11.000.000 / 50) e art. 2435-ter (220.000 / 440.000 / 5) confermate sul testo vigente del codice civile (in vigore dal 10-8-2025). La decorrenza per esercizio in Italia NON ha una norma espressa negli artt. 16, 17, 18 del D.Lgs. 125/2024: OIC-004 resta `da verificare`.
 - L. 199/2025: esiste su Normattiva; art. 1, commi 65-66 letti (OIC-016).
 - Punti aggiunti con una sola lettura (un solo agente ha letto la fonte): art. 27 D.Lgs. 127/1991 vigente, commi 1, 1-bis, 2 (OIC-003); ultimo comma dell'art. 2435-ter (OIC-009); commi 65-66 L. 199/2025 (OIC-016).
@@ -325,27 +326,29 @@ Questi non sono nuove regole: sono i controlli che i record confermati rendono p
 | Micro senza nota integrativa: in calce allo SP i nn. 9 e 16 dell'art. 2427 | OIC-009 | confermato |
 | Comparativi presenti per ogni voce; nessuna compensazione di partite | OIC-025 | confermato |
 | Irrilevanza invocata: criteri illustrati in nota integrativa | OIC-023 | confermato |
-| Quadratura SP (attivo = passivo + netto) e raccordo utile CE = utile SP | artt. 2424, 2425 c.c. | da verificare (art. 2424 aperto solo nell'incipit, art. 2425 non aperto) |
+| Quadratura SP (attivo = passivo + netto) e raccordo utile CE = utile SP | OIC-034, OIC-035 | confermato per gli schemi; le due uguaglianze **non** sono scritte negli artt. 2424 e 2425: sono identità contabili, da non citare come testo di legge |
 | Ricavi: politica contabile OIC 34 e scelta di prima applicazione descritte in nota | OIC-011, OIC-014 | confermato |
 | Titoli del circolante valutati in deroga (2025-2026): effetto sul risultato indicato in nota | OIC-016 | confermato (notizia OIC; testo del documento da leggere) |
 
 ## F. Principi di redazione, valutazioni, riserva legale, TFR e scritture (codice civile)
 
 Sezione aggiunta il 24-12-2026 da un secondo ricercatore: articoli aperti su
-Normattiva con il suffisso `!vig=2026-12-24` e letti da un solo lettore. Le
+Normattiva con il suffisso `!vig=2026-12-24` e riletti lo stesso giorno da un
+secondo lettore: esito nella riga `Verifica indipendente` di ogni record. Le
 doppie parentesi `(( ))` sono omesse negli estratti. Gli artt.
 2120, 2219, 2423, 2423-bis, 2424, 2425, 2426 e 2430 non sono stati modificati
 tra il 2020 e il 24-12-2026.
 
 ### OIC-027 — Art. 2423, commi 2, 3 e 5: chiarezza, rappresentazione veritiera e corretta, deroga
-- Affermazione: il bilancio deve essere redatto con chiarezza e rappresentare in modo veritiero e corretto la situazione patrimoniale e finanziaria della società e il risultato economico dell'esercizio (comma 2). Se le informazioni richieste dalla legge non bastano si danno quelle complementari (comma 3). Se, in casi eccezionali, una disposizione è incompatibile con la rappresentazione veritiera e corretta, non deve essere applicata: la nota integrativa motiva la deroga e ne indica l'influenza; gli eventuali utili derivanti vanno in una riserva non distribuibile se non in misura corrispondente al valore recuperato (comma 5).
+- Affermazione: il bilancio deve essere redatto con chiarezza e rappresentare in modo veritiero e corretto la situazione patrimoniale e finanziaria della società e il risultato economico dell'esercizio (comma 2). Se le informazioni richieste dalla legge non bastano si danno quelle complementari (comma 3). Se, in casi eccezionali, l'applicazione di una disposizione degli articoli seguenti (le norme sul bilancio successive all'art. 2423) è incompatibile con la rappresentazione veritiera e corretta, non deve essere applicata: la nota integrativa motiva la deroga e ne indica l'influenza; gli eventuali utili derivanti vanno in una riserva non distribuibile se non in misura corrispondente al valore recuperato (comma 5).
 - Fonte: codice civile, art. 2423, commi 2, 3 e 5
 - URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2423!vig=2026-12-24
 - In vigore dal / versione: 1-1-2016 (versione 6; D.Lgs. 139/2015, esercizi dal 1° gennaio 2016)
 - Consultato: 2026-12-24
 - Estratto: "Il bilancio deve essere redatto con chiarezza e deve rappresentare in modo veritiero e corretto la situazione patrimoniale e finanziaria della società e il risultato economico dell'esercizio."
-- Stato: confermato in verifica (una sola lettura, 2026-12-24)
-- Note: **attenzione al numero del comma**: nel testo vigente il quarto comma è il principio di irrilevanza (OIC-023) e la deroga eccezionale è nel **quinto**. L'art. 2429, secondo comma, vigente (riaperto oggi) rinvia ancora alla «deroga di cui all'articolo 2423, quarto comma». Nella relazione dei sindaci conviene scrivere «deroga ai sensi dell'art. 2423, quinto comma, c.c. (richiamata dall'art. 2429 come quarto comma)».
+- Stato: confermato (corretto in verifica)
+- Note: **attenzione al numero del comma**: nel testo vigente il quarto comma è il principio di irrilevanza (OIC-023) e la deroga eccezionale è nel **quinto**. L'art. 2429, secondo comma, vigente (riaperto oggi) rinvia ancora alla «deroga di cui all'articolo 2423, quarto comma». Nella relazione dei sindaci conviene scrivere «deroga ai sensi dell'art. 2423, quinto comma, c.c. (richiamata dall'art. 2429 come quarto comma)». La deroga eccezionale **non si applica alle micro-imprese** (art. 2435-ter; OIC-009).
+- Verifica indipendente (2026-12-24): corretta in un punto — art. 2423 riaperto (in vigore dal 1-1-2016). La deroga non riguarda «una disposizione» qualsiasi ma "l'applicazione di una disposizione degli articoli seguenti". Numero del comma confermato in due modi: conteggio nel testo (quarto = irrilevanza, quinto = casi eccezionali) e art. 2435-ter, che la chiama "quinto comma dell'articolo 2423". Art. 2429, secondo comma, riaperto: "deroga di cui all'articolo 2423, quarto comma".
 
 ### OIC-028 — Art. 2423-bis: i principi di redazione, numeri da 1 a 6
 - Affermazione: nella redazione del bilancio: 1) valutazione secondo prudenza e nella prospettiva della continuazione dell'attività; 1-bis) rilevazione e presentazione secondo la sostanza dell'operazione o del contratto; 2) solo utili realizzati alla data di chiusura; 3) proventi e oneri di competenza, indipendentemente da incasso e pagamento; 4) rischi e perdite di competenza, anche se conosciuti dopo la chiusura; 5) valutazione separata degli elementi eterogenei delle singole voci; 6) criteri di valutazione costanti da un esercizio all'altro. Le deroghe al numero 6) sono consentite solo in casi eccezionali, motivate in nota integrativa con l'indicazione degli effetti.
@@ -354,8 +357,9 @@ tra il 2020 e il 24-12-2026.
 - In vigore dal / versione: 1-1-2016 (versione 3)
 - Consultato: 2026-12-24
 - Estratto: "3) si deve tener conto dei proventi e degli oneri di competenza dell'esercizio, indipendentemente dalla data dell'incasso o del pagamento; 4) si deve tener conto dei rischi e delle perdite di competenza dell'esercizio, anche se conosciuti dopo la chiusura di questo; 5) gli elementi eterogenei ricompresi nelle singole voci devono essere valutati separatamente; 6) i criteri di valutazione non possono essere modificati da un esercizio all'altro."
-- Stato: confermato in verifica (una sola lettura, 2026-12-24)
+- Stato: confermato
 - Note: completa OIC-026, che si fermava al n. 2). Asimmetria da ricordare nei test: gli utili solo se realizzati, le perdite anche se conosciute dopo la chiusura. La deroga del secondo comma riguarda **solo** il numero 6).
+- Verifica indipendente (2026-12-24): confermata — art. 2423-bis riaperto (in vigore dal 1-1-2016) e letto per intero: "Deroghe al principio enunciato nel numero 6) del comma precedente sono consentite in casi eccezionali."
 
 ### OIC-029 — Art. 2426, n. 1): immobilizzazioni al costo
 - Affermazione: le immobilizzazioni sono iscritte al costo di acquisto o di produzione. Il costo di acquisto comprende i costi accessori; quello di produzione i costi direttamente imputabili e può comprendere, per la quota ragionevolmente imputabile e fino al momento in cui il bene può essere utilizzato, altri costi e, con gli stessi criteri, gli oneri finanziari della fabbricazione. Le immobilizzazioni rappresentate da titoli sono rilevate al costo ammortizzato, ove applicabile.
@@ -364,8 +368,9 @@ tra il 2020 e il 24-12-2026.
 - In vigore dal / versione: 1-1-2016 (versione 5)
 - Consultato: 2026-12-24
 - Estratto: "1) le immobilizzazioni sono iscritte al costo di acquisto o di produzione. Nel costo di acquisto si computano anche i costi accessori. Il costo di produzione comprende tutti i costi direttamente imputabili al prodotto."
-- Stato: confermato in verifica (una sola lettura, 2026-12-24)
+- Stato: confermato
 - Note: le rivalutazioni di leggi speciali non sono in questo articolo e non sono state cercate. OIC 16 e OIC 24 non aperti.
+- Verifica indipendente (2026-12-24): confermata — art. 2426 riaperto (in vigore dal 1-1-2016), n. 1): "Può comprendere anche altri costi, per la quota ragionevolmente imputabile al prodotto, relativi al periodo di fabbricazione". Costo ammortizzato per i titoli: chi redige l'abbreviato può usare il costo di acquisto (OIC-032).
 
 ### OIC-030 — Art. 2426, n. 2): ammortamento sistematico
 - Affermazione: il costo delle immobilizzazioni materiali e immateriali con utilizzazione limitata nel tempo deve essere ammortizzato sistematicamente in ogni esercizio in relazione alla residua possibilità di utilizzazione. Le modifiche dei criteri di ammortamento e dei coefficienti vanno motivate nella nota integrativa.
@@ -374,18 +379,20 @@ tra il 2020 e il 24-12-2026.
 - In vigore dal / versione: 1-1-2016 (versione 5)
 - Consultato: 2026-12-24
 - Estratto: "2) il costo delle immobilizzazioni, materiali e immateriali, la cui utilizzazione è limitata nel tempo deve essere sistematicamente ammortizzato in ogni esercizio in relazione con la loro residua possibilità di utilizzazione. Eventuali modifiche dei criteri di ammortamento e dei coefficienti applicati devono essere motivate nella nota integrativa;"
-- Stato: confermato in verifica (una sola lettura, 2026-12-24)
+- Stato: confermato
 - Note: il criterio è la residua possibilità di utilizzazione, non l'aliquota fiscale: l'articolo non cita i coefficienti ministeriali. Sospensione degli ammortamenti per leggi speciali: OIC-022 (`da verificare`). Costi di impianto, sviluppo e avviamento: OIC-044.
+- Verifica indipendente (2026-12-24): confermata — art. 2426, n. 2): "sistematicamente ammortizzato in ogni esercizio in relazione con la loro residua possibilità di utilizzazione".
 
 ### OIC-031 — Art. 2426, n. 3): svalutazione per perdita durevole di valore
-- Affermazione: l'immobilizzazione che alla chiusura dell'esercizio risulta durevolmente di valore inferiore al costo ammortizzato deve essere iscritta a tale minor valore; il minor valore non può essere mantenuto se vengono meno i motivi della rettifica, salvo che per l'avviamento.
+- Affermazione: l'immobilizzazione che alla chiusura dell'esercizio risulta durevolmente di valore inferiore a quello determinato secondo i numeri 1) e 2) (costo al netto degli ammortamenti) deve essere iscritta a tale minor valore; il minor valore non può essere mantenuto se vengono meno i motivi della rettifica, salvo che per l'avviamento.
 - Fonte: codice civile, art. 2426, primo comma, n. 3)
 - URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2426!vig=2026-12-24
 - In vigore dal / versione: 1-1-2016 (versione 5)
 - Consultato: 2026-12-24
 - Estratto: "3) l'immobilizzazione che, alla data della chiusura dell'esercizio, risulti durevolmente di valore inferiore a quello determinato secondo i numeri 1) e 2) deve essere iscritta a tale minore valore."
-- Stato: confermato in verifica (una sola lettura, 2026-12-24)
-- Note: «costo ammortizzato» qui significa costo al netto degli ammortamenti (numeri 1 e 2), non il criterio finanziario del n. 8). Il ripristino di valore è un obbligo («non può essere mantenuto»); la svalutazione dell'avviamento non si ripristina. Partecipazioni in controllate e collegate iscritte sopra la frazione di patrimonio netto: la differenza va motivata in nota integrativa. Metodo di calcolo (OIC 9): non aperto.
+- Stato: confermato (corretto in verifica)
+- Note: il confronto è con il costo al netto degli ammortamenti, non con il «costo ammortizzato» del n. 8), che è un criterio finanziario. Il ripristino di valore è un obbligo («non può essere mantenuto»); la svalutazione dell'avviamento non si ripristina. Partecipazioni in controllate e collegate iscritte per più del valore che darebbe il metodo del patrimonio netto (n. 4) o, senza obbligo di consolidato, della frazione di patrimonio netto dell'ultimo bilancio della partecipata: la differenza va motivata in nota integrativa. Metodo di calcolo (OIC 9): non aperto.
+- Verifica indipendente (2026-12-24): corretta nella formulazione — art. 2426, n. 3): il confronto è con il valore "determinato secondo i numeri 1) e 2)"; il record diceva «costo ammortizzato», che nella stessa norma (nn. 1 e 8) è un altro criterio. Completata la condizione sulle partecipazioni.
 
 ### OIC-032 — Art. 2426, n. 8): crediti e debiti al costo ammortizzato, crediti al presumibile realizzo
 - Affermazione: crediti e debiti sono rilevati secondo il criterio del costo ammortizzato, tenendo conto del fattore temporale e, per i crediti, del valore di presumibile realizzo. Chi redige il bilancio abbreviato può, in deroga, iscrivere i crediti al valore di presumibile realizzo e i debiti al valore nominale.
@@ -394,8 +401,9 @@ tra il 2020 e il 24-12-2026.
 - In vigore dal / versione: art. 2426 dal 1-1-2016 (versione 5); art. 2435-bis: OIC-001
 - Consultato: 2026-12-24
 - Estratto: "8) i crediti e i debiti sono rilevati in bilancio secondo il criterio del costo ammortizzato, tenendo conto del fattore temporale e, per quanto riguarda i crediti, del valore di presumibile realizzo;" […] "hanno la facoltà di iscrivere i titoli al costo di acquisto, i crediti al valore di presumibile realizzo e i debiti al valore nominale"
-- Stato: confermato in verifica (una sola lettura, 2026-12-24)
-- Note: il presumibile realizzo vale in **entrambi** i casi: un credito inesigibile va svalutato anche nell'abbreviato. La legge non indica percentuali di svalutazione. Le norme del 2015 possono non essere applicate alle operazioni che non avevano ancora esaurito i loro effetti (nota 246 all'articolo). OIC 15 non aperto.
+- Stato: confermato (corretto in verifica)
+- Note: il presumibile realizzo vale in **entrambi** i casi: un credito inesigibile va svalutato anche nell'abbreviato. La legge non indica percentuali di svalutazione. Le modifiche del 2015 ai **soli numeri 1), 6) e 8)** possono non essere applicate alle componenti delle voci riferite a operazioni che non hanno ancora esaurito i loro effetti in bilancio (D.Lgs. 139/2015, art. 12, comma 2, nota 246 all'articolo). La facoltà dell'abbreviato (crediti al presumibile realizzo, debiti al nominale) vale anche per le micro-imprese, i cui criteri di valutazione sono quelli dell'art. 2435-bis (art. 2435-ter). OIC 15 non aperto.
+- Verifica indipendente (2026-12-24): corretta in un punto della nota — art. 2426, n. 8), e art. 2435-bis riaperti: affermazione ed estratti corrispondono. La facoltà di non applicare le regole del 2015 alle vecchie operazioni riguarda solo l'art. 2426, "numeri 1), 6) e 8)", non tutte le norme del 2015. Aggiunte le micro-imprese (art. 2435-ter, riaperto).
 
 ### OIC-033 — Art. 2426, nn. 9) e 10): rimanenze al minore tra costo e mercato
 - Affermazione: rimanenze, titoli e attività finanziarie non immobilizzate sono iscritti al costo di acquisto o di produzione ovvero, se minore, al valore di realizzazione desumibile dall'andamento del mercato; il minor valore non può essere mantenuto se ne vengono meno i motivi. I costi di distribuzione non entrano nel costo di produzione. Il costo dei beni fungibili può essere calcolato con media ponderata, FIFO o LIFO; se differisce in misura apprezzabile dai costi correnti la differenza va indicata, per categoria di beni, in nota integrativa.
@@ -404,8 +412,9 @@ tra il 2020 e il 24-12-2026.
 - In vigore dal / versione: 1-1-2016 (versione 5)
 - Consultato: 2026-12-24
 - Estratto: "9) le rimanenze, i titoli e le attività finanziarie che non costituiscono immobilizzazioni sono iscritti al costo di acquisto o di produzione, calcolato secondo il numero 1), ovvero al valore di realizzazione desumibile dall'andamento del mercato, se minore; tale minor valore non può essere mantenuto nei successivi bilanci se ne sono venuti meno i motivi. I costi di distribuzione non possono essere computati nel costo di produzione;"
-- Stato: confermato in verifica (una sola lettura, 2026-12-24)
+- Stato: confermato
 - Note: per i titoli del circolante 2025-2026 esiste una deroga: OIC-016. Lavori in corso su ordinazione: n. 11), corrispettivi maturati con ragionevole certezza (facoltà). OIC 13 e 23 non aperti.
+- Verifica indipendente (2026-12-24): confermata — art. 2426, nn. 9) e 10): "ovvero al valore di realizzazione desumibile dall'andamento del mercato, se minore"; "primo entrato, primo uscito" e "ultimo entrato, primo uscito". Letto anche il n. 11): "possono essere iscritti".
 
 ### OIC-034 — Art. 2424: schema obbligatorio; la quadratura non è scritta nell'articolo
 - Affermazione: lo stato patrimoniale deve essere redatto in conformità allo schema dell'art. 2424: attivo A) crediti verso soci, B) immobilizzazioni, C) attivo circolante, D) ratei e risconti; passivo A) patrimonio netto, B) fondi per rischi e oneri, C) TFR, D) debiti, E) ratei e risconti. Lo schema prevede totali di gruppo (tra cui «Totale immobilizzazioni (B)» e «Totale attivo circolante (C)») ma **non contiene** una riga di totale generale dell'attivo o del passivo, né una frase che ne imponga l'uguaglianza.
@@ -414,8 +423,9 @@ tra il 2020 e il 24-12-2026.
 - In vigore dal / versione: 1-1-2016 (versione 7)
 - Consultato: 2026-12-24
 - Estratto: "Lo stato patrimoniale deve essere redatto in conformità al seguente schema."
-- Stato: confermato in verifica (una sola lettura, 2026-12-24)
+- Stato: confermato
 - Note: totale attivo = totale passivo (che nello schema comprende il patrimonio netto) è un'identità della partita doppia, non una regola da citare come «art. 2424 dispone che…». Se non quadra, il rilievo si fonda sul bilancio non chiaro né veritiero (OIC-027) e sulla contabilità non ordinata (OIC-039). «Passivo» nello schema include il patrimonio netto: non confonderlo con i debiti. Vedi OIC-025 per ordine delle voci e comparativi.
+- Verifica indipendente (2026-12-24): confermata — art. 2424 riaperto (in vigore dal 1-1-2016) e letto per intero: gli unici totali con nome sono "Totale immobilizzazioni (B)" e "Totale attivo circolante (C)", gli altri sono "Totale." di gruppo; nessun totale generale e nessuna frase sull'uguaglianza.
 
 ### OIC-035 — Artt. 2424 e 2425: lo stesso risultato d'esercizio nei due schemi
 - Affermazione: il conto economico si chiude con la voce 21) «utile (perdite) dell'esercizio»; nello stato patrimoniale la stessa grandezza è la voce A.IX del passivo «Utile (perdita) dell'esercizio». Le perdite degli esercizi precedenti stanno nella voce A.VIII «Utili (perdite) portati a nuovo».
@@ -424,8 +434,9 @@ tra il 2020 e il 24-12-2026.
 - In vigore dal / versione: art. 2424 dal 1-1-2016 (versione 7); art. 2425 dal 1-1-2016 (versione 5)
 - Consultato: 2026-12-24
 - Estratto: "21) utile (perdite) dell'esercizio." (art. 2425) […] "VIII - Utili (perdite) portati a nuovo. IX - Utile (perdita) dell'esercizio." (art. 2424)
-- Stato: confermato in verifica (una sola lettura, 2026-12-24)
+- Stato: confermato
 - Note: che i due importi coincidano si ricava dal nome identico delle voci, non da una frase della legge. Le voci A.VIII e A.IX e il totale del patrimonio netto sono i dati per il controllo delle perdite di oltre un terzo (SOC-055).
+- Verifica indipendente (2026-12-24): confermata — artt. 2424 e 2425 riaperti (in vigore dal 1-1-2016): "21) utile (perdite) dell'esercizio" e "IX - Utile (perdita) dell'esercizio". Nessuno dei due articoli dice che gli importi devono coincidere.
 
 ### OIC-036 — Art. 2430: riserva legale
 - Affermazione: dagli utili netti annuali va dedotta una somma pari almeno alla ventesima parte (5%) per costituire una riserva, fino a quando questa non raggiunge il quinto (20%) del capitale sociale. Se diminuisce per qualsiasi ragione va reintegrata allo stesso modo. Sono salve le leggi speciali.
@@ -434,28 +445,31 @@ tra il 2020 e il 24-12-2026.
 - In vigore dal / versione: 1-1-2004 (versione 3)
 - Consultato: 2026-12-24
 - Estratto: "Dagli utili netti annuali deve essere dedotta una somma corrispondente almeno alla ventesima parte di essi per costituire una riserva, fino a che questa non abbia raggiunto il quinto del capitale sociale."
-- Stato: confermato in verifica (una sola lettura, 2026-12-24)
-- Note: per la s.r.l. l'art. 2478-bis, primo comma (testo in vigore dal 1-1-2016), rinvia alle disposizioni della sezione IX, capo V, sul bilancio; che la sezione comprenda l'art. 2430 si ricava dalla sua collocazione. S.r.l. con capitale sotto 10.000 euro: almeno **un quinto** degli utili, fino a 10.000 euro tra riserva e capitale (SOC-050). Cooperative e banche: leggi speciali non aperte.
+- Stato: confermato
+- Note: per la s.r.l. l'art. 2478-bis, primo comma (testo in vigore dal 1-1-2016), rinvia alle disposizioni della sezione IX, capo V, sul bilancio; la sezione comprende l'art. 2430 (indice del codice). S.r.l. con capitale sotto 10.000 euro: almeno **un quinto** degli utili, fino a 10.000 euro tra riserva e capitale (SOC-050). Cooperative e banche: leggi speciali non aperte.
+- Verifica indipendente (2026-12-24): confermata — art. 2430 riaperto (in vigore dal 1-1-2004): "almeno alla ventesima parte di essi" e "il quinto del capitale sociale". Verificati anche l'indice del codice (l'art. 2430 è nella sezione IX «Del bilancio», richiamata dall'art. 2478-bis) e l'art. 2463: "almeno pari a un quinto degli stessi, fino a che la riserva non abbia raggiunto, unitamente al capitale, l'ammontare di diecimila euro".
 
 ### OIC-037 — Art. 2120, primo comma: quota annua di TFR
-- Affermazione: il TFR si calcola sommando per ciascun anno di servizio una quota pari e comunque non superiore alla retribuzione dovuta per l'anno divisa per 13,5; la quota è ridotta in proporzione per le frazioni di anno, contando come mese intero le frazioni di mese di almeno 15 giorni. Salvo diversa previsione dei contratti collettivi, la retribuzione annua comprende le somme corrisposte a titolo non occasionale, compreso l'equivalente delle prestazioni in natura, esclusi i rimborsi spese.
-- Fonte: codice civile, art. 2120, primo e secondo comma
+- Affermazione: il TFR si calcola sommando per ciascun anno di servizio una quota pari e comunque non superiore alla retribuzione dovuta per l'anno divisa per 13,5; la quota è ridotta in proporzione per le frazioni di anno, contando come mese intero le frazioni di mese di almeno 15 giorni. Salvo diversa previsione dei contratti collettivi, la retribuzione annua comprende le somme corrisposte a titolo non occasionale, compreso l'equivalente delle prestazioni in natura, esclusi i rimborsi spese. Nelle sospensioni per le cause dell'art. 2110, o con integrazione salariale, si computa la retribuzione che sarebbe spettata lavorando normalmente (terzo comma).
+- Fonte: codice civile, art. 2120, primo, secondo e terzo comma
 - URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2120!vig=2026-12-24
 - In vigore dal / versione: 11-4-1991 (versione 5, vigente al 24-12-2026)
 - Consultato: 2026-12-24
 - Estratto: "Tale trattamento si calcola sommando per ciascun anno di servizio una quota pari e comunque non superiore all'importo della retribuzione dovuta per l'anno stesso divisa per 13,5."
-- Stato: confermato in verifica (una sola lettura, 2026-12-24)
-- Note: nel bilancio la voce TFR deve indicare «l'importo calcolato a norma dell'articolo 2120» (art. 2424-bis, quarto comma, letto oggi). Trattenuta contributiva, fondi pensione e Fondo di tesoreria INPS non sono in questo articolo e non sono stati aperti: possono far differire il conto (tabella «Da verificare»).
+- Stato: confermato (integrato in verifica)
+- Note: per chi è stato assente o in integrazione salariale la retribuzione pagata in busta non basta come base del ricalcolo (terzo comma; le cause dell'art. 2110 sono infortunio, malattia, gravidanza e puerperio). La riduzione in dodicesimi si applica alla retribuzione dell'anno intero: se si parte da quella dei soli mesi lavorati, ridurla di nuovo la conta due volte (deduzione aritmetica). Nel bilancio la voce TFR deve indicare «l'importo calcolato a norma dell'articolo 2120» (art. 2424-bis, quarto comma, letto oggi). Trattenuta contributiva, fondi pensione e Fondo di tesoreria INPS non sono in questo articolo e non sono stati aperti: possono far differire il conto (tabella «Da verificare»).
+- Verifica indipendente (2026-12-24): confermata — art. 2120 riaperto (in vigore dal 11-4-1991): "divisa per 13,5" e "computandosi come mese intero le frazioni di mese uguali o superiori a 15 giorni". Prova con numeri inventati: retribuzione dell'anno intero 27.000 / 13,5 = 2.000; con cinque mesi e 15 giorni di servizio, 6/12 di 2.000 = 1.000. Aggiunto il terzo comma, che il record non citava e che cambia la base di calcolo. Su Normattiva la frase sulla quota va a capo ma è ancora nel primo comma: lo confermano i rinvii interni dell'articolo.
 
 ### OIC-038 — Art. 2120, quarto comma: rivalutazione del TFR
-- Affermazione: al 31 dicembre di ogni anno il TFR già accantonato, **esclusa la quota maturata nell'anno**, è incrementato su base composta con un tasso pari a 1,5% fisso più il 75% dell'aumento dell'indice ISTAT dei prezzi al consumo per le famiglie di operai e impiegati rispetto al dicembre dell'anno precedente. Formula: rivalutazione = TFR al 31 dicembre precedente × (1,5% + 75% × variazione dell'indice). Per le frazioni di anno si usa l'indice del mese di cessazione rispetto al dicembre precedente; le frazioni di mese di almeno quindici giorni contano come mese intero.
+- Affermazione: al 31 dicembre di ogni anno il TFR già accantonato, **esclusa la quota maturata nell'anno**, è incrementato su base composta con un tasso pari a 1,5% fisso più il 75% dell'aumento dell'indice ISTAT dei prezzi al consumo per le famiglie di operai e impiegati rispetto al dicembre dell'anno precedente. Formula: rivalutazione = TFR al 31 dicembre precedente, comprese le rivalutazioni già maturate, × (1,5% + 75% × aumento percentuale dell'indice). Per le frazioni di anno si usa l'indice del mese di cessazione rispetto al dicembre precedente; le frazioni di mese di almeno quindici giorni contano come mese intero.
 - Fonte: codice civile, art. 2120, quarto e quinto comma
 - URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2120!vig=2026-12-24
 - In vigore dal / versione: 11-4-1991 (versione 5, vigente al 24-12-2026)
 - Consultato: 2026-12-24
 - Estratto: "Il trattamento di cui al precedente primo comma, con esclusione della quota maturata nell'anno, è incrementato, su base composta, al 31 dicembre di ogni anno, con l'applicazione di un tasso costituito dall'1,5 per cento in misura fissa e dal 75 per cento dell'aumento dell'indice dei prezzi al consumo per le famiglie di operai ed impiegati, accertato dall'ISTAT, rispetto al mese di dicembre dell'anno precedente."
-- Stato: confermato in verifica (una sola lettura, 2026-12-24)
-- Note: la formula è la trascrizione aritmetica del testo. Il valore dell'indice va preso dall'ISTAT anno per anno: qui non è riportato alcun coefficiente. Il testo parla di «aumento» dell'indice e non dice che cosa fare se l'indice diminuisce. Imposta sostitutiva sulla rivalutazione: non aperta.
+- Stato: confermato (integrato in verifica)
+- Note: la formula è la trascrizione aritmetica del testo. Le anticipazioni sono detratte dal TFR «a tutti gli effetti» (stesso articolo): se nell'anno ne sono state pagate, la base va ridotta; da quale giorno non è scritto. Per chi cessa in corso d'anno il testo precisa solo quale indice usare e come contare i mesi: che anche la parte fissa si riduca in proporzione (1,5% × mesi / 12) è una lettura delle parole «per frazioni di anno», non una frase della legge. Il valore dell'indice va preso dall'ISTAT anno per anno: qui non è riportato alcun coefficiente. Il testo parla di «aumento» dell'indice e non dice che cosa fare se l'indice diminuisce. Imposta sostitutiva sulla rivalutazione: non aperta.
+- Verifica indipendente (2026-12-24): confermata, con precisazioni — art. 2120, quarto e quinto comma, riaperto: "con esclusione della quota maturata nell'anno, è incrementato, su base composta". Prova con numeri inventati: TFR al 31-12-N-1 10.000, quota dell'anno N 2.000, indice da 120,0 a 121,2 (+1%): tasso 1,5% + 75% × 1% = 2,25%; rivalutazione 225; TFR al 31-12-N 12.225. Anno N+1, indice +2%: tasso 3%, rivalutazione 12.225 × 3% = 366,75 (non 12.000 × 3% = 360: la base comprende la rivalutazione già maturata). La formula del record dà lo stesso risultato. Aggiunti base composta, anticipazioni e parte fissa per le frazioni di anno.
 
 ### OIC-039 — Art. 2219: come si tengono le scritture contabili
 - Affermazione: tutte le scritture devono essere tenute secondo le norme di un'ordinata contabilità, senza spazi in bianco, interlinee o trasporti in margine; non si possono fare abrasioni e le parole cancellate devono restare leggibili.
@@ -464,8 +478,9 @@ tra il 2020 e il 24-12-2026.
 - In vigore dal / versione: 19-4-1942 (versione 1, mai modificata)
 - Consultato: 2026-12-24
 - Estratto: "Tutte le scritture devono essere tenute secondo le norme di un'ordinata contabilità, senza spazi in bianco, senza interlinee e senza trasporti in margine. Non vi si possono fare abrasioni e, se è necessaria qualche cancellazione, questa deve eseguirsi in modo che le parole cancellate siano leggibili."
-- Stato: confermato in verifica (una sola lettura, 2026-12-24)
+- Stato: confermato
 - Note: base civilistica della verifica della regolare tenuta (ISA-024). La norma è scritta per i registri cartacei: per la tenuta con strumenti informatici vedi i record sulle scritture contabili del registro 05 e l'art. 2215-bis c.c. (non aperto). Applicarla per analogia alle modifiche non tracciate in un gestionale è una lettura, non il testo.
+- Verifica indipendente (2026-12-24): confermata — art. 2219 riaperto (in vigore dal 19-4-1942, unica versione): "senza spazi in bianco, senza interlinee e senza trasporti in margine".
 
 ### OIC-044 — Art. 2426, nn. 5) e 6): consenso del collegio sindacale per costi di impianto, sviluppo e avviamento
 - Affermazione: i costi di impianto e di ampliamento e i costi di sviluppo con utilità pluriennale possono essere iscritti nell'attivo con il **consenso, ove esistente, del collegio sindacale**; lo stesso vale per l'avviamento, solo se acquisito a titolo oneroso e nei limiti del costo sostenuto. Ammortamento: impianto e ampliamento entro cinque anni; sviluppo e avviamento secondo la vita utile o, nei casi eccezionali in cui non è stimabile attendibilmente, entro cinque anni (sviluppo) e dieci anni (avviamento). Finché impianto, ampliamento e sviluppo non sono ammortizzati si distribuiscono dividendi solo se restano riserve disponibili sufficienti a coprire l'importo non ammortizzato.
@@ -474,8 +489,9 @@ tra il 2020 e il 24-12-2026.
 - In vigore dal / versione: 1-1-2016 (versione 5)
 - Consultato: 2026-12-24
 - Estratto: "5) i costi di impianto e di ampliamento e i costi di sviluppo aventi utilità pluriennale possono essere iscritti nell'attivo con il consenso, ove esistente, del collegio sindacale." […] "6) l'avviamento può essere iscritto nell'attivo con il consenso, ove esistente, del collegio sindacale, se acquisito a titolo oneroso, nei limiti del costo per esso sostenuto."
-- Stato: confermato in verifica (una sola lettura, 2026-12-24)
-- Note: il consenso è del collegio sindacale, non del revisore. La legge non ne fissa forma né data: che risulti da un verbale è buona pratica, non testo. La nota integrativa spiega il periodo di ammortamento dell'avviamento. I costi di ricerca e di pubblicità non sono nominati. OIC 24 non aperto.
+- Stato: confermato
+- Note: il consenso serve per tre voci: impianto e ampliamento, sviluppo, avviamento. Il limite ai dividendi vale **solo** per le prime due, non per l'avviamento. Il consenso è del collegio sindacale, non del revisore. La legge non ne fissa forma né data: che risulti da un verbale è buona pratica, non testo. La nota integrativa spiega il periodo di ammortamento dell'avviamento. Le regole del 2015 sull'avviamento possono non essere applicate a quello iscritto prima e non ancora esaurito (nota 246, vedi OIC-032). I costi di ricerca e di pubblicità non sono nominati. OIC 24 non aperto.
+- Verifica indipendente (2026-12-24): confermata — art. 2426, nn. 5) e 6), riaperto: "possono essere distribuiti dividendi solo se residuano riserve disponibili sufficienti a coprire l'ammontare dei costi non ammortizzati" è scritto nel n. 5) per "costi di impianto e ampliamento e di sviluppo"; nel n. 6), sull'avviamento, la frase non c'è.
 
 ## G. IVA e competenza
 
@@ -491,8 +507,9 @@ l'art. 2423-bis, n. 3) (OIC-028) e, per i ricavi, l'OIC 34 (OIC-013).
 - In vigore dal / versione: testo in vigore dal 30-6-2021 al **31-12-2026**; dal 1-1-2027 vedi OIC-043
 - Consultato: 2026-12-24
 - Estratto: "Le cessioni di beni si considerano effettuate nel momento della stipulazione se riguardano beni immobili e nel momento della consegna o spedizione se riguardano beni mobili."
-- Stato: confermato in verifica (una sola lettura, 2026-12-24)
-- Note: per il cut-off delle vendite di beni il documento di trasporto data consegna o spedizione. Esclusi dalla regola degli effetti posteriori i casi dell'art. 2, nn. 1) e 2) (non aperto).
+- Stato: confermato
+- Note: per il cut-off delle vendite di beni il documento di trasporto data consegna o spedizione. Esclusi dalla regola degli effetti posteriori i casi dell'art. 2, nn. 1) e 2): vendite con riserva di proprietà e locazioni con clausola di trasferimento della proprietà vincolante per ambedue le parti; per queste resta la regola generale (stipulazione per gli immobili, consegna o spedizione per i mobili). **Attenzione**: anche per i beni una fattura o un pagamento anticipati spostano la data dell'operazione, per l'importo fatturato o pagato (quarto comma, OIC-041). Cessioni facilitate da interfacce elettroniche (art. 2-bis): settimo comma, quando è accettato il pagamento.
+- Verifica indipendente (2026-12-24): confermata — art. 6 riaperto (in vigore dal 30-6-2021 al 31-12-2026): "nel momento della consegna o spedizione se riguardano beni mobili" e "dopo il decorso di un anno dalla consegna o spedizione". In più (una sola lettura): aperti l'art. 2, nn. 1) e 2), e l'art. 2-bis D.P.R. 633/1972.
 
 ### OIC-041 — Art. 6, commi 3, 4 e 5, D.P.R. 633/1972: servizi, fatture e pagamenti anticipati, esigibilità
 - Affermazione: ai fini IVA le prestazioni di servizi si considerano effettuate **al pagamento** del corrispettivo. Se prima di questi eventi, o indipendentemente da essi, è emessa fattura o pagato in tutto o in parte il corrispettivo, l'operazione si considera effettuata, per l'importo fatturato o pagato, alla data della fattura o del pagamento. L'imposta diviene esigibile quando l'operazione si considera effettuata, salvo i casi previsti (tra cui operazioni verso lo Stato e gli altri enti elencati: al pagamento, salva la facoltà di applicare la regola generale).
@@ -501,28 +518,31 @@ l'art. 2423-bis, n. 3) (OIC-028) e, per i ricavi, l'OIC 34 (OIC-013).
 - In vigore dal / versione: testo in vigore dal 30-6-2021 al **31-12-2026**; dal 1-1-2027 vedi OIC-043
 - Consultato: 2026-12-24
 - Estratto: "Le prestazioni di servizi si considerano effettuate all'atto del pagamento del corrispettivo." […] "l'operazione si considera effettuata, limitatamente all'importo fatturato o pagato, alla data della fattura o a quella del pagamento"
-- Stato: confermato in verifica (una sola lettura, 2026-12-24)
-- Note: un servizio reso a dicembre e pagato a febbraio può essere fatturato a febbraio senza violare l'IVA, ma il costo o ricavo è di competenza di dicembre (OIC-028, n. 3): a fine anno serve la rilevazione tra le fatture da emettere o da ricevere. Servizi generici con l'estero: sesto comma, regola diversa (ultimazione o maturazione). Split payment (art. 17-ter) non aperto.
+- Stato: confermato
+- Note: un servizio reso a dicembre e pagato a febbraio può essere fatturato a febbraio senza violare l'IVA, ma il costo o ricavo è di competenza di dicembre (OIC-028, n. 3): a fine anno serve la rilevazione tra le fatture da emettere o da ricevere. Servizi generici con l'estero: sesto comma, regola diversa (ultimazione o maturazione dei corrispettivi; prima di allora conta solo il pagamento, non la fattura anticipata). Servizi gratuiti o per uso personale dell'imprenditore che la legge considera prestazioni (art. 3, terzo comma, primo periodo): quando sono resi o, se periodici o continuativi, nel mese successivo. Split payment (art. 17-ter) non aperto.
+- Verifica indipendente (2026-12-24): confermata — art. 6 riaperto, terzo, quarto e quinto comma: "limitatamente all'importo fatturato o pagato, alla data della fattura o a quella del pagamento". Precisato il sesto comma: "In deroga al terzo e al quarto comma". In più (una sola lettura): aperto l'art. 3, terzo comma, primo periodo.
 
 ### OIC-042 — Art. 21, comma 4, D.P.R. 633/1972: fattura entro dodici giorni, differita entro il 15 del mese dopo
 - Affermazione: la fattura è emessa entro dodici giorni dall'effettuazione dell'operazione. In deroga, per i beni con documento di trasporto (o documento idoneo) e per i servizi individuabili con idonea documentazione, effettuati nello stesso mese solare verso lo stesso soggetto, può essere emessa una sola fattura entro il giorno 15 del mese successivo a quello di effettuazione. Altre deroghe: cessioni a terzi tramite il proprio cedente, entro il mese successivo alla consegna o spedizione; servizi a soggetti passivi UE e servizi con soggetti extra-UE, entro il giorno 15 del mese successivo.
 - Fonte: D.P.R. 26 ottobre 1972, n. 633, art. 21, comma 4
 - URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1972-10-26;633~art21!vig=2026-12-24
-- In vigore dal / versione: testo in vigore dal 21-4-2026 al **31-12-2026** (la modifica del 2026 aggiunge alla lettera a) le fatture della mandataria di un raggruppamento temporaneo); i dodici giorni si applicano dal 1° luglio 2019 (nota 192); dal 1-1-2027 vedi OIC-043
+- In vigore dal / versione: testo in vigore dal 21-4-2026 al **31-12-2026** (la modifica del 2026 aggiunge alla lettera a) le fatture della mandataria di un raggruppamento temporaneo); i dodici giorni sono stati scritti dal D.L. 34/2019, art. 12-ter (in vigore dal 30-6-2019); la nota 192 fa decorrere dal 1° luglio 2019 le modifiche del D.L. 119/2018; dal 1-1-2027 vedi OIC-043
 - Consultato: 2026-12-24
 - Estratto: "La fattura è emessa entro dodici giorni dall'effettuazione dell'operazione determinata ai sensi dell'articolo 6." […] "può essere emessa una sola fattura, recante il dettaglio delle operazioni, entro il giorno 15 del mese successivo a quello di effettuazione delle medesime"
-- Stato: confermato in verifica (una sola lettura, 2026-12-24)
-- Note: una fattura datata gennaio può quindi riguardare, regolarmente, consegne di dicembre: nel test di cut-off guardare la data dell'operazione (comma 2, lett. g-bis) o il documento di trasporto, non solo la data della fattura. Atto che ha modificato il comma dal 21-4-2026: non aperto.
+- Stato: confermato
+- Note: una fattura datata gennaio può quindi riguardare, regolarmente, consegne di dicembre: nel test di cut-off guardare la data dell'operazione (comma 2, lett. g-bis) o il documento di trasporto, non solo la data della fattura. Il termine corre dall'effettuazione, che per i servizi è di regola il pagamento (OIC-041), non la fine della prestazione. Autotrasportatori di cose per conto di terzi iscritti all'albo: verso lo stesso committente possono emettere una sola fattura per trimestre solare (D.P.R. 633/1972, art. 74; dal 2027 art. 139, comma 4, del testo unico).
+- Verifica indipendente (2026-12-24): confermata — art. 21, comma 4, riaperto (in vigore dal 21-4-2026 al 31-12-2026): "entro dodici giorni" e "entro il giorno 15 del mese successivo a quello di effettuazione delle medesime". Atti trovati negli aggiornamenti all'articolo e aperti (una sola lettura): la modifica del 21-4-2026 è del D.L. 19 febbraio 2026, n. 19, art. 8, comma 3-bis, conv. L. 20 aprile 2026, n. 50; i dodici giorni sono del D.L. 30 aprile 2019, n. 34, art. 12-ter, conv. L. 28 giugno 2019, n. 58. Aperto anche l'art. 74 (fattura trimestrale degli autotrasportatori).
 
 ### OIC-043 — Dal 1° gennaio 2027: testo unico IVA (D.Lgs. 10/2026), artt. 24 e 72
-- Affermazione: gli artt. 6 e 21 del D.P.R. 633/1972 sono abrogati dal 1° gennaio 2027. Da quella data si applica il testo unico IVA, allegato al D.Lgs. 19 gennaio 2026, n. 10: l'art. 24 riproduce l'effettuazione delle operazioni (già art. 6) e l'art. 72 la fatturazione (già art. 21), con gli stessi dodici giorni e lo stesso giorno 15 del mese successivo.
+- Affermazione: gli artt. 6 e 21 del D.P.R. 633/1972 sono abrogati dal 1° gennaio 2027. Da quella data si applica il testo unico IVA, allegato al D.Lgs. 19 gennaio 2026, n. 10: l'art. 72 riproduce la fatturazione (già art. 21), con gli stessi dodici giorni e lo stesso giorno 15 del mese successivo; l'art. 24 riproduce l'effettuazione delle operazioni (già art. 6) con due differenze: nel comma 5 **non c'è** la regola sull'esigibilità al pagamento per gli autotrasportatori di cose per conto di terzi, e un nuovo comma 7-bis esclude le deroghe dei commi 2, 3, 4 e 5 per i regimi speciali degli artt. 149 e 150.
 - Fonte: D.Lgs. 19 gennaio 2026, n. 10 (GU n. 24 del 30-01-2026, Suppl. Ordinario n. 4), allegato, artt. 24, 72, comma 4, 170 e 171; D.P.R. 633/1972, artt. 6 e 21, versione dal 1-1-2027
 - URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-01-19;10:1~art171 ; https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-01-19;10:1~art24 ; https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-01-19;10:1~art72 ; https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1972-10-26;633~art6!vig=2027-01-15
 - In vigore dal / versione: decreto in vigore dal 31-1-2026; disposizioni applicabili dal 1-1-2027; art. 24 nella versione dal 22-12-2026, art. 72 in quella dal 21-4-2026
 - Consultato: 2026-12-24
 - Estratto: "Le disposizioni del presente testo unico si applicano a decorrere dal 1° gennaio 2027." […] "La fattura è emessa entro dodici giorni dall'effettuazione dell'operazione determinata ai sensi dell'articolo 24."
-- Stato: confermato in verifica (una sola lettura, 2026-12-24)
-- Note: per operazioni del 2026 citare gli artt. 6 e 21 D.P.R. 633/1972, per quelle dal 1-1-2027 gli artt. 24 e 72 del testo unico. Confrontati i commi 1-4 dell'art. 24 e il comma 4 dell'art. 72, non gli articoli interi. Verificare a inizio 2027 che la decorrenza non sia stata rinviata.
+- Stato: confermato (corretto in verifica)
+- Note: per operazioni del 2026 citare gli artt. 6 e 21 D.P.R. 633/1972, per quelle dal 1-1-2027 gli artt. 24 e 72 del testo unico. I rinvii di altre leggi agli articoli abrogati si intendono alle disposizioni corrispondenti del testo unico (art. 170, comma 3). Il comma 7-bis dell'art. 24 viene dal D.Lgs. 18 novembre 2026, n. 227 e si applica alle operazioni dal 1-1-2027 (nota 7 all'articolo). Per i clienti autotrasportatori non dare per scontato che dal 2027 l'imposta resti esigibile al pagamento: vedi «Da verificare». La data della cessione in fattura passa dalla lettera g-bis) alla lettera h) del comma 2. Verificare a inizio 2027 che la decorrenza non sia stata rinviata.
+- Verifica indipendente (2026-12-24): corretta — confrontati per intero gli artt. 6 e 21 D.P.R. 633/1972 con gli artt. 24 e 72 del testo unico; riaperti artt. 170 e 171 ("a decorrere dal 1° gennaio 2027") e la versione dal 1-1-2027 degli artt. 6 e 21 ("ARTICOLO ABROGATO DAL D.LGS. 19 GENNAIO 2026, N. 10"). L'art. 72 riproduce l'art. 21 con lettere e commi rinumerati. L'art. 24 **non** riproduce tutto l'art. 6: le due differenze sono ora nell'affermazione. La regola sugli autotrasportatori è stata cercata per parola in tutti gli artt. 1-171 dell'allegato e non trovata (l'art. 139, comma 4, li cita per liquidazioni, fattura unica e annotazione trimestrali, non per l'esigibilità).
 
 ## Da verificare
 
@@ -539,6 +559,5 @@ l'art. 2423-bis, n. 3) (OIC-028) e, per i ricavi, l'OIC 34 (OIC-013).
 | OIC-022 | Sospensione ammortamenti, Pillar Two in OIC 25, emendamenti OIC 12/15/19/29, documenti ESG | fondazioneoic.eu; Normattiva |
 | — | OIC 10 (rendiconto finanziario): non aperto | fondazioneoic.eu |
 | OIC-029 … OIC-033 | Regole di dettaglio in OIC 9, 13, 15, 16, 23 e 24: non aperti | fondazioneoic.eu |
-| OIC-037, OIC-038 | Trattenuta contributiva, fondi pensione, Fondo di tesoreria INPS e imposta sostitutiva sulla rivalutazione del TFR; indice ISTAT in diminuzione | Normattiva; INPS; ISTAT |
-| OIC-042 | Atto che ha modificato l'art. 21, comma 4, D.P.R. 633/1972 dal 21-4-2026 | Normattiva, aggiornamenti all'articolo |
-| OIC-043 | Confronto integrale degli artt. 24 e 72 del testo unico IVA con gli artt. 6 e 21 D.P.R. 633/1972; eventuale rinvio della decorrenza | Normattiva, a inizio 2027 |
+| OIC-037, OIC-038 | Trattenuta contributiva, fondi pensione, Fondo di tesoreria INPS e imposta sostitutiva sulla rivalutazione del TFR; indice ISTAT in diminuzione; parte fissa dell'1,5% per le frazioni di anno | Normattiva; INPS; ISTAT |
+| OIC-043 | Esigibilità dell'IVA per gli autotrasportatori dal 1-1-2027 (art. 6, quinto comma, ultimo periodo, D.P.R. 633/1972: non trovata nel testo unico); artt. 149 e 150 del testo unico; eventuale rinvio della decorrenza | Normattiva, a inizio 2027; Agenzia delle entrate |
