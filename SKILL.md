@@ -285,7 +285,7 @@ Formato del banner di avanzamento:
 
 ```
 [Francesco · Fase 3/8 · Evidenze]
-Fatto: letto bilancio 2025 e estratto conto BPER
+Fatto: letto bilancio 2025 e estratto conto Banca Esempio
 Ora: aggiorno la mappa documentale
 Mi serve: nota integrativa (anche scan)
 Prossimo: quadratura SP/CE

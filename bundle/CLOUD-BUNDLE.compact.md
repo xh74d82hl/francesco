@@ -334,7 +334,7 @@ Formato del banner di avanzamento:
 
 ```
 [Francesco · Fase 3/8 · Evidenze]
-Fatto: letto bilancio 2025 e estratto conto BPER
+Fatto: letto bilancio 2025 e estratto conto Banca Esempio
 Ora: aggiorno la mappa documentale
 Mi serve: nota integrativa (anche scan)
 Prossimo: quadratura SP/CE
@@ -2783,14 +2783,19 @@ data_limite_prossima = data_ultima_verifica_eseguita + 90 giorni
 Catena dei termini, a ritroso dalla data dell'assemblea. **Ogni termine va
 confermato su norma e statuto** prima di scriverlo nello scadenziario:
 
-| Evento | Riferimento | Termine |
-|---|---|---|
-| Assemblea di approvazione | art. 2364 c.c. (SPA), art. 2478-bis c.c. (SRL) | termine ordinario dalla chiusura; maggior termine solo se previsto dallo statuto e ne ricorrono i presupposti [fonte: da verificare] |
-| Comunicazione del progetto di bilancio all'organo (e al revisore) | art. 2429, c. 1, c.c. | giorni prima dell'assemblea [fonte: da verificare] |
-| Deposito di bilancio e relazioni presso la sede | art. 2429, c. 3, c.c. | giorni prima dell'assemblea [fonte: da verificare] |
-| Relazione dell'organo ai soci | art. 2429, c. 2, c.c. | in tempo per il deposito [fonte: da verificare] |
-| Relazione di revisione (`REV`, `VIG+REV`) | art. 14 D.Lgs. 39/2010 | stesso deposito [fonte: da verificare] |
-| Deposito al registro delle imprese | art. 2435 c.c. | giorni dall'approvazione [fonte: da verificare] |
+| Evento | Riferimento | Valore atteso — **non confermato** | Fonte |
+|---|---|---|---|
+| Assemblea di approvazione | art. 2364 c.c. (SPA), art. 2478-bis c.c. (SRL) | entro 120 giorni dalla chiusura; fino a 180 solo se lo statuto lo prevede e ne ricorrono i presupposti | [fonte: da verificare] |
+| Comunicazione del progetto di bilancio all'organo (e al revisore) | art. 2429, c. 1, c.c. | almeno 30 giorni prima dell'assemblea | [fonte: da verificare] |
+| Deposito di bilancio e relazioni presso la sede | art. 2429, c. 3, c.c. | durante i 15 giorni che precedono l'assemblea | [fonte: da verificare] |
+| Relazione dell'organo ai soci | art. 2429, c. 2, c.c. | pronta per il deposito presso la sede | [fonte: da verificare] |
+| Relazione di revisione (`REV`, `VIG+REV`) | art. 14 D.Lgs. 39/2010 | stesso deposito | [fonte: da verificare] |
+| Deposito al registro delle imprese | art. 2435 c.c. | entro 30 giorni dall'approvazione | [fonte: da verificare] |
+
+La colonna «Valore atteso» è ciò che Francesco si aspetta di trovare, **non**
+una regola verificata: prima di scrivere una data nello scadenziario apri la
+fonte (`core/12`) e sostituisci il marcatore. Se il valore trovato è diverso,
+vale la fonte.
 
 Rinuncia ai termini da parte dei soci: possibile solo nei limiti ammessi
 [fonte: da verificare]; va documentata e non si presume.
