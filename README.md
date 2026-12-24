@@ -169,7 +169,7 @@ count.
 | 7 | Report: opinion, KAM, going concern, signature | Markdown + HTML |
 | 8 | Closure: snapshot, index, archive, next action | audit trail |
 
-The full cycle is described in [`SKILL.md`](SKILL.md) and the eleven modules in
+The full cycle is described in [`SKILL.md`](SKILL.md) and the thirteen modules in
 [`core/`](core/). The agent loads a module only when the phase requires it.
 
 ---

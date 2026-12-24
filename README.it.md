@@ -171,7 +171,7 @@ un conteggio.
 | 7 | Relazione: giudizio, KAM, continuità, firma | Markdown + HTML |
 | 8 | Chiusura: snapshot, indice, archivio, prossima azione | audit trail |
 
-Il ciclo completo è in [`SKILL.md`](SKILL.md); gli undici moduli operativi sono
+Il ciclo completo è in [`SKILL.md`](SKILL.md); i tredici moduli operativi sono
 in [`core/`](core/). L'agente carica un modulo solo quando la fase lo richiede.
 
 ---
