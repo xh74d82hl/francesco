@@ -144,6 +144,14 @@ function renderTemplate(text, vars) {
 
 /* ------------------------------------------------------------------ init */
 
+// Real path of `p`, also when its last components do not exist yet.
+function realPath(p) {
+  const full = path.resolve(p);
+  if (fs.existsSync(full)) return fs.realpathSync(full);
+  const parent = path.dirname(full);
+  return parent === full ? full : path.join(realPath(parent), path.basename(full));
+}
+
 function cmdInit(args) {
   const target = path.resolve(args._[0] || process.cwd());
   const force = Boolean(args.force);
@@ -155,7 +163,8 @@ function cmdInit(args) {
   const date = today();
   const stateName = String(args.state || "wiki");
   const stateDir = path.isAbsolute(stateName) ? stateName : path.join(target, stateName);
-  const stateRel = path.relative(target, path.resolve(stateDir));
+  // Compare real paths: a symlink named "wiki" may point outside the target.
+  const stateRel = path.relative(realPath(target), realPath(stateDir));
   if ((stateRel.startsWith("..") || path.isAbsolute(stateRel)) && !args["allow-outside"]) {
     usageError(`--state punta fuori dalla cartella dell'incarico (${stateName}); se è voluto aggiungi --allow-outside`);
   }
@@ -559,7 +568,7 @@ try {
   // File-system problems (read-only folder, path is a directory, ...) get one clear line, no stack trace.
   const fsCodes = new Set(["EACCES", "EPERM", "EROFS", "ENOENT", "EISDIR", "ENOTDIR", "EEXIST", "ENOSPC"]);
   if (error && fsCodes.has(error.code)) {
-    fail(`operazione sui file non riuscita (${error.code}): ${error.path || error.message}`);
+    fail(`operazione sui file non riuscita (${error.code}): ${error.dest || error.path || error.message}`);
     process.stderr.write("Controlla che la cartella esista e sia scrivibile.\n");
   } else {
     fail(error && error.message ? error.message : String(error));
