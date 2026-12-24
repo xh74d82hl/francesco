@@ -16,7 +16,7 @@
 - Consultato: 2026-12-24
 - Estratto: "Fino all'adozione dei principi di cui al comma 1 da parte della Commissione europea, la revisione legale è svolta in conformità ai principi di revisione elaborati, tenendo conto dei principi di revisione internazionali"
 - Stato: confermato
-- Note: la norma non nomina gli "ISA Italia": il nome e l'elenco vengono dalle determine MEF/RGS (vedi ISA-020, non verificato).
+- Note: la norma non nomina gli "ISA Italia": il nome e l'elenco vengono dalle determine MEF/RGS (vedi ISA-019, non verificato).
 
 ### ISA-002 — Conferimento, durata triennale, revoca
 - Affermazione: l'assemblea conferisce l'incarico di revisione su proposta motivata dell'organo di controllo e fissa il corrispettivo per l'intera durata; l'incarico dura tre esercizi e scade alla data dell'assemblea che approva il bilancio del terzo esercizio (salvo EIP, art. 17). La revoca richiede giusta causa, sentito l'organo di controllo, con contestuale nuovo conferimento; la divergenza di opinioni su un trattamento contabile o su una procedura di revisione non è giusta causa.
@@ -126,7 +126,7 @@
 - URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-09-06;125~art17
 - In vigore dal / versione: testo in vigore dal 24-10-2026 (comma tra doppie parentesi: è l'ultima modifica)
 - Consultato: 2026-12-24
-- Estratto: "per gli esercizi finanziari aventi inizio tra il 1° gennaio 2026 e il 31 dicembre 2027, il presente decreto non si applica in ogni caso alle imprese che [...] presentano ricavi netti delle vendite e delle prestazioni non superiori a euro 450.000.000"
+- Estratto: "il presente decreto non si applica in ogni caso alle imprese che [...] presentano ricavi netti delle vendite e delle prestazioni non superiori a euro 450.000.000 ovvero un numero medio di dipendenti occupati durante l'esercizio non superiore a 1.000"
 - Stato: confermato
 - Note: confermato il testo vigente; NON identificato in sessione l'atto che ha inserito il comma 3-bis (da leggere negli "aggiornamenti all'articolo" su Normattiva). Dubbio interpretativo da non risolvere nella skill: "ovvero" letto come disgiuntivo esclude l'impresa che sta sotto anche a una sola delle due soglie; serve la lettura dell'atto modificativo e della direttiva Omnibus. Il comma copre solo gli esercizi 2026 e 2027: il regime dal 2028 non risulta da questo testo.
 
@@ -138,11 +138,11 @@
 - Consultato: 2026-12-24
 - Estratto: "alla lettera b), la frase introduttiva è sostituita dalla seguente: «per gli esercizi aventi inizio il 1 o gennaio 2027 o in data successiva:»"
 - Stato: confermato
-- Note: recepimento italiano: D.L. 95/2025 conv. L. 118/2025 (vedi ISA-011). L'articolo esatto del D.L. 95/2025 non è stato aperto.
+- Note: recepimento italiano confermato: D.L. 30 giugno 2025, n. 95, art. 10, comma 1-bis, lett. c) (inserito in sede di conversione, L. 118/2025; testo in vigore dal 10-8-2025), aperto su https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2025-06-30;95~art10 : "alla lettera b), alinea, le parole: "1° gennaio 2025" sono sostituite dalle seguenti: "1° gennaio 2027"". Lo stesso comma abroga l'art. 3, comma 10, del D.Lgs. 125/2024 e sposta al 31 ottobre 2028 il termine dell'art. 18, comma 11 (contenuto di questi due commi non letto).
 
 ### ISA-014 — Direttiva Omnibus di semplificazione (contenuti CSRD/CSDDD)
 - Affermazione: NON verificata. Pista: dopo lo "stop-the-clock" l'UE ha lavorato a una direttiva di semplificazione che restringe il perimetro CSRD (soglie nell'ordine di 1.000 dipendenti e 450 milioni di ricavi). Numero, data di pubblicazione, termine di recepimento e stato del recepimento italiano non sono stati aperti.
-- Fonte: da individuare su EUR-Lex (proposta COM(2025) 81 e atto finale)
+- Fonte: da individuare su EUR-Lex (pista non verificata: proposta COM(2025) 81; atto finale non individuato)
 - URL: https://eur-lex.europa.eu/ (atto non aperto)
 - In vigore dal / versione: non verificato
 - Consultato: 2026-12-24
@@ -160,7 +160,7 @@
 - Consultato: 2026-12-24
 - Estratto: "ISA 570 (Revised 2024), Going Concern , is effective for audits of financial statements for periods beginning on or after December 15, 2026."
 - Stato: confermato
-- Note: la pagina IAASB elenca l'italiano tra le traduzioni disponibili. Traduzione non significa adozione: in Italia vale la versione ISA Italia 570 adottata con determina MEF (vedi ISA-021).
+- Note: la pagina IAASB elenca l'italiano tra le traduzioni disponibili. Traduzione non significa adozione: in Italia vale la versione ISA Italia 570 adottata con determina MEF (vedi ISA-020).
 
 ### ISA-016 — ISA 240 (Revised) Fraud: data IAASB
 - Affermazione: l'ISA 240 (Revised), pubblicato l'8 luglio 2025, è efficace per i periodi che iniziano dal 15 dicembre 2026, come l'ISA 570 (Revised 2024); lo IAASB li presenta come pacchetto unico e incoraggia l'adozione anticipata.
@@ -170,7 +170,7 @@
 - Consultato: 2026-12-24
 - Estratto: "ISA 240 (Revised) also becomes effective at the same time as ISA 570 (Revised 240): for periods beginning on or after December 15, 2026."
 - Stato: confermato
-- Note: l'estratto riporta il refuso della pagina ("Revised 240" per "Revised 2024"). Italiano tra le traduzioni disponibili. Adozione italiana: vedi ISA-021.
+- Note: l'estratto riporta il refuso della pagina ("Revised 240" per "Revised 2024"). Italiano tra le traduzioni disponibili. Adozione italiana: vedi ISA-020.
 
 ### ISA-017 — ISA for LCE: data IAASB e condizione di utilizzo
 - Affermazione: l'ISA for LCE (pubblicato il 6 dicembre 2023) è un principio autonomo per entità meno complesse, con sicurezza ragionevole; è efficace per le revisioni che iniziano dal 15 dicembre 2025 solo nelle giurisdizioni che lo adottano o ne permettono l'uso.
@@ -180,7 +180,7 @@
 - Consultato: 2026-12-24
 - Estratto: "The standard is effective for audits beginning on or after December 15, 2025 for jurisdictions that adopt or permit its use."
 - Stato: confermato
-- Note: alla data di consultazione la pagina IAASB indica la traduzione italiana come "In progress". Non è stata trovata in sessione alcuna determina MEF che lo adotti: fino a prova contraria in Italia NON è utilizzabile per la revisione legale, che resta sugli ISA Italia (vedi ISA-021).
+- Note: alla data di consultazione la pagina IAASB indica la traduzione italiana come "In progress". Non è stata trovata in sessione alcuna determina MEF che lo adotti: fino a prova contraria in Italia NON è utilizzabile per la revisione legale, che resta sugli ISA Italia (vedi ISA-020).
 
 ### ISA-018 — Progetto ISA 500 (elementi probativi)
 - Affermazione: NON verificata. Stato del progetto di revisione dell'ISA 500 (approvazione, data di efficacia) non aperto in sessione.
@@ -194,7 +194,7 @@
 
 ## D. ISA Italia in vigore e gestione della qualità (blocco NON verificato)
 
-### ISA-020 — Elenco delle determine MEF/RGS e versioni vigenti degli ISA Italia
+### ISA-019 — Elenco delle determine MEF/RGS e versioni vigenti degli ISA Italia
 - Affermazione: NON verificata. Piste da controllare (da memoria del ricercatore, non da fonte): prima adozione con determina RGS del 23 dicembre 2014 (esercizi dal 1° gennaio 2015); aggiornamento 2017 dei principi sulla relazione (700, 701, 705, 706, 710, 720, 260, 570); set aggiornato adottato nel 2022 con ISA Italia 315 rivisto e versioni aggiornate degli altri principi, più 250B e 720B. Date, protocolli e decorrenze esatte di ciascuna determina e la versione vigente di ISA Italia 700/701/705/706, 570, 240, 260, 265, 320, 330, 450, 500, 505, 520, 530, 540, 550, 560, 580 NON sono state lette.
 - Fonte: determine del Ragioniere generale dello Stato, sito revisione legale MEF
 - URL: https://www.revisionelegale.mef.gov.it/opencms/opencms/Revisione-legale/principiRevisione/ (non raggiungibile: timeout)
@@ -204,7 +204,7 @@
 - Stato: da verificare (fonte primaria non raggiungibile; nessuna fonte secondaria consultata)
 - Note: non usare queste piste come regola. Chi riverifica deve compilare la tabella determina → principi → decorrenza direttamente dal sito MEF.
 
-### ISA-021 — Adozione italiana di ISA 570 (Revised 2024), ISA 240 (Revised), ISA for LCE
+### ISA-020 — Adozione italiana di ISA 570 (Revised 2024), ISA 240 (Revised), ISA for LCE
 - Affermazione: NON verificata. In sessione non è stata trovata né esclusa una determina MEF che adotti questi principi. Regola prudente per la skill: il professionista usa la versione ISA Italia adottata con determina MEF per l'esercizio in revisione; i testi IAASB rivisti non si applicano in Italia per effetto della sola pubblicazione IAASB (art. 11, comma 2, D.Lgs. 39/2010, ISA-001).
 - Fonte: sito revisione legale MEF (determine); D.Lgs. 39/2010 art. 11
 - URL: https://www.revisionelegale.mef.gov.it/ (non raggiungibile: timeout)
@@ -214,7 +214,7 @@
 - Stato: da verificare (fonte primaria non raggiungibile)
 - Note: punto ad alto rischio: i bilanci 2026 (relazioni firmate nel 2027) e soprattutto i bilanci 2027 cadono a cavallo della data IAASB del 15-12-2026. Va chiuso prima di toccare i template di relazione.
 
-### ISA-022 — ISQM Italia 1, ISQM Italia 2, ISA Italia 220 (Revised)
+### ISA-021 — ISQM Italia 1, ISQM Italia 2, ISA Italia 220 (Revised)
 - Affermazione: NON verificata. Piste: adozione italiana con determina MEF e decorrenza successiva a quella IAASB (IAASB: sistemi di gestione della qualità operativi dal 15 dicembre 2022); obbligo per ogni soggetto incaricato, compreso il professionista singolo e il sindaco-revisore, di avere un sistema di gestione della qualità proporzionato, con valutazione annuale. Date italiane e contenuto delle semplificazioni per i piccoli studi non letti.
 - Fonte: determina MEF/RGS di adozione di ISQM Italia 1 e 2 e ISA Italia 220
 - URL: https://www.revisionelegale.mef.gov.it/ (non raggiungibile: timeout)
@@ -226,7 +226,7 @@
 
 ## E. Guida CNDCEC per il collegio sindacale
 
-### ISA-023 — "Approccio metodologico ... imprese di minori dimensioni": l'edizione 2018 è superata
+### ISA-022 — "Approccio metodologico ... imprese di minori dimensioni": l'edizione 2018 è superata
 - Affermazione: sul sito CNDCEC il documento "Approccio metodologico alla revisione legale affidata al collegio sindacale nelle imprese di minori dimensioni" pubblicato il 30/04/2018 è contrassegnato "Documento superato". L'edizione corrente e la sua data non sono state individuate in sessione.
 - Fonte: CNDCEC, scheda del documento di studio (area "Sistemi di controllo e revisione legale")
 - URL: https://commercialisti.it/documenti-studio/approccio-metodologico-alla-revisione-legale-affidata-al-collegio-sindacale-nelle-imprese-di-minori-dimensioni/
@@ -245,10 +245,10 @@
 | ISA-008 | Art. 10 commi successivi al 2, artt. 10-bis e ss. | Normattiva |
 | ISA-010 | Limiti art. 1, co. 1, lett. s-bis) D.Lgs. 39/2010 | Normattiva |
 | ISA-012 | Atto che ha inserito il comma 3-bis (vigente dal 24-10-2026); lettura di "ovvero"; regime dal 2028 | Normattiva, aggiornamenti art. 17 D.Lgs. 125/2024 |
-| ISA-013 | Articolo del D.L. 95/2025 che recepisce lo stop-the-clock | Normattiva, D.L. 95/2025 e L. 118/2025 |
+| ISA-013 | Contenuto dell'art. 3, co. 10 (abrogato) e dell'art. 18, co. 11 D.Lgs. 125/2024 | Normattiva |
 | ISA-014 | Direttiva Omnibus: numero, data, contenuto, recepimento italiano | EUR-Lex; Normattiva |
 | ISA-018 | Stato progetto ISA 500 | iaasb.org |
-| ISA-020 | Elenco determine MEF/RGS, decorrenze, versioni vigenti di ogni ISA Italia, modelli di relazione | revisionelegale.mef.gov.it |
-| ISA-021 | Adozione italiana di ISA 570 (Rev. 2024), ISA 240 (Rev.), ISA for LCE | revisionelegale.mef.gov.it |
-| ISA-022 | ISQM Italia 1 e 2, ISA Italia 220: date italiane e obblighi per piccoli studi | revisionelegale.mef.gov.it |
-| ISA-023 | Edizione corrente della guida CNDCEC e data | commercialisti.it, documenti di studio |
+| ISA-019 | Elenco determine MEF/RGS, decorrenze, versioni vigenti di ogni ISA Italia, modelli di relazione | revisionelegale.mef.gov.it |
+| ISA-020 | Adozione italiana di ISA 570 (Rev. 2024), ISA 240 (Rev.), ISA for LCE | revisionelegale.mef.gov.it |
+| ISA-021 | ISQM Italia 1 e 2, ISA Italia 220: date italiane e obblighi per piccoli studi | revisionelegale.mef.gov.it |
+| ISA-022 | Edizione corrente della guida CNDCEC e data | commercialisti.it, documenti di studio |

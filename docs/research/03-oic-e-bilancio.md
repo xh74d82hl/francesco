@@ -4,7 +4,7 @@
 - Data di consultazione: 2026-12-24 (tutte le fonti aperte in questa data).
 - Come riverificare: aprire l'URL del record e cercare la stringa in "Estratto". Per l'OIC 34 il testo è un PDF: cercare il numero di paragrafo indicato.
 - Regola di stato: `confermato` solo se la fonte primaria è stata aperta in sessione e l'estratto è sulla pagina.
-- Limite noto: l'URN Normattiva del singolo articolo del codice civile non si è risolto (restituiva l'art. 1 del R.D. 262/1942). Il testo degli artt. 2435-bis e 2435-ter è stato letto nelle "Note all'art. 16" del D.Lgs. 125/2024 su Normattiva, che riportano gli articoli come modificati al 25-9-2024. Modifiche successive a quella data non sono escluse: vedi tabella finale. Gli artt. 2423, 2423-bis, 2423-ter, 2424, 2424-bis, 2425, 2425-ter, 2426, 2427, 2428 NON sono stati aperti.
+- Nota tecnica Normattiva: il codice civile è l'allegato 2 del R.D. 262/1942, quindi l'URN del singolo articolo è `urn:nir:stato:regio.decreto:1942-03-16;262:2~artNNNN` (senza `:2` si ottiene l'art. 1 del regio decreto). Con questo URN sono stati aperti gli artt. 2423, 2423-bis, 2423-ter, 2424 (solo incipit), 2425-ter, 2428, 2435-bis, 2435-ter. NON aperti: artt. 2424-bis, 2425, 2426, 2427. I record OIC-005/008 citano il testo dell'art. 2435-bis riportato nelle Note all'art. 16 del D.Lgs. 125/2024; gli estratti sono stati ricontrollati sul testo vigente dell'articolo (in vigore dal 10-8-2025).
 
 ## A. Soglie dimensionali
 
@@ -16,7 +16,7 @@
 - Consultato: 2026-12-24
 - Estratto: "all'articolo 2435-bis, primo comma, le parole: «4.400.000» sono sostituite dalle seguenti: «5.500.000» e le parole «8.800.000» sono sostituite dalle seguenti: «11.000.000»"
 - Stato: confermato
-- Note: tre limiti, se ne devono rispettare due; primo esercizio oppure due esercizi consecutivi. Decorrenza per esercizio: vedi OIC-004.
+- Note: tre limiti, se ne devono rispettare due; primo esercizio oppure due esercizi consecutivi. Decorrenza per esercizio: vedi OIC-004. Soglie ricontrollate sul testo vigente dell'articolo del codice civile (Normattiva, testo in vigore dal 10-8-2025): https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2435bis
 
 ### OIC-002 — Micro-imprese (art. 2435-ter): nuove soglie
 - Affermazione: sono micro-imprese le società di cui all'art. 2435-bis che, nel primo esercizio o successivamente per due esercizi consecutivi, non superano due dei tre limiti: attivo 220.000 euro; ricavi 440.000 euro; 5 dipendenti medi. Limiti precedenti: 175.000 e 350.000 euro.
@@ -26,7 +26,7 @@
 - Consultato: 2026-12-24
 - Estratto: "all'articolo 2435-ter, primo comma, le parole: «175.000» sono sostituite dalle seguenti: «220.000» e le parole: «350.000» sono sostituite dalle seguenti: «440.000»"
 - Stato: confermato
-- Note: nessuna.
+- Note: nessuna. Soglie ricontrollate sul testo vigente dell'articolo del codice civile (Normattiva, testo in vigore dal 10-8-2025): https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2435ter
 
 ### OIC-003 — Esonero dal consolidato (art. 27 D.Lgs. 127/1991): nuove soglie
 - Affermazione: non sono obbligate al consolidato le controllanti che, con le controllate, non superano su base consolidata per due esercizi consecutivi due dei limiti: 25.000.000 euro di attivo; 50.000.000 euro di ricavi; 250 dipendenti medi. Limiti precedenti: 20.000.000 e 40.000.000 euro.
@@ -46,7 +46,7 @@
 - Consultato: 2026-12-24
 - Estratto: "Essi applicano tali disposizioni per gli esercizi finanziari che hanno inizio il 1 ° gennaio 2024 o in data successiva."
 - Stato: da verificare (la data 1° gennaio 2024 è confermata per la direttiva; per l'Italia manca una norma di decorrenza espressa nell'articolo letto)
-- Note: attenzione al calcolo "due esercizi consecutivi": per stabilire se il bilancio 2024 o 2025 può essere abbreviato si confrontano con le nuove soglie anche gli esercizi precedenti? L'articolo non lo dice. Da chiudere con una fonte ufficiale (relazione illustrativa al D.Lgs. 125/2024 o documento CNDCEC/OIC) prima di codificare la regola.
+- Note: attenzione al calcolo "due esercizi consecutivi": per stabilire se il bilancio 2024 o 2025 può essere abbreviato si confrontano con le nuove soglie anche gli esercizi precedenti? L'articolo non lo dice. Da chiudere con una fonte ufficiale (relazione illustrativa al D.Lgs. 125/2024 o documento CNDCEC/OIC) prima di codificare la regola. Elemento in più: sul testo vigente dell'art. 2435-bis Normattiva aggancia le nuove soglie alle note di aggiornamento (335) e (340), che riportano l'art. 17, comma 1, del D.Lgs. 125/2024 ("le disposizioni del presente decreto si applicano: a) per gli esercizi aventi inizio il 1° gennaio 2024 o in data successiva" a categorie di imprese definite per la sostenibilità). Quel comma non è scritto per le soglie: la decorrenza resta da chiudere.
 
 ## B. Esoneri e contenuto minimo (abbreviato e micro)
 
@@ -88,17 +88,17 @@
 - Consultato: 2026-12-24
 - Estratto: "Qualora le società indicate nel primo comma forniscano nella nota integrativa le informazioni richieste dai numeri 3) e 4) dell'articolo 2428, esse sono esonerate dalla redazione della relazione sulla gestione."
 - Stato: confermato
-- Note: se manca la relazione sulla gestione e in nota integrativa mancano le informazioni su azioni proprie e quote della controllante (nn. 3 e 4), l'esonero non è coperto.
+- Note: i nn. 3) e 4) dell'art. 2428 (testo in vigore dal 1-1-2016, aperto su https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2428) riguardano numero e valore nominale delle azioni proprie e delle azioni o quote di società controllanti possedute (n. 3) e acquistate o alienate nell'esercizio, con corrispettivi e motivi (n. 4). Se manca la relazione sulla gestione e queste informazioni non sono in nota integrativa, l'esonero non è coperto.
 
 ### OIC-009 — Micro-imprese: esoneri
-- Affermazione: le micro-imprese sono esonerate: 1) dal rendiconto finanziario; 2) dalla nota integrativa, se in calce allo stato patrimoniale risultano le informazioni dell'art. 2427, primo comma, numeri 9) e 16); 3) dalla relazione sulla gestione, se in calce allo stato patrimoniale risultano le informazioni dei numeri 3) e 4) dell'art. 2428. Non si applicano l'art. 2423, quinto comma, e l'art. 2426, primo comma, n. 11-bis (derivati al fair value).
-- Fonte: art. 2435-ter c.c., testo riportato nelle Note all'art. 16 D.Lgs. 125/2024
-- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-09-06;125~art16
-- In vigore dal / versione: testo dell'articolo al 25-9-2024
+- Affermazione: le micro-imprese sono esonerate: 1) dal rendiconto finanziario; 2) dalla nota integrativa, se in calce allo stato patrimoniale risultano le informazioni dell'art. 2427, primo comma, numeri 9) e 16); 3) dalla relazione sulla gestione, se in calce allo stato patrimoniale risultano le informazioni dei numeri 3) e 4) dell'art. 2428. Non si applicano l'art. 2423, quinto comma, e l'art. 2426, primo comma, n. 11-bis. Chi usa le esenzioni deve passare all'abbreviato o all'ordinario quando per il secondo esercizio consecutivo supera due dei limiti.
+- Fonte: art. 2435-ter c.c., commi 1-4
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2435ter
+- In vigore dal / versione: testo in vigore dal 10-8-2025
 - Consultato: 2026-12-24
 - Estratto: "della nota integrativa quando in calce allo stato patrimoniale risultino le informazioni previste dal primo comma dell'articolo 2427, numeri 9) e 16)"
 - Stato: confermato
-- Note: schemi e criteri di valutazione delle micro seguono l'art. 2435-bis. L'ultimo comma dell'articolo (limiti all'uso delle esenzioni) non è stato letto per intero.
+- Note: schemi e criteri di valutazione delle micro seguono l'art. 2435-bis. Il contenuto dell'art. 2426, n. 11-bis non è stato riaperto in sessione.
 
 ## C. OIC 34 Ricavi
 
@@ -234,6 +234,48 @@
 - Stato: da verificare (fonte primaria non aperta sui singoli documenti)
 - Note: non scrivere nella skill che la sospensione ammortamenti è (o non è) ancora utilizzabile senza riaprire la norma vigente.
 
+## D-bis. Norme generali sugli schemi (codice civile)
+
+### OIC-023 — Composizione del bilancio e principio di irrilevanza
+- Affermazione: il bilancio d'esercizio è costituito da stato patrimoniale, conto economico, rendiconto finanziario e nota integrativa. Gli obblighi di rilevazione, valutazione, presentazione e informativa possono non essere rispettati quando l'osservanza ha effetti irrilevanti per la rappresentazione veritiera e corretta; resta l'obbligo di regolare tenuta delle scritture e la nota integrativa deve illustrare i criteri con cui la disposizione è stata applicata.
+- Fonte: art. 2423 c.c., commi 1 e 4
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2423
+- In vigore dal / versione: testo in vigore dal 1-1-2016 (D.Lgs. 139/2015, bilanci degli esercizi dal 1° gennaio 2016)
+- Consultato: 2026-12-24
+- Estratto: "Le società illustrano nella nota integrativa i criteri con i quali hanno dato attuazione alla presente disposizione."
+- Stato: confermato
+- Note: l'obbligo di rendiconto cade per abbreviato e micro (OIC-005, OIC-009). Controllo del revisore: chi invoca l'irrilevanza (anche per l'OIC 34, par. 18) deve dirlo in nota integrativa.
+
+### OIC-024 — Contenuto del rendiconto finanziario
+- Affermazione: dal rendiconto finanziario risultano, per l'esercizio e per quello precedente, ammontare e composizione delle disponibilità liquide all'inizio e alla fine dell'esercizio e i flussi dell'attività operativa, di investimento e di finanziamento, con autonoma indicazione delle operazioni con i soci.
+- Fonte: art. 2425-ter c.c.
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2425ter
+- In vigore dal / versione: testo in vigore dal 1-1-2016
+- Consultato: 2026-12-24
+- Estratto: "i flussi finanziari dell'esercizio derivanti dall'attività operativa, da quella di investimento, da quella di finanziamento, ivi comprese, con autonoma indicazione, le operazioni con i soci"
+- Stato: confermato
+- Note: schema e metodo (diretto/indiretto) sono nell'OIC 10, non aperto in sessione.
+
+### OIC-025 — Struttura degli schemi: comparativi e divieto di compensazione
+- Affermazione: le voci degli artt. 2424 e 2425 vanno iscritte separatamente e nell'ordine indicato; per ogni voce va indicato l'importo dell'esercizio precedente; se le voci non sono comparabili quelle dell'esercizio precedente vanno adattate e la non comparabilità, l'adattamento o la sua impossibilità vanno segnalati e commentati in nota integrativa; sono vietati i compensi di partite.
+- Fonte: art. 2423-ter c.c., commi 1, 5, 6
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2423ter
+- In vigore dal / versione: testo in vigore dal 1-2-2022 (ultimo periodo sulla compensazione ammessa dalla legge aggiunto dalla L. 238/2021)
+- Consultato: 2026-12-24
+- Estratto: "Per ogni voce dello stato patrimoniale e del conto economico deve essere indicato l'importo della voce corrispondente dell'esercizio precedente."
+- Stato: confermato
+- Note: l'ultimo periodo del comma 6 (informativa in nota quando la compensazione è ammessa dalla legge) è stato letto solo in parte.
+
+### OIC-026 — Principi di redazione: prudenza, continuità, sostanza
+- Affermazione: la valutazione delle voci si fa secondo prudenza e nella prospettiva della continuazione dell'attività; rilevazione e presentazione tengono conto della sostanza dell'operazione o del contratto; si indicano solo gli utili realizzati alla data di chiusura.
+- Fonte: art. 2423-bis c.c., primo comma, nn. 1), 1-bis), 2)
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2423bis
+- In vigore dal / versione: testo in vigore dal 1-1-2016
+- Consultato: 2026-12-24
+- Estratto: "la rilevazione e la presentazione delle voci è effettuata tenendo conto della sostanza dell'operazione o del contratto"
+- Stato: confermato
+- Note: numeri successivi al 2) non letti in sessione.
+
 ## E. Controlli del revisore sullo schema (derivati dai record sopra)
 
 Questi non sono nuove regole: sono i controlli che i record confermati rendono possibili. I controlli che dipendono da articoli non aperti sono segnati.
@@ -246,7 +288,9 @@ Questi non sono nuove regole: sono i controlli che i record confermati rendono p
 | Nota integrativa abbreviata: presenti i numeri dell'art. 2427 richiesti | OIC-007 | confermato |
 | Niente relazione sulla gestione: presenti in nota integrativa (o in calce allo SP per le micro) i nn. 3 e 4 dell'art. 2428 | OIC-008, OIC-009 | confermato |
 | Micro senza nota integrativa: in calce allo SP i nn. 9 e 16 dell'art. 2427 | OIC-009 | confermato |
-| Quadratura SP (attivo = passivo + netto) e raccordo utile CE = utile SP | artt. 2423, 2424, 2425 c.c. | da verificare (articoli non aperti in sessione) |
+| Comparativi presenti per ogni voce; nessuna compensazione di partite | OIC-025 | confermato |
+| Irrilevanza invocata: criteri illustrati in nota integrativa | OIC-023 | confermato |
+| Quadratura SP (attivo = passivo + netto) e raccordo utile CE = utile SP | artt. 2424, 2425 c.c. | da verificare (art. 2424 aperto solo nell'incipit, art. 2425 non aperto) |
 | Ricavi: politica contabile OIC 34 e scelta di prima applicazione descritte in nota | OIC-011, OIC-014 | confermato |
 | Titoli del circolante valutati in deroga (2025-2026): effetto sul risultato indicato in nota | OIC-016 | confermato (notizia OIC; testo del documento da leggere) |
 
@@ -255,8 +299,7 @@ Questi non sono nuove regole: sono i controlli che i record confermati rendono p
 | Record | Cosa manca | Dove guardare |
 |---|---|---|
 | OIC-004 | Decorrenza italiana delle nuove soglie e regola per il confronto dei "due esercizi consecutivi" | Relazione illustrativa D.Lgs. 125/2024; documenti CNDCEC/OIC; Normattiva |
-| OIC-005/009 | Testo vigente oggi degli artt. 2435-bis e 2435-ter (letti nella versione al 25-9-2024 riportata in nota) | Normattiva, codice civile, articolo singolo |
-| — | Artt. 2423, 2423-bis, 2423-ter, 2424, 2424-bis, 2425, 2425-ter, 2426, 2427, 2428 c.c.: non aperti | Normattiva |
+| — | Artt. 2424 (letto solo l'incipit), 2424-bis, 2425, 2426, 2427 c.c.: non aperti | Normattiva, URN `...262:2~artNNNN` |
 | OIC-010 | Chiarimenti OIC 34 del 21 e 28-12-2023 e del 26-2-2025; eventuali emendamenti incorporati nel PDF 2026 | fondazioneoic.eu |
 | OIC-015 | Contenuto degli emendamenti 8-12-2025 a OIC 13, 16, 24, 25, 31 | Allegato "Emendamenti ai PCN" alla notizia |
 | OIC-016 | Testo del Documento Interpretativo 12 e comma della L. 199/2025 | fondazioneoic.eu; Normattiva |
