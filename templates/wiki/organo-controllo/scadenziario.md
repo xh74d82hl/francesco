@@ -71,6 +71,12 @@ Stati: `pianificata → documenti richiesti → documenti ricevuti → eseguita 
 | Verifiche interim | | `REV` / `VIG+REV` | | |
 | Inventario fisico e conferme esterne | | `REV` / `VIG+REV` | | |
 | Attestazioni della direzione | | `REV` / `VIG+REV` | | |
+| Versamenti con F24 (ritenute, contributi INPS, IVA mensile): giorno 16; sabato o festivo al primo giorno lavorativo successivo; dal 1° al 20 agosto entro il 20 agosto [fonte: TAX-001, TAX-002, TAX-004, TAX-005, TAX-007] | | sempre | | |
+| IVA trimestrale per opzione: 16 maggio, 20 agosto, 16 novembre; quarto trimestre 16 marzo [fonte: TAX-008] | | liquidazione trimestrale | | |
+| Comunicazioni delle liquidazioni periodiche IVA: 31 maggio, 30 settembre, 30 novembre, fine febbraio [fonte: TAX-009] | | soggetti IVA | | |
+| Acconto IVA: 27 dicembre [fonte: TAX-010] | | soggetti IVA | | |
+| INAIL, autoliquidazione: 16 febbraio [fonte: TAX-006] | | datori di lavoro | | |
+| Dichiarazioni: IVA annuale 1° febbraio–30 aprile; Certificazione Unica 16 marzo; Redditi SC, IRAP e modello 770 31 ottobre (esercizio solare) [fonte: TAX-018, TAX-019, TAX-020, TAX-021] | | sempre | | |
 | Sottoscrizione dichiarazioni fiscali | | se prevista | | [fonte: da verificare] |
 | Scadenza del mandato (assemblea sul bilancio del terzo esercizio) [fonte: SOC-013] | | sempre | | |
 | Scadenza dell'incarico di revisione (tre esercizi) e proposta motivata per il nuovo conferimento [fonte: ISA-002] | | `REV` / `VIG+REV` / revisore esterno | | |

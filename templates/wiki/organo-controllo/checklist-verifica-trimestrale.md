@@ -58,13 +58,16 @@ owner: agente
 
 ### B. Versamenti fiscali e previdenziali
 
-- [ ] Ritenute lavoro dipendente: dovuto = versato, nei termini — esito:
-- [ ] Ritenute lavoro autonomo: dovuto = versato, nei termini — esito:
-- [ ] Contributi previdenziali e assistenziali: dovuto = versato, nei termini — esito:
-- [ ] IVA periodica, acconti e saldi d'imposta — esito:
+- [ ] Ritenute lavoro dipendente: dovuto = versato, nei termini (giorno 16 del mese successivo; sabato o festivo: primo giorno lavorativo successivo; 1°–20 agosto: entro il 20 agosto) [fonte: TAX-001, TAX-003, TAX-004, TAX-005] — esito:
+- [ ] Ritenute lavoro autonomo: dovuto = versato, nei termini; ritenuta d'acconto del 20% ai residenti (aliquota nelle note di aggiornamento, non nel corpo dell'articolo) [fonte: TAX-003, TAX-026] — esito:
+- [ ] Contributi previdenziali e assistenziali: dovuto = versato, nei termini [fonte: TAX-002]; INAIL: autoliquidazione entro il 16 febbraio [fonte: TAX-006] — esito:
+- [ ] IVA periodica, acconti e saldi d'imposta (mensile: giorno 16; trimestrale: 16 maggio, 20 agosto, 16 novembre, 16 marzo; acconto: 27 dicembre) [fonte: TAX-007, TAX-008, TAX-010] — esito:
 - [ ] Compensazioni: credito esistente e utilizzabile — esito:
 - [ ] Rateazioni e ravvedimenti in corso regolari — esito:
 - [ ] Nessun F24 atteso mancante (altrimenti: verifica non conclusa) — esito:
+- [ ] Versamento tardivo o mancante: fatto, importo, scadenza, data di pagamento, regola con record, regolarizzazione documentata sì/no, richiesta agli amministratori; nessun calcolo di sanzioni se non come stima etichettata (`core/11`, B.3) [fonte: TAX-011, TAX-014] — esito:
+- [ ] Importi non versati rispetto alle soglie penali (ritenute certificate oltre 150.000 euro e IVA oltre 250.000 euro per periodo d'imposta; ritenute previdenziali oltre 10.000 euro annui): segnale da riferire, non qualificazione del reato [fonte: TAX-015, TAX-016, TAX-017] — esito:
+- [ ] Comunicazioni delle liquidazioni periodiche IVA trasmesse entro 31 maggio, 30 settembre, 30 novembre, fine febbraio [fonte: TAX-009] — esito:
 
 ### C. Liquidazioni IVA
 
