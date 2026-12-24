@@ -176,3 +176,23 @@ elencali e chiedi quale. Poi rispondi così, e basta:
 
 Se la Wiki non esiste: dillo e proponi l'intake. Se una scadenza è superata,
 è la prima riga della risposta.
+
+## Check di coerenza della Wiki
+
+Su richiesta ("controlla che sia tutto a posto") o prima di una consegna:
+
+- gli importi coincidono tra fonti, carte di lavoro e documenti prodotti?
+- l'ultima riga del registro attività ha la data reale dell'ultima sessione?
+- tutte le mancanze note sono in `richieste-documenti.md`?
+- quali `N.d.` si possono ora risolvere con documenti già presenti?
+- date nei titoli, nei nomi e nel testo dei documenti sono allineate?
+- restano riferimenti normativi `da verificare` in documenti da firmare?
+
+```
+## Check — [ente] — AAAA-MM-GG
+- Stato: OK / WARNING / BLOCCANTE
+- Pagine e documenti verificati: [N]
+- Errori: [N] — [dettaglio]
+- Warning: [dettaglio]
+- Consigliato: [azione successiva]
+```

@@ -40,6 +40,8 @@ Compila `contesto-ente.md`:
 
 ## Mandato
 - Tipo incarico:
+- Se organo di controllo italiano: collegio sindacale / sindaco unico —
+  `VIG` / `REV` / `VIG+REV` (vedi `core/11-organo-di-controllo.md` §1)
 - Organo che conferisce:
 - Durata:
 - Norma / statuto di riferimento:
