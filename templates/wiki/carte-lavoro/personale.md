@@ -45,7 +45,9 @@ corretti.
      maturate, senza la quota dell'anno) × (1,5% + 75% dell'aumento
      dell'indice ISTAT dei prezzi al consumo per le famiglie di operai e
      impiegati, dicembre su dicembre precedente; per chi cessa nell'anno, mese
-     di cessazione su dicembre precedente). Le anticipazioni pagate riducono la
+     di cessazione su dicembre precedente; per chi cessa nell'anno, che anche
+     l'1,5% si riduca in proporzione ai mesi è una lettura, non parole della
+     legge). Le anticipazioni pagate riducono la
      base; da quale giorno, e che cosa fare se l'indice diminuisce, non è
      scritto. Indice dall'ISTAT per quell'anno, mai a memoria [fonte: OIC-038];
    - trattenuta contributiva, fondi pensione e Tesoreria INPS possono far

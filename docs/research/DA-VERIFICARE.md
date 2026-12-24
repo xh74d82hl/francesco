@@ -21,13 +21,13 @@ di `core/12-normativa-aggiornamento.md`.
 |---|---|---|---|
 | `core/02-onboarding-incarico.md:43` | record aperto | AI-007 | - Documenti del cliente caricabili su servizi esterni: [sì, verificati contratto e trattamento / no] |
 | `core/04-verifiche-periodiche.md:164` | senza record | — | . |
-| `core/06-controlli-sostanza.md:241` | record aperto | ANA-009 | . |
-| `core/06-controlli-sostanza.md:277` | record aperto | ANA-009 | / Z per cifra / solo per scegliere quali cifre estrarre e guardare; nessuna soglia di Z ha una fonte verificata / / |
-| `core/06-controlli-sostanza.md:280` | record aperto | ANA-001 | verificate sul testo di Nigrini**. Usabili |
-| `core/06-controlli-sostanza.md:294` | record aperto | ANA-008 | società. |
-| `core/06-controlli-sostanza.md:298` | record aperto | ANA-009 | ha fonte in letteratura e non va usata. |
-| `core/06-controlli-sostanza.md:418` | record aperto | OIC-004 | . Le soglie di nomina dell'organo di controllo |
-| `core/06-controlli-sostanza.md:436` | record aperto | OIC-022 | - [ ] Sospensione degli ammortamenti e altri regimi derogatori: non affermare che siano o non siano utilizzabili senza riaprire la norma. |
+| `core/06-controlli-sostanza.md:243` | record aperto | ANA-009 | . |
+| `core/06-controlli-sostanza.md:279` | record aperto | ANA-009 | / Z per cifra / solo per scegliere quali cifre estrarre e guardare; nessuna soglia di Z ha una fonte verificata / / |
+| `core/06-controlli-sostanza.md:282` | record aperto | ANA-001 | verificate sul testo di Nigrini**. Usabili |
+| `core/06-controlli-sostanza.md:296` | record aperto | ANA-008 | società. |
+| `core/06-controlli-sostanza.md:300` | record aperto | ANA-009 | ha fonte in letteratura e non va usata. |
+| `core/06-controlli-sostanza.md:424` | record aperto | OIC-004 | . Le soglie di nomina dell'organo di controllo |
+| `core/06-controlli-sostanza.md:442` | record aperto | OIC-022 | - [ ] Sospensione degli ammortamenti e altri regimi derogatori: non affermare che siano o non siano utilizzabili senza riaprire la norma. |
 | `core/07-relazione-finale.md:215` | record aperto | ISA-019 | . Chiedi all'utente di controllare la |
 | `core/07-relazione-finale.md:223` | record aperto | ISA-020 | scrivere che sono applicabili o adottati. Lo |
 | `core/07-relazione-finale.md:224` | record aperto | ISA-021 | stesso per la gestione della qualità. La |
@@ -64,10 +64,10 @@ di `core/12-normativa-aggiornamento.md`.
 | `core/11-organo-di-controllo.md:782` | senza record | — | dell'art. 2482-ter: su questo chiedi un parere. |
 | `core/11-organo-di-controllo.md:826` | una sola lettura | SOC-058 | . Sono sospesi gli stessi commi di |
 | `core/11-organo-di-controllo.md:838` | una sola lettura | SOC-062 | . |
-| `core/11-organo-di-controllo.md:995` | record aperto | CCII-026 | registro; |
-| `core/11-organo-di-controllo.md:999` | senza record | — | eventuale sottoscrizione delle dichiarazioni fiscali; |
-| `core/11-organo-di-controllo.md:1062` | record aperto | ISA-019 | . Le |
-| `core/11-organo-di-controllo.md:1113` | senza record | — | `core/12` per costruirne il registro prima di operare. |
+| `core/11-organo-di-controllo.md:996` | record aperto | CCII-026 | registro; |
+| `core/11-organo-di-controllo.md:1000` | senza record | — | eventuale sottoscrizione delle dichiarazioni fiscali; |
+| `core/11-organo-di-controllo.md:1063` | record aperto | ISA-019 | . Le |
+| `core/11-organo-di-controllo.md:1114` | senza record | — | `core/12` per costruirne il registro prima di operare. |
 | `templates/wiki/organo-controllo/checklist-verifica-trimestrale.md:104` | senza record | — | - [ ] Patrimonio netto [importo] (s.p.a.: senza la riserva di copertura dei flussi finanziari attesi, se c'è; s.r.l.: punto aperto, se il risultato… |
 | `templates/wiki/organo-controllo/relazione-annuale-art-2429.md:46` | record aperto | ISA-019 | - **Principi di revisione osservati:** [versione ISA Italia adottata con determina MEF/RGS per l'esercizio — da controllare sulla fonte, non a memo… |
 | `templates/wiki/organo-controllo/scadenziario.md:96` | senza record | — | / Sottoscrizione dichiarazioni fiscali / / se prevista / / / |

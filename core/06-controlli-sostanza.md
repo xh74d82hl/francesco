@@ -76,7 +76,9 @@ Italia, codice civile:
 - riserva legale: almeno il 5% degli utili netti finché la riserva non arriva al
   20% del capitale; se diminuisce va reintegrata [fonte: OIC-036]. S.r.l. con
   capitale sotto 10.000 euro: almeno un quinto degli utili netti finché riserva
-  e capitale insieme non arrivano a 10.000 euro [fonte: SOC-050].
+  e capitale insieme non arrivano a 10.000 euro; si usa solo per imputazione a
+  capitale e copertura di perdite e va reintegrata se diminuisce (art. 2463,
+  c. 5, c.c.) [fonte: SOC-050].
 
 ---
 
@@ -340,18 +342,22 @@ conosciuti dopo (art. 2423-bis, nn. 2, 3 e 4, c.c.) [fonte: OIC-028]. Per
 leggere le date delle fatture:
 
 - beni mobili: di regola consegna o spedizione; immobili: stipulazione;
-  eccezioni nel record, tra cui effetti traslativi posteriori, somministrazione,
-  contratti estimatori [fonte: OIC-040]. Il ricavo da vendita di beni segue
+  eccezioni, tra cui effetti traslativi posteriori, somministrazione, contratti
+  estimatori (altre eccezioni: art. 6, c. 1 e 2, D.P.R. 633/1972) [fonte:
+  OIC-040]; anche qui una fattura o un pagamento anticipati spostano la data,
+  per quell'importo [fonte: OIC-041]. Il ricavo da vendita di beni segue
   invece il trasferimento sostanziale di rischi e benefici [fonte: OIC-013];
 - servizi: di regola pagamento del corrispettivo; i servizi generici con
   l'estero hanno una regola diversa. Una fattura o un pagamento anticipati
-  spostano la data, per quell'importo (con l'estero solo il pagamento). Un
+  spostano la data, per quell'importo (per i servizi generici con
+  l'estero solo il pagamento). Un
   servizio di dicembre pagato e fatturato a febbraio resta di dicembre: cercalo
   tra le fatture da emettere o da ricevere [fonte: OIC-041];
 - fattura entro dodici giorni dall'operazione (per i servizi, di regola, dal
   pagamento), o differita entro il 15 del mese successivo, per beni con
   documento di trasporto o servizi con idonea documentazione, dello stesso mese
-  e verso lo stesso cliente; altre deroghe nel record. Una fattura di gennaio
+  e verso lo stesso cliente; altre deroghe: art. 21, c. 4,
+  D.P.R. 633/1972. Una fattura di gennaio
   può quindi riguardare, regolarmente, consegne di dicembre: guarda la data
   dell'operazione o il documento di trasporto [fonte: OIC-042];
 - **dal 1° gennaio 2027** cambiano gli articoli: 24 e 72 del testo unico IVA

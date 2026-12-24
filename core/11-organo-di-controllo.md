@@ -858,8 +858,9 @@ Solo revisore di s.r.l.: valgono i passi 1, 2, 3, 4, 5 e 7; non i passi 6 e 8.
    dell'esercizio successivo (perdita emersa nel 2026: bilancio 2027, assemblea
    della primavera 2028; è un calcolo; start-up e PMI innovative: secondo
    esercizio successivo [fonte: SOC-062]). Se non riduce il capitale, ricorso al
-   tribunale [fonte: SOC-045, SOC-048]; per start-up e PMI innovative non è
-   scritto se il ricorso torni dovuto: chiedi un parere [fonte: SOC-062].
+   tribunale [fonte: SOC-045, SOC-048]. Vale anche per start-up e PMI innovative:
+   l'art. 26 sposta solo il termine e non disapplica il ricorso, a differenza
+   dell'art. 6 D.L. 23/2020 (lettura dei testi) [fonte: SOC-045, SOC-048, SOC-062].
 8. **Scioglimento non accertato dagli amministratori:** la legge dà ai sindaci
    il potere di chiederlo al tribunale [fonte: SOC-051]; per la prassi CNDCEC
    presentano l'istanza, solo se la causa è fuori dubbio [fonte: SOC-056].
