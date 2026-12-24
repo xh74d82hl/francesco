@@ -64,10 +64,10 @@ di `core/12-normativa-aggiornamento.md`.
 | `core/11-organo-di-controllo.md:782` | senza record | — | dell'art. 2482-ter: su questo chiedi un parere. |
 | `core/11-organo-di-controllo.md:826` | una sola lettura | SOC-058 | . Sono sospesi gli stessi commi di |
 | `core/11-organo-di-controllo.md:838` | una sola lettura | SOC-062 | . |
-| `core/11-organo-di-controllo.md:994` | record aperto | CCII-026 | registro; |
-| `core/11-organo-di-controllo.md:998` | senza record | — | eventuale sottoscrizione delle dichiarazioni fiscali; |
-| `core/11-organo-di-controllo.md:1061` | record aperto | ISA-019 | . Le |
-| `core/11-organo-di-controllo.md:1112` | senza record | — | `core/12` per costruirne il registro prima di operare. |
+| `core/11-organo-di-controllo.md:995` | record aperto | CCII-026 | registro; |
+| `core/11-organo-di-controllo.md:999` | senza record | — | eventuale sottoscrizione delle dichiarazioni fiscali; |
+| `core/11-organo-di-controllo.md:1062` | record aperto | ISA-019 | . Le |
+| `core/11-organo-di-controllo.md:1113` | senza record | — | `core/12` per costruirne il registro prima di operare. |
 | `templates/wiki/organo-controllo/checklist-verifica-trimestrale.md:104` | senza record | — | - [ ] Patrimonio netto [importo] (s.p.a.: senza la riserva di copertura dei flussi finanziari attesi, se c'è; s.r.l.: punto aperto, se il risultato… |
 | `templates/wiki/organo-controllo/relazione-annuale-art-2429.md:46` | record aperto | ISA-019 | - **Principi di revisione osservati:** [versione ISA Italia adottata con determina MEF/RGS per l'esercizio — da controllare sulla fonte, non a memo… |
 | `templates/wiki/organo-controllo/scadenziario.md:96` | senza record | — | / Sottoscrizione dichiarazioni fiscali / / se prevista / / / |
