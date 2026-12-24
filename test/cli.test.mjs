@@ -330,7 +330,11 @@ test("templates restate the sixty-day crisis rule only as record CCII-012 states
   assert.doesNotMatch(module11, /sessanta giorni dalla conoscenza per la segnalazione/);
   assert.match(module11, /soglia di sicurezza, non scadenza/);
   assert.match(module11, /La legge non fissa una scadenza per segnalare/);
-  assert.doesNotMatch(module11, /senza indugio/);
+  // "senza indugio" is the wording of art. 2446 (capital losses), not of the crisis report.
+  const crisis = module11.slice(module11.indexOf("## 7. Codice della crisi"), module11.indexOf("## 7-bis."));
+  assert.ok(crisis.length > 1000);
+  assert.doesNotMatch(crisis, /senza indugio/);
+  for (const unit of textUnits(module11)) if (/sessanta giorni/.test(unit) && /segnalazion/i.test(unit)) assert.doesNotMatch(unit, /senza indugio/);
 });
 
 test("docs/research/DA-VERIFICARE.md is in sync with the open markers of the skill", async () => {
@@ -458,6 +462,12 @@ test("page and READMEs agree on the default-branch warning, the register claim a
   for (const [name, text] of [["page", page], ["it", it], ["en", en]]) {
     const stated = Number((text.match(/(\d+) kB/) || [])[1]);
     assert.ok(Math.abs(stated - kb) <= 15, name + " says " + stated + " kB, bundle is " + kb.toFixed(0));
+  }
+  const compact = fs.statSync(path.join(ROOT, "bundle", "CLOUD-BUNDLE.compact.md")).size / 1000;
+  const saved = (1 - compact / kb) * 100;
+  for (const text of [it, en]) {
+    const stated = Number((text.match(/(?:circa il|about) (\d+)%/) || [])[1]);
+    assert.ok(Math.abs(stated - saved) <= 1, "stated " + stated + "%, measured " + saved.toFixed(1) + "%");
   }
 });
 

@@ -757,7 +757,7 @@ convocazione [fonte: SOC-055].
 | Deposito in sede di relazione e osservazioni | negli otto giorni prima dell'assemblea [fonte: SOC-044] | almeno otto giorni prima, salvo diversa previsione dell'atto costitutivo [fonte: SOC-047] | come a sinistra [fonte: SOC-047] |
 | **Amministratori inerti** | il collegio **deve** convocare: art. 2446, c. 1; sotto il minimo art. 2406, c. 1 [fonte: SOC-044, SOC-046, SOC-057] | l'organo **deve** convocare: art. 2406, c. 1, per il rinvio dell'art. 2477, c. 4 [fonte: SOC-032, SOC-057] | nessuno degli articoli letti gli dà il potere di convocare [fonte: SOC-047, SOC-049]: sollecita per iscritto gli amministratori e conserva la prova (proposta della skill) |
 | **Esercizio successivo**, perdita non scesa sotto il terzo | l'assemblea che approva il bilancio **deve ridurre** il capitale: art. 2446, c. 2 [fonte: SOC-045] | come a sinistra: art. 2482-bis, c. 4 [fonte: SOC-048] | come a sinistra [fonte: SOC-048] |
-| L'assemblea non riduce | amministratori **e sindaci devono** ricorrere al tribunale: art. 2446, c. 2 [fonte: SOC-045] | amministratori e sindaci devono: art. 2482-bis, c. 4 [fonte: SOC-048] | amministratori e **revisore deve** ricorrere: art. 2482-bis, c. 4 [fonte: SOC-048] |
+| L'assemblea non riduce | amministratori **e sindaci devono** ricorrere al tribunale: art. 2446, c. 2 [fonte: SOC-045] | amministratori e sindaci devono: art. 2482-bis, c. 4 [fonte: SOC-048] | amministratori e **revisore devono**: art. 2482-bis, c. 4 [fonte: SOC-048] |
 | **Capitale sotto il minimo:** assemblea senza indugio | riduzione e contemporaneo aumento almeno al minimo, o trasformazione: art. 2447 [fonte: SOC-046] | come a sinistra: art. 2482-ter [fonte: SOC-049] | come a sinistra [fonte: SOC-049] |
 | L'assemblea non delibera: **causa di scioglimento**, art. 2484, n. 4 | gli amministratori la accertano senza indugio; se non lo fanno i sindaci possono chiederlo al tribunale: art. 2485 [fonte: SOC-051] | come a sinistra [fonte: SOC-051] | l'art. 2485 non nomina il revisore [fonte: SOC-051] |
 
@@ -770,10 +770,11 @@ soli fini della conservazione del patrimonio (art. 2486 c.c.)
 
 1. **Rileva e data.** Fatto, importi, situazione usata, giorno in cui l'organo
    ne ha avuto conoscenza.
-2. **Escludi i regimi speciali:** perdite 2020, 2021, 2022 (7-bis.4);
-   procedure del codice della crisi, dove sono sospesi gli stessi commi ma non
-   i primi. Nella composizione negoziata la sospensione non è automatica:
-   servono dichiarazione e pubblicazione [fonte: SOC-058].
+2. **Controlla se vale un regime speciale:** perdite 2020, 2021, 2022
+   (7-bis.4); procedure del codice della crisi (elenco nel record), dove sono
+   sospesi gli stessi commi ma non i primi: i passi 3, 4 e 5 restano dovuti.
+   Nella composizione negoziata la sospensione non è automatica: servono
+   dichiarazione e pubblicazione [fonte: SOC-058].
 3. **Chiedi per iscritto agli amministratori** la convocazione senza indugio e
    la relazione. Un termine per rispondere lo sceglie l'organo: non è di legge.
 4. **Scrivi le osservazioni.** Contenuto secondo la Norma 10.2 (prassi):
@@ -845,6 +846,11 @@ Ogni anno ha la sua scadenza: nella primavera 2027 scadono **solo** le perdite
   [fonte: SOC-060 — una sola lettura]. Sono prassi scritte sul testo del 2020.
   **Non scegliere:** se il risultato cambia, riporta entrambi i conteggi nel
   verbale e chiedi un parere.
+- **Perdite nuove accanto a perdite sospese:** rifai il confronto di 7-bis.1
+  anche senza le perdite sospese. Per entrambi gli orientamenti notarili,
+  finché dura la sospensione, non si contano per vedere se le nuove superano
+  il terzo; per T.A.13, se il terzo è superato solo sommandole, vale ancora
+  l'art. 6. È prassi, non legge [fonte: SOC-060].
 - La Norma CNDCEC 10.2 riporta l'art. 6 con la sola data del 2020, superata:
   per gli anni coperti usa la tabella qui sopra [fonte: SOC-056].
 
