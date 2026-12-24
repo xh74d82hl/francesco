@@ -5,7 +5,8 @@
 - Record controllati: 12 su 12, con download propri dai siti ufficiali (gesetze-im-internet.de, legislation.gov.uk, fedlex.admin.ch, boe.es, Ufficio delle pubblicazioni dell'UE, pcaobus.org).
 - Confermati: 10 (GIU-001…GIU-009, GIU-011), di cui uno con riferimento di fonte completato (GIU-006: aggiunto reg. 2(2)). Corretti nel contenuto: 0. Declassati: 0.
 - Restano `da verificare`, come già indicato dalla ricerca: 2 (GIU-010 Francia: Légifrance risponde HTTP 403 alle richieste automatiche; GIU-012 USA: nessuna fonte primaria).
-- Limiti: per la Germania la data dell'ultimo aumento delle soglie non risulta dalla pagina del § 267 HGB; per la Svizzera è stata letta la consolidazione al 1° gennaio 2026 senza poter controllare se ne esistano di successive.
+- Germania: la data dell'ultimo aumento delle soglie (versione in vigore dal 17 aprile 2024, esercizi che iniziano dopo il 31 dicembre 2023) è stata letta in verifica nella norma transitoria EGHGB Art. 93 e aggiunta a GIU-002.
+- Limiti: per la Svizzera è stata letta la consolidazione al 1° gennaio 2026 senza poter controllare se ne esistano di successive.
 
 - Ambito: le giurisdizioni elencate in `core/10-principi-e-normativa.md` (Germania, Francia, USA, UK, Svizzera) più Spagna e la cornice UE. Per ciascuna: soglie e articolo dell'obbligo di revisione, data dell'ultima modifica delle soglie, fonte ufficiale dove escono gli aggiornamenti.
 - Data della ricerca: 2026-12-24.
@@ -31,12 +32,12 @@
 - Affermazione: è "kleine Kapitalgesellschaft" la società che non supera almeno due di tre limiti: 7.500.000 euro di totale di bilancio, 15.000.000 euro di ricavi, 50 dipendenti in media. È "mittelgroß" fino a 25.000.000 / 50.000.000 / 250. Gli effetti scattano solo se i limiti sono superati o non superati per due esercizi consecutivi.
 - Fonte: Handelsgesetzbuch (HGB), § 267 Abs. 1, 2, 4
 - URL: https://www.gesetze-im-internet.de/hgb/__267.html
-- In vigore dal / versione: testo consolidato al 2026-12-24 (data dell'ultima modifica non indicata nella pagina)
+- In vigore dal / versione: testo consolidato al 2026-12-24; soglie nella versione in vigore dal 17 aprile 2024, applicabili dagli esercizi che iniziano dopo il 31 dicembre 2023 (EGHGB Art. 93 Abs. 1, letto in verifica)
 - Consultato: 2026-12-24
 - Estratto: "Kleine Kapitalgesellschaften sind solche, die mindestens zwei der drei nachstehenden Merkmale nicht überschreiten: 1. 7 500 000 Euro Bilanzsumme. 2. 15 000 000 Euro Umsatzerlöse in den zwölf Monaten vor dem Abschlußstichtag. 3. Im Jahresdurchschnitt fünfzig Arbeitnehmer."
 - Stato: confermato
 - Note: l'ultimo aumento delle soglie (da 6.000.000 / 12.000.000) risale al 2024 secondo il brief; atto modificativo e decorrenza NON verificati (cercare su recht.bund.de il BGBl. 2024 I e le disposizioni transitorie dell'EGHGB). Micro-imprese: § 267a HGB, 450.000 / 900.000 / 10 (pagina https://www.gesetze-im-internet.de/hgb/__267a.html aperta: "450 000 Euro Bilanzsumme; 2. 900 000 Euro Umsatzerlöse").
-- Verifica indipendente (2026-12-24): confermata per importi, numero di criteri (due su tre) e regola dei due esercizi consecutivi — § 267 Abs. 1, 2, 4 e § 267a Abs. 1 riletti su gesetze-im-internet.de. La data dell'ultima modifica delle soglie NON è verificabile su questa pagina (unica nota: "§ 267: Zur Anwendung vgl. Art. 75 Abs. 2 HGBEG") e resta da verificare.
+- Verifica indipendente (2026-12-24): confermata per importi, numero di criteri (due su tre) e regola dei due esercizi consecutivi — § 267 Abs. 1, 2, 4 e § 267a Abs. 1 riletti su gesetze-im-internet.de. La data dell'ultima modifica non risulta dalla pagina del § 267 (unica nota: "§ 267: Zur Anwendung vgl. Art. 75 Abs. 2 HGBEG") ma dalla norma transitoria, aperta in verifica: EGHGB Art. 93 (https://www.gesetze-im-internet.de/hgbeg/art_93.html), "§ 267 Absatz 1 und 2, § 267a Absatz 1 und § 293 Absatz 1 Satz 1 des Handelsgesetzbuchs in der jeweils ab dem 17. April 2024 geltenden Fassung sind erstmals auf Jahres- und Konzernabschlüsse […] für das nach dem 31. Dezember 2023 beginnende Geschäftsjahr anzuwenden"; Abs. 2 consente l'applicazione, solo in blocco, già dagli esercizi che iniziano dopo il 31 dicembre 2022. Nell'indice dell'EGHGB la sezione è intitolata "Übergangsvorschrift zum Zweiten Gesetz zur Änderung des DWD-Gesetzes sowie zur Änderung handelsrechtlicher Vorschriften". Non verificati: gli importi precedenti (6.000.000 / 12.000.000) e gli estremi del Bundesgesetzblatt.
 
 ### GIU-003 — Obbligo di revisione (§ 316 HGB)
 - Affermazione: bilancio d'esercizio e relazione sulla gestione delle società di capitali che non sono "piccole" ai sensi del § 267 Abs. 1 devono essere sottoposti a revisione; senza revisione il bilancio non può essere approvato. Il bilancio consolidato è sempre soggetto a revisione.
@@ -164,7 +165,7 @@
 |---|---|---|
 | GIU-010 Francia | tutto: soglie, articoli dopo la ricodificazione, decorrenza | legifrance.gouv.fr da browser (il sito blocca le richieste automatiche) |
 | GIU-012 USA | fonte primaria sull'assenza di obbligo generale e sul perimetro AICPA / PCAOB | sec.gov, pcaobus.org (standards), aicpa-cima.com |
-| GIU-002 Germania | atto e data dell'aumento delle soglie del 2024, regime transitorio | recht.bund.de (BGBl. 2024 I), EGHGB |
+| GIU-002 Germania | estremi del Bundesgesetzblatt dell'atto del 2024 e importi precedenti (data e regime transitorio letti in verifica: EGHGB Art. 93) | recht.bund.de (BGBl. 2024 I) |
 | GIU-009 Spagna | Ley 22/2015 de Auditoría de Cuentas (al 2026-12-24 il testo consolidato BOE non ha redazioni successive al 03/01/2025: controllato in verifica; ricontrollare a ogni uso) | boe.es, testo consolidato senza parametro di data |
 | GIU-001 UE | art. 34 direttiva 2013/34/UE (obbligo di revisione) e soglie dei dipendenti | eur-lex.europa.eu, testo consolidato della direttiva 2013/34/UE |
 | GIU-007 / GIU-008 Svizzera | esistenza di consolidazioni dell'OR successive al 1° gennaio 2026 | fedlex.admin.ch, elenco delle versioni di SR 220 (da browser) |
