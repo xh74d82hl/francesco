@@ -549,7 +549,7 @@ l'art. 2423-bis, n. 3) (OIC-028) e, per i ricavi, l'OIC 34 (OIC-013).
 | Record | Cosa manca | Dove guardare |
 |---|---|---|
 | OIC-004 | Decorrenza italiana delle nuove soglie e regola per il confronto dei "due esercizi consecutivi" (artt. 16, 17, 18 D.Lgs. 125/2024 riletti in verifica: nessuna norma espressa) | Relazione illustrativa D.Lgs. 125/2024; documenti CNDCEC/OIC |
-| — | Art. 2427 c.c.: non aperto (artt. 2424, 2424-bis, 2425 e 2426 letti nella seconda sessione: OIC-029 … OIC-035, OIC-037, OIC-044; dell'art. 2426 non hanno un record i nn. 4, 7, 8-bis, 11 e 11-bis) | Normattiva, URN `...262:2~artNNNN` |
+| — | Art. 2427 c.c.: non aperto (artt. 2424, 2424-bis, 2425 e 2426 letti nella seconda sessione: OIC-029 … OIC-035, OIC-037, OIC-044; dell'art. 2426 non hanno un record i nn. 4, 7, 8-bis e 11; del n. 11-bis è nel registro solo la riserva di copertura dei flussi finanziari attesi: SOC-061) | Normattiva, URN `...262:2~artNNNN` |
 | OIC-010 | Chiarimenti OIC 34 del 21 e 28-12-2023 e del 26-2-2025; eventuali emendamenti incorporati nel PDF 2026 | fondazioneoic.eu |
 | OIC-015 | Contenuto degli emendamenti 8-12-2025 a OIC 13, 16, 24, 25, 31 | Allegato "Emendamenti ai PCN" alla notizia |
 | OIC-016 | Testo del Documento Interpretativo 12 (i commi 65-66 dell'art. 1 L. 199/2025 sono stati letti in verifica) | fondazioneoic.eu |
