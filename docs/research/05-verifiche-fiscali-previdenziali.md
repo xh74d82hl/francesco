@@ -78,7 +78,7 @@
 - Consultato: 2026-12-24
 - Estratto: "Entro il giorno 16 di ciascun mese, il contribuente determina la differenza tra l'ammontare complessivo dell'imposta sul valore aggiunto esigibile nel mese precedente"
 - Stato: confermato
-- Note: il comma 4 (versamento e importo minimo) non è stato citato testualmente: prima di usare soglie di importo minimo riaprire l'articolo.
+- Note: stessa pagina, comma 4: "Se l'importo dovuto non supera il limite di euro 100, il versamento è effettuato insieme a quello relativo al mese successivo e comunque entro il 16 dicembre dello stesso anno." Il versamento di dicembre si esegue entro il 16 gennaio.
 
 ### TAX-008 — Liquidazione IVA trimestrale per opzione: 16 del secondo mese successivo, interessi 1%
 - Affermazione: chi opta per la liquidazione trimestrale versa entro il 16 del secondo mese successivo a ciascuno dei primi tre trimestri (16 maggio, 16 agosto → 20 agosto per TAX-005, 16 novembre); l'imposta del quarto trimestre si versa entro il 16 marzo (o nei termini delle imposte da dichiarazione con lo 0,40% per mese o frazione); le somme sono maggiorate dell'1% a titolo di interessi.
@@ -98,7 +98,7 @@
 - Consultato: 2026-12-24
 - Estratto: "entro l'ultimo giorno del secondo mese successivo a ogni trimestre […] La comunicazione dei dati relativi al secondo trimestre è effettuata entro il ((30 settembre))"
 - Stato: confermato
-- Note: "[…]" sostituisce il resto del primo periodo. Le date 31 maggio / 30 novembre / fine febbraio sono calcolo derivato dalla regola generale. La sanzione per omessa o errata LIPE non è stata verificata.
+- Note: "[…]" sostituisce il resto del primo periodo. Le date 31 maggio / 30 novembre / fine febbraio sono calcolo derivato dalla regola generale. Sanzione: TAX-025.
 
 ### TAX-010 — Acconto IVA: 27 dicembre
 - Affermazione: i contribuenti soggetti a liquidazione periodica versano entro il 27 dicembre l'acconto IVA.
@@ -107,8 +107,8 @@
 - In vigore dal / versione: versione vigente al 2026-12-24
 - Consultato: 2026-12-24
 - Estratto: "devono versare entro il giorno 27 del mese di dicembre, a titolo di acconto del versamento relativo al mese stesso"
-- Stato: confermato (solo la data)
-- Note: il testo del comma riporta le percentuali originarie ("65 per cento, elevato al 70 per cento"); la misura oggi applicata (88% nella prassi) e i metodi storico / previsionale / analitico NON sono stati verificati in questa sessione: da verificare prima di ricalcolare un acconto.
+- Stato: confermato (data e misura dell'88%)
+- Note: il testo del comma riporta le percentuali originarie ("65 per cento, elevato al 70 per cento"); la nota di aggiornamento (7) sulla stessa pagina riporta il D.L. 22 maggio 1993, n. 155, art. 15, comma 1: "del 65 e 70 per cento è unificata ed elevata all'88 per cento". I metodi storico / previsionale / analitico e l'importo minimo NON sono stati verificati: da verificare prima di ricalcolare un acconto.
 
 ## C. Sanzioni, ravvedimento, soglie penali
 
@@ -120,7 +120,7 @@
 - Consultato: 2026-12-24
 - Estratto: "è soggetto a sanzione amministrativa ((pari al venticinque)) per cento di ogni importo non versato"
 - Stato: confermato
-- Note: stessa pagina: "Per i versamenti effettuati con un ritardo non superiore a novanta giorni, la sanzione di cui al primo periodo è ridotta alla metà." Calcolo derivato: 12,5% / 15 = 0,8333% per giorno nei primi 15 giorni. La decorrenza della misura del 25% (violazioni commesse dal 1° settembre 2024, art. 5 D.Lgs. 87/2024; prima 30%) NON è stata verificata sul testo: da verificare.
+- Note: stessa pagina: "Per i versamenti effettuati con un ritardo non superiore a novanta giorni, la sanzione di cui al primo periodo è ridotta alla metà." Calcolo derivato: 12,5% / 15 = 0,8333% per giorno nei primi 15 giorni. Decorrenza: violazioni commesse dal 1° settembre 2024 (TAX-024); la misura precedente (30% a memoria) non è stata riletta.
 
 ### TAX-012 — Testo unico sanzioni tributarie: si applica dal 1° gennaio 2027, non dal 2026
 - Affermazione: le disposizioni del testo unico delle sanzioni tributarie amministrative e penali (allegato al D.Lgs. 173/2024) si applicano dal 1° gennaio 2027. Per tutto il 2026 restano applicabili D.Lgs. 471/1997, D.Lgs. 472/1997 e D.Lgs. 74/2000. Nel testo unico l'art. 38 riproduce l'art. 13 D.Lgs. 471/1997 e l'art. 14 riproduce l'art. 13 D.Lgs. 472/1997 (ravvedimento).
@@ -130,7 +130,7 @@
 - Consultato: 2026-12-24
 - Estratto: "Le disposizioni del presente testo unico si applicano a decorrere dal ((1° gennaio 2027))"
 - Stato: confermato
-- Note: rubriche lette agli URL `…;173:1~art38` ("Art. 38. Ritardati od omessi versamenti diretti e altre violazioni in materia di compensazione ( articolo 13 del decreto legislativo n. 471 del 1997 )") e `…;173:1~art14` ("Art. 14. Ravvedimento ( articolo 13 del decreto legislativo n. 472 del 1997 )"). Normattiva indica per gli articoli dell'allegato "Testo in vigore dal: 7-8-2026": esiste una modifica del 2026 il cui atto NON è stato identificato; le misure dell'art. 38 del testo unico non sono state rilette. I numeri degli articoli del testo unico che sostituiscono gli artt. 10-bis e 10-ter D.Lgs. 74/2000 non sono stati verificati.
+- Note: rubriche lette agli URL `…;173:1~art38` ("Art. 38. Ritardati od omessi versamenti diretti e altre violazioni in materia di compensazione ( articolo 13 del decreto legislativo n. 471 del 1997 )") e `…;173:1~art14` ("Art. 14. Ravvedimento ( articolo 13 del decreto legislativo n. 472 del 1997 )"). Normattiva indica per gli articoli dell'allegato "Testo in vigore dal: 7-8-2026": esiste una modifica del 2026 il cui atto NON è stato identificato; le misure dell'art. 38 del testo unico non sono state rilette. Reati di omesso versamento nel testo unico (rubriche lette agli URL `…;173:1~art82` e `…;173:1~art83`): "Art. 82. Omesso versamento di ritenute certificate ( articolo 10-bis del decreto legislativo n. 74 del 2000 )", soglia "superiore a 150.000 euro"; "Art. 83. Omesso versamento di IVA ( articolo 10-ter del decreto legislativo n. 74 del 2000 )", soglia "superiore a euro 250.000".
 
 ### TAX-013 — Rinvio al 2027 dei testi unici (D.L. 200/2025)
 - Affermazione: il D.L. 31 dicembre 2025, n. 200, art. 4, ha spostato dal 1° gennaio 2026 al 1° gennaio 2027 la decorrenza del testo unico sanzioni (D.Lgs. 173/2024, art. 102), del testo unico tributi erariali minori (D.Lgs. 174/2024), del testo unico giustizia tributaria (D.Lgs. 175/2024), del testo unico versamenti e riscossione (D.Lgs. 33/2025, art. 243) e del testo unico registro e altri tributi indiretti (D.Lgs. 123/2025).
@@ -181,6 +181,26 @@
 - Estratto: "L'omesso versamento delle ritenute di cui al comma 1, per un importo superiore a euro 10.000 annui, è punito con la reclusione fino a tre anni e con la multa fino a euro 1.032."
 - Stato: confermato
 - Note: stessa pagina: "si applica la sanzione amministrativa pecuniaria ((da una volta e mezza a quattro volte l'importo omesso))". Riguarda la sola quota a carico del lavoratore trattenuta in busta paga, non i contributi a carico dell'azienda.
+
+### TAX-024 — Decorrenza della riforma delle sanzioni: violazioni dal 1° settembre 2024
+- Affermazione: le modifiche sanzionatorie del D.Lgs. 87/2024 (artt. 2, 3 e 4, escluso l'art. 3, comma 1, lett. o)) si applicano alle violazioni commesse dal 1° settembre 2024; alle violazioni commesse prima si applicano le misure previgenti.
+- Fonte: D.Lgs. 14 giugno 2024, n. 87, art. 5, comma 1
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-06-14;87~art5
+- In vigore dal / versione: testo in vigore dal 13-6-2025
+- Consultato: 2026-12-24
+- Estratto: "Le disposizioni di cui agli articoli 2, 3 ((a esclusione del comma 1, lettera o),)) e 4 si applicano alle violazioni commesse a partire dal 1° settembre 2024."
+- Stato: confermato
+- Note: non è stato riletto quale dei tre articoli modifica l'art. 13 D.Lgs. 471/1997 (a memoria l'art. 2, che Normattiva mostra come abrogato dal 2027 per effetto del testo unico). In una verifica su omessi versamenti a cavallo del 1° settembre 2024 distinguere la data di commissione di ciascuna violazione.
+
+### TAX-025 — Sanzione per omessa, incompleta o infedele LIPE
+- Affermazione: l'omessa, incompleta o infedele comunicazione delle liquidazioni periodiche IVA è punita con sanzione amministrativa da 500 a 2.000 euro, ridotta alla metà se la trasmissione (o la trasmissione corretta) avviene entro i quindici giorni successivi alla scadenza.
+- Fonte: D.Lgs. 18 dicembre 1997, n. 471, art. 11, comma 2-ter
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1997-12-18;471~art11!vig=2026-12-24
+- In vigore dal / versione: testo in vigore dal 12-8-2026 al 31-12-2026; dal 1-1-2027 vedere il testo unico D.Lgs. 173/2024
+- Consultato: 2026-12-24
+- Estratto: "è punita con la sanzione amministrativa da euro 500 a euro 2.000. La sanzione è ridotta alla metà se la trasmissione è effettuata entro i quindici giorni successivi alla scadenza"
+- Stato: confermato
+- Note: l'articolo ha una versione entrata in vigore il 12-8-2026: l'atto modificativo e la parte modificata non sono stati identificati.
 
 ## D. Dichiarazioni
 
@@ -255,9 +275,9 @@
 
 | Record / tema | Che cosa manca | Dove guardare |
 |---|---|---|
-| TAX-010 | misura dell'acconto IVA oggi applicata (88%) e metodi di calcolo | note di aggiornamento all'art. 6 L. 405/1990 su Normattiva; istruzioni Agenzia delle entrate |
-| TAX-011 | decorrenza del 25% (violazioni dal 1-9-2024) | D.Lgs. 87/2024, art. 5 |
-| TAX-012 | atto che ha modificato l'allegato dal 7-8-2026; testo dell'art. 38 del testo unico; articoli del testo unico che sostituiscono gli artt. 10-bis e 10-ter D.Lgs. 74/2000 | Normattiva, D.Lgs. 173/2024, allegato |
+| TAX-010 | metodi di calcolo dell'acconto IVA (storico, previsionale, analitico) e importo minimo | istruzioni Agenzia delle entrate; L. 405/1990 art. 6 |
+| TAX-011 / TAX-024 | misura applicabile alle violazioni anteriori al 1-9-2024; articolo del D.Lgs. 87/2024 che modifica l'art. 13 | D.Lgs. 471/1997 art. 13, versioni precedenti su Normattiva |
+| TAX-012 / TAX-025 | atto che ha modificato l'allegato dal 7-8-2026 e l'art. 11 D.Lgs. 471/1997 dal 12-8-2026; testo dell'art. 38 del testo unico | Normattiva, D.Lgs. 173/2024, allegato |
 | TAX-013 | legge di conversione del D.L. 200/2025 | Normattiva / Gazzetta Ufficiale |
 | TAX-014 | lettere successive alla b-ter), cumulo giuridico, tasso legale dell'anno | D.Lgs. 472/1997 art. 13; decreto MEF sul tasso legale |
 | TAX-020 | termine CU lavoro autonomo e CU non rilevanti per la precompilata | D.P.R. 322/1998 art. 4, comma 6-quinquies, periodi successivi |
@@ -268,7 +288,6 @@
 | INAIL | termine della dichiarazione delle retribuzioni; riduzione tassi | istruzioni INAIL per l'autoliquidazione dell'anno |
 | Addizionali regionale e comunale | termini e rateazione delle trattenute | D.Lgs. 446/1997 art. 50; D.Lgs. 360/1998 art. 1 |
 | Fatturazione elettronica | obbligo, termini di emissione e conservazione | D.Lgs. 127/2015 art. 1; D.P.R. 633/1972 art. 21 |
-| LIPE | sanzione per omessa / errata comunicazione | D.Lgs. 471/1997 art. 11 (fino al 31-12-2026) |
 | DURC | validità (120 giorni nella prassi) e cause ostative | D.M. 30 gennaio 2015; portali INPS / INAIL |
 | Cassetto fiscale | uso come fonte di evidenza dei versamenti F24 | pagina del servizio sul sito dell'Agenzia delle entrate |
 | LUL | tenuta e termini di aggiornamento del libro unico del lavoro | D.L. 112/2008 art. 39 |
