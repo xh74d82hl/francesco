@@ -24,6 +24,9 @@
   --term-ok: #7fd1a2;
   --term-prompt: #f5c542;
   --term-dim: #a3a898;
+  --strip-bg: #ffc40c;
+  --strip-text: #1d1a12;
+  --strip-edge: #ffc40c;
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -38,6 +41,9 @@
     --button-bg: #f5c542;
     --button-text: #16140e;
     --code-bg: #2b2719;
+    --strip-bg: #201d14;
+    --strip-text: #f5c542;
+    --strip-edge: #f5c542;
   }
 }
 * { box-sizing: border-box; }
@@ -53,7 +59,7 @@ body {
 h1, h2, h3 { font-family: ui-serif, Georgia, "Times New Roman", serif; line-height: 1.15; margin: 0; }
 h1 { font-size: clamp(2.2rem, 6vw, 3.1rem); letter-spacing: -0.02em; text-wrap: balance; }
 h2 { font-size: clamp(1.6rem, 4vw, 2.3rem); margin-bottom: 0.9rem; }
-h3 { font-size: 1.2rem; margin-bottom: 0.4rem; }
+h3 { font-size: 1.1rem; margin-bottom: 0.4rem; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
 p { margin: 0 0 1rem; }
 a { color: var(--accent); text-underline-offset: 0.2em; }
 a:hover { text-decoration-thickness: 2px; }
@@ -75,6 +81,11 @@ code { background: var(--code-bg); padding: 0.1em 0.35em; border-radius: 4px; fo
 .top ul { display: flex; flex-wrap: wrap; gap: 0.2rem 1.1rem; list-style: none; margin: 0; padding: 0; }
 .top li a { display: inline-block; padding: 0.3rem 0; color: var(--text); text-decoration: none; border-bottom: 2px solid transparent; }
 .top li a:hover { border-bottom-color: var(--accent); }
+@media (max-width: 40rem) {
+  .top nav { width: 100%; }
+  .top ul { flex-wrap: nowrap; overflow-x: auto; gap: 0 1rem; }
+  .top li a { padding: 0.75rem 0; white-space: nowrap; font-size: 0.95rem; }
+}
 
 .hero { padding: 3rem 0 2.5rem; }
 .hero .wrap { display: grid; gap: 2rem; align-items: center; }
@@ -94,10 +105,9 @@ code { background: var(--code-bg); padding: 0.1em 0.35em; border-radius: 4px; fo
 .btn:hover { text-decoration: underline; }
 .portrait { margin: 0; }
 .portrait img { border-radius: 14px; border: 1px solid var(--border); }
-.portrait figcaption { font-size: 0.9rem; color: var(--muted); margin-top: 0.5rem; }
 
-.band { background: var(--band); color: var(--band-text); padding: 1rem 0; font-family: ui-serif, Georgia, serif; font-size: 1.15rem; }
-.band p { margin: 0; }
+.band { background: var(--strip-bg); color: var(--strip-text); padding: 1rem 0; font-family: ui-serif, Georgia, serif; font-size: 1.25rem; }
+.band p { margin: 0; border-left: 3px solid var(--strip-edge); padding-left: 0.9rem; }
 
 section { padding: 3.2rem 0; }
 section + section { border-top: 1px solid var(--border); }
@@ -119,10 +129,22 @@ section + section { border-top: 1px solid var(--border); }
 }
 .phases strong { display: block; }
 .phases span { color: var(--muted); font-size: 0.95rem; }
+@media (max-width: 30rem) {
+  .phases { grid-template-columns: repeat(2, 1fr); }
+  .phases li { padding: 0.7rem 0.6rem 0.7rem 2.7rem; }
+  .phases li::before { left: 0.6rem; top: 0.65rem; }
+  .phases span { display: none; }
+}
 
 .term { background: var(--term-bg); color: var(--term-text); border-radius: 12px; border: 1px solid #2a2e35; margin: 1.2rem 0 0; overflow: hidden; }
 .term-title { font: 600 0.8rem/1.4 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--term-dim); padding: 0.7rem 1rem; border-bottom: 1px solid #2a2e35; margin: 0; }
 .term pre { margin: 0; padding: 1rem; overflow-x: auto; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 0.82rem; line-height: 1.5; tab-size: 2; }
+.term pre.out { white-space: pre; overflow-wrap: normal; }
+.term pre.total { border-top: 1px solid #2a2e35; font-weight: 700; }
+.term details { border-top: 1px solid #2a2e35; }
+.term summary { cursor: pointer; padding: 0.7rem 1rem; color: var(--term-prompt); font-weight: 600; font-size: 0.9rem; }
+.term summary:focus-visible { outline: 3px solid var(--term-prompt); outline-offset: -3px; }
+.honest { border-left: 4px solid var(--band); padding-left: 0.9rem; margin-top: 1.1rem; max-width: 34rem; font-size: 0.98rem; }
 .term pre:focus-visible { outline: 3px solid var(--term-prompt); outline-offset: -3px; }
 .term .prompt { color: var(--term-prompt); }
 .term .ok { color: var(--term-ok); font-weight: 700; }
@@ -149,10 +171,10 @@ footer p { margin-bottom: 0.4rem; }
     <nav aria-label="Sezioni della pagina">
       <ul>
         <li><a href="#cosa-fa">Cosa fa</a></li>
-        <li><a href="#fasi">Le fasi</a></li>
-        <li><a href="#organo">Organo di controllo</a></li>
-        <li><a href="#installazione">Installazione</a></li>
-        <li><a href="#output">Output reale</a></li>
+        <li><a href="#fasi">Fasi</a></li>
+        <li><a href="#organo">Sindaci</a></li>
+        <li><a href="#installazione">Installa</a></li>
+        <li><a href="#output">Output</a></li>
         <li><a href="#limiti">Limiti</a></li>
       </ul>
     </nav>
@@ -163,10 +185,11 @@ footer p { margin-bottom: 0.4rem; }
   <div class="hero" id="inizio">
     <div class="wrap">
       <div>
-        <p class="kicker">Skill per agenti AI · revisione legale · organo di controllo</p>
+        <p class="kicker">Skill per agenti AI · revisione legale · sindaci</p>
         <h1>Francesco ricontrolla. <span class="nb">Poi ricontrolla.</span></h1>
-        <p class="lead">Una skill che accompagna il revisore e il sindaco dall'incarico alla relazione: legge i documenti, tiene traccia di tutto in una wiki Markdown e ti dice, in parole semplici, cosa manca ancora.</p>
+        <p class="lead">Una skill che accompagna il revisore e il sindaco dall'incarico alla relazione: legge i documenti, tiene traccia di tutto in una wiki Markdown e ti dice, in parole semplici, cosa manca ancora. Funziona con opencode, Claude Code e Cursor.</p>
         <p class="traits">35 anni. Occhialetti tondi. Sguardo assente. Precisione maniacale.</p>
+        <p class="honest">Detto subito: legge e prepara, non firma. E le norme non ancora controllate sulla fonte restano segnate «da verificare».</p>
         <div class="actions">
           <a class="btn primary" href="#installazione">Installalo in quattro comandi</a>
           <a class="btn ghost" href="https://github.com/xh74d82hl/francesco">Codice su GitHub</a>
@@ -175,7 +198,6 @@ footer p { margin-bottom: 0.4rem; }
       <figure class="portrait">
         <img src="assets/francesco.jpg" width="1376" height="768"
              alt="Illustrazione: Francesco, revisore in giacca marrone e occhiali tondi, seduto alla scrivania con una mano sulla fronte, tra faldoni, una calcolatrice, una tazza di caffè e fogli sparsi. Alle sue spalle un cartello dice «Talk is cheap. Show me the code.»">
-        <figcaption>Francesco non è un genio e non ci prova nemmeno. Fa quadrare i numeri.</figcaption>
       </figure>
     </div>
   </div>
@@ -201,7 +223,7 @@ footer p { margin-bottom: 0.4rem; }
         </li>
         <li class="card">
           <h3>Normativa con la data</h3>
-          <p>Un registro per giurisdizione: ogni regola ha fonte ufficiale, link e data dell'ultimo controllo. Se manca qualcosa, la regola resta «da verificare».</p>
+          <p>Un registro per giurisdizione: ogni regola porta fonte ufficiale, link e data dell'ultimo controllo, oppure il marcatore «da verificare». In questa versione ne restano diversi. Le citazioni sono datate: quando una norma cambia, si vede a quale testo ci si riferisce.</p>
         </li>
       </ul>
       <ul class="cards two">
@@ -220,7 +242,7 @@ footer p { margin-bottom: 0.4rem; }
   <section id="fasi" aria-labelledby="t-fasi">
     <div class="wrap">
       <h2 id="t-fasi">Le fasi, in ordine</h2>
-      <p class="intro">Ogni sessione riparte dalla wiki e mostra a che punto sei. Francesco carica un modulo solo quando la fase lo richiede.</p>
+      <p class="intro">Nove fasi, numerate da 0 a 8: per questo il banner qui sotto dice «Fase 3/8». Ogni sessione riparte dalla wiki e mostra a che punto sei. Francesco carica un modulo solo quando la fase lo richiede.</p>
       <ol class="phases">
         <li><strong>Intake</strong><span>Ente, periodo, obiettivo, documenti disponibili.</span></li>
         <li><strong>Incarico</strong><span>Profilo, mandato, indipendenza, materialità.</span></li>
@@ -303,18 +325,21 @@ footer p { margin-bottom: 0.4rem; }
   <section id="output" aria-labelledby="t-output">
     <div class="wrap">
       <h2 id="t-output">Output reale</h2>
-      <p class="intro">Quello che segue è l'output dei comandi, copiato così com'è. Francesco controlla anche se stesso: <code>doctor</code> verifica file, frontmatter, assenza di dipendenze e di risorse esterne nei modelli di stampa.</p>
+      <p class="intro">Quello che segue è l'output dei comandi, copiato così com'è dalla versione da cui è costruita questa pagina; l'elenco dei controlli cresce insieme alla skill. Francesco controlla anche se stesso: <code>doctor</code> verifica file, frontmatter, assenza di dipendenze e di risorse esterne nei modelli di stampa.</p>
       <div class="term">
         <p class="term-title" id="t-doctor">node bin/francesco.mjs doctor</p>
-        <pre tabindex="0" role="region" aria-labelledby="t-doctor"><!-- cli:doctor:start -->Francesco doctor — v2.0.0 — node v26.15.1
+        <!-- cli:doctor:start -->
+        <pre class="out" tabindex="0" role="region" aria-labelledby="t-doctor">Francesco doctor — v2.0.0 — node v26.15.1
 
   <span class="ok">PASS</span>  file presente: SKILL.md
   <span class="ok">PASS</span>  file presente: skill.json
   <span class="ok">PASS</span>  file presente: package.json
   <span class="ok">PASS</span>  file presente: bin/francesco.mjs
   <span class="ok">PASS</span>  file presente: core/00-motore-wiki.md
-  <span class="ok">PASS</span>  file presente: core/01-ingestione.md
-  <span class="ok">PASS</span>  file presente: core/02-onboarding-incarico.md
+  <span class="ok">PASS</span>  file presente: core/01-ingestione.md</pre>
+        <details>
+          <summary>Mostra gli altri 35 controlli</summary>
+          <pre class="out" tabindex="0" role="region" aria-labelledby="t-doctor">  <span class="ok">PASS</span>  file presente: core/02-onboarding-incarico.md
   <span class="ok">PASS</span>  file presente: core/03-analisi-rischi.md
   <span class="ok">PASS</span>  file presente: core/04-verifiche-periodiche.md
   <span class="ok">PASS</span>  file presente: core/05-carte-lavoro.md
@@ -348,15 +373,16 @@ footer p { margin-bottom: 0.4rem; }
   <span class="ok">PASS</span>  CSS print: templates/output/relazione-finale.html
   <span class="ok">PASS</span>  nessuna risorsa esterna: templates/output/relazione-finale.html
   <span class="ok">PASS</span>  bundle full aggiornato
-  <span class="ok">PASS</span>  bundle compact aggiornato
-
-41/41 controlli superati<!-- cli:doctor:end --></pre>
+  <span class="ok">PASS</span>  bundle compact aggiornato</pre>
+        </details>
+        <pre class="out total" tabindex="0" role="region" aria-labelledby="t-doctor">41/41 controlli superati</pre>
+        <!-- cli:doctor:end -->
       </div>
       <details class="more">
         <summary>Mostra anche l'aiuto completo della CLI (<code>--help</code>)</summary>
         <div class="term">
           <p class="term-title" id="t-help">node bin/francesco.mjs --help</p>
-          <pre tabindex="0" role="region" aria-labelledby="t-help"><!-- cli:help:start -->francesco-audit — CLI zero-dependency per la skill Francesco 2.0
+          <pre class="out" tabindex="0" role="region" aria-labelledby="t-help"><!-- cli:help:start -->francesco-audit — CLI zero-dependency per la skill Francesco 2.0
 
 Uso (dalla cartella del repository clonato o scaricato):
   node bin/francesco.mjs &lt;comando&gt; [opzioni]
@@ -401,6 +427,8 @@ Esempi:
       <h2 id="t-limiti">Cosa non è</h2>
       <ul class="limits">
         <li><strong>Non firma al posto tuo.</strong> Le conclusioni restano del professionista: Francesco chiede conferma prima di chiudere una carta di lavoro o la relazione.</li>
+        <li><strong>Non decide dove vanno i documenti.</strong> Li legge il modello dell'agente che usi: se è un servizio cloud, le carte del cliente escono dal tuo computer. Sceglilo di conseguenza.</li>
+        <li><strong>Non avvisa il cliente al posto tuo.</strong> La legge italiana (L. 132/2025, art. 13) chiede al professionista di informare il cliente quando usa strumenti di intelligenza artificiale. Questa pagina non è un parere legale: il testo va letto alla fonte.</li>
         <li><strong>Non è una banca dati giuridica.</strong> Tiene un registro datato e ti dice cosa non è stato controllato. Il controllo sulla fonte ufficiale resta un passaggio da fare.</li>
         <li><strong>Non produce DOCX o XLSX.</strong> Scelta voluta: Markdown, CSV e HTML stampabile si aprono ovunque e si verificano a occhio.</li>
         <li><strong>Non legge le scansioni da solo.</strong> Serve un modello con capacità di visione; altrimenti gli si passa il testo.</li>
@@ -413,6 +441,7 @@ Esempi:
 <footer>
   <div class="wrap">
     <p>Francesco è software libero con <a href="https://github.com/xh74d82hl/francesco/blob/main/LICENSE">licenza MIT</a>. Codice e segnalazioni: <a href="https://github.com/xh74d82hl/francesco">github.com/xh74d82hl/francesco</a> · <a href="https://github.com/xh74d82hl/francesco/issues">apri una segnalazione</a>.</p>
+    <p>Dello stesso autore: <a href="https://github.com/xh74d82hl/italian-gaap-kpi-analyzer">italian-gaap-kpi-analyzer</a>, indici di bilancio dallo schema dell'art. 2424 c.c. · <a href="https://github.com/xh74d82hl">profilo GitHub</a>.</p>
     <p>Gli enti citati negli esempi sono inventati. Questa pagina non carica font, script o tracciatori esterni.</p>
   </div>
 </footer>
