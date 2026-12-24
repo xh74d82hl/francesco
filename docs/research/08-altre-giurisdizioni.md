@@ -131,7 +131,7 @@
 - In vigore dal / versione: non rilevata
 - Consultato: 2026-12-24 (tentativo fallito)
 - Estratto: (nessuno)
-- Stato: da verificare (fonte primaria non aperta; importi, articoli e decorrenza da conoscenza pregressa e dal brief)
+- Stato: da verificare (fonte primaria non aperta; importi, articoli e decorrenza da conoscenza pregressa)
 - Note: SOLO FONTE SECONDARIA (riepilogo di una ricerca web del 2026-12-24, pagine Légifrance non apribili): l'art. D821-172 fisserebbe le soglie ridotte per le società controllate (2.500.000 / 5.000.000 / 25), mentre le soglie generali 5.000.000 / 10.000.000 / 50 starebbero negli articoli per forma societaria (es. D221-5); il décret 2024-152 sarebbe in vigore dal 1° marzo 2024 per gli esercizi aperti dal 1° gennaio 2024, con prosecuzione dei mandati in corso. Indirizzo indicato dalla ricerca e non aperto: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049216656. Da browser cercare su Légifrance "décret n° 2024-152" e, nel code de commerce, gli articoli sulla "désignation du commissaire aux comptes" dopo la ricodificazione. Verificare anche le soglie per i piccoli gruppi e la decorrenza (esercizi aperti dal 1° gennaio 2024). Non verificato: PCG / ANC per la contabilità, NEP per la revisione, CNCC e autorità H2A (già H3C).
 - Verifica indipendente (2026-12-24): NON confermata — fonte primaria non apribile: Légifrance ha risposto HTTP 403 (pagina "Just a moment… Enable JavaScript and cookies") a tre tentativi (uno sulla home, due su https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049216656). Nessun importo, articolo o decorrenza di questo record è stato riscontrato.
 
@@ -155,7 +155,7 @@
 - In vigore dal / versione: non rilevata
 - Consultato: 2026-12-24 (non aperto)
 - Estratto: (nessuno)
-- Stato: da verificare (nessuna fonte primaria aperta; affermazione da conoscenza pregressa e dal brief)
+- Stato: da verificare (nessuna fonte primaria aperta; affermazione da conoscenza pregressa)
 - Note: trattandosi di un'affermazione negativa ("non esiste un obbligo generale") non ha un articolo unico di riferimento: nella skill va presentata come orientamento, chiedendo sempre quale obbligo (SEC, statale, di settore, contrattuale) origina l'incarico.
 - Verifica indipendente (2026-12-24): NON confermata — nessuna fonte primaria aperta (la pagina aicpa-cima.com restituisce solo un'applicazione JavaScript senza testo); l'affermazione resta un orientamento da conoscenza pregressa.
 
