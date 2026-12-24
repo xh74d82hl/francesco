@@ -27,7 +27,7 @@ owner: agente
 - **Ruolo dell'utente:** [presidente / sindaco effettivo / sindaco unico / revisore]
 - **Nomina:** [AAAA-MM-GG] — **scadenza:** assemblea di approvazione del bilancio [AAAA]
 - **Chiusura esercizio:** [MM-GG]
-- **Intervallo tra verifiche:** [90] giorni — massimo di legge: art. 2396-octies, c. 1, c.c. (già art. 2404 c.c.); lo statuto può solo accorciarlo [fonte: SOC-006]
+- **Intervallo tra verifiche:** [90] giorni — massimo di legge: art. 2396-octies, c. 1, c.c. (già art. 2404 c.c.); [fonte: SOC-006]; un intervallo statutario più breve prevale (deduzione della skill, non testo di legge)
 - **Termine dell'assemblea di bilancio:** [120 giorni / fino a 180 se previsto dallo statuto e ne ricorrono i presupposti] [fonte: SOC-026, SOC-029]
 - **Compenso annuo deliberato:** [importo] (base del tetto di responsabilità) [fonte: SOC-015, SOC-016]
 - **Referente per i documenti:** [ruolo — contatto fornito dall'utente]

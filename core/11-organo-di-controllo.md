@@ -560,7 +560,8 @@ calcolo:
 - conta dalla data della verifica **eseguita**, non da quella pianificata;
 - pianifica con margine (data prevista prima della data limite): la data
   limite è un massimo, non un appuntamento;
-- se statuto o regolamento fissano un intervallo più breve, vale quello;
+- se statuto o regolamento fissano un intervallo più breve, vale quello
+  (deduzione della skill, non testo di legge);
 - oggi > data limite → dillo subito, prima di ogni altra cosa, e proponi la
   prima data utile. Non retrodatare mai un verbale.
 - scrivi sempre il calcolo: «ultima 2026-03-12 + 90 gg = 2026-06-10».
