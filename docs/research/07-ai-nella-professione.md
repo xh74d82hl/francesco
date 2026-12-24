@@ -39,23 +39,23 @@
 
 ### AI-004 — Regolamento (UE) 2024/1689: date di applicazione originarie
 - Affermazione: il regolamento entra in vigore il ventesimo giorno dalla pubblicazione (1 agosto 2024) e si applica dal 2 agosto 2026; i capi I e II (fra cui l'alfabetizzazione in materia di IA dell'art. 4 e le pratiche vietate) dal 2 febbraio 2025; il capo V sui modelli per finalità generali, il capo VII, il capo XII e l'art. 78 dal 2 agosto 2025, tranne l'art. 101.
-- Fonte: regolamento (UE) 2024/1689, art. 113, nel testo riportato da "AI Act Explorer" (sito non ufficiale)
-- URL: https://artificialintelligenceact.eu/article/113/
+- Fonte: regolamento (UE) 2024/1689, art. 113, nel testo riportato dall'AI Act Service Desk della Commissione europea
+- URL: https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-113
 - In vigore dal / versione: in vigore dal 1 agosto 2024; la pagina mostra un testo con modifiche successive (vedi AI-005)
 - Consultato: 2026-12-24
 - Estratto: "Chapter III Section 4, Chapter V, Chapter VII and Chapter XII and Article 78 shall apply from 2 August 2025, with the exception of Article 101"
-- Stato: confermato (su sito non ufficiale; EUR-Lex ha restituito una risposta vuota e non è stato letto)
+- Stato: confermato (sito della Commissione; stesso testo anche su https://artificialintelligenceact.eu/article/113/; testo consolidato EUR-Lex non aperto)
 - Note: per il professionista che usa un assistente generico gli obblighi del capo V gravano sul fornitore del modello, non sull'utilizzatore; restano rilevanti l'art. 4 (dal 2 febbraio 2025) e gli obblighi di trasparenza che seguono la data generale. Il contenuto degli articoli 4 e 50 NON è stato aperto: questa lettura è un lead, non un fatto verificato.
 
-### AI-005 — Regolamento (UE) 2024/1689: date modificate dopo il 2024
-- Affermazione: il testo dell'art. 113 mostrato dall'AI Act Explorer contiene modifiche: sistemi ad alto rischio dell'allegato III dal 2 dicembre 2027; sistemi ad alto rischio dell'art. 6(1) e allegato I dal 2 agosto 2028; alcune lettere dell'art. 5 dal 2 dicembre 2026; articoli 102–110 dal 27 luglio 2026. La data generale del 2 agosto 2026 risulta invariata.
-- Fonte: AI Act Explorer, art. 113, testo con indicazioni "amended" e "Not present before the amendment"
-- URL: https://artificialintelligenceact.eu/article/113/
-- In vigore dal / versione: non determinata
+### AI-005 — Regolamento (UE) 2026/1744 ("Digital Omnibus on AI"): date modificate
+- Affermazione: il regolamento (UE) 2026/1744 dell'8 luglio 2026 ha modificato l'art. 113 del regolamento 2024/1689: sistemi ad alto rischio dell'art. 6(2) e allegato III dal 2 dicembre 2027; sistemi ad alto rischio dell'art. 6(1) e allegato I dal 2 agosto 2028; alcune lettere dell'art. 5 dal 2 dicembre 2026; articoli 102–110 dal 27 luglio 2026. La data generale del 2 agosto 2026 è invariata.
+- Fonte: regolamento (UE) 2026/1744 del Parlamento europeo e del Consiglio, GU L del 24.7.2026, modifica dell'art. 113, terzo comma, del regolamento (UE) 2024/1689
+- URL: https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng
+- In vigore dal / versione: pubblicato il 24 luglio 2026, in vigore dal terzo giorno successivo (27 luglio 2026 secondo il comunicato della Commissione)
 - Consultato: 2026-12-24
-- Estratto: "2 December 2027 as regards AI systems classified as high-risk pursuant to Article 6 (2) and Annex III"
-- Stato: da verificare (atto modificativo non identificato né aperto; testo consolidato EUR-Lex non raggiunto)
-- Note: l'estratto è presente nella pagina, ma non è stato accertato quale atto ha modificato il regolamento e da quando. Non citare queste date al cliente senza il testo consolidato su EUR-Lex. Per l'uso di un assistente generico in revisione le date sull'alto rischio non sono decisive.
+- Estratto: "2 December 2027 as regards AI systems classified as high-risk pursuant to Article 6(2) and Annex III"
+- Stato: confermato
+- Note: stesso testo sull'AI Act Service Desk (https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-113). Entrata in vigore: comunicato "AI Omnibus enters into force" (https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force): "On 27 July 2026, the AI Omnibus enters into force across the EU". Le altre modifiche del regolamento 2026/1744 (es. art. 4 e art. 4a) NON sono state lette: prima di scrivere che cosa deve fare il professionista in base all'art. 4, riaprire il testo consolidato. Per l'uso di un assistente generico in revisione le date sull'alto rischio non sono decisive.
 
 ### AI-006 — EDPB, parere 28/2024 sui modelli di IA
 - Affermazione: esiste il parere 28/2024 del Comitato europeo per la protezione dei dati su alcuni aspetti di protezione dei dati nel trattamento di dati personali nel contesto dei modelli di IA, reso ai sensi dell'art. 64 GDPR su richiesta dell'autorità irlandese; la scheda riporta la data 18 dicembre 2024.
@@ -88,6 +88,16 @@
 - Estratto: "The Financial Reporting Council (FRC) has published its first guidance on the use of artificial intelligence (AI) in audit, alongside a thematic review of the six largest firms’ processes to certify new technology used in audits."
 - Stato: confermato (comunicato del 26 giugno 2025: esistenza, data e oggetto); da verificare (contenuto della guida: PDF non aperto)
 - Note: letti solo come estratto del motore di ricerca (PDF della guida non aperto): sul fascicolo vanno descritti lo strumento e il suo scopo, la versione, i dati o i prompt immessi, come il team ha verificato completezza e accuratezza dei dati in ingresso e come ha usato gli esiti; se gli esiti di uno strumento basato su modello linguistico sono tutti riscontrati sulle fonti citate, può bastare meno documentazione sullo strumento. Vale per il Regno Unito: in Italia è solo un riferimento di buona prassi.
+
+### AI-018 — FRC, "Generative and Agentic AI Guidance", marzo 2026
+- Affermazione: il 30 marzo 2026 il FRC ha pubblicato una guida sull'IA generativa e sugli agenti nella revisione: rischi per la qualità, possibili mitigazioni e principi di giudizio professionale per ottenere un'adeguata fiducia negli esiti degli strumenti, con esempi su due casi d'uso.
+- Fonte: FRC, pagina "AI and Technology in Audit", documento "Generative and Agentic AI Guidance", 30 marzo 2026
+- URL: https://www.frc.org.uk/library/standards-codes-policy/audit-assurance-and-ethics/guidance/ai-and-technology-in-audit/
+- In vigore dal / versione: 30 marzo 2026
+- Consultato: 2026-12-24
+- Estratto: "The FRC’s Generative and Agentic AI guidance discusses audit quality risks associated with GenAI and agentic AI tools, alongside possible mitigations and principles for exercising professional judgement when seeking to obtain appropriate confidence in the outputs of these tools."
+- Stato: confermato (esistenza, data e oggetto, dalla pagina indice); da verificare (contenuto: PDF non aperto)
+- Note: è la fonte più vicina al caso della skill (strumento generativo usato dal revisore) fra quelle trovate; va letta per intero prima di derivarne regole. La stessa pagina elenca la guida del 26 giugno 2025 (AI-008). Vale per il Regno Unito.
 
 ### AI-009 — IAASB, ISA 240 (Revised): strumenti automatizzati sui test delle scritture
 - Affermazione: il principio rivisto ammette espressamente che il revisore consideri l'uso di strumenti e tecniche automatizzati nel test delle scritture, ad esempio per la completezza della popolazione o la selezione degli elementi. Non impone né vieta strumenti di IA.
@@ -189,7 +199,7 @@ Ogni regola rimanda ai record che la motivano. Le regole sono proposte di proget
 | --- | --- | --- |
 | G1 | Ogni totale, differenza, percentuale, MAD o proiezione è calcolato con uno strumento (codice o foglio) e il calcolo è conservato; nessun conto a mente. | AI-013, AI-011 |
 | G2 | Ogni numero riportato cita documento, pagina o riga da cui proviene; un numero senza provenienza è marcato "non riscontrato". | AI-014, ANA-023 |
-| G3 | Nessun articolo di legge, principio o soglia è citato a memoria: serve una fonte aperta e datata, altrimenti la frase è marcata "da verificare". | AI-015, AI-016, AI-003, AI-005 |
+| G3 | Nessun articolo di legge, principio o soglia è citato a memoria: serve una fonte aperta e datata, altrimenti la frase è marcata "da verificare". Le norme cambiano: l'art. 113 del regolamento sull'IA è stato modificato nel luglio 2026. | AI-015, AI-016, AI-003, AI-005 |
 | G4 | Le premesse dell'utente (articoli, soglie, percentuali citate nella richiesta) sono verificate prima di usarle. | AI-016 |
 | G5 | Ogni esito elenca che cosa non è stato controllato e perché (dati mancanti, test non eseguibile, popolazione incompleta). | ANA-004, ANA-018, AI-012 |
 | G6 | Un test statistico non eseguibile (pochi record, dati non adatti) produce "non eseguibile", mai "OK". | ANA-004, ANA-005 |
@@ -197,7 +207,7 @@ Ogni regola rimanda ai record che la motivano. Le regole sono proposte di proget
 | G8 | Le soglie sono etichettate per origine: "principio" (ISA), "prassi" (CNDCEC, IFAC) o "euristica" (Nigrini); la skill non presenta prassi o euristiche come obblighi. | ANA-001, ANA-011, ANA-017, ANA-019, ANA-020, ANA-021 |
 | G9 | Prima di ogni test sulle scritture si verifica e si dichiara la completezza della popolazione (quadratura con il bilancio di verifica); senza quadratura l'esito è parziale. | ANA-018, AI-008 |
 | G10 | L'esito è una bozza per il professionista, che decide e firma; la skill non formula il giudizio e ricorda l'informativa al cliente sull'uso dell'IA. | AI-001, AI-002 |
-| G11 | Il fascicolo conserva versione della skill e del modello, file in ingresso, richieste fatte e come gli esiti sono stati riscontrati sulle fonti. | AI-008 |
+| G11 | Il fascicolo conserva versione della skill e del modello, file in ingresso, richieste fatte e come gli esiti sono stati riscontrati sulle fonti. | AI-008, AI-018 |
 | G12 | Documenti con dati personali o riservati non vanno inviati a servizi esterni finché il professionista non ha verificato contratto e trattamento; la skill lo ricorda all'avvio. | AI-006, AI-007 |
 
 Nota: G9, G11 e G12 poggiano in parte su record `da verificare` (AI-007, AI-008): sono regole prudenziali, da non presentare come requisiti di una norma.
@@ -208,11 +218,11 @@ Nota: G9, G11 e G12 poggiano in parte su record `da verificare` (AI-007, AI-008)
 | --- | --- | --- |
 | AI-002 | Forma dell'informativa al cliente e conseguenze disciplinari | Nessuna fonte dell'ordine professionale aperta |
 | AI-003 | Contenuto delle modifiche del 2026 alla legge 132/2025; stato dei decreti delegati | Articoli 19, 24, 26 e atti attuativi non aperti |
-| AI-004 | Testo ufficiale dell'art. 113 e contenuto degli articoli 4 e 50 | EUR-Lex ha restituito una risposta vuota; letto solo un sito non ufficiale |
-| AI-005 | Atto che ha modificato le date di applicazione del regolamento (UE) 2024/1689 e sua decorrenza | Atto non identificato |
+| AI-004 | Contenuto degli articoli 4 e 50 del regolamento (UE) 2024/1689 nel testo consolidato | Letto solo l'art. 113 |
+| AI-005 | Altre modifiche introdotte dal regolamento (UE) 2026/1744 (in particolare art. 4 e 4a) | Letta solo la modifica dell'art. 113 |
 | AI-006 | Data di adozione e contenuto del parere EDPB 28/2024; parere 38/2026 | PDF non aperti |
 | AI-007 | Provvedimenti del Garante, segreto professionale, documenti CNDCEC sull'IA | Non cercati |
-| AI-008 | Testo della guida FRC (PDF) | Letto solo come estratto di ricerca |
+| AI-008, AI-018 | Testo delle due guide FRC (PDF del 26 giugno 2025 e del 30 marzo 2026) | Lette solo le pagine di presentazione; la prima anche come estratto di ricerca |
 | AI-010 | PCAOB, posizione IAASB sulla tecnologia, modifiche IESBA | Non aperti |
 | AI-011 | Scarto 47,4% / 47,5% fra corpo e abstract di Wood et al. | Corpo dell'articolo non aperto direttamente |
 | AI-012 | Limiti dichiarati nel corpo dell'articolo di Eulerich et al. | Pagina Springer non leggibile; visti solo estratti |

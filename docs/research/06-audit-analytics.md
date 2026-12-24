@@ -3,7 +3,7 @@
 - Ambito: soglie e limiti dei test usati dalla skill (legge di Benford, campionamento ISA 530, test sulle scritture ISA 240, procedure di analisi comparativa ISA 520, significatività ISA 320, conferme esterne ISA 505).
 - Data di consultazione di tutte le fonti: 2026-12-24.
 - Regola di stato: `confermato` solo se la fonte citata è stata aperta in questa sessione e contiene il testo dell'estratto. Tutto il resto è `da verificare`.
-- Avvertenza sui principi di revisione: i testi ISA aperti sono quelli IAASB in inglese (Handbook 2013, ISA "clarified" in vigore per i periodi dal 15 dicembre 2009). I testi ISA Italia NON sono stati aperti: la numerazione dei paragrafi ISA Italia e delle edizioni successive dell'Handbook può differire (vedi ANA-015 e tabella finale).
+- Avvertenza sui principi di revisione: i testi ISA aperti sono quelli IAASB in inglese (Handbook 2013, ISA "clarified" in vigore per i periodi dal 15 dicembre 2009). Dei testi ISA Italia è stato aperto solo ISA Italia 240 (ANA-024), dove la numerazione differisce da quella dell'Handbook 2013: per gli altri principi la numerazione ISA Italia resta da verificare (vedi tabella finale).
 
 ## A. Legge di Benford
 
@@ -120,14 +120,14 @@
 - Note: qualunque tabella con numeri di elementi (25, 40, 60…) è prassi o metodologia di rete, non principio.
 
 ### ANA-012 — Fattori che influenzano la dimensione (verifiche di dettaglio)
-- Affermazione: secondo l'Appendice 3 la dimensione aumenta se aumenta il rischio di errori significativi valutato e se aumenta il livello di sicurezza desiderato; diminuisce se aumentano le altre procedure di validità sulla stessa asserzione e se aumenta l'errore tollerabile.
-- Fonte: IAASB, ISA 530, Appendix 3, fattori 1–4
+- Affermazione: secondo l'Appendice 3 la dimensione aumenta se aumentano il rischio di errori significativi valutato, il livello di sicurezza desiderato e l'errore che il revisore si attende di trovare; diminuisce se aumentano le altre procedure di validità sulla stessa asserzione, se aumenta l'errore tollerabile e con una stratificazione appropriata.
+- Fonte: IAASB, ISA 530, Appendix 3, fattori 1–6
 - URL: https://www.ifac.org/_flysystem/azure-private/publications/files/A027%202013%20IAASB%20Handbook%20ISA%20530.pdf
 - In vigore dal / versione: periodi dal 15 dicembre 2009
 - Consultato: 2026-12-24
 - Estratto: "The higher the auditor's assessment of the risk of material misstatement, the larger the sample size needs to be."
-- Stato: confermato (fattori 1–4 letti; fattori 5–7 su errore atteso, stratificazione e numerosità della popolazione non letti)
-- Note: l'effetto dell'errore atteso (aumento → campione più grande) è un lead non letto nel testo: vedi tabella finale.
+- Stato: confermato (fattori 1–6 letti; fattore 7 sulla numerosità della popolazione non letto)
+- Note: fattore 5: "The greater the amount of misstatement the auditor expects to find in the population, the larger the sample size needs to be". L'Appendice dà la direzione dell'effetto, non formule.
 
 ### ANA-013 — Errore tollerabile e significatività operativa
 - Affermazione: l'errore tollerabile è l'applicazione della significatività operativa (ISA 320) a una specifica procedura di campionamento; può essere uguale o inferiore alla significatività operativa.
@@ -169,7 +169,7 @@
 - Consultato: 2026-12-24
 - Estratto: "(ii) Select journal entries and other adjustments made at the end of a reporting period; and (iii) Consider the need to test journal entries and other adjustments throughout the period."
 - Stato: confermato (testo IAASB Handbook 2013)
-- Note: nell'Handbook 2013 il paragrafo è il 32; edizioni successive e ISA Italia 240 possono numerarlo diversamente (spesso citato come 33): numero di paragrafo ISA Italia da verificare prima di citarlo in un verbale.
+- Note: nell'Handbook 2013 il paragrafo è il 32; in ISA Italia 240 (versione 15.06.2022) lo stesso obbligo è al paragrafo 33: vedi ANA-024. In un verbale italiano citare ISA Italia 240, par. 33.
 
 ### ANA-017 — Caratteristiche delle scritture a rischio secondo il principio
 - Affermazione: il principio elenca come caratteristiche possibili: conti non correlati, inusuali o poco usati; autori che di norma non registrano scritture; scritture di fine periodo o post-chiusura con descrizione scarsa o assente; scritture senza numero di conto; importi tondi o con terminazioni ricorrenti.
@@ -177,7 +177,7 @@
 - URL: https://www.ifac.org/_flysystem/azure-private/publications/files/A012%202013%20IAASB%20Handbook%20ISA%20240.pdf
 - In vigore dal / versione: periodi dal 15 dicembre 2009
 - Consultato: 2026-12-24
-- Estratto: "(c) recorded at the end of the period or as post-closing entries that have little or no explanation or description, (d) made either before or during the preparation of the financial statements that do not have account numbers, or (e) containing round numbers"
+- Estratto: "(c) recorded at the end of the period or as post-closing entries that have little or no explanation or description, (d) made either before or during the preparation of the financial statements that do not have account numbers"
 - Stato: confermato
 - Note: sono nel principio: conti inusuali, utente inusuale, fine periodo/post-chiusura con poca descrizione, assenza di conto, importi tondi o terminazioni ricorrenti; inoltre conti con stime, non riconciliati, infragruppo. NON sono nel testo letto: registrazioni nel fine settimana, in giorni festivi o fuori orario, ricerca di parole chiave nelle descrizioni, importi appena sotto le soglie di autorizzazione. Questi sono prassi diffusa: la skill deve etichettarli "criterio di prassi", non "richiesto dal principio".
 
@@ -190,6 +190,16 @@
 - Estratto: "48. The auditor shall design and perform audit procedures to test the appropriateness of journal entries recorded in the general ledger and other adjustments made in the preparation of the financial statements."
 - Stato: confermato (testo IAASB); recepimento come ISA Italia 240 e relativa decorrenza in Italia: da verificare (non cercato)
 - Note: par. 16: "This ISA is effective for audits of financial statements for periods beginning on or after December 15, 2026." Per un esercizio solare la prima applicazione IAASB è il bilancio 2027. Par. A147 (riletto nel PDF): "The auditor may consider the use of automated tools and techniques when testing journal entries and other adjustments". Par. A141–A146 e Appendice 4 visti solo nell'estratto del motore di ricerca.
+
+### ANA-024 — ISA Italia 240: paragrafo 33 e A44 (testo italiano)
+- Affermazione: in ISA Italia 240 l'obbligo di verifica delle scritture contabili è al paragrafo 33, lettera a), con linee guida A42–A45; le caratteristiche delle scritture a rischio sono al paragrafo A44 e coincidono con quelle di ANA-017. La versione aperta si applica ai periodi amministrativi che iniziano dal 1° gennaio 2022.
+- Fonte: Principio di revisione internazionale (ISA Italia) 240, versione 15.06.2022, par. 10, 33 e A44
+- URL: https://revisionelegale.rgs.mef.gov.it/area-pubblica/export/mef/resources/PDF/ISA-Italia-240-15.06.2022.pdf
+- In vigore dal / versione: periodi amministrativi che iniziano dal 1° gennaio 2022 o successivamente (par. 10)
+- Consultato: 2026-12-24
+- Estratto: "c) registrate alla fine del periodo amministrativo ovvero come scritture di chiusura accompagnate da spiegazioni o descrizioni scarse o del tutto assenti"
+- Stato: confermato (PDF sul sito MEF-RGS); da verificare (se esiste una versione successiva al 15.06.2022 e quando ISA 240 Revised sarà recepito)
+- Note: par. 33: "il revisore deve definire e svolgere procedure di revisione per: a) verificare la correttezza delle scritture registrate nei libri contabili e delle rettifiche apportate in sede di redazione dei bilanci". Il testo italiano dice "importi a cifra tonda o con cifre finali ripetute". Anche qui non compaiono fine settimana, orari o parole chiave: restano criteri di prassi.
 
 ## D. Significatività e procedure di analisi comparativa
 
@@ -257,8 +267,9 @@
 | — | Barney & Schulzke (2016), excess MAD, J. of Forensic Accounting Research 1(1) | Non aperto; la formula dell'excess MAD non va usata senza fonte |
 | — | Cerqueti & Maggi (2021), Chaos, Solitons & Fractals 144 | Non aperto |
 | — | Durtschi, Hillison, Pacini (2004), tabella "quando Benford è utile" | URL provato restituisce una pagina di errore |
-| ANA-012 | Fattori 5–7 dell'Appendice 3 ISA 530 (errore atteso, stratificazione, numerosità) | Non letti nel testo |
+| ANA-012 | Fattore 7 dell'Appendice 3 ISA 530 (numerosità della popolazione) | Non letto nel testo |
 | ANA-015 | Tabelle AICPA Audit Sampling Guide (fattori di confidenza, dimensioni) | A pagamento, non consultabile |
-| ANA-010…ANA-023 | Numerazione dei paragrafi e testo italiano di ISA Italia 530, 240, 320, 520, 505 | Testi ISA Italia non aperti; letti solo i testi IAASB Handbook 2013 |
+| ANA-010…ANA-023 | Numerazione dei paragrafi e testo italiano di ISA Italia 530, 320, 520, 505 | Testi ISA Italia non aperti (tranne il 240, ANA-024); letti solo i testi IAASB Handbook 2013 |
+| ANA-024 | Versione vigente di ISA Italia 240 dopo il 15.06.2022 | Non controllato l'elenco dei principi sul sito MEF |
 | ANA-018 | Recepimento in Italia di ISA 240 (Revised) e data di prima applicazione; Appendice 4 del principio | Non cercato; PDF letto solo ai par. 16 e 47–49 |
 | ANA-020 | Guida IFAC originale e copia del manuale sul sito CNDCEC | Non aperte; PDF letto su sito terzo |
