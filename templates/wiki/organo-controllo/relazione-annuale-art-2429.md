@@ -9,12 +9,23 @@ owner: agente
 
 # Relazione dell'organo di controllo all'assemblea dei soci
 
-**ai sensi dell'art. 2429, comma 2, c.c.** [fonte: da verificare]
+**ai sensi dell'art. 2429, comma 2, c.c.** [fonte: SOC-025]
 Bilancio d'esercizio chiuso al [AAAA-MM-GG] — {{ENTE}}
 
+> **Articoli: scegli per data.** Per riunioni, fatti e documenti fino al
+> 28-04-2026 valgono i vecchi articoli (art. 2403, 2404, 2408, 2409 c.c.);
+> dal 29-04-2026 quelli del D.Lgs. 47/2026 (art. 2396-quinquies, 2396-octies,
+> 2396-ter, 2396-quater c.c.), con «già art. …» alla prima citazione. Usa la
+> tabella «Citazioni rapide» di `core/11` §0-bis e non citare a memoria.
+> In una relazione su un esercizio a cavallo del 29-04-2026 cita, per ogni
+> riunione o fatto, l'articolo in vigore alla sua data. La regola temporale
+> dell'art. 11, c. 10, D.Lgs. 47/2026 sulle relazioni riferite all'esercizio
+> in corso a quella data è `da verificare` per le non quotate [fonte: SOC-001].
+>
 > Bozza preparata da Francesco dai verbali dell'esercizio. Procedura:
-> `core/11-organo-di-controllo.md` §9. Usa il modello di relazione vigente
-> dell'ordine professionale come riferimento di forma [fonte: da verificare].
+> `core/11-organo-di-controllo.md` §9. Lo schema di relazione CNDCEC è un
+> riferimento di forma; non è verificato se sia allineato al D.Lgs. 47/2026
+> [fonte: SOC-038, SOC-037].
 > Con mandato `VIG+REV` la relazione è unitaria: sezione A (revisione) e
 > sezione B (vigilanza). Con `VIG` elimina la sezione A. Con `REV` questo
 > modello non si usa: vedi `core/07-relazione-finale.md`.
@@ -25,7 +36,7 @@ Ai soci di {{ENTE}}
 
 - **Organo:** collegio sindacale / sindaco unico, nominato il [AAAA-MM-GG], in carica fino a [evento]
 - **Funzioni svolte nell'esercizio:** `VIG` / `VIG+REV`
-- **Progetto di bilancio ricevuto il:** [AAAA-MM-GG] — termini rispettati: sì / no / rinuncia dei soci documentata in [D-###] [fonte: da verificare]
+- **Progetto di bilancio ricevuto il:** [AAAA-MM-GG] — almeno trenta giorni prima dell'assemblea (art. 2429, c. 1, c.c.): sì / no / rinuncia ai termini documentata in [D-###] [fonte: SOC-024]
 
 ## Sezione A — Relazione di revisione (solo `VIG+REV`)
 
@@ -45,10 +56,12 @@ Costruzione del giudizio: `core/07-relazione-finale.md`.
 
 ### B1. Attività svolta
 
+Vigilanza svolta ai sensi dell'art. 2396-quinquies c.c. (già art. 2403 c.c., prima del D.Lgs. 47/2026; per i fatti fino al 28-04-2026: art. 2403 c.c.) [fonte: SOC-002]
+
 | Dato | Valore | Fonte |
 |---|---|---|
 | Riunioni dell'organo nell'esercizio | [N] — date: [elenco] | VB-AAAA-NN |
-| Intervallo massimo tra le riunioni rispettato | sì / no — [dettaglio] | scadenziario |
+| Intervallo massimo di novanta giorni tra le riunioni rispettato (fino al 28-04-2026: art. 2404 c.c.; dal 29-04-2026: art. 2396-octies, c. 1, c.c., già art. 2404) [fonte: SOC-006] | sì / no — [dettaglio] | scadenziario |
 | Adunanze del consiglio cui l'organo ha partecipato | [N] | |
 | Assemblee cui l'organo ha partecipato | [N] | |
 | Incontri / scambi con il revisore (solo `VIG`) | [N] — date | |
@@ -58,9 +71,10 @@ Costruzione del giudizio: `core/07-relazione-finale.md`.
 - **Operazioni di maggior rilievo economico, finanziario e patrimoniale:** [elenco o "nessuna"]
 - **Operazioni con parti correlate, atipiche o inusuali:** [esito]
 - **Adeguatezza e funzionamento dell'assetto organizzativo, amministrativo e contabile:** [valutazione motivata]
-- **Rilevazione tempestiva della crisi / segnalazioni effettuate o ricevute:** [nessuna / dettaglio]
-- **Denunzie dei soci ricevute:** [nessuna / N, con esito]
-- **Denunzie al tribunale o altri interventi dell'organo:** [nessuno / dettaglio]
+- **Rilevazione tempestiva della crisi / segnalazioni effettuate (art. 25-octies CCII) o ricevute (art. 25-novies, 25-decies CCII):** [nessuna / dettaglio] [fonte: CCII-011, CCII-017, CCII-019]
+- **Denunzie dei soci ricevute** (dal 29-04-2026: art. 2396-ter c.c., già art. 2408; fino al 28-04-2026: art. 2408 c.c.) [fonte: SOC-021]: [nessuna / N, con esito]
+- **Richieste al tribunale** (dal 29-04-2026: art. 2396-quater c.c., già art. 2409; fino al 28-04-2026: art. 2409 c.c.) [fonte: SOC-022] **o altri interventi dell'organo:** [nessuno / dettaglio]
+- **Omissioni e fatti censurabili rilevati** (art. 2396-quinquies, c. 2, c.c.) [fonte: SOC-002]: [nessuno / dettaglio]
 - **Pareri e consensi rilasciati nell'esercizio:** [elenco o "nessuno"]
 - **Fatti significativi da menzionare:** [elenco o "nessuno"]
 
@@ -73,7 +87,7 @@ Costruzione del giudizio: `core/07-relazione-finale.md`.
 | Risultato dell'esercizio | | | D-### |
 
 - **Formazione e struttura del bilancio:** [osservazioni]
-- **Deroghe alle norme di legge sul bilancio:** [nessuna / dettaglio] [fonte: da verificare]
+- **Deroga dell'art. 2423, quarto comma, c.c.:** [nessuna / dettaglio] [fonte: SOC-025]
 - **Consensi dell'organo all'iscrizione di voci dell'attivo:** [non richiesti / dettaglio] [fonte: da verificare]
 - **Relazione del revisore (solo `VIG`):** emessa il [AAAA-MM-GG], giudizio [tipo]; rilievi: [testo]
 
@@ -103,4 +117,5 @@ Costruzione del giudizio: `core/07-relazione-finale.md`.
 - [ ] Date delle riunioni coerenti con il libro dell'organo.
 - [ ] Sezioni A e B distinte; nessun rilievo di revisione nella sezione B e viceversa.
 - [ ] Nessun riferimento normativo `da verificare` rimasto nel testo.
-- [ ] Termini di deposito verificati su norma e statuto.
+- [ ] Termini verificati su norma e statuto: deposito in sede nei quindici giorni prima dell'assemblea [fonte: SOC-025].
+- [ ] Articoli scelti per data di ogni fatto; nessun vecchio numero usato come norma vigente dopo il 28-04-2026.

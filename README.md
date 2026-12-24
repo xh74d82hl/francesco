@@ -41,6 +41,11 @@ self-contained HTML ready for browser printing.
 - **Dated regulation register**: every rule is either `confermato` on an
   official source, with URL and date last checked, or `da verificare`. See
   [`core/12-normativa-aggiornamento.md`](core/12-normativa-aggiornamento.md).
+  The shipped register ([`docs/research/`](docs/research/README.md), verified
+  2026-12-24 by two independent readers) already reflects D.Lgs. 47/2026,
+  which renumbered the supervisory-body articles of the Codice civile from
+  29-04-2026; Francesco picks the numbering by the date of the fact under
+  review and never cites an article from memory.
 - **Cloud + CLI distribution**: a zero-dependency Node CLI run from a local
   copy (`node bin/francesco.mjs`) and a single-file bundle for Claude Projects,
   ChatGPT Projects and Gemini Gems. npm publication is planned, not done.

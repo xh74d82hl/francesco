@@ -9,6 +9,12 @@ owner: agente
 
 # Scadenziario dell'organo di controllo — {{ENTE}}
 
+> **Articoli: scegli per data.** Per riunioni, fatti e documenti fino al
+> 28-04-2026 valgono i vecchi articoli (art. 2403, 2404, 2408, 2409 c.c.);
+> dal 29-04-2026 quelli del D.Lgs. 47/2026 (art. 2396-quinquies, 2396-octies,
+> 2396-ter, 2396-quater c.c.), con «già art. …» alla prima citazione. Usa la
+> tabella «Citazioni rapide» di `core/11` §0-bis e non citare a memoria.
+>
 > Regole di calcolo: `core/11-organo-di-controllo.md` §8. I termini di legge
 > si scrivono qui **solo dopo** averli confermati su norma e statuto
 > (`core/12-normativa-aggiornamento.md`). Una riga `verbalizzata` non si
@@ -21,8 +27,9 @@ owner: agente
 - **Ruolo dell'utente:** [presidente / sindaco effettivo / sindaco unico / revisore]
 - **Nomina:** [AAAA-MM-GG] — **scadenza:** assemblea di approvazione del bilancio [AAAA]
 - **Chiusura esercizio:** [MM-GG]
-- **Intervallo tra verifiche:** [90] giorni — fonte: [norma / statuto] [fonte: da verificare]
-- **Termine dell'assemblea di bilancio:** [ordinario / maggior termine da statuto] [fonte: da verificare]
+- **Intervallo tra verifiche:** [90] giorni — massimo di legge: art. 2396-octies, c. 1, c.c. (già art. 2404 c.c.); lo statuto può solo accorciarlo [fonte: SOC-006]
+- **Termine dell'assemblea di bilancio:** [120 giorni / fino a 180 se previsto dallo statuto e ne ricorrono i presupposti] [fonte: SOC-026, SOC-029]
+- **Compenso annuo deliberato:** [importo] (base del tetto di responsabilità) [fonte: SOC-015, SOC-016]
 - **Referente per i documenti:** [ruolo — contatto fornito dall'utente]
 
 ## Verifiche periodiche
@@ -40,12 +47,12 @@ Stati: `pianificata → documenti richiesti → documenti ricevuti → eseguita 
 | Evento | Riferimento | Termine (confermato su fonte) | Data calcolata | Stato | Fonte / data controllo |
 |---|---|---|---|---|---|
 | Approvazione del progetto da parte degli amministratori | | | | | |
-| Comunicazione del progetto all'organo e al revisore | art. 2429, c. 1, c.c. | [fonte: da verificare] | | | |
-| Relazione dell'organo ai soci | art. 2429, c. 2, c.c. | [fonte: da verificare] | | | |
-| Relazione di revisione (se `REV` / `VIG+REV`) | art. 14 D.Lgs. 39/2010 | [fonte: da verificare] | | | |
-| Deposito presso la sede | art. 2429, c. 3, c.c. | [fonte: da verificare] | | | |
-| Assemblea di approvazione | art. 2364 / 2478-bis c.c. | [fonte: da verificare] | | | |
-| Deposito al registro delle imprese | art. 2435 c.c. | [fonte: da verificare] | | | |
+| Comunicazione del progetto all'organo e al revisore | art. 2429, c. 1, c.c. | almeno 30 giorni prima dell'assemblea [fonte: SOC-024] | | | |
+| Relazione dell'organo ai soci | art. 2429, c. 2, c.c. | pronta per il deposito in sede [fonte: SOC-025] | | | |
+| Relazione di revisione (se `REV` / `VIG+REV`) | disciplina della revisione legale | stesso deposito [fonte: da verificare] | | | |
+| Deposito presso la sede | art. 2429, c. 3, c.c. | nei 15 giorni che precedono l'assemblea [fonte: SOC-025] | | | |
+| Assemblea di approvazione | art. 2364, c. 2, c.c.; s.r.l.: art. 2478-bis, c. 1, c.c. | entro 120 giorni dalla chiusura; fino a 180 se lo statuto lo prevede [fonte: SOC-026, SOC-029] | | | |
+| Deposito al registro delle imprese | art. 2435, c. 1, c.c.; s.r.l.: art. 2478-bis, c. 2, c.c. | entro 30 giorni dall'approvazione [fonte: SOC-027, SOC-029] | | | |
 
 ## Riunioni di consiglio e assemblee
 
@@ -64,7 +71,9 @@ Stati: `pianificata → documenti richiesti → documenti ricevuti → eseguita 
 | Inventario fisico e conferme esterne | | `REV` / `VIG+REV` | | |
 | Attestazioni della direzione | | `REV` / `VIG+REV` | | |
 | Sottoscrizione dichiarazioni fiscali | | se prevista | | [fonte: da verificare] |
-| Scadenza del mandato | | sempre | | |
+| Scadenza del mandato (assemblea sul bilancio del terzo esercizio) [fonte: SOC-013] | | sempre | | |
+| S.r.l.: verifica delle soglie di nomina [fonte: SOC-030, SOC-031] | | s.r.l. | | |
+| Crisi nota: 60 giorni dalla conoscenza per la segnalazione [fonte: CCII-012] | | se crisi | | |
 
 ## Controllo dello scadenziario — [AAAA-MM-GG]
 

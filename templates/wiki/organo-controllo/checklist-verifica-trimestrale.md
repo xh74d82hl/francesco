@@ -9,6 +9,12 @@ owner: agente
 
 # Checklist verifica periodica — {{ENTE}} — [trimestre / data]
 
+> **Articoli: scegli per data.** Per riunioni, fatti e documenti fino al
+> 28-04-2026 valgono i vecchi articoli (art. 2403, 2404, 2408, 2409 c.c.);
+> dal 29-04-2026 quelli del D.Lgs. 47/2026 (art. 2396-quinquies, 2396-octies,
+> 2396-ter, 2396-quater c.c.), con «già art. …» alla prima citazione. Usa la
+> tabella «Citazioni rapide» di `core/11` §0-bis e non citare a memoria.
+>
 > Procedura: `core/11-organo-di-controllo.md` §3. Togli le voci non
 > pertinenti al mandato (`VIG` / `REV` / `VIG+REV`) e aggiungi i follow-up
 > del verbale precedente. Esito: `ok` · `rilievo F-###` · `non eseguita
@@ -19,7 +25,7 @@ owner: agente
 - [ ] Data limite calcolata: ultima verifica [AAAA-MM-GG] + [90] gg = [AAAA-MM-GG]
 - [ ] Verbale precedente riletto; rilievi aperti riportati nella sezione G
 - [ ] Richiesta documenti inviata il [AAAA-MM-GG] (dopo conferma dell'utente)
-- [ ] Riferimenti normativi da usare nel verbale controllati sul registro (`core/12`)
+- [ ] Riferimenti normativi da usare nel verbale presi da «Citazioni rapide» (`core/11` §0-bis), colonna scelta per la data della riunione; il resto controllato sul registro (`core/12`)
 
 ## 1. Documenti da richiedere
 
@@ -83,9 +89,14 @@ owner: agente
 
 - [ ] Situazione contabile tempestiva e attendibile — esito:
 - [ ] Piano di tesoreria prospettico esistente e ragionevole — esito:
-- [ ] Debiti scaduti verso dipendenti, fornitori, banche, erario, enti previdenziali — esito:
+- [ ] Retribuzioni scadute da almeno 30 giorni oltre la metà del monte mensile [fonte: CCII-005] — esito:
+- [ ] Fornitori scaduti da almeno 90 giorni superiori ai non scaduti [fonte: CCII-006] — esito:
+- [ ] Esposizioni bancarie scadute o sconfinate da 60 giorni pari ad almeno il 5 per cento del totale [fonte: CCII-007] — esito:
+- [ ] Debiti verso INPS, INAIL, Agenzia delle entrate, AdER rispetto alle soglie di `core/11` §7 [fonte: CCII-013, CCII-014, CCII-015, CCII-016] — esito:
+- [ ] Budget di tesoreria a dodici mesi: flussi adeguati alle obbligazioni [fonte: CCII-004, CCII-009] — esito:
 - [ ] Patrimonio netto e perdite rispetto al capitale — esito:
-- [ ] Segnalazioni di creditori pubblici ricevute — esito:
+- [ ] Segnalazioni di creditori pubblici e comunicazioni delle banche ricevute dall'organo [fonte: CCII-017, CCII-019] — esito:
+- [ ] Se crisi o insolvenza: data di conoscenza verbalizzata; segnalazione scritta entro 60 giorni [fonte: CCII-011, CCII-012] — esito:
 - [ ] Se segnali presenti: scala di reazione valutata (`core/11` §6–7) — esito:
 
 ### G. Follow-up

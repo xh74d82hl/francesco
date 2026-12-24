@@ -26,7 +26,7 @@ Chi cita a memoria sbaglia articolo:
 | Regola | Fino al 28-04-2026 | **Dal 29-04-2026** | Fonte |
 |---|---|---|---|
 | Doveri di vigilanza | art. 2403 | **art. 2396-quinquies** | [fonte: SOC-002] |
-| Poteri: ispezioni, notizie, convocazione dell'assemblea per fatti gravi | artt. 2403-bis, 2406 c. 2 | **art. 2396-sexies** (ispezioni individuali: art. 2403-bis) | [fonte: SOC-004, SOC-005] |
+| Poteri: ispezioni, notizie, convocazione dell'assemblea per fatti gravi | art. 2406, c. 2 (convocazione); per il resto collocazione anteriore non riportata nel registro: `da verificare` | **art. 2396-sexies** (ispezioni individuali: art. 2403-bis) | [fonte: SOC-004, SOC-005] |
 | Riunione almeno ogni novanta giorni; verbale, quorum, dissenso | art. 2404 | **art. 2396-octies** | [fonte: SOC-006, SOC-007] |
 | Ineleggibilità e decadenza | art. 2399 c. 1 | **art. 2396-septies** (art. 2399: testo residuo) | [fonte: SOC-012] |
 | Denunzia dei soci all'organo | art. 2408 (abrogato) | **art. 2396-ter** | [fonte: SOC-021] |
@@ -37,20 +37,37 @@ Oggi l'art. 2403 c.c. riguarda solo il «Controllo contabile»
 [fonte: SOC-003] e l'art. 2404 c.c. solo la decadenza per assenze alle
 riunioni del collegio [fonte: SOC-008].
 
-Come scrivere:
+### Quale numerazione si applica (regola intertemporale)
 
-- nei documenti nuovi cita l'articolo vigente e, la prima volta, il vecchio
-  tra parentesi: «art. 2396-quinquies c.c. (già art. 2403 c.c., prima del
-  D.Lgs. 47/2026)»;
-- statuti, delibere di nomina, lettere di incarico e verbali **anteriori al
-  29-04-2026** citano ancora i vecchi articoli: non sono sbagliati, vanno
-  letti con questa tabella; non correggere un documento firmato;
-- le Norme di comportamento CNDCEC vigenti (dicembre 2024) citano ancora gli
+**Scegli la colonna in base alla data del fatto o del documento che stai
+esaminando, non alla data di oggi, e scrivi quale hai usato.**
+
+- Atto, verifica o verbale datato **fino al 28-04-2026**: valevano i vecchi
+  articoli; citarli per quel periodo è corretto. Non correggere un documento
+  firmato, e non segnalare come errore un «art. 2403» o «art. 2404» scritto
+  allora.
+- Atto, verifica o verbale datato **dal 29-04-2026**: articoli nuovi; la prima
+  volta aggiungi il vecchio tra parentesi: «art. 2396-octies c.c. (già art.
+  2404 c.c., prima del D.Lgs. 47/2026)».
+- **Periodo a cavallo** (es. esercizio 2026 esaminato nel 2027): per ogni
+  fatto l'articolo in vigore alla data di quel fatto, con il rinvio «già
+  art. …» o «ora art. …». Esempio: verifica del 2026-03-10 → art. 2404;
+  verifica del 2026-06-08 → art. 2396-octies (già art. 2404). La relazione
+  che le riepiloga dice entrambe le cose.
+- Statuti, delibere di nomina e lettere di incarico anteriori al 29-04-2026
+  citano i vecchi articoli: si leggono con la tabella, non si riscrivono.
+- Il registro ha letto il **testo vigente**. Il contenuto esatto dei vecchi
+  articoli non è stato riletto: per un fatto anteriore al 29-04-2026 il
+  numero è quello della colonna «fino al», ma prima di citarne il *contenuto*
+  apri la versione dell'epoca (multivigenza di Normattiva, `core/12` §4).
+- **Questioni transitorie non risolte dal registro: non scegliere, scrivi
+  `da verificare`.** In particolare: la regola dell'art. 11, c. 10, del
+  decreto sulle relazioni riferite all'esercizio in corso al 29-04-2026 e la
+  sua portata per le società non quotate [fonte: SOC-001]; i due rinvii qui
+  sotto.
+- Le Norme di comportamento CNDCEC vigenti (dicembre 2024) citano ancora gli
   artt. 2403 e 2404: i contenuti restano utilizzabili, i riferimenti di legge
-  vanno tradotti [fonte: SOC-035, SOC-037];
-- le relazioni riferite all'esercizio in corso al 29-04-2026 hanno una regola
-  temporale propria nell'art. 11, c. 10, del decreto: portata per le non
-  quotate da valutare [fonte: SOC-001].
+  vanno tradotti [fonte: SOC-035, SOC-037].
 
 **Due rinvii non coordinati, da dichiarare e non da risolvere a memoria:**
 
@@ -65,39 +82,43 @@ Come scrivere:
 
 ## 0-bis. Citazioni rapide
 
-Per verbali e relazioni. Tutte verificate il 2026-12-24; ricontrolla prima
-dell'uso se sono passati i termini di `core/12` §5.
+Per verbali e relazioni. Due colonne: **scegli per data del fatto o del
+documento** (regola di §0) e dichiara quale hai usato. Lo stesso record
+documenta lo spostamento; «stesso articolo» significa che la riforma del
+2026 non ha cambiato numero (per fatti molto anteriori controlla comunque la
+versione dell'epoca). Verificate il 2026-12-24; ricontrolla prima dell'uso
+se sono passati i termini di `core/12` §5.
 
-| Regola | Articolo vigente | Record | Verificato |
-|---|---|---|---|
-| L'organo si riunisce almeno ogni novanta giorni | art. 2396-octies, c. 1, c.c. (già art. 2404) | SOC-006 | 2026-12-24 |
-| Verbale di ogni riunione, trascritto nel libro e sottoscritto; quorum; dissenso | art. 2396-octies c.c., commi successivi al primo | SOC-007 | 2026-12-24 |
-| Libro delle adunanze e deliberazioni del collegio sindacale | art. 2421, c. 1, n. 5, c.c. | SOC-028 | 2026-12-24 |
-| Doveri di vigilanza: legge e statuto, corretta amministrazione, adeguatezza e funzionamento degli assetti, controllo interno e rischi | art. 2396-quinquies, c. 1, c.c. (già art. 2403) | SOC-002 | 2026-12-24 |
-| Poteri di ispezione, richiesta di notizie, convocazione dell'assemblea | art. 2396-sexies c.c. | SOC-004 | 2026-12-24 |
-| Ispezioni individuali e ausiliari | art. 2403-bis c.c. | SOC-005 | 2026-12-24 |
-| Obbligo di assistere a consigli, assemblee, comitato esecutivo; decadenza | art. 2405 c.c. | SOC-009 | 2026-12-24 |
-| Decadenza per due assenze ingiustificate alle riunioni del collegio in un esercizio | art. 2404 c.c. | SOC-008 | 2026-12-24 |
-| Relazione all'assemblea: risultati, attività svolta, osservazioni e proposte | art. 2429, c. 2, c.c.; art. 2396-quinquies, c. 2, c.c. | SOC-025, SOC-002 | 2026-12-24 |
-| Bilancio comunicato all'organo almeno trenta giorni prima dell'assemblea | art. 2429, c. 1, c.c. | SOC-024 | 2026-12-24 |
-| Bilancio e relazioni depositati in sede nei quindici giorni prima dell'assemblea | art. 2429, c. 3, c.c. | SOC-025 | 2026-12-24 |
-| Assemblea entro 120 giorni dalla chiusura; fino a 180 se lo statuto lo prevede (consolidato o particolari esigenze) | art. 2364, c. 2, c.c.; s.r.l.: art. 2478-bis, c. 1, c.c. | SOC-026, SOC-029 | 2026-12-24 |
-| Deposito al registro delle imprese entro trenta giorni dall'approvazione | art. 2435, c. 1, c.c.; s.r.l.: art. 2478-bis, c. 2, c.c. | SOC-027, SOC-029 | 2026-12-24 |
-| S.r.l.: nomina obbligatoria (consolidato; controllo di società obbligata alla revisione; uno dei limiti 4 mln attivo / 4 mln ricavi / 20 dipendenti medi superato per due esercizi consecutivi) | art. 2477, c. 2, c.c. | SOC-030 | 2026-12-24 |
-| S.r.l.: cessazione dell'obbligo dopo tre esercizi; nomina entro trenta giorni | art. 2477, c. 3 e 5, c.c. | SOC-031 | 2026-12-24 |
-| S.r.l.: organo monocratico salvo statuto; si applicano le regole del collegio delle s.p.a. | art. 2477, c. 1 e 4, c.c. | SOC-032 | 2026-12-24 |
-| Tetto di responsabilità dei sindaci: 15 / 12 / 10 volte il compenso annuo secondo lo scaglione; non in caso di dolo | art. 2407, c. 2, c.c. | SOC-016, SOC-017 | 2026-12-24 |
-| Prescrizione: cinque anni dal deposito della relazione ex art. 2429 | art. 2407, c. 4, c.c. | SOC-018 | 2026-12-24 |
-| Segnalazione scritta e motivata di crisi o insolvenza all'organo amministrativo, da organo di controllo **e** revisore; termine fino a trenta giorni per riferire | art. 25-octies, c. 1, CCII | CCII-011 | 2026-12-24 |
-| Segnalazione sempre tempestiva se entro sessanta giorni dalla conoscenza della crisi | art. 25-octies, c. 2, CCII | CCII-012 | 2026-12-24 |
-| Soglie di segnalazione dei creditori pubblici (INPS, INAIL, Agenzia delle entrate, AdER) | art. 25-novies, c. 1, CCII | CCII-013 … CCII-016 | 2026-12-24 |
-| Assetti organizzativi, amministrativi e contabili adeguati (dovere degli amministratori) | art. 2086, c. 2, c.c. | CCII-001 | 2026-12-24 |
-| Vigilanza dell'organo sugli assetti | art. 2396-quinquies, c. 1, c.c. | CCII-024 | 2026-12-24 |
-| Segnali di crisi | art. 3, c. 4, CCII | CCII-005 … CCII-008 | 2026-12-24 |
-| Denunzia dei soci all'organo | art. 2396-ter c.c. (già art. 2408) | SOC-021 | 2026-12-24 |
-| Denunzia al tribunale, anche su richiesta dell'organo | art. 2396-quater c.c. (già art. 2409) | SOC-022 | 2026-12-24 |
-| Ineleggibilità e decadenza | art. 2396-septies c.c. (già art. 2399, c. 1) | SOC-012 | 2026-12-24 |
-| Durata: tre esercizi, fino all'assemblea sul bilancio del terzo | art. 2400 c.c. | SOC-013 | 2026-12-24 |
+| Regola | Fino al 28-04-2026 | Dal 29-04-2026 | Record | Verificato |
+|---|---|---|---|---|
+| L'organo si riunisce almeno ogni novanta giorni | art. 2404 c.c. | art. 2396-octies, c. 1, c.c. | SOC-006 | 2026-12-24 |
+| Verbale di ogni riunione, trascritto nel libro e sottoscritto; quorum; dissenso | art. 2404 c.c. | art. 2396-octies c.c., commi successivi al primo | SOC-007 | 2026-12-24 |
+| Libro delle adunanze e deliberazioni del collegio sindacale | stesso articolo | art. 2421, c. 1, n. 5, c.c. | SOC-028 | 2026-12-24 |
+| Doveri di vigilanza: legge e statuto, corretta amministrazione, adeguatezza e funzionamento degli assetti, controllo interno e rischi | art. 2403 c.c. | art. 2396-quinquies, c. 1, c.c. | SOC-002 | 2026-12-24 |
+| Poteri di ispezione, richiesta di notizie, convocazione dell'assemblea | convocazione per fatti gravi: art. 2406, c. 2, c.c.; resto: `da verificare` | art. 2396-sexies c.c. | SOC-004 | 2026-12-24 |
+| Ispezioni individuali e ausiliari | stesso articolo | art. 2403-bis c.c. | SOC-005 | 2026-12-24 |
+| Obbligo di assistere a consigli, assemblee, comitato esecutivo; decadenza | stesso articolo | art. 2405 c.c. | SOC-009 | 2026-12-24 |
+| Decadenza per due assenze ingiustificate alle riunioni del collegio in un esercizio | `da verificare` (collocazione anteriore non nel registro) | art. 2404 c.c. | SOC-008 | 2026-12-24 |
+| Relazione all'assemblea: risultati, attività svolta, osservazioni e proposte | art. 2429, c. 2, c.c. | art. 2429, c. 2, c.c.; art. 2396-quinquies, c. 2, c.c. | SOC-025, SOC-002 | 2026-12-24 |
+| Bilancio comunicato all'organo almeno trenta giorni prima dell'assemblea | stesso articolo | art. 2429, c. 1, c.c. | SOC-024 | 2026-12-24 |
+| Bilancio e relazioni depositati in sede nei quindici giorni prima dell'assemblea | stesso articolo | art. 2429, c. 3, c.c. | SOC-025 | 2026-12-24 |
+| Assemblea entro 120 giorni dalla chiusura; fino a 180 se lo statuto lo prevede (consolidato o particolari esigenze) | stesso articolo | art. 2364, c. 2, c.c.; s.r.l.: art. 2478-bis, c. 1, c.c. | SOC-026, SOC-029 | 2026-12-24 |
+| Deposito al registro delle imprese entro trenta giorni dall'approvazione | stesso articolo | art. 2435, c. 1, c.c.; s.r.l.: art. 2478-bis, c. 2, c.c. | SOC-027, SOC-029 | 2026-12-24 |
+| S.r.l.: nomina obbligatoria (consolidato; controllo di società obbligata alla revisione; uno dei limiti 4 mln attivo / 4 mln ricavi / 20 dipendenti medi superato per due esercizi consecutivi) | stesso articolo | art. 2477, c. 2, c.c. | SOC-030 | 2026-12-24 |
+| S.r.l.: cessazione dell'obbligo dopo tre esercizi; nomina entro trenta giorni | stesso articolo | art. 2477, c. 3 e 5, c.c. | SOC-031 | 2026-12-24 |
+| S.r.l.: organo monocratico salvo statuto; si applicano le regole del collegio delle s.p.a. | stesso articolo | art. 2477, c. 1 e 4, c.c. | SOC-032 | 2026-12-24 |
+| Tetto di responsabilità dei sindaci: 15 / 12 / 10 volte il compenso annuo secondo lo scaglione; non in caso di dolo | stesso articolo dal 12-04-2025; testo anteriore non letto: `da verificare` | art. 2407, c. 2, c.c. | SOC-016, SOC-017 | 2026-12-24 |
+| Prescrizione: cinque anni dal deposito della relazione ex art. 2429 | stesso articolo dal 12-04-2025; testo anteriore non letto: `da verificare` | art. 2407, c. 4, c.c. | SOC-018 | 2026-12-24 |
+| Segnalazione scritta e motivata di crisi o insolvenza all'organo amministrativo, da organo di controllo **e** revisore; termine fino a trenta giorni per riferire | stesso articolo | art. 25-octies, c. 1, CCII | CCII-011 | 2026-12-24 |
+| Segnalazione sempre tempestiva se entro sessanta giorni dalla conoscenza della crisi | stesso articolo | art. 25-octies, c. 2, CCII | CCII-012 | 2026-12-24 |
+| Soglie di segnalazione dei creditori pubblici (INPS, INAIL, Agenzia delle entrate, AdER) | stesso articolo | art. 25-novies, c. 1, CCII | CCII-013 … CCII-016 | 2026-12-24 |
+| Assetti organizzativi, amministrativi e contabili adeguati (dovere degli amministratori) | stesso articolo | art. 2086, c. 2, c.c. | CCII-001 | 2026-12-24 |
+| Vigilanza dell'organo sugli assetti | art. 2403 c.c. | art. 2396-quinquies, c. 1, c.c. | CCII-024 | 2026-12-24 |
+| Segnali di crisi | stesso articolo | art. 3, c. 4, CCII | CCII-005 … CCII-008 | 2026-12-24 |
+| Denunzia dei soci all'organo | art. 2408 c.c. | art. 2396-ter c.c. | SOC-021 | 2026-12-24 |
+| Denunzia al tribunale, anche su richiesta dell'organo | art. 2409 c.c. | art. 2396-quater c.c. | SOC-022 | 2026-12-24 |
+| Ineleggibilità e decadenza | art. 2399, c. 1, c.c. | art. 2396-septies c.c. | SOC-012 | 2026-12-24 |
+| Durata: tre esercizi, fino all'assemblea sul bilancio del terzo | stesso articolo | art. 2400 c.c. | SOC-013 | 2026-12-24 |
 
 Ciò che non è in questa tabella o nel registro **non si cita con il numero
 di articolo**: si descrive e si scrive `da verificare`.
@@ -443,7 +464,8 @@ previsione della crisi; non ne sono la prova [fonte: CCII-008]:
 | Banche e intermediari | esposizioni scadute da più di 60 giorni, o oltre il limite degli affidamenti da almeno 60 giorni, se pari ad almeno il 5 per cento del totale delle esposizioni | [fonte: CCII-007] |
 | Creditori pubblici | una o più esposizioni oltre le soglie della tabella seguente | [fonte: CCII-008] |
 
-**Soglie dei creditori pubblici qualificati** (art. 25-novies, c. 1, CCII):
+**Soglie dei creditori pubblici qualificati** (art. 25-novies, c. 1, CCII)
+[fonte: CCII-013, CCII-014, CCII-015, CCII-016]:
 
 | Creditore | Soglia di segnalazione | Fonte |
 |---|---|---|

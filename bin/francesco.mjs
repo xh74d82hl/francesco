@@ -216,9 +216,11 @@ Non richiede file esterni, OCR, librerie Office o connessioni obbligatorie.
   contiene tutte, non serve leggerle "da file".
 - Tratta \`templates/wiki/\` come pagine iniziali della Wiki.
 - Tratta \`templates/output/\` come modelli di output.
-- Tratta \`docs/research/\`, se presente in questo bundle, come registro
-  normativo di serie; se assente, ogni riferimento normativo è \`da verificare\`
-  (vedi \`core/12-normativa-aggiornamento.md\`).
+- Registro normativo: il bundle contiene solo l'indice (\`docs/research/README.md\`)
+  e la tabella «Citazioni rapide» in \`core/11-organo-di-controllo.md\` §0-bis.
+  I record completi non sono inclusi: ciò che non è in quella tabella o nei
+  marcatori \`[fonte: ID]\` dei moduli si verifica sulla fonte ufficiale oppure
+  si scrive \`da verificare\` (vedi \`core/12-normativa-aggiornamento.md\`).
 - Se un template contiene segnaposto \`{{...}}\`, sostituiscili con i dati reali.
 - Non inventare moduli mancanti: se una sezione non c'è, dichiaralo.
 
@@ -232,10 +234,10 @@ ${walk(path.join(ROOT, "core")).map((f) => `- ${rel(f)}`).join("\n")}
 
   for (const file of walk(path.join(ROOT, "templates", "wiki"))) add("WIKI TEMPLATE", file);
 
-  // Shipped regulation register (docs/research), full bundle only, when present.
-  if (!compact) {
-    for (const file of walk(path.join(ROOT, "docs", "research")).filter((f) => f.endsWith(".md"))) add("REGULATION REGISTER", file);
-  }
+  // Regulation register: only the index goes into the bundles (size). The quick
+  // citation table lives in core/11; full records ship with init/install.
+  const registerIndex = path.join(ROOT, "docs", "research", "README.md");
+  if (fs.existsSync(registerIndex)) add("REGULATION REGISTER INDEX", registerIndex);
 
   if (!compact) {
     for (const file of walk(path.join(ROOT, "templates", "output"))) add("OUTPUT TEMPLATE", file);
@@ -336,6 +338,7 @@ function cmdDoctor() {
     "templates/wiki/organo-controllo/relazione-annuale-art-2429.md",
     "templates/wiki/organo-controllo/scadenziario.md",
     "templates/wiki/organo-controllo/checklist-verifica-trimestrale.md",
+    "docs/research/README.md",
     "templates/wiki/contesto-ente.md",
     "templates/wiki/rischi-controlli.md",
     "templates/wiki/anomalie-findings.md",
@@ -352,6 +355,24 @@ function cmdDoctor() {
   add(/\nname:\s*francesco\s*\n/.test(skill), "frontmatter: name");
   add(/\ndescription:\s*".+"/.test(skill), "frontmatter: description");
   add(/\nlicense:\s*MIT\s*\n/.test(skill), "frontmatter: license");
+
+  // Every [fonte: ID] marker must resolve to a record of the shipped register.
+  const registerDir = path.join(ROOT, "docs", "research");
+  const recordIds = new Set();
+  for (const file of walk(registerDir).filter((f) => f.endsWith(".md"))) {
+    for (const m of read(file).matchAll(/^### ((?:SOC|CCII|ISA|OIC|TAX)-\d{3})\b/gm)) recordIds.add(m[1]);
+  }
+  add(recordIds.size > 0, "registro normativo: record presenti in docs/research", String(recordIds.size));
+  const unknown = [];
+  const marked = [...walk(path.join(ROOT, "core")), ...walk(path.join(ROOT, "templates")), path.join(ROOT, "SKILL.md")];
+  for (const file of marked.filter((f) => f.endsWith(".md"))) {
+    for (const m of read(file).matchAll(/\[fonte: ([^\]]+)\]/g)) {
+      for (const id of m[1].match(/\b(?:SOC|CCII|ISA|OIC|TAX)-\d{3}\b/g) || []) {
+        if (!recordIds.has(id)) unknown.push(`${rel(file)}:${id}`);
+      }
+    }
+  }
+  add(unknown.length === 0, "marcatori [fonte: ID] risolti nel registro", unknown.slice(0, 6).join(", "));
 
   const deps = pkg.dependencies || {};
   const devDeps = pkg.devDependencies || {};

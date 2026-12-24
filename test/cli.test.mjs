@@ -140,7 +140,7 @@ test("every legal reference line in the supervisory body module carries a source
   assert.match(text, /\[fonte: /);
   // Paragraph-level check: a block citing an article must contain a marker.
   const blocks = text.split(/\n\s*\n/).filter((b) => /\bart(t)?\. \d/.test(b) && !b.startsWith("```"));
-  const missing = blocks.filter((b) => !/\[fonte: [^\]]+\]/.test(b) && !/^#+ /.test(b.trim()));
+  const missing = blocks.filter((b) => !/\[fonte: [^\]]+\]/.test(b) && !/\| (SOC|CCII)-\d{3}/.test(b) && !/^#+ /.test(b.trim()));
   assert.deepEqual(missing.map((b) => b.slice(0, 80)), []);
 });
 
@@ -158,4 +158,72 @@ test("docs do not advertise the unpublished npm package as a working install", (
   const help = run(["help"]).stdout;
   assert.match(help, /node bin\/francesco\.mjs/);
   assert.match(help, /non ancora pubblicato/);
+});
+
+function mdFiles(dir) {
+  const out = [];
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) out.push(...mdFiles(full));
+    else if (entry.name.endsWith(".md")) out.push(full);
+  }
+  return out;
+}
+
+test("every [fonte: ID] marker resolves to a record in docs/research", () => {
+  const ids = new Set();
+  for (const file of mdFiles(path.join(ROOT, "docs", "research"))) {
+    for (const m of fs.readFileSync(file, "utf8").matchAll(/^### ((?:SOC|CCII|ISA|OIC|TAX)-\d{3})\b/gm)) ids.add(m[1]);
+  }
+  assert.ok(ids.size >= 60, "register records found: " + ids.size);
+  const unknown = [];
+  let resolved = 0;
+  const files = [...mdFiles(path.join(ROOT, "core")), ...mdFiles(path.join(ROOT, "templates")), path.join(ROOT, "SKILL.md")];
+  for (const file of files) {
+    for (const m of fs.readFileSync(file, "utf8").matchAll(/\[fonte: ([^\]]+)\]/g)) {
+      const found = m[1].match(/\b(?:SOC|CCII|ISA|OIC|TAX)-\d{3}\b/g) || [];
+      if (found.length === 0) assert.match(m[1], /^(da verificare|<ID>|<ID or da verificare>|SOC-012\]|.*da verificare.*)$/, path.basename(file) + ": " + m[0]);
+      for (const id of found) (ids.has(id) ? resolved++ : unknown.push(path.basename(file) + ":" + id));
+    }
+  }
+  assert.deepEqual(unknown, []);
+  assert.ok(resolved > 50, "resolved markers: " + resolved);
+});
+
+test("old article numbers never appear as the law in force", () => {
+  const files = [
+    ...mdFiles(path.join(ROOT, "templates")),
+    path.join(ROOT, "SKILL.md"),
+    path.join(ROOT, "README.md"),
+    path.join(ROOT, "README.it.md"),
+    path.join(ROOT, "DIRECTION.md"),
+  ];
+  const offenders = [];
+  for (const file of files) {
+    for (const line of fs.readFileSync(file, "utf8").split("\n")) {
+      if (!/art\. 240[3489](?![-\d])/.test(line)) continue;
+      if (/già art|fino al 28-04-2026|prima del D\.Lgs\. 47\/2026|vecchi articoli|non è più/.test(line)) continue;
+      offenders.push(path.basename(file) + ": " + line.trim().slice(0, 90));
+    }
+  }
+  assert.deepEqual(offenders, []);
+  const module11 = fs.readFileSync(path.join(ROOT, "core", "11-organo-di-controllo.md"), "utf8");
+  assert.match(module11, /Fino al 28-04-2026 \| Dal 29-04-2026/);
+  assert.match(module11, /art\. 2396-octies/);
+  assert.match(module11, /art\. 2396-quinquies/);
+  assert.match(module11, /SOC-034 — da verificare/);
+  assert.match(module11, /CCII-018 — da verificare/);
+});
+
+test("cloud bundles carry the register index and quick citations, not the full records", () => {
+  for (const name of ["CLOUD-BUNDLE.md", "CLOUD-BUNDLE.compact.md"]) {
+    const text = fs.readFileSync(path.join(ROOT, "bundle", name), "utf8");
+    assert.match(text, /FILE: docs\/research\/README\.md/);
+    assert.match(text, /Citazioni rapide/);
+    assert.doesNotMatch(text, /FILE: docs\/research\/01-/);
+  }
+  const dir = tempDir();
+  assert.equal(run(["install", "--target", dir]).status, 0);
+  assert.ok(fs.existsSync(path.join(dir, "docs", "research", "01-diritto-societario-organo-di-controllo.md")));
+  assert.ok(fs.existsSync(path.join(dir, "docs", "research", "04-codice-della-crisi.md")));
 });

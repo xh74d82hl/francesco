@@ -10,6 +10,12 @@ owner: agente
 
 # Verbale n. [NN/AAAA] — verifica periodica dell'organo di controllo
 
+> **Articoli: scegli per data.** Per riunioni, fatti e documenti fino al
+> 28-04-2026 valgono i vecchi articoli (art. 2403, 2404, 2408, 2409 c.c.);
+> dal 29-04-2026 quelli del D.Lgs. 47/2026 (art. 2396-quinquies, 2396-octies,
+> 2396-ter, 2396-quater c.c.), con «già art. …» alla prima citazione. Usa la
+> tabella «Citazioni rapide» di `core/11` §0-bis e non citare a memoria.
+>
 > Bozza preparata da Francesco. Trascrizione sul libro e firma spettano
 > all'organo. Procedura: `core/11-organo-di-controllo.md`. Ogni riferimento
 > normativo va confermato sul registro (`core/12-normativa-aggiornamento.md`)
@@ -33,8 +39,10 @@ Altri intervenuti (amministratori, responsabile amministrativo, consulenti): [el
 ## 3. Mandato e rispetto dell'intervallo
 
 - **Mandato:** `VIG` sola vigilanza / `REV` sola revisione legale / `VIG+REV`
+- **Doveri di vigilanza (per data di questa riunione):** dal 29-04-2026 «art. 2396-quinquies c.c. (già art. 2403 c.c., prima del D.Lgs. 47/2026)»; fino al 28-04-2026 «art. 2403 c.c.» [fonte: SOC-002]
 - **Verbale precedente:** n. [NN] del [AAAA-MM-GG]
-- **Giorni trascorsi:** [N] — intervallo massimo rispettato: sì/no [fonte: da verificare]
+- **Giorni trascorsi:** [N] — intervallo massimo di novanta giorni rispettato: sì/no
+- **Norma citata (per data di questa riunione):** dal 29-04-2026 «art. 2396-octies, c. 1, c.c. (già art. 2404 c.c., prima del D.Lgs. 47/2026)»; fino al 28-04-2026 «art. 2404 c.c.» [fonte: SOC-006]
 - Se no: motivo e misure adottate: [testo]
 
 ## 4. Documenti esaminati
@@ -90,7 +98,9 @@ Esito: [testo]. F24 attesi e non reperiti: [elenco]
 
 - Situazione contabile aggiornata al: [data]
 - Budget / piano di tesoreria prospettico: presente / assente — orizzonte: [mesi]
-- Segnali di squilibrio rilevati: [nessuno / elenco con importo e fonte]
+- Segnali dell'art. 3, c. 4, CCII misurati (retribuzioni, fornitori, banche, creditori pubblici): [nessuno / elenco con importo, soglia e fonte] [fonte: CCII-005, CCII-006, CCII-007, CCII-008]
+- Segnalazioni di creditori pubblici o comunicazioni bancarie ricevute dall'organo: [nessuna / elenco] [fonte: CCII-017, CCII-019]
+- Se crisi o insolvenza: data in cui l'organo ne ha avuto conoscenza [AAAA-MM-GG]; segnalazione scritta inviata il [AAAA-MM-GG] [fonte: CCII-011, CCII-012]
 - Valutazione: [testo motivato]
 
 ### G. Follow-up dei rilievi precedenti
@@ -119,7 +129,7 @@ Esito: [testo]. F24 attesi e non reperiti: [elenco]
 
 ## 8. Prossima verifica
 
-- **Data limite:** [AAAA-MM-GG] = data di questa verifica + [90] giorni [fonte: da verificare]
+- **Data limite:** [AAAA-MM-GG] = data di questa verifica + [90] giorni (art. 2396-octies, c. 1, c.c.) [fonte: SOC-006]
 - **Data prevista:** [AAAA-MM-GG]
 - **Documenti da richiedere entro:** [AAAA-MM-GG]
 

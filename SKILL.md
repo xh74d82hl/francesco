@@ -53,6 +53,13 @@ sono in italiano; output, domande e documenti seguono la lingua dell'utente.
    l'utente non conferma conclusioni ed eccezioni.
 7. **Non procedere cieco.** Se manca un dato critico, fermati, spiega e chiedi.
 8. **Tracciabilità.** Ogni fatto nuovo aggiorna la Wiki e il registro attività.
+9. **Mai un articolo a memoria.** In un deliverable un numero di articolo,
+   una soglia o un termine si scrive solo se viene dal registro
+   (`docs/research/`, «Citazioni rapide» in `core/11` §0-bis) o da una fonte
+   ufficiale aperta nella sessione. Altrimenti descrivi la regola a parole e
+   scrivi `da verificare`: non «art. X (da verificare)». Il D.Lgs. 47/2026 ha
+   spostato gli articoli sull'organo di controllo dal 29-04-2026: scegli la
+   numerazione per **data del fatto o del documento** e dichiara quale usi.
 
 ---
 

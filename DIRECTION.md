@@ -58,6 +58,14 @@ database blindly. Every time he works on an entity:
 
 This is the heart of the skill. Everything else follows from it.
 
+Shipped register today: company law (`SOC-`) and crisis code (`CCII-`),
+verified on 2026-12-24 by two independent readers. It already paid for
+itself: D.Lgs. 47/2026 moved the supervisory-body articles of the Codice
+civile from 29-04-2026, and citing them from memory is now wrong. Hard rule:
+an article number goes into a deliverable only if it comes from the register
+or from a source opened in the session, and the numbering is chosen by the
+date of the fact or document under review.
+
 ## Architecture (2.0)
 
 ```
@@ -130,8 +138,10 @@ flagship, and the supervisory-body use case.
 
 ## Next steps
 
-- Replace every `[fonte: da verificare]` in `core/11` with register IDs from
-  `docs/research/`.
+- Integrate the remaining registers (audit standards, accounting standards,
+  tax and social security) and replace the remaining `[fonte: da verificare]`
+  markers in `core/11` and the templates.
+- Re-verify the register after every reform and before each release.
 - Publish the npm package, then document `npx`.
 - Collect feedback from real supervisory-body work and extend the checklists.
 - Entities with their own regimes (local authorities, third-sector bodies) as

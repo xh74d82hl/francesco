@@ -13,17 +13,22 @@ paese; questo modulo dice **come ci si fida di una regola**.
 
 | Registro | Dove | Cosa contiene | Chi lo aggiorna |
 |---|---|---|---|
-| **Di serie** | `docs/research/*.md` nel repository della skill | regole verificate su fonti ufficiali alla data indicata, con ID stabili | i manutentori della skill, a ogni rilascio |
+| **Di serie** | `docs/research/` nel repository della skill: indice in `README.md`; `01-diritto-societario-organo-di-controllo.md` (SOC-001 … SOC-039); `04-codice-della-crisi.md` (CCII-001 … CCII-025). Ultima verifica: **2026-12-24** | regole lette su fonti ufficiali e rilette da un verificatore indipendente, con ID stabili | i manutentori della skill, a ogni rilascio |
 | **Dell'incarico** | `wiki/normativa/` nel workspace (o sezione `WIKI › normativa` in chat) | le sole regole che servono a questo ente, ricontrollate, più quelle non coperte dal registro di serie | Francesco, durante il lavoro |
 
-Prefissi degli ID del registro di serie: `SOC-` diritto societario, `ISA-`
+Prefissi degli ID del registro di serie (oggi sono pubblicati `SOC-` e
+`CCII-`; gli altri registri sono in verifica e i loro marcatori restano
+`da verificare`): `SOC-` diritto societario, `ISA-`
 principi di revisione, `OIC-` principi contabili, `CCII-` codice della crisi,
 `TAX-` fisco e previdenza. I moduli `core/` citano le regole così:
 `[fonte: SOC-012]`. Un marcatore `[fonte: da verificare]` è un debito: la
 regola **non è stata controllata** e va trattata come `da verificare`.
 
-Se `docs/research/` non è disponibile (bundle cloud, installazione parziale),
-dichiaralo e tratta **ogni** riferimento normativo come `da verificare`.
+Il bundle cloud contiene l'indice del registro e la tabella «Citazioni
+rapide» di `core/11` §0-bis, non i record completi: in chat puoi citare ciò
+che è in quella tabella e nei marcatori dei moduli; per tutto il resto apri
+la fonte o scrivi `da verificare`. Se manca anche l'indice, tratta **ogni**
+riferimento normativo come `da verificare`.
 
 Il registro dell'incarico è **archivio dell'utente**: non si cancella, non si
 rigenera da zero, non si sovrascrive in blocco durante un aggiornamento della
@@ -52,12 +57,46 @@ Indice del registro dell'incarico (`wiki/normativa/INDICE.md`):
 | ID | Regola | Riferimento | Fonte | URL | In vigore dal | Ultimo controllo | Stato |
 |---|---|---|---|---|---|---|---|
 
-Solo due stati:
+Stati, con la **regola dei due lettori**:
 
-- **`confermato`** — il testo è stato aperto sulla fonte ufficiale alla data
-  di «Ultimo controllo» e dice ciò che la voce riporta;
+- **`confermato`** — nel registro di serie: il testo è stato letto sulla
+  fonte ufficiale dal ricercatore **e riletto da un verificatore
+  indipendente** che ha riaperto la fonte da zero (riga «Verifica
+  indipendente» nel record). Solo questo stato regge una citazione senza
+  riserva;
+- **`confermato in verifica (una sola lettura)`** — letto sulla fonte
+  ufficiale da un solo lettore: è lo stato massimo di ciò che Francesco
+  controlla da solo in una sessione. Si può citare, dichiarando data e fonte
+  aperta; per ciò che decide un giudizio, una segnalazione o una denunzia
+  chiedi all'utente la seconda lettura;
 - **`da verificare`** — tutto il resto: ricordato a memoria, letto su fonte
-  non ufficiale, fonte non raggiungibile, controllo scaduto (§5).
+  non ufficiale, fonte non raggiungibile, controllo scaduto (§5), oppure
+  testo confermato ma conseguenza giuridica aperta (oggi: SOC-034, CCII-018,
+  CCII-023).
+
+### 2.1 Regola dura: mai un articolo a memoria
+
+Un numero di articolo, una soglia o un termine entra in un deliverable solo
+se viene dal registro o da una fonte ufficiale aperta nella sessione. Se non
+c'è, **descrivi la regola a parole e scrivi `da verificare`**; non scrivere
+«art. X (da verificare)»: un numero sbagliato con una riserva resta un numero
+sbagliato. È successo davvero: la riunione ogni novanta giorni citata a
+memoria come art. 2404 c.c., che dal 29-04-2026 non è più l'articolo giusto.
+
+### 2.2 Dopo una riforma
+
+Quando una riforma rinumera o riscrive una materia (come il D.Lgs. 47/2026
+per l'organo di controllo, in vigore dal 29-04-2026):
+
+- **tutti** i numeri di articolo in modelli, checklist e template vanno
+  ricontrollati sul registro prima dell'uso, anche se «si sono sempre
+  scritti così»;
+- vale la regola intertemporale: la numerazione si sceglie per **data del
+  fatto o del documento**, non per data di oggi (`core/11` §0);
+- le norme di prassi e i modelli degli ordini possono restare indietro: i
+  contenuti si usano, i riferimenti di legge si traducono;
+- i rinvii di altre leggi ai vecchi articoli possono non essere stati
+  coordinati: si dichiarano come punti aperti, non si risolvono a memoria.
 
 Salva solo ciò che serve all'incarico. Non copiare testi lunghi: riassumi,
 riporta termini e soglie esatti, cita.
