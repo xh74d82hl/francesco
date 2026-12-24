@@ -58,13 +58,13 @@ owner: agente
 
 ### B. Versamenti fiscali e previdenziali
 
-Vale per tutti i termini fiscali di questa sezione, versamenti e comunicazioni: se cadono di sabato o in un giorno festivo slittano al primo giorno lavorativo successivo; dal 1° al 20 agosto, al 20 agosto [fonte: TAX-004, TAX-005]. Applica il rinvio prima di scrivere «tardivo».
+Vale per tutti i versamenti con F24, contributi compresi [fonte: TAX-001, TAX-002], e per gli adempimenti fiscali di questa sezione: se cadono di sabato o in un giorno festivo slittano al primo giorno lavorativo successivo; dal 1° al 20 agosto, al 20 agosto [fonte: TAX-004, TAX-005]. Applica il rinvio prima di scrivere «tardivo».
 
 - [ ] Ritenute lavoro dipendente: dovuto = versato, nei termini (giorno 16 del mese successivo) [fonte: TAX-001, TAX-003] — esito:
-- [ ] Ritenute lavoro autonomo: dovuto = versato, nei termini; ritenuta d'acconto del 20% ai residenti (aliquota nelle note di aggiornamento, non nel corpo dell'articolo) [fonte: TAX-003, TAX-026], salvo esoneri: per esempio i fornitori in regime forfetario [fonte: TAX-029], che rilasciano un'apposita dichiarazione [fonte: TAX-029 — una sola lettura] — esito:
+- [ ] Ritenute lavoro autonomo: dovuto = versato, nei termini; ritenuta d'acconto del 20% ai residenti (aliquota nelle note di aggiornamento, non nel corpo dell'articolo) [fonte: TAX-003, TAX-026], salvo esoneri: per esempio i fornitori in regime forfetario, che rilasciano un'apposita dichiarazione [fonte: TAX-029] — esito:
 - [ ] Contributi previdenziali e assistenziali: dovuto = versato, nei termini [fonte: TAX-002]; INAIL: autoliquidazione entro il 16 febbraio; se rateizzata anche 16 maggio, 20 agosto, 16 novembre [fonte: TAX-005, TAX-006] — esito:
 - [ ] IVA periodica e acconto IVA (mensile: giorno 16; trimestrale: 16 maggio, 20 agosto, 16 novembre, 16 marzo, oppure per il quarto trimestre i termini del saldo delle imposte da dichiarazione con maggiorazione; importi fino a 100 euro: con il periodo successivo; acconto: 27 dicembre, nel 2026 domenica, quindi lunedì 28) [fonte: TAX-004, TAX-007, TAX-008, TAX-010] — esito:
-- [ ] Saldo e acconti di IRES e IRAP: termini propri, non il giorno 16. Saldo entro l'ultimo giorno del sesto mese dopo la chiusura (esercizio solare: 30 giugno), seconda rata di acconto a novembre [fonte: TAX-028]; prima rata con il saldo; bilancio che per legge si approva oltre quattro mesi, trenta giorni in più con lo 0,40% ed esercizio non solare: vedi `core/11`, B.1 [fonte: TAX-028 — una sola lettura] — esito:
+- [ ] Saldo e acconti di IRES e IRAP: termini propri, non il giorno 16. Saldo entro l'ultimo giorno del sesto mese dopo la chiusura (esercizio solare: 30 giugno), seconda rata di acconto a novembre [fonte: TAX-028]; prima rata con il saldo; bilancio che per legge si approva oltre quattro mesi, trenta giorni in più con lo 0,40% ed esercizio non solare: vedi `core/11`, B.1 [fonte: TAX-028]; nel 2026 il termine del 30 giugno è prorogato al 20 luglio per i soggetti ISA e forfetari entro i limiti di ricavi [fonte: TAX-028 — una sola lettura] — esito:
 - [ ] Compensazioni: credito esistente e utilizzabile — esito:
 - [ ] Rateazioni e ravvedimenti in corso regolari — esito:
 - [ ] Nessun F24 atteso mancante (altrimenti: verifica non conclusa) — esito:

@@ -61,7 +61,7 @@ versione vigente e l'applicabilità all'ente.
 - Sostenibilità: calendario italiano e soglie transitorie
   [fonte: ISA-011, ISA-012]; direttiva (UE) 2025/794 [fonte: ISA-013];
   direttiva Omnibus (UE) 2026/470, da recepire entro il 19 marzo 2027
-  [fonte: ISA-014 — una sola lettura].
+  [fonte: ISA-014].
 
 ### 2.2 Altre giurisdizioni: che cosa è verificato nel registro (2026-12-24)
 
