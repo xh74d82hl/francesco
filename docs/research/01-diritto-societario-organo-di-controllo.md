@@ -357,7 +357,7 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Consultato: 2026-12-24
 - Estratto: "1) totale dell'attivo dello stato patrimoniale: 2 milioni di euro; 2) ricavi delle vendite e delle prestazioni: 2 milioni di euro; 3) dipendenti occupati in media durante l'esercizio: 10 unità"
 - Stato: confermato
-- Note: L'URL apre la versione 8 e richiede i cookie di sessione (vedi "Come riverificare"). Le date coincidono con l'art. 379 del D.Lgs. 14/2019 (16-3-2019) e con la conversione del D.L. 32/2019 nella L. 55/2019 (18-6-2019), ma i due atti non sono stati aperti: l'attribuzione resta non verificata, come il termine per la prima nomina e le sue proroghe.
+- Note: L'URL apre la versione 8 e richiede i cookie di sessione (vedi "Come riverificare"). L'art. 379 del D.Lgs. 14/2019 (aperto: `…:decreto.legislativo:2019-01-14;14~art379`) ha introdotto le soglie 2 milioni / 2 milioni / 10 e l'ultimo comma sul rinvio all'art. 2409; il suo comma 3, nel testo vigente, fissa la prima nomina per le società già costituite "entro la data di approvazione dei bilanci relativi all'esercizio 2022". L'atto che ha portato le soglie a 4 / 4 / 20 dal 18-6-2019 (indicato come L. 55/2019) non è stato aperto.
 
 ### SOC-034 — Rinvio dell'art. 2477 a un articolo abrogato
 - Affermazione: L'ultimo comma dell'art. 2477 dice ancora che "si applicano le disposizioni dell'articolo 2409 anche se la società è priva di organo di controllo", ma l'art. 2409 è abrogato dal 29-4-2026 e la denunzia al tribunale è nell'art. 2396-quater.
@@ -431,7 +431,7 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 | SOC-016 | Tetto per sindaco / evento / esercizio; valori di confine; compenso non pagato | Lavori preparatori L. 35/2025; documenti CNDCEC; giurisprudenza |
 | SOC-019 | Applicazione della L. 35/2025 ai fatti anteriori al 12/04/2025 | Giurisprudenza di legittimità e di merito 2025-2026 |
 | SOC-020 | Estensione del tetto dell'art. 2407 al sindaco unico che svolge anche la revisione | Dottrina, documenti CNDCEC, giurisprudenza |
-| SOC-033 | Atti che hanno modificato le soglie; termine per la prima nomina e proroghe | Art. 379 D.Lgs. 14/2019; L. 55/2019 |
+| SOC-033 | Atto che ha fissato le soglie 4 / 4 / 20 dal 18-6-2019 | L. 14 giugno 2019, n. 55 (conversione D.L. 32/2019) |
 | SOC-034 | Rinvio dell'art. 2477 all'art. 2409 abrogato: conseguenze | Relazione illustrativa del D.Lgs. 47/2026; eventuali correttivi successivi |
 | SOC-037 | Eventuale versione 2026 delle Norme CNDCEC | Pagina CNDCEC; comunicati e informative 2026 |
 | — | Regole CNDCEC per il sindaco-revisore e per il sindaco unico (Linee guida 2015 in archivio) | Pagina CNDCEC "Revisione legale dei conti" |

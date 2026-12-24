@@ -26,14 +26,14 @@
 - Note: Il dovere è dell'organo amministrativo; l'organo di controllo vigila (CCII-024).
 
 ### CCII-002 — Origine del secondo comma dell'art. 2086
-- Affermazione: Il secondo comma dell'art. 2086 sarebbe stato introdotto dall'art. 375 del D.Lgs. 14/2019, entrato in vigore in via anticipata il 16 marzo 2019.
-- Fonte: D.Lgs. 12 gennaio 2019, n. 14, artt. 375 e 389 (non aperti).
+- Affermazione: La rubrica "Gestione dell'impresa" e il secondo comma dell'art. 2086 c.c. sono stati introdotti dall'art. 375 del D.Lgs. 14/2019. In base all'art. 389, comma 2, l'art. 375 (come gli artt. 377, 378 e 379) è entrato in vigore il trentesimo giorno dalla pubblicazione in Gazzetta Ufficiale, cioè prima del resto del codice.
+- Fonte: D.Lgs. 12 gennaio 2019, n. 14, art. 375 e art. 389, comma 2.
 - URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-14;14~art375
-- In vigore dal / versione: 16-3-2019 è la data della versione vigente dell'art. 2086 mostrata da Normattiva.
-- Consultato: 2026-12-24 (solo art. 2086 c.c.)
-- Estratto: — (artt. 375 e 389 non letti)
-- Stato: da verificare (atto modificativo non aperto; confermata solo la data di decorrenza della versione vigente)
-- Note: —
+- In vigore dal / versione: 16-3-2019 è la decorrenza della versione vigente dell'art. 2086 su Normattiva (GU del 14-02-2019 più trenta giorni).
+- Consultato: 2026-12-24
+- Estratto: "Gli articoli 27, comma 1, 350, 356, 357, 359, 363, 364, 366, 375, 377, 378, 379, 385, 386, 387 e 388 entrano in vigore il trentesimo giorno successivo alla pubblicazione nella Gazzetta Ufficiale del presente decreto."
+- Stato: confermato
+- Note: L'estratto è dell'art. 389, comma 2 (URL `~art389`). La data della GU è ricavata dal parametro di pubblicazione di Normattiva (2019-02-14), non dalla Gazzetta aperta direttamente.
 
 ### CCII-003 — Misure dell'imprenditore individuale e assetti dell'imprenditore collettivo
 - Affermazione: L'imprenditore individuale deve adottare misure idonee a rilevare tempestivamente la crisi e assumere senza indugio le iniziative necessarie. L'imprenditore collettivo deve istituire un assetto adeguato ai sensi dell'art. 2086 c.c. per la tempestiva rilevazione della crisi e l'assunzione di idonee iniziative.
@@ -264,14 +264,14 @@
 - Note: Vedi file 01, SOC-001 … SOC-003. Le Norme CNDCEC (sezione 11 e norme 3.5-3.7, versione dicembre 2024) citano ancora l'art. 2403.
 
 ### CCII-025 — Date del CCII e dei correttivi
-- Affermazione: Normattiva indica per il D.Lgs. 14/2019 "Entrata in vigore del provvedimento: 15/08/2020"; gli artt. 2, 3, 12, 13, 17, 25-octies e 25-decies sono nella versione in vigore dal 28-9-2024, l'art. 25-novies in quella dal 20-8-2022. L'entrata in vigore effettiva del codice sarebbe stata differita al 15 luglio 2022 e la versione del 28-9-2024 deriverebbe dal D.Lgs. 13 settembre 2024, n. 136.
-- Fonte: Normattiva, D.Lgs. 14/2019 (intestazione e singoli articoli); D.Lgs. 83/2022 e D.Lgs. 136/2024 (non aperti).
-- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-14;14~art3
-- In vigore dal / versione: vedi affermazione.
+- Affermazione: Il CCII è in vigore dal 15 luglio 2022 (art. 389, comma 1), salvo le norme anticipate al 16 marzo 2019 (CCII-002). D.Lgs. 17 giugno 2022, n. 83: GU n. 152 del 01-07-2022, in vigore dal 15/07/2022. D.Lgs. 13 settembre 2024, n. 136 (correttivo): GU n. 227 del 27-09-2024, in vigore dal 28/09/2024. Gli artt. 2, 3, 12, 13, 17, 25-octies e 25-decies sono nella versione dal 28-9-2024; l'art. 25-novies in quella dal 20-8-2022.
+- Fonte: D.Lgs. 14/2019, art. 389; intestazioni Normattiva del D.Lgs. 83/2022 e del D.Lgs. 136/2024.
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-14;14~art389
+- In vigore dal / versione: vedi affermazione. Altri URL: `…:decreto.legislativo:2022-06-17;83` e `…:decreto.legislativo:2024-09-13;136`.
 - Consultato: 2026-12-24
-- Estratto: "Entrata in vigore del provvedimento: 15/08/2020"
-- Stato: da verificare (confermate solo le date mostrate da Normattiva; differimento al 15 luglio 2022 e estremi dei correttivi non letti. Nota: una fonte indica il D.Lgs. 136/2024 con data 10 settembre, un'altra 13 settembre)
-- Note: Non sono state cercate modifiche al CCII successive al 28-9-2024 diverse da quelle visibili negli articoli letti: gli articoli non letti potrebbero avere versioni più recenti.
+- Estratto: "Il presente decreto entra in vigore il 15 luglio 2022, salvo quanto previsto al comma 2."
+- Stato: confermato
+- Note: L'intestazione Normattiva del D.Lgs. 14/2019 riporta ancora "Entrata in vigore del provvedimento: 15/08/2020": fa fede l'art. 389. Il D.Lgs. 136/2024 è datato 13 settembre (la Prefazione delle Norme CNDCEC scrive "10 settembre"). Dei due decreti modificativi sono state lette solo le intestazioni: quale articolo abbia modificato quale disposizione non è verificato. Non sono state cercate modifiche al CCII successive al 28-9-2024 negli articoli non letti.
 
 ---
 
@@ -279,13 +279,12 @@
 
 | Rif. | Punto aperto | Che cosa aprire |
 |---|---|---|
-| CCII-002 | Origine e decorrenza del secondo comma dell'art. 2086 | Artt. 375 e 389 D.Lgs. 14/2019 |
 | CCII-008, 011, 019 | Attribuzione delle modifiche al D.Lgs. 136/2024 | D.Lgs. 136/2024 su Normattiva / GU |
 | CCII-015 | Atto che ha fissato le soglie IVA 5.000 / 10 per cento / 20.000 | "aggiornamenti all'articolo" di art. 25-novies su Normattiva |
 | CCII-018 | Rinvio all'art. 2403 c.c. dopo il D.Lgs. 47/2026: conseguenze | Relazione illustrativa del D.Lgs. 47/2026; eventuali correttivi successivi |
 | CCII-021 | Decreto dirigenziale vigente (test pratico, lista di controllo, protocollo) | Ministero della giustizia; piattaforma composizionenegoziata.camcom.it |
 | CCII-022 | Elenco completo dei documenti dell'art. 17, comma 3 | Art. 17 CCII |
 | CCII-023 | Storia degli indici di allerta e dell'OCRI | Versione originaria artt. 12-15 CCII; D.Lgs. 83/2022 |
-| CCII-025 | Entrata in vigore effettiva del CCII; estremi dei correttivi; modifiche successive al 2024 | Art. 389 CCII; D.Lgs. 83/2022; D.Lgs. 136/2024 |
+| CCII-025 | Modifiche al CCII successive al 28-9-2024 negli articoli non letti; quale articolo dei correttivi ha modificato cosa | "aggiornamenti all'atto" del D.Lgs. 14/2019 su Normattiva |
 | — | Misure premiali, misure protettive, conclusione delle trattative (artt. 18-25-sexies) | CCII su Normattiva |
 | — | Art. 25-novies: eventuale estensione delle segnalazioni al revisore legale | Testo vigente letto: nomina solo l'organo di controllo |
