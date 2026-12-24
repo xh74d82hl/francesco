@@ -471,6 +471,175 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Verifica indipendente (2026-12-24): confermata — PDF riscaricato: criterio "Pianificazione e organizzazione dell'attività" (Norma 2.1), principi delle Norme 2.4, 7.1 e 11.3 letti e corrispondenti
 - Note: Nel PDF le parole spezzate a fine riga hanno il trattino ("succes-sivamente"): l'estratto le ricompone. Letti solo i "Principi" e l'inizio dei criteri applicativi delle norme citate, non i commenti.
 
+## H. Perdite, riduzione del capitale e scioglimento
+
+Sezione aggiunta il 24-12-2026 da un secondo ricercatore. Ogni articolo è stato
+aperto su Normattiva con il suffisso `!vig=2026-12-24` (testo vigente a quella
+data) e letto per intero; nessun secondo lettore. Le doppie parentesi `(( ))`
+sono omesse negli estratti. Confronto con il testo vigente al 15-01-2026: la
+riforma del D.Lgs. 47/2026 non ha toccato l'art. 2446 (in vigore dal 1-1-2004);
+le versioni vigenti degli artt. 2447, 2482-bis e 2482-ter sono anteriori al 2011.
+
+### SOC-044 — Art. 2446, primo comma: s.p.a., perdita di oltre un terzo del capitale
+- Affermazione: quando risulta che il capitale è diminuito di oltre un terzo in conseguenza di perdite, gli amministratori (o il consiglio di gestione) devono convocare senza indugio l'assemblea per gli opportuni provvedimenti; se restano inerti deve farlo il collegio sindacale (o il consiglio di sorveglianza). All'assemblea va sottoposta una relazione sulla situazione patrimoniale della società, con le osservazioni del collegio sindacale o del comitato per il controllo sulla gestione. Relazione e osservazioni restano depositate in copia nella sede negli otto giorni che precedono l'assemblea. In assemblea gli amministratori danno conto dei fatti di rilievo avvenuti dopo la redazione della relazione.
+- Fonte: codice civile, art. 2446, primo comma
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2446!vig=2026-12-24
+- In vigore dal / versione: 1-1-2004 (versione 2, vigente al 24-12-2026; non modificata dal D.Lgs. 47/2026)
+- Consultato: 2026-12-24
+- Estratto: "Quando risulta che il capitale è diminuito di oltre un terzo in conseguenza di perdite, gli amministratori o il consiglio di gestione, e nel caso di loro inerzia il collegio sindacale ovvero il consiglio di sorveglianza, devono senza indugio convocare l'assemblea per gli opportuni provvedimenti. All'assemblea deve essere sottoposta una relazione sulla situazione patrimoniale della società, con le osservazioni del collegio sindacale o del comitato per il controllo sulla gestione."
+- Stato: confermato in verifica (una sola lettura, 2026-12-24)
+- Note: il testo non traduce «senza indugio» in un numero di giorni e non dice come si misura il terzo (se si tiene conto delle riserve): per la misura vedi SOC-055. La legge non fissa un termine per consegnare la relazione all'organo di controllo: fissa solo il deposito negli otto giorni. Per le perdite 2020-2022 questo comma **resta applicabile** (SOC-052).
+
+### SOC-045 — Art. 2446, secondo e terzo comma: l'esercizio successivo e il tribunale
+- Affermazione: se entro l'esercizio successivo la perdita non risulta diminuita a meno di un terzo, l'assemblea ordinaria (o il consiglio di sorveglianza) che approva il bilancio di quell'esercizio deve ridurre il capitale in proporzione delle perdite accertate. Se non lo fa, gli amministratori **e i sindaci** (o il consiglio di sorveglianza) devono chiedere al tribunale la riduzione del capitale in ragione delle perdite risultanti dal bilancio; il tribunale provvede, sentito il pubblico ministero, con decreto soggetto a reclamo, da iscrivere nel registro delle imprese a cura degli amministratori. Solo per le azioni senza valore nominale lo statuto (o una delibera con le maggioranze dell'assemblea straordinaria) può affidare questa riduzione al consiglio di amministrazione.
+- Fonte: codice civile, art. 2446, secondo e terzo comma
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2446!vig=2026-12-24
+- In vigore dal / versione: 1-1-2004 (vigente al 24-12-2026)
+- Consultato: 2026-12-24
+- Estratto: "Se entro l'esercizio successivo la perdita non risulta diminuita a meno di un terzo, l'assemblea ordinaria o il consiglio di sorveglianza che approva il bilancio di tale esercizio deve ridurre il capitale in proporzione delle perdite accertate. In mancanza gli amministratori e i sindaci o il consiglio di sorveglianza devono chiedere al tribunale che venga disposta la riduzione del capitale in ragione delle perdite risultanti dal bilancio."
+- Stato: confermato in verifica (una sola lettura, 2026-12-24)
+- Note: il ricorso al tribunale è un dovere anche dei sindaci («devono»), non una facoltà. Il testo non fissa il termine del ricorso. Per le perdite 2020, 2021 e 2022 il termine è il quinto esercizio successivo (SOC-052, SOC-053).
+
+### SOC-046 — Art. 2447: s.p.a., capitale sotto il minimo legale
+- Affermazione: se, per la perdita di oltre un terzo del capitale, questo scende sotto il minimo dell'art. 2327, gli amministratori (o il consiglio di gestione) devono convocare senza indugio l'assemblea per deliberare la riduzione del capitale e il contemporaneo aumento a una cifra non inferiore al minimo, oppure la trasformazione della società.
+- Fonte: codice civile, art. 2447
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2447!vig=2026-12-24
+- In vigore dal / versione: 1-1-2004 (versione 2, vigente al 24-12-2026)
+- Consultato: 2026-12-24
+- Estratto: "Se, per la perdita di oltre un terzo del capitale, questo si riduce al disotto del minimo stabilito dall'articolo 2327, gli amministratori o il consiglio di gestione e, in caso di loro inerzia, il consiglio di sorveglianza devono senza indugio convocare l'assemblea per deliberare la riduzione del capitale ed il contemporaneo aumento del medesimo ad una cifra non inferiore al detto minimo, o la trasformazione della società."
+- Stato: confermato in verifica (una sola lettura, 2026-12-24)
+- Note: servono **insieme** due condizioni: perdita di oltre un terzo e capitale sotto il minimo. In caso di inerzia l'articolo nomina solo il consiglio di sorveglianza, non il collegio sindacale: per il collegio la base della convocazione è l'art. 2406, primo comma (SOC-010, SOC-057). L'articolo non parla di relazione né di osservazioni; la Norma CNDCEC 10.2 le prevede anche in questo caso (SOC-056). Mancate delibere: SOC-051.
+
+### SOC-047 — Art. 2482-bis, commi 1-3: s.r.l., relazione e osservazioni di sindaco o revisore
+- Affermazione: nella s.r.l., quando risulta che il capitale è diminuito di oltre un terzo in conseguenza di perdite, gli amministratori devono convocare senza indugio l'assemblea dei soci. All'assemblea va sottoposta una relazione degli amministratori sulla situazione patrimoniale, con le osservazioni, nei casi dell'art. 2477, del collegio sindacale **o del soggetto incaricato della revisione legale dei conti**. Se l'atto costitutivo non prevede diversamente, copia di relazione e osservazioni è depositata in sede almeno otto giorni prima dell'assemblea, perché i soci possano prenderne visione. In assemblea gli amministratori danno conto dei fatti di rilievo successivi alla relazione.
+- Fonte: codice civile, art. 2482-bis, commi 1, 2 e 3
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2482bis!vig=2026-12-24
+- In vigore dal / versione: 7-4-2010 (versione 3, vigente al 24-12-2026)
+- Consultato: 2026-12-24
+- Estratto: "All'assemblea deve essere sottoposta una relazione degli amministratori sulla situazione patrimoniale della società, con le osservazioni nei casi previsti dall'articolo 2477 del collegio sindacale o del soggetto incaricato di effettuare la revisione legale dei conti. Se l'atto costitutivo non prevede diversamente, copia della relazione e delle osservazioni deve essere depositata nella sede della società almeno otto giorni prima dell'assemblea, perché i soci possano prenderne visione."
+- Stato: confermato in verifica (una sola lettura, 2026-12-24)
+- Note: differenze dalla s.p.a.: l'atto costitutivo può derogare al deposito degli otto giorni; le osservazioni possono spettare al revisore. Se ci sono sia organo di controllo sia revisore la legge non dice chi le scrive; per la Norma CNDCEC 10.2 le scrive l'organo di controllo se c'è, altrimenti il revisore (SOC-056). L'articolo non dice chi convoca se gli amministratori sono inerti: per l'organo di controllo si passa dal rinvio dell'art. 2477, quarto comma (SOC-032), all'art. 2406 (SOC-010); per il solo revisore il testo letto non dà un potere di convocazione.
+
+### SOC-048 — Art. 2482-bis, commi 4-6: s.r.l., l'esercizio successivo e il tribunale
+- Affermazione: se entro l'esercizio successivo la perdita non risulta diminuita a meno di un terzo, va convocata l'assemblea per approvare il bilancio e ridurre il capitale in proporzione delle perdite accertate. In mancanza, gli amministratori e i sindaci **o il soggetto incaricato della revisione legale** nominati ai sensi dell'art. 2477 devono chiedere al tribunale la riduzione del capitale. Il tribunale provvede, anche su istanza di qualsiasi interessato, con decreto soggetto a reclamo, da iscrivere nel registro delle imprese. Si applica, se compatibile, l'ultimo comma dell'art. 2446.
+- Fonte: codice civile, art. 2482-bis, commi 4, 5 e 6
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2482bis!vig=2026-12-24
+- In vigore dal / versione: 7-4-2010 (vigente al 24-12-2026)
+- Consultato: 2026-12-24
+- Estratto: "In mancanza gli amministratori e i sindaci o il soggetto incaricato di effettuare la revisione legale dei conti nominati ai sensi dell'articolo 2477 devono chiedere al tribunale che venga disposta la riduzione del capitale in ragione delle perdite risultanti dal bilancio. Il tribunale, anche su istanza di qualsiasi interessato, provvede con decreto soggetto a reclamo"
+- Stato: confermato in verifica (una sola lettura, 2026-12-24)
+- Note: vale anche per l'incarico di **sola revisione** in una s.r.l. senza organo di controllo: il revisore nominato ai sensi dell'art. 2477 è tra i soggetti che «devono» ricorrere al tribunale. Per le perdite 2020-2022: SOC-052, SOC-053.
+
+### SOC-049 — Art. 2482-ter: s.r.l., capitale sotto il minimo legale
+- Affermazione: se, per la perdita di oltre un terzo del capitale, questo scende sotto il minimo dell'art. 2463, numero 4), gli amministratori devono convocare senza indugio l'assemblea per deliberare la riduzione del capitale e il contemporaneo aumento a una cifra non inferiore al minimo; resta possibile deliberare la trasformazione della società.
+- Fonte: codice civile, art. 2482-ter
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2482ter!vig=2026-12-24
+- In vigore dal / versione: 1-1-2004 (versione 1, vigente al 24-12-2026)
+- Consultato: 2026-12-24
+- Estratto: "Se, per la perdita di oltre un terzo del capitale, questo si riduce al disotto del minimo stabilito dal numero 4) dell'articolo 2463, gli amministratori devono senza indugio convocare l'assemblea per deliberare la riduzione del capitale ed il contemporaneo aumento del medesimo ad una cifra non inferiore al detto minimo. È fatta salva la possibilità di deliberare la trasformazione della società."
+- Stato: confermato in verifica (una sola lettura, 2026-12-24)
+- Note: l'articolo non nomina né organo di controllo né revisore. Il rinvio è al minimo di diecimila euro del numero 4): come operi per le s.r.l. con capitale inferiore (SOC-050) non risulta dal testo ed è in tabella «Da verificare».
+
+### SOC-050 — Minimi di capitale: 50.000 euro (s.p.a.), 10.000 euro (s.r.l.), s.r.l. da un euro
+- Affermazione: la s.p.a. si costituisce con un capitale non inferiore a cinquantamila euro. Nella s.r.l. l'atto costitutivo indica un capitale non inferiore a diecimila euro, ma l'ammontare può essere inferiore, pari almeno a un euro: in tal caso alla riserva dell'art. 2430 va almeno un quinto degli utili netti, finché riserva e capitale insieme non raggiungono diecimila euro; quella riserva si usa solo per imputazione a capitale e copertura di perdite e va reintegrata se diminuisce. La s.r.l. semplificata ha capitale pari almeno a 1 euro e inferiore a 10.000 euro.
+- Fonte: codice civile, art. 2327; art. 2463, secondo comma, n. 4), quarto e quinto comma; art. 2463-bis, secondo comma, n. 3)
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2463!vig=2026-12-24 ; https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2327!vig=2026-12-24 ; https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2463bis!vig=2026-12-24
+- In vigore dal / versione: art. 2327 dal 21-8-2014; art. 2463 dal 23-3-2016; art. 2463-bis dal 23-8-2013 (tutti vigenti al 24-12-2026)
+- Consultato: 2026-12-24
+- Estratto: "La società per azioni deve costituirsi con un capitale non inferiore a cinquantamila euro." […] "L'ammontare del capitale può essere determinato in misura inferiore a euro diecimila, pari almeno a un euro." […] "deve essere almeno pari a un quinto degli stessi, fino a che la riserva non abbia raggiunto, unitamente al capitale, l'ammontare di diecimila euro"
+- Stato: confermato in verifica (una sola lettura, 2026-12-24)
+- Note: per queste s.r.l. la quota a riserva legale è un quinto degli utili, non un ventesimo (OIC-036). Minimi più alti di leggi speciali non cercati.
+
+### SOC-051 — Art. 2484, n. 4: scioglimento per riduzione del capitale sotto il minimo
+- Affermazione: s.p.a., s.a.p.a. e s.r.l. si sciolgono per la riduzione del capitale al disotto del minimo legale, salvo quanto dispongono gli artt. 2447 e 2482-ter. Gli effetti decorrono dall'iscrizione nel registro delle imprese della dichiarazione con cui gli amministratori accertano la causa. Gli amministratori devono accertarla senza indugio; se omettono gli adempimenti, il tribunale la accerta su istanza di singoli soci o amministratori **ovvero dei sindaci**. Dal verificarsi della causa gli amministratori gestiscono ai soli fini della conservazione dell'integrità e del valore del patrimonio sociale.
+- Fonte: codice civile, art. 2484, primo comma, n. 4), e terzo comma; art. 2485; art. 2486, primo comma
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2484!vig=2026-12-24 ; https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2485!vig=2026-12-24 ; https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2486!vig=2026-12-24
+- In vigore dal / versione: art. 2484 dal 1-9-2021 (la modifica riguarda solo il numero 7-bis, efficace dal 15-7-2022 secondo la nota 316); art. 2485 dal 1-1-2004; art. 2486 dal 16-3-2019
+- Consultato: 2026-12-24
+- Estratto: "4) per la riduzione del capitale al disotto del minimo legale, salvo quanto è disposto dagli articoli 2447 e 2482-ter;" […] "Quando gli amministratori omettono gli adempimenti di cui al precedente comma, il tribunale, su istanza di singoli soci o amministratori ovvero dei sindaci, accerta il verificarsi della causa di scioglimento"
+- Stato: confermato in verifica (una sola lettura, 2026-12-24)
+- Note: la perdita di oltre un terzo che lascia il capitale sopra il minimo **non** è causa di scioglimento secondo il n. 4). L'art. 2485 nomina i sindaci, non il revisore. Norma speciale per le perdite 2020-2022: SOC-052. Cooperative (art. 2545-duodecies): non aperto.
+
+### SOC-052 — Art. 6 D.L. 23/2020: che cosa è sospeso e che cosa resta dovuto
+- Affermazione: per le perdite coperte dalla norma (SOC-053) non si applicano gli artt. 2446, secondo e terzo comma, 2447, 2482-bis, quarto, quinto e sesto comma, e 2482-ter c.c. e non opera la causa di scioglimento per riduzione o perdita del capitale. Il termine per riportare la perdita a meno di un terzo è posticipato al quinto esercizio successivo; l'assemblea che approva il bilancio di quell'esercizio deve ridurre il capitale. Se il capitale è sotto il minimo, l'assemblea, convocata senza indugio, può deliberare di rinviare le decisioni alla chiusura dello stesso esercizio. **Restano applicabili** il primo comma dell'art. 2446 e i commi 1-3 dell'art. 2482-bis, che la norma non cita: convocazione senza indugio, relazione, osservazioni dell'organo di controllo (o del revisore nella s.r.l.), deposito.
+- Fonte: D.L. 8 aprile 2020, n. 23 (conv. L. 5 giugno 2020, n. 40), art. 6, commi 1, 2 e 3
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2020-04-08;23~art6!vig=2026-12-24
+- In vigore dal / versione: 30-12-2022 (versione 4, ultima, vigente al 24-12-2026)
+- Consultato: 2026-12-24
+- Estratto: "non si applicano gli articoli 2446, secondo e terzo comma, 2447, 2482-bis, quarto, quinto e sesto comma, e 2482-ter del codice civile e non opera la causa di scioglimento della società" […] "Il termine entro il quale la perdita deve risultare diminuita a meno di un terzo stabilito dagli articoli 2446, secondo comma, e 2482-bis, quarto comma, del codice civile, è posticipato al quinto esercizio successivo; l'assemblea che approva il bilancio di tale esercizio deve ridurre il capitale in proporzione delle perdite accertate."
+- Stato: confermato in verifica (una sola lettura, 2026-12-24)
+- Note: che il primo comma dell'art. 2446 resti dovuto si ricava dall'elenco dei commi disapplicati e dalle parole «l'assemblea convocata senza indugio dagli amministratori» del comma 3. Il rinvio per il capitale sotto il minimo richiede una **delibera** dell'assemblea («può deliberare di rinviare»): va cercata nel libro delle assemblee. Non aperti: circolari ministeriali e documenti notarili sulla nozione di perdite «emerse».
+
+### SOC-053 — Quali perdite: esercizi in corso al 31 dicembre 2020, 2021 e 2022
+- Affermazione: la norma riguarda le perdite emerse nell'esercizio in corso al 31 dicembre 2020 (testo in vigore dal 1-1-2021), poi al 31 dicembre 2021 (dal 1-3-2022), poi al 31 dicembre 2022 (dal 30-12-2022). Per le perdite emerse in esercizi successivi non c'è proroga nel testo vigente al 24-12-2026: vale il regime ordinario. Con esercizio pari all'anno solare il quinto esercizio successivo è il **2025** per le perdite 2020, il **2026** per le perdite 2021, il **2027** per le perdite 2022.
+- Fonte: D.L. 23/2020, art. 6, comma 1, nelle versioni 2, 3 e 4; D.L. 30 dicembre 2021, n. 228 (conv. L. 15/2022), art. 3, comma 1-ter; D.L. 29 dicembre 2022, n. 198 (conv. L. 14/2023), art. 3, comma 9; dossier dei Servizi studi di Senato e Camera sul D.L. 198/2022, vol. I, art. 3, comma 9
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2020-04-08;23~art6!vig=2021-06-15 ; https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2020-04-08;23~art6!vig=2022-06-15 ; https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2022-12-29;198~art3!vig=2023-03-01 ; https://documenti.camera.it/leg19/dossier/pdf/D22198bvol1.pdf
+- In vigore dal / versione: versione 2 dal 1-1-2021 al 28-2-2022; versione 3 dal 1-3-2022 al 29-12-2022; versione 4 dal 30-12-2022
+- Consultato: 2026-12-24
+- Estratto: "le parole: «31 dicembre 2021» sono sostituite dalle seguenti: «31 dicembre 2022»" (D.L. 198/2022, art. 3, comma 9) […] "la disapplicazione dei predetti obblighi si estende anche alle perdite emerse nell'esercizio in corso alla data del 31 dicembre 2022" (dossier)
+- Stato: confermato in verifica (una sola lettura, 2026-12-24)
+- Note: gli anni 2025, 2026 e 2027 sono un **calcolo** sul testo («quinto esercizio successivo»), non parole della legge. Conseguenza oggi: per le perdite 2020 il termine è già scaduto con l'assemblea che ha approvato il bilancio 2025; per le perdite 2021 scade con l'approvazione del bilancio 2026. Il testo vigente nomina solo il 2022: che le perdite 2020 e 2021 restino coperte si fonda sulle versioni precedenti e sulla parola «anche» del dossier, non su una norma transitoria espressa. Fino al 31-12-2020 la versione 1 aveva una formula diversa («fattispecie verificatesi nel corso degli esercizi chiusi entro la predetta data»).
+
+### SOC-054 — Perdite 2020-2022: che cosa deve mostrare la nota integrativa
+- Affermazione: le perdite coperte dall'art. 6 D.L. 23/2020 devono essere indicate distintamente nella nota integrativa, specificando in appositi prospetti la loro origine e le movimentazioni intervenute nell'esercizio.
+- Fonte: D.L. 8 aprile 2020, n. 23, art. 6, comma 4
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2020-04-08;23~art6!vig=2026-12-24
+- In vigore dal / versione: comma presente dal 1-1-2021 (versione 2), invariato nel testo vigente al 24-12-2026
+- Consultato: 2026-12-24
+- Estratto: "Le perdite di cui ai commi da 1 a 3 devono essere distintamente indicate nella nota integrativa con specificazione, in appositi prospetti, della loro origine nonché delle movimentazioni intervenute nell'esercizio."
+- Stato: confermato in verifica (una sola lettura, 2026-12-24)
+- Note: controllo pratico: cercare il prospetto anno per anno (perdita 2020, 2021, 2022, utilizzi, residuo). Il comma non dice che cosa succede se il prospetto manca. Per le micro-imprese senza nota integrativa (OIC-009) il testo non indica dove dare l'informazione.
+
+### SOC-055 — Come si misura «oltre un terzo»: la legge non lo dice, la Norma CNDCEC 10.2 sì
+- Affermazione: gli artt. 2446 e 2482-bis non dicono come si calcola la perdita di oltre un terzo. Secondo il commento alla Norma 10.2 del CNDCEC l'obbligo di attivazione di amministratori e sindaci sorge quando il **patrimonio netto** si riduce durevolmente di oltre un terzo rispetto al capitale sociale; per lo stesso commento la perdita torna sotto la soglia di rilevanza quando il patrimonio netto risale a un valore superiore ai due terzi del capitale.
+- Fonte: CNDCEC, Norme di comportamento del collegio sindacale di società non quotate, dicembre 2024, Norma 10.2, Commento
+- URL: https://commercialisti.it/wp-content/uploads/2025/01/non-Quotate_A4.pdf
+- In vigore dal / versione: edizione dicembre 2024 (SOC-035, SOC-036)
+- Consultato: 2026-12-24
+- Estratto: "L'obbligo di attivazione degli amministratori (e dei sindaci) sorge soltanto quando il valore del patrimonio netto si riduce durevolmente di oltre un terzo rispetto al capitale sociale"
+- Stato: confermato in verifica (una sola lettura, 2026-12-24)
+- Note: è prassi professionale, non legge: nel verbale citarla come tale. In formula: patrimonio netto < 2/3 del capitale sociale, cioè perdite al netto delle riserve > 1/3 del capitale. La stessa definizione era nell'OIC 28 di agosto 2014, par. 32 (https://www.fondazioneoic.eu/wp-content/uploads/downloads/2014/09/2014-08-05-OIC-28-Patrimonio-netto.pdf), edizione **superata**; una ricerca testuale nell'OIC 28 di dicembre 2016 aggiornato al 9-6-2022 non trova più «due terzi»: non citare l'OIC 28 vigente per questa formula. Giurisprudenza (Cass. 5740/2004, 8221/2007 sono citate da fonti secondarie) non aperta. Il commento ammette anche di non attivarsi se la perdita è recuperabile «con ragionevole certezza entro la fine dell'esercizio successivo»: è un'opinione («sembra potersi ritenere») che il testo dell'art. 2446 non contiene; non usarla per omettere la convocazione.
+
+### SOC-056 — Norma CNDCEC 10.2: che cosa fa il collegio e che cosa scrive nelle osservazioni
+- Affermazione: per la Norma 10.2 il collegio verifica la convocazione tempestiva e la relazione; nelle osservazioni valuta le ragioni delle perdite, esamina i criteri di valutazione tenendo conto della continuità aziendale, dà atto dei fatti successivi alla relazione e dell'evoluzione della gestione; se gli amministratori non provvedono convoca l'assemblea ex art. 2406. La situazione patrimoniale, formata da stato patrimoniale e conto economico, deve riferirsi a una data non anteriore a centoventi giorni rispetto all'assemblea. Nella s.r.l. le osservazioni le scrive l'organo di controllo se presente, altrimenti il revisore.
+- Fonte: CNDCEC, Norme di comportamento del collegio sindacale di società non quotate, dicembre 2024, Norma 10.2, Criteri applicativi e Commento
+- URL: https://commercialisti.it/wp-content/uploads/2025/01/non-Quotate_A4.pdf
+- In vigore dal / versione: edizione dicembre 2024
+- Consultato: 2026-12-24
+- Estratto: "Qualora gli amministratori non provvedano, il collegio sindacale procede alla convocazione dell'assemblea ex art. 2406 c.c., perché adotti gli opportuni provvedimenti." […] "La situazione patrimoniale deve fare riferimento a una data non antecedente i centoventi giorni rispetto alla data fissata per l'assemblea."
+- Stato: confermato in verifica (una sola lettura, 2026-12-24)
+- Note: i centoventi giorni e il conto economico sono prassi CNDCEC: la legge chiede solo «una relazione sulla situazione patrimoniale». Attenzione: la Norma riporta come «attuale formulazione» dell'art. 6 D.L. 23/2020 il testo con il **31 dicembre 2020**, superato dal 1-3-2022: per gli anni coperti usare SOC-053, non la Norma. Nel PDF le parole spezzate a fine riga sono state ricomposte.
+
+### SOC-057 — Art. 2406 dopo il 29-04-2026: resta la convocazione per omissione, si sposta quella per fatti gravi
+- Affermazione: la riforma ha **mantenuto** nell'art. 2406 il dovere del collegio di convocare l'assemblea e fare le pubblicazioni in caso di omissione o ingiustificato ritardo degli amministratori. Ha abrogato solo il secondo comma (convocazione per fatti censurabili di rilevante gravità), oggi nell'art. 2396-sexies, primo comma, riferito all'«organo di controllo».
+- Fonte: codice civile, art. 2406 (testo vigente e testo fino al 28-4-2026); art. 2396-sexies, primo comma
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2406!vig=2026-01-15 ; https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2406!vig=2026-12-24 ; https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2396sexies!vig=2026-12-24
+- In vigore dal / versione: testo precedente dal 1-1-2004 al 28-4-2026; testo vigente dal 29-4-2026
+- Consultato: 2026-12-24
+- Estratto: testo fino al 28-4-2026, secondo comma: "Il collegio sindacale può altresì, previa comunicazione al presidente del consiglio di amministrazione, convocare l'assemblea qualora nell'espletamento del suo incarico ravvisi fatti censurabili di rilevante gravità e vi sia urgente necessità di provvedere."
+- Stato: confermato in verifica (una sola lettura, 2026-12-24)
+- Note: completa SOC-010 e SOC-004. Per le perdite: nella s.p.a. con perdita di oltre un terzo l'art. 2446 nomina già il collegio (SOC-044); con capitale sotto il minimo si cita l'art. 2406, primo comma (SOC-046). Nella s.r.l. l'art. 2406 si applica all'organo di controllo per il rinvio dell'art. 2477 (SOC-032).
+
+### SOC-058 — Codice della crisi: sospensioni degli obblighi sulle perdite
+- Affermazione: gli stessi articoli sulle perdite (2446, secondo e terzo comma, 2447, 2482-bis, commi 4-6, 2482-ter) e la causa di scioglimento non si applicano: a) nella composizione negoziata, se l'imprenditore lo dichiara nell'istanza o dopo, dalla pubblicazione nel registro delle imprese fino alla conclusione delle trattative o all'archiviazione; b) dal deposito della domanda di omologazione di accordi di ristrutturazione, o dalla richiesta dell'art. 54, comma 3, fino all'omologazione; c) nel concordato preventivo, dal deposito della domanda fino all'omologazione. Per il periodo anteriore al deposito resta fermo, nei casi b) e c), l'art. 2486 c.c.
+- Fonte: D.Lgs. 12 gennaio 2019, n. 14, art. 20; art. 64, commi 1 e 2; art. 89
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art20!vig=2026-12-24 ; https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art64!vig=2026-12-24 ; https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art89!vig=2026-12-24
+- In vigore dal / versione: art. 20 dal 15-7-2022; artt. 64 e 89 dal 28-9-2024
+- Consultato: 2026-12-24
+- Estratto: "Dalla data del deposito della domanda e sino all'omologazione non si applicano gli articoli 2446, commi secondo e terzo, 2447, 2482-bis, commi quarto, quinto e sesto, e 2482-ter del codice civile." (art. 89)
+- Stato: confermato in verifica (una sola lettura, 2026-12-24)
+- Note: nella composizione negoziata la sospensione **non è automatica**: servono la dichiarazione e la pubblicazione; con misure protettive cessa dalla pubblicazione del provvedimento che le dichiara inefficaci o le revoca (art. 20, comma 2). Anche qui i primi commi degli artt. 2446 e 2482-bis non sono sospesi. Che l'art. 89 riguardi il concordato preventivo si ricava dalla sua collocazione e dalla Norma CNDCEC, non dal testo dell'articolo, che dice «società in crisi». L'art. 44 non è stato aperto.
+
+### SOC-059 — Perdita del capitale: divieto di distribuire utili
+- Affermazione: se si verifica una perdita del capitale sociale non si possono ripartire utili finché il capitale non è reintegrato o ridotto in misura corrispondente. La regola vale nella s.p.a. e nella s.r.l. e non richiede che la perdita superi un terzo.
+- Fonte: codice civile, art. 2433, terzo comma; art. 2478-bis, quinto comma
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2433!vig=2026-12-24 ; https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2478bis!vig=2026-12-24
+- In vigore dal / versione: art. 2433 dal 1-1-2004; art. 2478-bis dal 1-1-2016 (vigenti al 24-12-2026)
+- Consultato: 2026-12-24
+- Estratto: "Se si verifica una perdita del capitale sociale, non può farsi luogo a ripartizione di utili fino a che il capitale non sia reintegrato o ridotto in misura corrispondente."
+- Stato: confermato in verifica (una sola lettura, 2026-12-24)
+- Note: estratto dall'art. 2433; l'art. 2478-bis dice «ripartizione degli utili». L'art. 6 D.L. 23/2020 non cita questi articoli tra quelli disapplicati (SOC-052).
+
 ---
 
 ## Da verificare
@@ -485,7 +654,13 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 | SOC-034 | Rinvio dell'art. 2477 all'art. 2409 abrogato: conseguenze | Relazione illustrativa del D.Lgs. 47/2026; eventuali correttivi successivi |
 | SOC-037 | Eventuale versione 2026 delle Norme CNDCEC | Pagina CNDCEC; comunicati e informative 2026 |
 | — | Regole CNDCEC per il sindaco-revisore e per il sindaco unico (Linee guida 2015 in archivio) | Pagina CNDCEC "Revisione legale dei conti" |
-| — | Artt. 2398 (presidenza), 2409-ter … 2409-septies vigenti, 2428, 2423 | Normattiva |
+| — | Artt. 2398 (presidenza), 2409-ter … 2409-sexies vigenti, 2428 (letti nella seconda sessione: art. 2409-septies, ISA-026; art. 2423, OIC-027) | Normattiva |
+| SOC-044 | «Senza indugio»: nessun termine in giorni nella legge; termine entro cui gli amministratori consegnano la relazione all'organo di controllo | Giurisprudenza; massime notarili |
+| SOC-047 | Potere del solo revisore di s.r.l. di convocare l'assemblea se gli amministratori sono inerti: il testo letto non lo prevede | Dottrina; documenti CNDCEC |
+| SOC-049 | S.r.l. con capitale inferiore a 10.000 euro e s.r.l. semplificate: come operano gli artt. 2482-bis e 2482-ter, che rinviano al minimo di 10.000 euro | Massime notarili; giurisprudenza |
+| SOC-053 | Perdite «emerse» nell'esercizio: solo la perdita di quell'esercizio o anche quelle precedenti; permanenza della copertura 2020 e 2021 dopo le sostituzioni di data (nessuna norma transitoria espressa); effetto delle perdite sospese sul calcolo del terzo negli anni successivi | Circolari ministeriali; massime notarili; documenti CNDCEC e OIC |
+| SOC-055 | Misura di «oltre un terzo» nella giurisprudenza di legittimità (piste da fonti secondarie: Cass. 5740/2004, 8221/2007) | Sentenze della Corte di cassazione |
+| SOC-051, SOC-058 | Art. 2545-duodecies c.c. (cooperative); art. 44 D.Lgs. 14/2019 | Normattiva |
 
 ## Integrazioni dalla confutazione dei rilievi (2026-12-24)
 
