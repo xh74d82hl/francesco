@@ -117,7 +117,7 @@ Poi scrivi all'agente:
 ### 2. Cloud (Claude Projects/Skills, ChatGPT Projects, Gemini Gems)
 
 I bundle sono già nel repository: carica
-[`bundle/CLOUD-BUNDLE.md`](bundle/CLOUD-BUNDLE.md) oppure il poco più piccolo (oggi circa il 5%: toglie solo i template HTML)
+[`bundle/CLOUD-BUNDLE.md`](bundle/CLOUD-BUNDLE.md) oppure il poco più piccolo (oggi circa il 4%: toglie solo i template HTML)
 [`bundle/CLOUD-BUNDLE.compact.md`](bundle/CLOUD-BUNDLE.compact.md). Per
 rigenerarli da una copia locale:
 
@@ -128,7 +128,7 @@ node bin/francesco.mjs bundle --compact --out francesco-cloud-compact.md
 ```
 
 Carica il bundle come file di conoscenza del progetto o del gem. Pesa circa
-260 kB; i limiti di dimensione dei singoli servizi non sono stati provati. Poi
+300 kB; i limiti di dimensione dei singoli servizi non sono stati provati. Poi
 scrivi:
 
 > "Francesco, dobbiamo revisionare l'ente X per il 2025. Ecco i documenti."

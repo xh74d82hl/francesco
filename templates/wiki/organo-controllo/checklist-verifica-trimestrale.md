@@ -101,7 +101,8 @@ Vale per tutti i versamenti con F24, contributi compresi [fonte: TAX-001, TAX-00
 - [ ] Esposizioni bancarie scadute o sconfinate da 60 giorni pari ad almeno il 5 per cento del totale [fonte: CCII-007] — esito:
 - [ ] Debiti verso INPS, INAIL, Agenzia delle entrate, AdER rispetto alle soglie di `core/11` §7 [fonte: CCII-013, CCII-014, CCII-015, CCII-016] — esito:
 - [ ] Budget di tesoreria a dodici mesi: flussi adeguati alle obbligazioni [fonte: CCII-004, CCII-009] — esito:
-- [ ] Patrimonio netto e perdite rispetto al capitale — esito:
+- [ ] Patrimonio netto [importo] (senza la riserva di copertura dei flussi finanziari attesi, se c'è [fonte: SOC-061]) rispetto al capitale sociale [importo], alla data [AAAA-MM-GG]: è sotto i due terzi del capitale (misura di prassi, non di legge)? [fonte: SOC-055] Se sì: art. 2446 c.c. (s.p.a.) o 2482-bis (s.r.l., anche con capitale nominale inferiore a 10.000 euro) [fonte: SOC-044, SOC-047]. Se sì, il **patrimonio netto** è anche sotto il minimo di legge (s.p.a. 50.000 euro; s.r.l. 10.000 euro)? Allora art. 2447 o 2482-ter: riduzione e aumento, o trasformazione [fonte: SOC-046, SOC-049, SOC-050]; s.r.l. con capitale nominale inferiore a 10.000 euro: su questo secondo punto chiedi un parere. In tutti i casi: assemblea convocata senza indugio, relazione, osservazioni, deposito, passi di `core/11` §7-bis [fonte: SOC-044, SOC-046, SOC-047, SOC-049] — esito:
+- [ ] Se ci sono perdite 2020, 2021 o 2022: **non** sono sospesi convocazione (anche da parte dell'organo, se gli amministratori sono inerti), relazione, osservazioni e deposito; con patrimonio netto sotto il minimo cerca la delibera di rinvio nel libro delle assemblee [fonte: SOC-052]; prospetto in nota integrativa [fonte: SOC-054] — esito:
 - [ ] Segnalazioni di creditori pubblici e comunicazioni delle banche ricevute dall'organo [fonte: CCII-017, CCII-019] — esito:
 - [ ] Se crisi o insolvenza: data di conoscenza verbalizzata; segnalazione scritta e motivata all'organo amministrativo, tempestiva, con termine fino a 30 giorni per riferire [fonte: CCII-011]. La legge non fissa una scadenza per segnalare: per la sola crisi la segnalazione è in ogni caso considerata tempestiva se interviene entro 60 giorni dalla conoscenza (soglia di sicurezza, non scadenza); per l'insolvenza questa soglia non è prevista [fonte: CCII-012] — esito:
 - [ ] Se segnali presenti: scala di reazione valutata (`core/11` §6–7) — esito:
@@ -112,7 +113,7 @@ Vale per tutti i versamenti con F24, contributi compresi [fonte: TAX-001, TAX-00
 
 ### H. Solo `REV` / `VIG+REV`
 
-- [ ] Regolare tenuta della contabilità e corretta rilevazione dei fatti di gestione — esito:
+- [ ] Regolare tenuta della contabilità e corretta rilevazione dei fatti di gestione, nel corso dell'esercizio (la legge non fissa una cadenza) [fonte: ISA-024] — esito:
 - [ ] Campione di scritture verificato su documento e autorizzazione (conti scelti con l'utente) — esito:
 - [ ] Aggiornamento di rischi e pianificazione se emergono fatti nuovi — esito:
 

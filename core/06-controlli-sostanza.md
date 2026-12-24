@@ -21,6 +21,18 @@ formule esplicite, dati tracciabili, risultati ricalcolabili.
 Per ogni scarto: importo esatto, voci coinvolte, fonte, possibile causa.
 Non arrotondare per far quadrare.
 
+Italia: non scrivere «l'art. 2424 dispone che attivo e passivo coincidano».
+L'articolo impone lo schema, senza totale generale né frase sull'uguaglianza
+[fonte: OIC-034]; che l'utile sia lo stesso nei due schemi si ricava dal nome
+delle voci (A.IX e n. 21) [fonte: OIC-035]. Se non quadra, fonda il rilievo su
+chiarezza e rappresentazione veritiera e corretta (art. 2423, c. 2, c.c.)
+[fonte: OIC-027] e sull'ordinata contabilità (art. 2219 c.c.) [fonte: OIC-039].
+
+Quando il patrimonio netto quadra, confrontalo con il capitale sociale: una
+perdita di oltre un terzo (misurata sul patrimonio netto, non sulla sola
+perdita dell'esercizio) fa scattare obblighi precisi, anche per il solo
+revisore di s.r.l. (Italia: `core/11` §7-bis) [fonte: SOC-044, SOC-047].
+
 Agganci nota → schemi da non dimenticare: immobilizzazioni nette, TFR,
 imposte, ammortamenti (nota = SP/CE). Se riclassifichi: totale fonti =
 totale impieghi.
@@ -40,6 +52,21 @@ precedente + applicazione effettiva**:
 
 Esito per voce: `OK` / `CAMBIATA: [effetto quantificato]` /
 `NON DOCUMENTATA`. Un cambio di criterio non spiegato in nota è un finding.
+
+Italia, codice civile:
+
+- i criteri restano costanti; deroga solo in casi eccezionali, motivata in nota
+  con gli effetti [fonte: OIC-028];
+- immobilizzazioni al costo [fonte: OIC-029]; ammortamento secondo la residua
+  possibilità di utilizzazione, non secondo l'aliquota fiscale
+  [fonte: OIC-030]; svalutazione se il valore è durevolmente inferiore al costo
+  al netto degli ammortamenti, ripristino se i motivi cessano, salvo
+  l'avviamento [fonte: OIC-031];
+- crediti al presumibile realizzo **anche** nel bilancio abbreviato; la legge
+  non dà percentuali di svalutazione [fonte: OIC-032];
+- rimanenze al minore tra costo e valore di mercato [fonte: OIC-033];
+- riserva legale: almeno il 5% degli utili netti fino al 20% del capitale;
+  s.r.l. con capitale sotto 10.000 euro: regola diversa [fonte: OIC-036].
 
 ---
 
@@ -296,6 +323,27 @@ importi_tondi,importi_mastri,420,quota,0.63,da_approfondire_estratte_25_registra
 - personale: competenze, premi, ferie;
 - imposte: competenza dell'esercizio.
 
+**Italia: il momento IVA non decide la competenza.** Proventi e oneri seguono
+la competenza, non l'incasso o il pagamento; rischi e perdite di competenza
+contano anche se conosciuti dopo la chiusura (art. 2423-bis, nn. 3 e 4, c.c.)
+[fonte: OIC-028]. Per leggere le date delle fatture:
+
+- beni mobili: consegna o spedizione [fonte: OIC-040]; servizi: pagamento. Una
+  fattura o un pagamento anticipati spostano la data, per quell'importo. Un
+  servizio di dicembre pagato e fatturato a febbraio resta di dicembre: cercalo
+  tra le fatture da emettere o da ricevere [fonte: OIC-041];
+- fattura entro dodici giorni, o differita entro il 15 del mese successivo: una
+  fattura di gennaio può riguardare, regolarmente, consegne di dicembre. Guarda
+  la data dell'operazione o il documento di trasporto [fonte: OIC-042];
+- **dal 1° gennaio 2027** cambiano gli articoli: 24 e 72 del testo unico IVA
+  (D.Lgs. 10/2026) al posto di 6 e 21 del D.P.R. 633/1972. Termini di fattura
+  uguali; cita secondo la data dell'operazione e a inizio 2027 controlla che la
+  decorrenza non sia stata rinviata [fonte: OIC-043];
+- **autotrasportatori per conto terzi:** nel testo unico la regola sull'imposta
+  esigibile al pagamento non è stata trovata. Non dare per scontato che
+  continui, né che sia abolita: punto aperto, fallo controllare
+  [fonte: OIC-043].
+
 Documenta il test e l'eventuale aggiustamento proposto.
 
 ---
@@ -367,6 +415,6 @@ Controlli di schema:
 - [ ] Emendamenti OIC dell'8 dicembre 2025 (OIC 13, 16, 24, 25, 31): si applicano dagli esercizi che iniziano dal 1° gennaio 2026, anticipabili al 2025; contenuto non letto nel registro, leggilo prima di trarre conclusioni [fonte: OIC-015].
 - [ ] Sospensione degli ammortamenti e altri regimi derogatori: non affermare che siano o non siano utilizzabili senza riaprire la norma [fonte: OIC-022 — da verificare].
 
-La base di legge della quadratura (attivo = passivo e netto; utile del conto
-economico = utile dello stato patrimoniale) non è stata letta nel registro
-[fonte: da verificare]: il controllo aritmetico di §1 si esegue comunque.
+- [ ] Costi di impianto e ampliamento, sviluppo, avviamento nell'attivo: consenso del collegio sindacale, se esiste [fonte: OIC-044]; vedi `core/11` §9.
+
+Base di legge della quadratura: §1.

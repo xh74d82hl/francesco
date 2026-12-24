@@ -126,6 +126,15 @@ lettori [fonte: SOC-042, SOC-043]. Ricontrolla prima dell'uso se sono passati i 
 | Assetti organizzativi, amministrativi e contabili adeguati (dovere degli amministratori) | stesso articolo | art. 2086, c. 2, c.c. | CCII-001 | 2026-12-24 |
 | Vigilanza dell'organo sugli assetti | art. 2403 c.c. | art. 2396-quinquies, c. 1, c.c. | CCII-024 | 2026-12-24 |
 | Segnali di crisi | stesso articolo | art. 3, c. 4, CCII | CCII-005 … CCII-008 | 2026-12-24 |
+| Perdita di oltre un terzo del capitale: assemblea senza indugio, relazione, osservazioni, deposito | stesso articolo | art. 2446, c. 1, c.c.; s.r.l.: art. 2482-bis, c. 1, 2 e 3, c.c. | SOC-044, SOC-047 | 2026-12-24 |
+| Perdita non scesa sotto il terzo nell'esercizio successivo: riduzione; in mancanza ricorso al tribunale (nella s.r.l. anche del solo revisore) | stesso articolo | art. 2446, c. 2 e 3, c.c.; s.r.l.: art. 2482-bis, c. 4, 5 e 6, c.c. | SOC-045, SOC-048 | 2026-12-24 |
+| Perdita di oltre un terzo e capitale sceso sotto il minimo: si confronta il patrimonio netto con 50.000 euro (s.p.a.) o 10.000 euro (s.r.l.) | stesso articolo | artt. 2447 e 2327 c.c.; s.r.l.: artt. 2482-ter e 2463, c. 2, n. 4, c.c. | SOC-046, SOC-049, SOC-050 | 2026-12-24 |
+| Capitale sotto il minimo: causa di scioglimento, accertamento, gestione conservativa | stesso articolo | art. 2484, c. 1, n. 4; artt. 2485 e 2486 c.c. | SOC-051 | 2026-12-24 |
+| Amministratori inerti: l'organo **deve** convocare l'assemblea | art. 2406, c. 1, c.c. | art. 2406, c. 1, c.c. (invariato; s.r.l.: per il rinvio dell'art. 2477, c. 4) | SOC-057, SOC-032 | 2026-12-24 |
+| Capitale intaccato: divieto di distribuire utili | stesso articolo | art. 2433, c. 3, c.c.; s.r.l.: art. 2478-bis, c. 5, c.c. | SOC-059 | 2026-12-24 |
+| Riserva di copertura dei flussi finanziari attesi: esclusa dal patrimonio netto nel confronto con il capitale (s.r.l.: punto aperto) | stesso articolo | art. 2426, c. 1, n. 11-bis, c.c. | SOC-061 | 2026-12-25 |
+| Start-up e PMI innovative: perdita oltre un terzo, termine al secondo esercizio successivo; sotto il minimo, rinvio con delibera alla chiusura dell'esercizio successivo | stesso articolo | art. 26, c. 1, D.L. 179/2012; art. 4, c. 9, D.L. 3/2015 | SOC-062 | 2026-12-25 |
+| Perdite 2020, 2021, 2022: sospesi riduzione, ricapitalizzazione e scioglimento fino al quinto esercizio successivo; **non** sospesi convocazione (anche da parte dell'organo, se gli amministratori sono inerti), relazione, osservazioni, deposito; copertura di 2020 e 2021 ricavata dalle versioni precedenti; prospetto in nota integrativa | stesso articolo | art. 6, c. 1, 2, 3 e 4, D.L. 23/2020 | SOC-052, SOC-053, SOC-054 | 2026-12-24 |
 | Denunzia dei soci all'organo | art. 2408 c.c. | art. 2396-ter c.c. | SOC-021 | 2026-12-24 |
 | Denunzia al tribunale, anche su richiesta dell'organo | art. 2409 c.c. | art. 2396-quater c.c. | SOC-022 | 2026-12-24 |
 | Ineleggibilità e decadenza | art. 2399, c. 1, c.c. | art. 2396-septies c.c. | SOC-012 | 2026-12-24 |
@@ -141,6 +150,11 @@ bilancio la decorrenza per esercizio in Italia è un punto aperto.
 | Principi con cui si svolge la revisione legale (adottati dalla Commissione UE; in mancanza, quelli adottati dal MEF) | art. 11 D.Lgs. 39/2010 | ISA-001 | 2026-12-24 |
 | Incarico di revisione: assemblea su proposta motivata dell'organo di controllo; tre esercizi; revoca per giusta causa | art. 13, c. 1-3, D.Lgs. 39/2010 | ISA-002 | 2026-12-24 |
 | Contenuto della relazione di revisione (giudizio, richiami, coerenza e conformità della relazione sulla gestione, errori significativi, continuità) | art. 14, c. 2, D.Lgs. 39/2010 | ISA-004 | 2026-12-24 |
+| Giudizio sul bilancio: conformità alle norme, rappresentazione veritiera e corretta | art. 14, c. 1, lett. a), e c. 2, lett. c), D.Lgs. 39/2010 | ISA-023 | 2026-12-24 |
+| Regolare tenuta della contabilità, verificata dal revisore nel corso dell'esercizio: nessuna cadenza di legge | art. 14, c. 1, lett. b), D.Lgs. 39/2010 | ISA-024 | 2026-12-24 |
+| Diritto del revisore a documenti e notizie dagli amministratori | art. 14, c. 6, D.Lgs. 39/2010 | ISA-025 | 2026-12-24 |
+| Scambio tempestivo di informazioni tra collegio e revisore | art. 2409-septies c.c. | ISA-026 | 2026-12-24 |
+| Relazione di revisione: deposito in sede nei quindici giorni prima dell'assemblea, poi al registro delle imprese | art. 14, c. 5, D.Lgs. 39/2010 | ISA-027 | 2026-12-24 |
 | Indipendenza del revisore | art. 10 D.Lgs. 39/2010 | ISA-008 | 2026-12-24 |
 | Controllo della qualità anche per il collegio che esercita la revisione | art. 20 D.Lgs. 39/2010 | ISA-010 | 2026-12-24 |
 | Responsabilità del revisore esterno: nessun tetto | art. 15 D.Lgs. 39/2010 | SOC-020 | 2026-12-24 |
@@ -150,6 +164,10 @@ bilancio la decorrenza per esercizio in Italia è un punto aperto.
 | Da quale esercizio valgono in Italia le nuove soglie | **non verificato**: nessuna norma di decorrenza espressa letta | OIC-004 (da verificare) | — |
 | Esonero dal consolidato: due limiti su tre tra 25.000.000 euro di attivo, 50.000.000 euro di ricavi, 250 dipendenti medi, per due esercizi consecutivi | art. 27, c. 1, D.Lgs. 127/1991 | OIC-003 | 2026-12-24 |
 | Composizione del bilancio e principio di irrilevanza | art. 2423, c. 1 e 4, c.c. | OIC-023 | 2026-12-24 |
+| Chiarezza, rappresentazione veritiera e corretta; deroga eccezionale motivata in nota (non per le micro) | art. 2423, c. 2, 3 e **5**, c.c. (l'art. 2429 la chiama ancora «quarto comma») | OIC-027 | 2026-12-24 |
+| Principi di redazione: prudenza, sostanza, competenza, criteri costanti | art. 2423-bis c.c. | OIC-028 | 2026-12-24 |
+| Consenso del collegio sindacale: impianto e ampliamento, sviluppo, avviamento | art. 2426, nn. 5 e 6, c.c. | OIC-044 | 2026-12-24 |
+| Quota annua e rivalutazione del TFR | art. 2120 c.c. | OIC-037, OIC-038 | 2026-12-24 |
 | Comparativi per ogni voce; divieto di compensazione | art. 2423-ter c.c. | OIC-025 | 2026-12-24 |
 | OIC 34 Ricavi: bilanci degli esercizi che iniziano dal 1° gennaio 2024 | OIC 34, par. 43 | OIC-010 | 2026-12-24 |
 | Titoli dell'attivo circolante, esercizi 2025 e 2026: valutazione in deroga con effetto indicato in nota integrativa | Documento Interpretativo OIC 12 | OIC-016 | 2026-12-24 |
@@ -181,7 +199,8 @@ dal 7-8-2026: riaprili prima di citarli per un fatto del 2027.
 | Ravvedimento | art. 13 D.Lgs. 472/1997 | art. 14 del testo unico | TAX-014, TAX-012 | 2026-12-24 |
 | Reato di omesso versamento di ritenute certificate (oltre 150.000 euro per periodo d'imposta) | art. 10-bis D.Lgs. 74/2000 | art. 82 del testo unico | TAX-015, TAX-012 | 2026-12-24 |
 | Reato di omesso versamento IVA (oltre 250.000 euro per periodo d'imposta) | art. 10-ter D.Lgs. 74/2000 | art. 83 del testo unico | TAX-016, TAX-012 | 2026-12-24 |
-| Decorrenza del testo unico: 1° gennaio 2027 (rinviata dal 1° gennaio 2026) | art. 4 D.L. 200/2025 | art. 102, c. 1, del testo unico | TAX-013, TAX-012 | 2026-12-24 |
+| IVA: momento dell'operazione; fattura entro dodici giorni o differita entro il 15 del mese successivo (autotrasportatori: `core/06` §8) | artt. 6 e 21 D.P.R. 633/1972 | artt. 24 e 72 del testo unico IVA, D.Lgs. 10/2026 | OIC-040, OIC-041, OIC-042, OIC-043 | 2026-12-24 |
+| Decorrenza del testo unico sulle sanzioni: 1° gennaio 2027 (rinviata dal 1° gennaio 2026) | art. 4 D.L. 200/2025 | art. 102, c. 1, del testo unico | TAX-013, TAX-012 | 2026-12-24 |
 
 Ciò che non è in queste tabelle o nel registro **non si cita con il numero
 di articolo**: si descrive e si scrive `da verificare`.
@@ -272,10 +291,12 @@ L'organo di controllo deve riunirsi **almeno ogni novanta giorni**: art.
 2396-octies, c. 1, c.c. (già art. 2404 c.c., prima del D.Lgs. 47/2026)
 [fonte: SOC-006]. Per il sindaco unico la «riunione» coincide con la verifica
 periodica verbalizzata: è un'interpretazione, il codice non detta una regola
-per l'organo monocratico [fonte: SOC-006]. Con `VIG+REV` la verifica di
-vigilanza e quella sulla regolare tenuta della contabilità prevista dalla
-disciplina della revisione legale [fonte: da verificare] si fanno nella stessa
-seduta.
+per l'organo monocratico [fonte: SOC-006]. Con `VIG+REV` nella stessa seduta
+si verifica anche la regolare tenuta della contabilità e la corretta
+rilevazione dei fatti di gestione (art. 14, c. 1, lett. b, D.Lgs. 39/2010). È
+una scelta pratica: per quella verifica la legge dice «nel corso
+dell'esercizio» e **non fissa una cadenza**; i novanta giorni riguardano le
+riunioni dell'organo [fonte: ISA-024].
 
 Flusso:
 
@@ -475,8 +496,9 @@ Libro giornale, libro inventari, registri IVA, libro cespiti, libri sociali
 (soci ove previsto, adunanze di assemblea e organo amministrativo)
 [fonte: da verificare]; libro delle adunanze e deliberazioni del collegio
 sindacale, tenuto a cura del collegio, numerato e bollato prima dell'uso
-(art. 2421, c. 1, n. 5, c.c.) [fonte: SOC-028]. Controlla: continuità
-temporale, termini di stampa o conservazione digitale, bollo ove dovuto
+(art. 2421, c. 1, n. 5, c.c.) [fonte: SOC-028]. Controlla: ordinata
+contabilità, niente spazi in bianco o abrasioni (art. 2219 c.c., scritto per i
+registri cartacei) [fonte: OIC-039]; continuità temporale, termini di stampa o conservazione digitale, bollo ove dovuto
 [fonte: da verificare], coerenza tra delibere e informazioni ricevute.
 
 ### E. Atti degli amministratori e partecipazione alle riunioni
@@ -695,8 +717,7 @@ Altri punti:
   scritta dopo scambio di informazioni con il revisore [fonte: SOC-036, SOC-039];
 - **non** usare come regola di legge i vecchi «indici di allerta» e l'OCRI
   del 2019: nel testo vigente non compaiono [fonte: CCII-023 — da verificare];
-- perdite che intaccano il capitale: obblighi degli amministratori e, in caso
-  di inerzia, dell'organo [fonte: da verificare];
+- perdite che intaccano il capitale: §7-bis;
 - continuità aziendale, se c'è revisione: la relazione contiene una
   dichiarazione sulle incertezze significative (art. 14, c. 2, D.Lgs.
   39/2010) [fonte: ISA-004]. Quale versione del principio sulla continuità
@@ -706,6 +727,197 @@ Altri punti:
   MEF/RGS: falla controllare all'utente [fonte: ISA-020 — da verificare].
 
 Ogni segnale trovato: fatto, importo, soglia, fonte, data. Poi la scala di §6.
+
+---
+
+## 7-bis. Perdite che intaccano il capitale
+
+Francesco espone fatti, norma e passi dovuti. Non conclude sulla sorte della
+società e non decide al posto dell'organo. Vale per s.p.a. e s.r.l.; per le
+cooperative la causa di scioglimento è diversa: chiedi un parere
+[fonte: SOC-051 — una sola lettura].
+
+### 7-bis.1 Accorgersene, a ogni verifica
+
+Confronta **patrimonio netto** (compreso il risultato di periodo) e **capitale
+sociale**, con uno strumento, e scrivi data della situazione, importi, fonte.
+
+- **La legge non dà una formula per «oltre un terzo».** Prassi (CNDCEC, Norma
+  10.2, Commento): la soglia è superata quando il patrimonio netto si riduce
+  durevolmente di oltre un terzo rispetto al capitale, cioè
+  `patrimonio netto < 2/3 del capitale sociale`. Nel verbale citala come
+  prassi, non come legge [fonte: SOC-055].
+- **La legge dà però una regola:** la riserva per operazioni di copertura dei
+  flussi finanziari attesi, positiva o negativa, **si esclude** dal patrimonio
+  netto (art. 2426, c. 1, n. 11-bis, c.c., che cita gli artt. 2446 e 2447 e non
+  quelli della s.r.l.) [fonte: SOC-061]. È la voce A.VII del passivo
+  [fonte: SOC-061 — una sola lettura]. S.r.l.: punto aperto; se il risultato
+  cambia, fai il conto nei due modi e chiedi un parere [fonte: SOC-061].
+- Le altre riserve sono già nel patrimonio netto: non confrontare la sola perdita
+  dell'esercizio con il capitale. Il capitale è **intaccato** quando il
+  patrimonio netto è inferiore al capitale sociale.
+
+| Patrimonio netto | Che cosa comporta |
+|---|---|
+| inferiore al capitale, ma non ai due terzi | nessun obbligo di convocare per perdite; divieto di distribuire utili [fonte: SOC-059] |
+| inferiore ai due terzi del capitale, ma non al minimo di legge | artt. 2446 (s.p.a.) o 2482-bis (s.r.l.) [fonte: SOC-044, SOC-047] |
+| inferiore ai due terzi del capitale **e** al minimo di legge (50.000 euro s.p.a.; 10.000 euro s.r.l.), anche negativo | artt. 2447 (s.p.a.) o 2482-ter (s.r.l.) [fonte: SOC-046, SOC-049, SOC-050] |
+
+**Confronta con il minimo il patrimonio netto, non il capitale nominale**
+(deduzione della skill). Servono insieme le due condizioni. Esempi con numeri
+inventati:
+
+| Società | Capitale | Patrimonio netto | Due terzi del capitale | Norma |
+|---|---|---|---|---|
+| s.p.a. | 1.000.000 | 700.000 | 666.667: non sotto | nessun obbligo di convocare [fonte: SOC-044] |
+| s.p.a. | 1.000.000 | 640.000 | 666.667: sotto; minimo rispettato | art. 2446 [fonte: SOC-044] |
+| s.r.l. | 100.000 | 8.000 | 66.667: sotto, **e sotto 10.000** | **art. 2482-ter** [fonte: SOC-049] |
+| s.r.l. | 10.000 | 7.000 | 6.667: non sotto | nessun obbligo di convocare, anche se 7.000 è meno di 10.000 [fonte: SOC-049] |
+| s.r.l. costituita con meno di 10.000 | 5.000 | 2.000 | 3.333: sotto | **art. 2482-bis** [fonte: SOC-047] |
+
+- **S.r.l. con capitale inferiore a 10.000 euro e semplificate:** il confronto
+  con i due terzi e l'art. 2482-bis valgono comunque, perché l'articolo non fa
+  eccezioni [fonte: SOC-047]. Non risulta dal testo solo come operi il minimo
+  dell'art. 2482-ter: su questo chiedi un parere [fonte: da verificare].
+- **Situazione contabile vecchia o assente:** il controllo è «non concluso»,
+  non «regolare». Chiedila.
+- **Se il capitale è intaccato, anche per meno di un terzo:** nessuna
+  distribuzione di utili finché non è reintegrato o ridotto in misura
+  corrispondente (art. 2433, c. 3; s.r.l. art. 2478-bis, c. 5, c.c.)
+  [fonte: SOC-059].
+
+**La perdita sembra recuperabile?** Il commento alla Norma 10.2 ammette di non
+attivarsi se il recupero è ragionevolmente certo entro l'esercizio successivo.
+È un'opinione che l'art. 2446 **non contiene**: non usarla per omettere la
+convocazione [fonte: SOC-055].
+
+### 7-bis.2 Chi fa che cosa
+
+| Passo | S.p.a. | S.r.l. con organo di controllo | S.r.l. con il **solo revisore** |
+|---|---|---|---|
+| Convocare l'assemblea **senza indugio** (la legge non dà un numero di giorni) | amministratori: art. 2446, c. 1 [fonte: SOC-044] | amministratori: art. 2482-bis, c. 1 [fonte: SOC-047] | amministratori: art. 2482-bis, c. 1 [fonte: SOC-047] |
+| Relazione degli amministratori sulla situazione patrimoniale, **con le osservazioni** | del collegio sindacale [fonte: SOC-044] | dell'organo di controllo; se c'è anche un revisore la legge non dice chi le scrive: per la Norma 10.2 (prassi) l'organo [fonte: SOC-047, SOC-056] | **del revisore** [fonte: SOC-047] |
+| Deposito in sede di relazione e osservazioni | negli otto giorni prima dell'assemblea [fonte: SOC-044] | almeno otto giorni prima, salvo diversa previsione dell'atto costitutivo [fonte: SOC-047] | come a sinistra [fonte: SOC-047] |
+| **Amministratori inerti** | il collegio **deve** convocare: art. 2446, c. 1; sotto il minimo art. 2406, c. 1 [fonte: SOC-044, SOC-046, SOC-057] | l'organo **deve** convocare: art. 2406, c. 1, per il rinvio dell'art. 2477, c. 4 [fonte: SOC-032, SOC-057] | nessuno degli articoli letti gli dà il potere di convocare [fonte: SOC-047, SOC-049]: sollecita per iscritto gli amministratori e conserva la prova (proposta della skill) |
+| **Esercizio successivo**, perdita non scesa sotto il terzo | l'assemblea che approva il bilancio **deve ridurre** il capitale: art. 2446, c. 2 [fonte: SOC-045] | come a sinistra: art. 2482-bis, c. 4 [fonte: SOC-048] | come a sinistra [fonte: SOC-048] |
+| L'assemblea non riduce (la legge non fissa un termine per il ricorso) | amministratori **e sindaci devono** ricorrere al tribunale: art. 2446, c. 2 [fonte: SOC-045] | amministratori e sindaci devono: art. 2482-bis, c. 4 [fonte: SOC-048] | amministratori e **revisore devono**: art. 2482-bis, c. 4 [fonte: SOC-048] |
+| **Capitale sotto il minimo:** assemblea senza indugio | riduzione e contemporaneo aumento almeno al minimo, o trasformazione: art. 2447 [fonte: SOC-046] | come a sinistra: art. 2482-ter [fonte: SOC-049] | come a sinistra [fonte: SOC-049] |
+| L'assemblea non delibera: **causa di scioglimento**, art. 2484, n. 4 | gli amministratori la accertano senza indugio; se non lo fanno i sindaci possono chiederlo al tribunale: art. 2485 [fonte: SOC-051] | come a sinistra [fonte: SOC-051] | l'art. 2485 non nomina il revisore [fonte: SOC-051] |
+
+La perdita di oltre un terzo che lascia il capitale **sopra** il minimo non è
+causa di scioglimento. Quando la causa c'è, gli amministratori gestiscono ai
+soli fini della conservazione del patrimonio (art. 2486 c.c.)
+[fonte: SOC-051].
+
+### 7-bis.3 I passi dell'organo, in ordine
+
+Solo revisore di s.r.l.: valgono i passi 1, 2, 3, 4, 5 e 7; non i passi 6 e 8.
+
+1. **Rileva e data.** Fatto, importi, situazione usata, giorno in cui l'organo
+   ne ha avuto conoscenza.
+2. **Controlla se vale un regime speciale. In tutti i casi i passi da 3 a 6
+   restano dovuti:**
+   - perdite 2020, 2021, 2022: 7-bis.4;
+   - codice della crisi: composizione negoziata (non è automatica: servono
+     dichiarazione e pubblicazione), accordi di ristrutturazione, concordato
+     preventivo [fonte: SOC-058]; domanda con riserva, piano di
+     ristrutturazione soggetto a omologazione
+     [fonte: SOC-058 — una sola lettura]. Sono sospesi gli stessi commi di
+     7-bis.4, non i primi;
+   - start-up innovative e PMI innovative: termine al **secondo** esercizio
+     successivo, senza delibera; sotto il minimo, possibile delibera di rinvio
+     alla chiusura dell'esercizio successivo (art. 26, c. 1, D.L. 179/2012; art.
+     4, c. 9, D.L. 3/2015) [fonte: SOC-062]. La convocazione senza indugio resta
+     dovuta; lo scioglimento è sospeso fino alla **chiusura** di quell'esercizio,
+     non fino all'assemblea come in 7-bis.4 [fonte: SOC-062 — una sola lettura].
+3. **Chiedi per iscritto agli amministratori** la convocazione senza indugio e
+   la relazione. Un termine per rispondere lo sceglie l'organo: non è di legge.
+4. **Scrivi le osservazioni.** Contenuto secondo la Norma 10.2 (prassi):
+   ragioni delle perdite, criteri di valutazione e continuità aziendale, fatti
+   successivi alla relazione, evoluzione della gestione; situazione con conto
+   economico, non anteriore a centoventi giorni rispetto all'assemblea
+   [fonte: SOC-056]. La legge chiede solo «una relazione sulla situazione
+   patrimoniale». L'art. 2447 non ripete relazione e osservazioni, ma la
+   perdita supera comunque un terzo: chiedile in base all'art. 2446, c. 1
+   (s.r.l.: art. 2482-bis, c. 2). È una lettura del testo; così anche la Norma
+   10.2 (prassi) [fonte: SOC-044, SOC-046, SOC-047].
+5. **Controlla** deposito, assemblea e aggiornamento sui fatti successivi.
+6. **Se gli amministratori non convocano, convoca l'organo** (s.p.a. con
+   perdita oltre un terzo: art. 2446, c. 1; negli altri casi art. 2406, c. 1,
+   c.c., ancora in vigore) [fonte: SOC-044, SOC-057]: qui **deve**. È diverso
+   dalla convocazione per fatti censurabili gravi, che l'organo **può** fare
+   avvisando prima il presidente (art. 2396-sexies, c. 1; fino al 28-04-2026 art. 2406, c. 2)
+   [fonte: SOC-057].
+7. **Metti in scadenziario** l'assemblea che approva il bilancio
+   dell'esercizio successivo (perdita emersa nel 2026: bilancio 2027, assemblea
+   della primavera 2028; è un calcolo). Se non riduce il capitale, ricorso al
+   tribunale [fonte: SOC-045, SOC-048].
+8. **Scioglimento non accertato dagli amministratori:** la legge dà ai sindaci
+   il potere di chiederlo al tribunale [fonte: SOC-051]; per la prassi CNDCEC
+   presentano l'istanza, solo se la causa è fuori dubbio [fonte: SOC-056].
+
+La perdita può essere anche un segnale di crisi: la segnalazione di §7 è un
+dovere distinto e riguarda anche il revisore [fonte: CCII-011].
+
+### 7-bis.4 Perdite 2020, 2021 e 2022: «sospese» non vuol dire «niente da fare»
+
+Art. 6 D.L. 23/2020. Il testo vigente nomina solo l'esercizio in corso al 31
+dicembre 2022: che restino coperte anche le perdite 2020 e 2021 si ricava dalle
+versioni precedenti e dal dossier parlamentare, non da una norma transitoria
+espressa [fonte: SOC-053]. Dalle perdite del 2023 in poi vale il regime
+ordinario [fonte: SOC-053].
+
+| Sospeso [fonte: SOC-052] | **Non** sospeso [fonte: SOC-052] |
+|---|---|
+| riduzione obbligatoria nell'esercizio successivo e ricorso al tribunale (art. 2446, c. 2 e 3; art. 2482-bis, c. 4, 5 e 6) | **convocazione senza indugio (anche da parte dell'organo, se gli amministratori sono inerti), relazione, osservazioni dell'organo o del revisore, deposito** (art. 2446, c. 1; art. 2482-bis, c. 1, 2 e 3) |
+| ricapitalizzazione o trasformazione immediata (artt. 2447 e 2482-ter), ma con capitale sotto il minimo solo **se l'assemblea delibera il rinvio** | convocazione dell'assemblea che decide sul rinvio |
+| causa di scioglimento, nello stesso limite | prospetto in nota integrativa [fonte: SOC-054]; divieto di distribuire utili, che l'art. 6 non cita [fonte: SOC-059] |
+
+**Fino a quando** (esercizio pari all'anno solare; è un calcolo sul «quinto
+esercizio successivo», non parole della legge) [fonte: SOC-053]:
+
+| Perdita emersa nel | Quinto esercizio successivo | Assemblea che deve decidere |
+|---|---|---|
+| 2020 | 2025 | primavera 2026: **già passata**, controlla che cosa ha deliberato |
+| 2021 | 2026 | **primavera 2027** |
+| 2022 | 2027 | primavera 2028 |
+
+Ogni anno ha la sua scadenza: nella primavera 2027 scadono **solo** le perdite
+2021. Con esercizio non solare conta gli esercizi, non gli anni. «Primavera» è
+il caso normale: può essere più tardi se si applica il maggior termine di 180
+giorni [fonte: SOC-026]. Per le perdite 2021 conta il patrimonio netto al 31
+dicembre 2026 (esercizio solare; lettura del comma 2) [fonte: SOC-052, SOC-053].
+
+- **Capitale sopra il minimo:** il rinvio della riduzione opera senza una
+  delibera apposita [fonte: SOC-052]; l'assemblea va comunque convocata.
+- **Capitale sotto il minimo:** serve una **delibera di rinvio**. Cercala nel
+  libro delle assemblee [fonte: SOC-052]. Se manca, la causa di scioglimento
+  opera: orientamento notarile T.A.9 (Tre Venezie), non testo di legge
+  [fonte: SOC-060].
+- **Alla scadenza:** se la perdita non è scesa sotto il terzo l'assemblea deve
+  ridurre il capitale [fonte: SOC-052]; se era stata rinviata la decisione
+  sotto il minimo, deve prendere le delibere degli artt. 2447 o 2482-ter
+  [fonte: SOC-052]. Che la riduzione copra tutte le perdite residue non sospese a quella data, anche
+  di altri esercizi, è un orientamento notarile (T.A.5) [fonte: SOC-060].
+- **Se alla scadenza l'assemblea non riduce:** l'art. 6 non dice se torni il
+  ricorso al tribunale. Non darlo né per dovuto né per escluso: scrivi che il
+  punto è aperto e chiedi un parere [fonte: SOC-052].
+- **Nota integrativa:** perdite indicate distintamente, con prospetti di
+  origine e movimentazioni dell'esercizio (art. 6, c. 4) [fonte: SOC-054].
+- **Quali perdite contare: gli orientamenti non concordano.** Consiglio
+  Notarile di Milano, massima 196: tutte quelle che risultano dal bilancio
+  dell'esercizio, anche prodotte prima. Consigli notarili delle Tre Venezie,
+  T.A.1: solo la perdita di quell'esercizio [fonte: SOC-060]; così sembra
+  anche al Ministero (lettera del 29 gennaio 2021) [fonte: SOC-060]. Sono prassi scritte sul testo del 2020.
+  **Non scegliere:** se il risultato cambia, riporta entrambi i conteggi nel
+  verbale e chiedi un parere.
+- **Perdite nuove accanto a perdite sospese:** rifai il confronto di 7-bis.1
+  anche senza le perdite sospese. Per entrambi gli orientamenti notarili,
+  finché dura la sospensione, non si contano per vedere se le nuove superano
+  il terzo; per T.A.13, se il terzo è superato solo
+  sommandole, vale ancora l'art. 6. È prassi, non legge [fonte: SOC-060].
+- La Norma CNDCEC 10.2 riporta l'art. 6 con la sola data del 2020, superata:
+  per gli anni coperti usa la tabella qui sopra [fonte: SOC-056].
 
 ---
 
@@ -744,7 +956,7 @@ incidere sul termine dell'assemblea: leggilo.
 | Comunicazione del bilancio, con la relazione, all'organo e al revisore | art. 2429, c. 1, c.c. | almeno 30 giorni prima dell'assemblea | [fonte: SOC-024] |
 | Deposito di bilancio e relazioni presso la sede | art. 2429, c. 3, c.c. | nei 15 giorni che precedono l'assemblea | [fonte: SOC-025] |
 | Relazione dell'organo ai soci | art. 2429, c. 2, c.c. | pronta per il deposito: di fatto 15 giorni dal ricevimento del progetto | [fonte: SOC-025] |
-| Relazione di revisione (`REV`, `VIG+REV`) | art. 14, c. 2, D.Lgs. 39/2010 (contenuto) [fonte: ISA-004] | stesso deposito: termine non in registro | [fonte: da verificare] |
+| Relazione di revisione (`REV`, `VIG+REV`) | art. 14, c. 5 (deposito) e c. 2 (contenuto), D.Lgs. 39/2010 [fonte: ISA-004] | in sede con il bilancio nei 15 giorni che precedono l'assemblea e finché non è approvato; poi al registro delle imprese entro 30 giorni dall'approvazione. Nessuna data di legge per la firma, ma deve essere datata e sottoscritta quando il deposito inizia (deduzione) | [fonte: ISA-027] |
 | Deposito al registro delle imprese | art. 2435, c. 1, c.c.; s.r.l.: art. 2478-bis, c. 2, c.c. | entro 30 giorni dall'approvazione | [fonte: SOC-027, SOC-029] |
 
 Esempio di calcolo (date inventate): assemblea il 2027-04-28 → progetto
@@ -756,7 +968,9 @@ La rinuncia ai termini da parte dei sindaci è prassi, non testo di legge
 
 ### 8.3 Altre scadenze
 
-- scambio di informazioni con il revisore esterno, se `VIG` [fonte: da verificare];
+- scambio di informazioni con il revisore esterno, se `VIG`: reciproco e
+  «tempestivo», senza cadenza di legge (art. 2409-septies c.c., non toccato
+  dal D.Lgs. 47/2026) [fonte: ISA-026];
 - valutazione annuale completa degli assetti (§3.F);
 - scadenza del mandato: assemblea convocata per il bilancio del terzo
   esercizio; la cessazione ha effetto da quando l'organo è ricostituito
@@ -799,8 +1013,11 @@ modifica più.
 Il collegio riferisce all'assemblea sui risultati dell'esercizio e
 sull'attività svolta nell'adempimento dei propri doveri, con osservazioni e
 proposte sul bilancio e sulla sua approvazione, in particolare sulla deroga
-dell'art. 2423, quarto comma (art. 2429, c. 2, c.c.) [fonte: SOC-025]; deve
-riferire anche su omissioni e fatti censurabili (art. 2396-quinquies, c. 2,
+eccezionale dell'art. 2423 (art. 2429, c. 2, c.c.) [fonte: SOC-025]. **Il comma
+giusto è il quinto:** l'art. 2429 dice ancora «quarto», ma nel testo vigente il
+quarto è l'irrilevanza. Scrivi «art. 2423, quinto comma, c.c. (richiamato
+dall'art. 2429 come quarto comma)»; la deroga non si applica alle
+micro-imprese [fonte: OIC-027]. L'organo deve riferire anche su omissioni e fatti censurabili (art. 2396-quinquies, c. 2,
 c.c.) [fonte: SOC-002]. Prassi: Norma CNDCEC 7.1 e schema di relazione CNDCEC
 per il bilancio chiuso al 31 dicembre 2025 — contenuto non verificato e
 anteriore o non allineato alla riforma: traduci gli articoli
@@ -814,8 +1031,11 @@ Costruzione:
 3. esiti della vigilanza: legge e statuto, corretta amministrazione, assetti
    e controllo interno, operazioni di maggior rilievo, parti correlate,
    denunzie ricevute, pareri rilasciati, eventuali segnalazioni ex §7;
-4. consensi richiesti all'organo per l'iscrizione di alcune voci dell'attivo
-   [fonte: da verificare];
+4. consenso del collegio sindacale (non del revisore) a iscrivere nell'attivo
+   **tre** voci: costi di impianto e ampliamento, costi di sviluppo, avviamento
+   acquisito a titolo oneroso (art. 2426, nn. 5 e 6, c.c.). Il limite ai
+   dividendi finché non sono ammortizzati vale **solo per le prime due**. Forma
+   e data non sono nella legge: verbalizzarlo è buona pratica [fonte: OIC-044];
 5. osservazioni sul bilancio e proposta sull'approvazione e sulla
    destinazione del risultato.
 

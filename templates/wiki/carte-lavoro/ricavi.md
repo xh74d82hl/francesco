@@ -28,6 +28,11 @@ Verificare che i ricavi siano reali, completi e registrati nel periodo corretto.
 1. Ottieni la popolazione delle fatture/ricavi e riconcilia con il bilancio.
 2. Analizza per categoria, cliente, periodo e canale.
 3. Testa il cut-off: fatture emesse prima/dopo la chiusura, servizi resi.
+   Italia: conta la competenza, non la data della fattura [fonte: OIC-028].
+   Beni: data di consegna o spedizione dal documento di trasporto
+   [fonte: OIC-040]; una fattura di gennaio può riguardare consegne di dicembre
+   [fonte: OIC-042]; servizi resi e non incassati: fatture da emettere
+   [fonte: OIC-041]. Articoli IVA dal 2027: `core/06` §8 [fonte: OIC-043].
 4. Verifica resi, sconti, note di credito e competenza.
 5. Testa contratti significativi e riconoscimento (IFRS 15 / OIC / locale).
 6. Verifica parti correlate e operazioni non ordinarie.

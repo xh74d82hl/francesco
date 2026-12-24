@@ -27,9 +27,16 @@ Verificare completezza, competenza e corretta classificazione di costi e debiti.
 ## Procedura
 1. Riconcilia costo del bilancio con registro fatture e partite aperte.
 2. Testa il cut-off: fatture di competenza non registrate, merce ricevuta.
+   Italia: conta la competenza, non la data della fattura [fonte: OIC-028].
+   Merce: documento di trasporto [fonte: OIC-040]; la fattura differita arriva
+   regolarmente entro il 15 del mese dopo [fonte: OIC-042]; servizi ricevuti e
+   non pagati: fatture da ricevere [fonte: OIC-041]. Articoli IVA dal 2027:
+   `core/06` §8 [fonte: OIC-043].
 3. Verifica fatture duplicate, note di credito, sconti.
 4. Testa fornitori significativi e parti correlate.
-5. Verifica capitalizzazioni improprie (costi patrimonializzati).
+5. Verifica capitalizzazioni improprie (costi patrimonializzati). Italia:
+   impianto e ampliamento, sviluppo e avviamento richiedono il consenso del
+   collegio sindacale, se esiste [fonte: OIC-044].
 6. Verifica debiti non registrati tramite pagamenti successivi e solleciti.
 7. Analizza costi per natura e variazioni.
 8. Applica Benford/pattern se adatto.
