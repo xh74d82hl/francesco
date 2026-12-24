@@ -13,7 +13,8 @@ owner: agente
 > 28-04-2026 valgono i vecchi articoli (art. 2403, 2404, 2408, 2409 c.c.);
 > dal 29-04-2026 quelli del D.Lgs. 47/2026 (art. 2396-quinquies, 2396-octies,
 > 2396-ter, 2396-quater c.c.), con «già art. …» alla prima citazione. Usa la
-> tabella «Citazioni rapide» di `core/11` §0-bis e non citare a memoria.
+> tabella «Citazioni rapide» di `core/11` §0-bis e non citare a memoria
+> [fonte: SOC-001, SOC-002, SOC-006, SOC-021, SOC-022].
 >
 > Procedura: `core/11-organo-di-controllo.md` §3. Togli le voci non
 > pertinenti al mandato (`VIG` / `REV` / `VIG+REV`) e aggiungi i follow-up

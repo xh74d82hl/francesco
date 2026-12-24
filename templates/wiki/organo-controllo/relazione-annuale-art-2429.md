@@ -16,7 +16,8 @@ Bilancio d'esercizio chiuso al [AAAA-MM-GG] — {{ENTE}}
 > 28-04-2026 valgono i vecchi articoli (art. 2403, 2404, 2408, 2409 c.c.);
 > dal 29-04-2026 quelli del D.Lgs. 47/2026 (art. 2396-quinquies, 2396-octies,
 > 2396-ter, 2396-quater c.c.), con «già art. …» alla prima citazione. Usa la
-> tabella «Citazioni rapide» di `core/11` §0-bis e non citare a memoria.
+> tabella «Citazioni rapide» di `core/11` §0-bis e non citare a memoria
+> [fonte: SOC-001, SOC-002, SOC-006, SOC-021, SOC-022].
 > In una relazione su un esercizio a cavallo del 29-04-2026 cita, per ogni
 > riunione o fatto, l'articolo in vigore alla sua data. La regola temporale
 > dell'art. 11, c. 10, D.Lgs. 47/2026 sulle relazioni riferite all'esercizio

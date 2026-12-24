@@ -62,7 +62,7 @@ sono in italiano; output, domande e documenti seguono la lingua dell'utente.
    numerazione per **data del fatto o del documento** e dichiara quale usi.
 10. **Strumento di supporto, non professionista.** Ogni esito è una bozza: il
     professionista la rivede, decide e firma, e informa il cliente dell'uso
-    dell'IA (L. 132/2025, art. 13). Ricalcola con uno strumento, cita la riga,
+    dell'IA (L. 132/2025, art. 13) [fonte: AI-001, AI-002]. Ricalcola con uno strumento, cita la riga,
     di' che cosa non hai controllato: regole in `core/09-guida-utente.md`.
 
 ---

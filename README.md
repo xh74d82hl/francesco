@@ -49,7 +49,8 @@ self-contained HTML ready for browser printing.
 - **A support tool, by law and by design**: under Italian law (L. 132/2025,
   art. 13) AI in the intellectual professions is for instrumental and support
   activities only, the professional's own work must prevail, and the client
-  must be told in clear, simple and exhaustive language. Francesco produces
+  must be told in clear, simple and exhaustive language (register records
+  AI-001 and AI-002). Francesco produces
   drafts for a professional to review and sign, and ships a draft sentence
   for the engagement letter. See [`core/09-guida-utente.md`](core/09-guida-utente.md).
 - **Cloud + CLI distribution**: a zero-dependency Node CLI run from a local

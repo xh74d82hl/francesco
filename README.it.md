@@ -49,7 +49,8 @@ per la stampa da browser.
 - **Strumento di supporto, per legge e per progetto**: la L. 132/2025, art.
   13, ammette l'IA nelle professioni intellettuali solo per attività
   strumentali e di supporto, con prevalenza del lavoro del professionista e
-  informativa al cliente in linguaggio chiaro, semplice ed esaustivo.
+  informativa al cliente in linguaggio chiaro, semplice ed esaustivo (record
+  AI-001 e AI-002 del registro).
   Francesco produce bozze che il professionista rivede e firma, e contiene
   una bozza di clausola per la lettera di incarico. Vedi
   [`core/09-guida-utente.md`](core/09-guida-utente.md).
