@@ -105,8 +105,8 @@ Dettaglio operativo in `core/06-controlli-sostanza.md` e nella carta
 - Riconcilia libro unico / payroll vs costo del personale a bilancio.
 - Verifica competenza, ratei, ferie, premi, TFR/fondi.
 - Controlla contributi e ritenute: pagamenti, F24, scadenze. Italia: giorno
-  16, rinvii per sabato, festivi e agosto, regole verificate in `core/11`,
-  verifica periodica, lettera B [fonte: TAX-001, TAX-002, TAX-003, TAX-004, TAX-005].
+  16 per ritenute e contributi INPS, rinvii per sabato, festivi e agosto,
+  regole verificate in `core/11`, verifica periodica, lettera B [fonte: TAX-001, TAX-002, TAX-003, TAX-004, TAX-005].
 - Testa dipendenti "fantasma", pagamenti a familiari, benefit, parti correlate.
 - Verifica contratti e coerenza con il settore.
 
@@ -114,7 +114,9 @@ Dettaglio operativo in `core/06-controlli-sostanza.md` e nella carta
 
 ## 6. Tributi
 
-- Imposte correnti: calcolo su risultato fiscale, riprese, aliquote.
+- Imposte correnti: calcolo su risultato fiscale, riprese, aliquote. Italia:
+  saldo e acconti di IRES e IRAP hanno termini propri, non il giorno 16
+  (`core/11`, B.1) [fonte: TAX-028].
 - Imposte differite: differenze temporanee, recuperabilità.
 - IVA/VAT: liquidazioni, versamenti, credito, rimborsi. Italia: termini di
   liquidazione, acconto e comunicazioni periodiche in `core/11`, lettere B e C

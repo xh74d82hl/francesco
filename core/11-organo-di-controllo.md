@@ -158,7 +158,8 @@ bilancio la decorrenza per esercizio in Italia è un punto aperto.
 | Uso di sistemi di IA nella professione: solo attività strumentali e di supporto, prevalenza del lavoro intellettuale; informativa al cliente in linguaggio chiaro, semplice ed esaustivo | art. 13, c. 1 e 2, L. 132/2025 | AI-001, AI-002 | 2026-12-24 |
 | Test sulle scritture contabili | ISA 240, par. 32(a) (Handbook IAASB 2013); ISA Italia 240 versione 15.06.2022, par. 33 — versione successiva non verificata | ANA-016, ANA-024 | 2026-12-24 |
 | Significatività: il principio non prescrive percentuali; gli intervalli sono prassi | ISA 320, par. A7; manuale CNDCEC | ANA-019, ANA-020 | 2026-12-24 |
-| Versamenti con F24: giorno 16; sabato o festivo, primo giorno lavorativo successivo | art. 18, c. 1, D.Lgs. 241/1997; art. 7, c. 1, lett. h), D.L. 70/2011 | TAX-001, TAX-004 | 2026-12-24 |
+| Versamenti con F24 di ritenute, contributi INPS e IVA periodica: giorno 16; sabato o festivo, primo giorno lavorativo successivo | art. 18, c. 1, D.Lgs. 241/1997; art. 7, c. 1, lett. h), D.L. 70/2011 | TAX-001, TAX-002, TAX-004, TAX-007 | 2026-12-24 |
+| Saldo di IRES e IRAP: ultimo giorno del sesto mese successivo alla chiusura; seconda rata di acconto a novembre (esercizio solare) — termini propri, non il giorno 16 | art. 17, c. 1 e 3, D.P.R. 435/2001 | TAX-028 | 2026-12-24 |
 | Scadenze dal 1° al 20 agosto: entro il 20 agosto | art. 37, c. 11-bis, D.L. 223/2006 | TAX-005 | 2026-12-24 |
 | Comunicazione delle liquidazioni periodiche IVA | art. 21-bis, c. 1 e 3, D.L. 78/2010 | TAX-009 | 2026-12-24 |
 | Ritenuta sui compensi di lavoro autonomo: 20% — aliquota nelle note di aggiornamento, non nel corpo dell'articolo | art. 25 D.P.R. 600/1973; art. 21, c. 11, L. 449/1997 | TAX-026 | 2026-12-24 |
@@ -313,7 +314,9 @@ Riscontra il **dovuto** (liquidazioni, cedolini, prospetti) con il **versato**
 
 - ritenute su lavoro dipendente e autonomo;
 - contributi previdenziali e assistenziali (INPS, INAIL, casse);
-- IVA periodica, acconti e saldi delle imposte;
+- IVA periodica e acconto IVA;
+- saldo e acconti di IRES e IRAP, che hanno termini propri (B.1)
+  [fonte: TAX-028];
 - compensazioni: esistenza del credito, limiti, eventuale visto di conformità [fonte: da verificare];
 - rateazioni in corso e loro regolarità; ravvedimenti;
 - regolarità contributiva e carichi affidati all'agente della riscossione.
@@ -329,7 +332,9 @@ soglie dei creditori pubblici di §7: superarle è un segnale di crisi
 
 | Che cosa | Regola | Fonte |
 |---|---|---|
-| Versamenti con F24 (imposte, ritenute, contributi INPS) | entro il **giorno 16** del mese di scadenza | [fonte: TAX-001, TAX-002] |
+| Versamenti con F24 di ritenute, contributi INPS e IVA periodica | entro il **giorno 16** del mese di scadenza | [fonte: TAX-001, TAX-002, TAX-007] |
+| Saldo di IRES e IRAP | **non** segue il giorno 16: entro l'ultimo giorno del **sesto mese** successivo alla chiusura del periodo d'imposta (esercizio solare: 30 giugno) [fonte: TAX-028]. Se per legge il bilancio si approva oltre quattro mesi dalla chiusura: ultimo giorno del mese successivo all'approvazione o, se manca, alla scadenza del termine. In ogni caso è ammesso entro i trenta giorni successivi con lo 0,40% in più. Eventuali proroghe dell'anno non sono nel registro: controllale prima di scrivere «tardivo» | [fonte: TAX-028 — una sola lettura] |
+| Acconti di IRES e IRAP | **non** seguono il giorno 16: seconda rata nel mese di **novembre** (esercizio solare) [fonte: TAX-028]; prima rata nel termine del saldo dell'anno precedente; esercizio non solare: seconda rata entro l'ultimo giorno dell'undicesimo mese del periodo | [fonte: TAX-028 — una sola lettura] |
 | Ritenute operate (lavoro dipendente e autonomo) | nel mese successivo a quello in cui sono operate; il testo della norma dice «primi quindici giorni», per i versamenti unitari il giorno è il 16 (lettura combinata: dichiarala) | [fonte: TAX-003] |
 | Ritenuta d'acconto sui compensi di lavoro autonomo a residenti | **20%**, all'atto del pagamento | [fonte: TAX-026] |
 | Scadenza di sabato o festiva | primo giorno lavorativo successivo | [fonte: TAX-001, TAX-004] |

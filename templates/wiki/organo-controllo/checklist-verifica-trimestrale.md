@@ -61,7 +61,8 @@ owner: agente
 - [ ] Ritenute lavoro dipendente: dovuto = versato, nei termini (giorno 16 del mese successivo; sabato o festivo: primo giorno lavorativo successivo; 1°–20 agosto: entro il 20 agosto) [fonte: TAX-001, TAX-003, TAX-004, TAX-005] — esito:
 - [ ] Ritenute lavoro autonomo: dovuto = versato, nei termini; ritenuta d'acconto del 20% ai residenti (aliquota nelle note di aggiornamento, non nel corpo dell'articolo) [fonte: TAX-003, TAX-026] — esito:
 - [ ] Contributi previdenziali e assistenziali: dovuto = versato, nei termini [fonte: TAX-002]; INAIL: autoliquidazione entro il 16 febbraio [fonte: TAX-006] — esito:
-- [ ] IVA periodica, acconti e saldi d'imposta (mensile: giorno 16; trimestrale: 16 maggio, 20 agosto, 16 novembre, 16 marzo; acconto: 27 dicembre) [fonte: TAX-007, TAX-008, TAX-010] — esito:
+- [ ] IVA periodica e acconto IVA (mensile: giorno 16; trimestrale: 16 maggio, 20 agosto, 16 novembre, 16 marzo; acconto: 27 dicembre) [fonte: TAX-007, TAX-008, TAX-010] — esito:
+- [ ] Saldo e acconti di IRES e IRAP: termini propri, non il giorno 16. Saldo entro l'ultimo giorno del sesto mese dopo la chiusura (esercizio solare: 30 giugno), seconda rata di acconto a novembre [fonte: TAX-028]; prima rata con il saldo; bilancio approvato oltre quattro mesi, trenta giorni in più con lo 0,40% ed esercizio non solare: vedi `core/11`, B.1 [fonte: TAX-028 — una sola lettura] — esito:
 - [ ] Compensazioni: credito esistente e utilizzabile — esito:
 - [ ] Rateazioni e ravvedimenti in corso regolari — esito:
 - [ ] Nessun F24 atteso mancante (altrimenti: verifica non conclusa) — esito:

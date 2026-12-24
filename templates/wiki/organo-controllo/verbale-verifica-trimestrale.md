@@ -73,7 +73,8 @@ Esito: [regolare / differenze / non eseguita perché ...]
 Esito: [testo]. F24 attesi e non reperiti: [elenco]
 
 Versamenti tardivi o mancanti — una riga ciascuno; termini e rinvii dal
-registro [fonte: TAX-001, TAX-004, TAX-005]; nessun calcolo di sanzioni, salvo
+registro [fonte: TAX-001, TAX-004, TAX-005]; saldo e acconti di IRES e IRAP
+hanno termini propri, non il giorno 16 [fonte: TAX-028]; nessun calcolo di sanzioni, salvo
 stima etichettata come tale (`core/11`, B.3) [fonte: TAX-011, TAX-014]:
 
 | Tributo / contributo | Periodo | Importo dovuto | Scadenza | Pagato il / non pagato alla data della verifica | Regola (record) | Regolarizzazione documentata | Richiesta agli amministratori |
