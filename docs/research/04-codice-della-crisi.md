@@ -322,3 +322,25 @@
 | CCII-025 | Modifiche al CCII successive al 28-9-2024 negli articoli non letti (l'intestazione Normattiva riporta un aggiornamento all'atto pubblicato il 27/11/2026, contenuto non letto); quale articolo dei correttivi ha modificato cosa | "aggiornamenti all'atto" del D.Lgs. 14/2019 su Normattiva |
 | — | Misure premiali, misure protettive, conclusione delle trattative (artt. 18-25-sexies) | CCII su Normattiva |
 | — | Art. 25-novies: eventuale estensione delle segnalazioni al revisore legale | Testo vigente letto: nomina solo l'organo di controllo |
+
+## Integrazioni dalla confutazione dei rilievi (2026-12-24)
+
+### CCII-026 — Tempestività della segnalazione per l'insolvenza e, per la crisi, dopo il sessantesimo giorno
+- Affermazione: l'art. 25-octies non fissa una scadenza per la segnalazione dell'organo di controllo: chiede una segnalazione tempestiva e considera «in ogni caso» tempestiva quella che interviene entro sessanta giorni dalla conoscenza della sola crisi (CCII-012). Come si valuti la tempestività per l'insolvenza, e per la crisi dopo il sessantesimo giorno, il testo non lo dice.
+- Fonte: D.Lgs. 12 gennaio 2019, n. 14, art. 25-octies, comma 2 (testo silente sul punto)
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art25octies!vig=2026-12-24
+- In vigore dal / versione: testo in vigore dal 28-9-2024
+- Consultato: 2026-12-24
+- Estratto: "La segnalazione è in ogni caso considerata tempestiva se interviene nel termine di sessanta giorni dalla conoscenza delle condizioni di cui all'articolo 2, comma 1, lettera a), da parte dell'organo di controllo o di revisione."
+- Stato: da verificare
+- Note: «valutata in concreto» è una nota del record CCII-012, non testo di legge. Servono giurisprudenza o prassi: non aperte.
+
+### CCII-027 — Testo dell'art. 25-octies anteriore al 28-09-2024
+- Affermazione: il testo dell'art. 25-octies in vigore prima del 28-09-2024 (destinatari dell'obbligo, sessanta giorni) non è stato aperto.
+- Fonte: D.Lgs. 12 gennaio 2019, n. 14, art. 25-octies, versioni anteriori (multivigenza Normattiva)
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art25octies
+- In vigore dal / versione: versioni anteriori al 28-9-2024, non lette
+- Consultato: 2026-12-24 (solo la versione vigente)
+- Estratto: nessuno
+- Stato: da verificare
+- Note: per una segnalazione anteriore al 28-09-2024 aprire la versione dell'epoca prima di citare l'articolo.

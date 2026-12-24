@@ -486,3 +486,49 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 | SOC-037 | Eventuale versione 2026 delle Norme CNDCEC | Pagina CNDCEC; comunicati e informative 2026 |
 | — | Regole CNDCEC per il sindaco-revisore e per il sindaco unico (Linee guida 2015 in archivio) | Pagina CNDCEC "Revisione legale dei conti" |
 | — | Artt. 2398 (presidenza), 2409-ter … 2409-septies vigenti, 2428, 2423 | Normattiva |
+
+## Integrazioni dalla confutazione dei rilievi (2026-12-24)
+
+Record aggiunti dopo la verifica indipendente dei rilievi di revisione. I testi
+citati sono stati letti da un solo lettore (seconda lettura rispetto al
+registro, non doppia verifica): stato «una sola lettura».
+
+### SOC-040 — Art. 11 D.Lgs. 47/2026: entrata in vigore e relazioni dell'esercizio in corso
+- Affermazione: il D.Lgs. 27 marzo 2026, n. 47 entra in vigore quindici giorni dopo la pubblicazione (29-04-2026), salvo quanto disposto dai commi 2-5 dell'art. 11; il comma 10 dispone che le informazioni dovute in relazione ai doveri dell'organo di controllo ai sensi dell'art. 2396-quinquies c.c. e dell'art. 149 TUF sono fornite nelle relazioni riferite all'esercizio sociale in corso al momento dell'entrata in vigore. L'art. 11 non contiene alcuna regola che applichi i nuovi articoli del codice civile ad atti anteriori.
+- Fonte: D.Lgs. 27 marzo 2026, n. 47, art. 11, commi 1 e 10
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-03-27;47~art11
+- In vigore dal / versione: 29-04-2026 (GU n. 86 del 14-04-2026, Suppl. Ordinario n. 14)
+- Consultato: 2026-12-24
+- Estratto: "Le informazioni di cui all'articolo 123-bis, comma 2, lettere d-ter) e d-quater), del testo unico di cui al decreto legislativo n. 58 del 1998 e quelle dovute in relazione all'espletamento dei doveri dell'organo di controllo ai sensi dell'articolo 2396-quinquies del codice civile e dell'articolo 149 del testo unico di cui al decreto legislativo n. 58 del 1998, come introdotti o modificati dal presente decreto, sono fornite nelle relazioni riferite all'esercizio sociale in corso al momento dell'entrata in vigore del presente decreto."
+- Stato: confermato in verifica (una sola lettura, 2026-12-24)
+- Note: comma 1 letto: "Il presente decreto entra in vigore quindici giorni dopo la sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana, salvo quanto disposto dai commi 2, 3, 4 e 5."; i commi 2-9 riguardano il TUF. L'art. 11 è stato letto per intero; gli altri sedici articoli del decreto non sono stati riletti. Portata per le società non quotate: SOC-041.
+
+### SOC-041 — Portata dell'art. 11, c. 10, per le società non quotate; incarichi in corso
+- Affermazione: non è verificato se l'art. 11, c. 10, D.Lgs. 47/2026 (relazioni riferite all'esercizio in corso al 29-04-2026) si applichi anche alle società non quotate, né se i nuovi articoli regolino gli incarichi in corso al 29-04-2026.
+- Fonte: D.Lgs. 27 marzo 2026, n. 47, art. 11, comma 10 (testo in SOC-040); relazione illustrativa non aperta
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-03-27;47~art11
+- In vigore dal / versione: 29-04-2026
+- Consultato: 2026-12-24
+- Estratto: nessuno (il comma unisce l'art. 2396-quinquies c.c. ad articoli del TUF e non dice se riguardi anche le società non quotate)
+- Stato: da verificare
+- Note: per una relazione riferita all'esercizio in corso al 29-04-2026 non scegliere: scrivere quale numerazione si usa e che il punto è aperto.
+
+### SOC-042 — Art. 2403 c.c. nel testo in vigore fino al 28-04-2026
+- Affermazione: fino al 28-04-2026 l'art. 2403 ("Doveri del collegio sindacale") prevedeva la vigilanza su legge e statuto, sui principi di corretta amministrazione e in particolare sull'adeguatezza dell'assetto organizzativo, amministrativo e contabile e sul suo concreto funzionamento. Non nominava il sistema di controllo interno e di gestione dei rischi, che compare espressamente solo nel nuovo art. 2396-quinquies.
+- Fonte: codice civile, art. 2403, versione vigente al 2026-01-15
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2403!vig=2026-01-15
+- In vigore dal / versione: testo in vigore dal 1-1-2004 al 28-4-2026
+- Consultato: 2026-12-24
+- Estratto: "Il collegio sindacale vigila sull'osservanza della legge e dello statuto, sul rispetto dei principi di corretta amministrazione ed in particolare sull'adeguatezza dell'assetto organizzativo, amministrativo e contabile adottato dalla società e sul suo concreto funzionamento. Esercita inoltre il controllo contabile nel caso previsto dall'articolo 2409-bis, terzo comma."
+- Stato: confermato in verifica (una sola lettura, 2026-12-24)
+- Note: se prima del 29-04-2026 controllo interno e gestione dei rischi fossero già compresi nell'«assetto organizzativo» è questione interpretativa non verificata: per un fatto anteriore alla riforma non affermarlo né negarlo.
+
+### SOC-043 — Art. 2404 c.c. nel testo in vigore fino al 28-04-2026
+- Affermazione: fino al 28-04-2026 l'art. 2404 ("Riunioni e deliberazioni del collegio") conteneva sia la riunione almeno ogni novanta giorni sia la decadenza del sindaco che, senza giustificato motivo, non partecipa durante un esercizio sociale a due riunioni del collegio, oltre all'obbligo del verbale.
+- Fonte: codice civile, art. 2404, versione vigente al 2026-01-15
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2404!vig=2026-01-15
+- In vigore dal / versione: testo in vigore dal 1-1-2004 al 28-4-2026
+- Consultato: 2026-12-24
+- Estratto: "Il collegio sindacale deve riunirsi almeno ogni novanta giorni. […] Il sindaco che, senza giustificato motivo, non partecipa durante un esercizio sociale a due riunioni del collegio decade dall'ufficio."
+- Stato: confermato in verifica (una sola lettura, 2026-12-24)
+- Note: "[…]" sostituisce il testo non riportato dal lettore. Dopo il 28-04-2026 citare «art. 2404» per i novanta giorni è una citazione sbagliata (SOC-006).
