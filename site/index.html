@@ -121,8 +121,9 @@ section + section { border-top: 1px solid var(--border); }
 .phases span { color: var(--muted); font-size: 0.95rem; }
 
 .term { background: var(--term-bg); color: var(--term-text); border-radius: 12px; border: 1px solid #2a2e35; margin: 1.2rem 0 0; overflow: hidden; }
-.term-title { font: 600 0.8rem/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--term-dim); padding: 0.7rem 1rem; border-bottom: 1px solid #2a2e35; margin: 0; }
+.term-title { font: 600 0.8rem/1.4 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--term-dim); padding: 0.7rem 1rem; border-bottom: 1px solid #2a2e35; margin: 0; }
 .term pre { margin: 0; padding: 1rem; overflow-x: auto; font-size: 0.82rem; line-height: 1.5; tab-size: 2; }
+@media (max-width: 47.99rem) { .term pre { white-space: pre-wrap; overflow-wrap: anywhere; } }
 .term pre:focus-visible { outline: 3px solid var(--term-prompt); outline-offset: -3px; }
 .term .prompt { color: var(--term-prompt); }
 .term .ok { color: var(--term-ok); font-weight: 700; }
