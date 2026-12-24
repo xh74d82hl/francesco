@@ -336,7 +336,7 @@ soglie dei creditori pubblici di §7: superarle è un segnale di crisi
 | Che cosa | Regola | Fonte |
 |---|---|---|
 | Versamenti con F24 di ritenute, contributi INPS e IVA periodica | entro il **giorno 16** del mese di scadenza | [fonte: TAX-001, TAX-002, TAX-007] |
-| Saldo di IRES e IRAP | **non** segue il giorno 16: entro l'ultimo giorno del **sesto mese** successivo alla chiusura del periodo d'imposta (esercizio solare: 30 giugno) [fonte: TAX-028]. Se per legge il bilancio si approva oltre quattro mesi dalla chiusura: ultimo giorno del mese successivo all'approvazione o, se manca, alla scadenza del termine. In ogni caso è ammesso entro i trenta giorni successivi con lo 0,40% in più [fonte: TAX-028]. **Proroga 2026:** chi rientra nei soggetti ISA (compresi esclusi dagli ISA e forfetari, nei limiti di ricavi) e doveva versare entro il 30 giugno 2026 poteva farlo entro il **20 luglio 2026** senza maggiorazione, o entro il 20 agosto 2026 con lo 0,80%; vale anche per la prima rata di acconto e per l'IVA da dichiarazione [fonte: TAX-028 — una sola lettura]. Le proroghe di altri anni non sono nel registro: controllale prima di scrivere «tardivo» | [fonte: TAX-005, TAX-028] |
+| Saldo di IRES e IRAP | **non** segue il giorno 16: entro l'ultimo giorno del **sesto mese** successivo alla chiusura del periodo d'imposta (esercizio solare: 30 giugno) [fonte: TAX-028]. Se per legge il bilancio si approva oltre quattro mesi dalla chiusura: ultimo giorno del mese successivo all'approvazione o, se manca, alla scadenza del termine. In ogni caso è ammesso entro i trenta giorni successivi con lo 0,40% in più [fonte: TAX-028]. **Proroga 2026:** chi doveva versare entro il 30 giugno 2026, svolge un'attività con ISA approvato e dichiara ricavi entro il limite dell'indice poteva versare entro il **20 luglio 2026** senza maggiorazione, o entro il 20 agosto 2026 con lo 0,80%; vale anche per chi è escluso dagli ISA per cause diverse dai ricavi, per i forfetari, per i soci per trasparenza di società con quei requisiti, per la prima rata di acconto e per l'IVA da dichiarazione [fonte: TAX-028]. Limite di ricavi: 5.164.569 euro [fonte: TAX-028 — una sola lettura]. **Chi supera il limite, o svolge un'attività senza ISA, è fuori dalla proroga:** 30 giugno, oppure 30 luglio 2026 con lo 0,40%; un versamento del 20 luglio senza lo 0,40% va segnalato. Prima controlla la data di approvazione del bilancio: se per legge è a giugno, il termine era il 31 luglio [fonte: TAX-028]. Le proroghe di altri anni non sono nel registro: controllale prima di scrivere «tardivo» | [fonte: TAX-005, TAX-028] |
 | Acconti di IRES e IRAP | **non** seguono il giorno 16: seconda rata nel mese di **novembre** (esercizio solare) [fonte: TAX-028]; prima rata nel termine del saldo dell'anno precedente; esercizio non solare: seconda rata entro l'ultimo giorno dell'undicesimo mese del periodo | [fonte: TAX-028] |
 | Ritenute operate (lavoro dipendente e autonomo) | nel mese successivo a quello in cui sono operate; il testo della norma dice «primi quindici giorni», per i versamenti unitari il giorno è il 16 (lettura combinata: dichiarala) | [fonte: TAX-003] |
 | Ritenuta d'acconto sui compensi di lavoro autonomo a residenti | **20%**, all'atto del pagamento, salvo esoneri: per esempio i fornitori in regime forfetario, che rilasciano un'apposita dichiarazione [fonte: TAX-029] | [fonte: TAX-026] |
@@ -384,11 +384,16 @@ logica di §0):
   altre:** 1/6 dopo la comunicazione dello schema di atto non preceduto da un
   verbale di constatazione; 1/5 dopo il verbale di constatazione e prima dello
   schema di atto; 1/4 dopo lo schema di atto relativo alla violazione
-  constatata con verbale; in tutti e tre i casi solo se non è già stata
-  chiesta o comunicata l'adesione [fonte: TAX-014 — una sola lettura]. Per i tributi non amministrati dall'Agenzia delle
-  entrate il ravvedimento è precluso se la violazione è già constatata o i
-  controlli sono iniziati e formalmente conosciuti; tributi doganali e accise
-  hanno una regola propria: leggi il record. L'applicabilità ai contributi INPS
+  constatata con verbale. Le frazioni 1/6 e 1/4 valgono solo se non è stata
+  presentata istanza di accertamento con adesione dopo lo schema di atto; 1/5
+  solo se non è stata inviata la comunicazione di adesione al verbale, e non
+  per le violazioni sui corrispettivi indicate nel record [fonte: TAX-014].
+  Frazioni valide per le violazioni commesse dal 1° settembre 2024; quelle
+  anteriori non sono nel registro [fonte: TAX-024]. Per i tributi non
+  amministrati dall'Agenzia delle entrate il ravvedimento è precluso se la
+  violazione è già constatata o i controlli sono iniziati e formalmente
+  conosciuti; tributi doganali e accise hanno una regola propria: leggi il
+  record. L'applicabilità ai contributi INPS
   e il tasso degli interessi legali non sono verificati [fonte: TAX-014];
 - **dal 1° gennaio 2027** il testo unico riproduce le due norme in altri
   articoli (tabella in §0-bis); per gli omessi versamenti le misure sono le
