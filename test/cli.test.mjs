@@ -242,3 +242,88 @@ test("digit tests are risk indicators with sourced applicability conditions, nev
   assert.match(guide, /\[fonte: AI-002\]/);
   assert.match(guide, /Bozza per la lettera di incarico/);
 });
+
+test("a value flag without its value is rejected with exit code 2 and writes nothing", () => {
+  const dir = tempDir();
+  for (const argv of [["install", "--target"], ["bundle", "--out"], ["init", "x", "--state"], ["install", "--target", "--force"], ["init", "x", "--entity", ""]]) {
+    const result = run(argv, { cwd: dir });
+    assert.equal(result.status, 2, argv.join(" ") + " → " + result.status + " " + result.stderr);
+    assert.match(result.stderr, /richiede un valore/);
+    assert.doesNotMatch(result.stderr, /\n\s+at /);
+  }
+  assert.deepEqual(fs.readdirSync(dir), []);
+});
+
+test("an unknown flag is rejected with exit code 2 and does not swallow the positional", () => {
+  const dir = tempDir();
+  const result = run(["init", "--nope", "x1"], { cwd: dir });
+  assert.equal(result.status, 2, result.stderr);
+  assert.match(result.stderr, /opzione sconosciuta: --nope/);
+  assert.deepEqual(fs.readdirSync(dir), []);
+  assert.equal(run(["--help"]).status, 0);
+  assert.equal(run(["init", "--help"], { cwd: dir }).status, 0);
+  assert.deepEqual(fs.readdirSync(dir), []);
+});
+
+test("init refuses a --state path that escapes the target unless --allow-outside is given", () => {
+  const dir = tempDir();
+  const target = path.join(dir, "a", "incarico");
+  const escaped = run(["init", target, "--state", "../../fuori"]);
+  assert.equal(escaped.status, 2, escaped.stderr);
+  assert.match(escaped.stderr, /fuori dalla cartella/);
+  assert.ok(!fs.existsSync(path.join(dir, "fuori")));
+  assert.ok(!fs.existsSync(target));
+  const absolute = run(["init", target, "--state", path.join(dir, "altrove")]);
+  assert.equal(absolute.status, 2);
+  assert.ok(!fs.existsSync(path.join(dir, "altrove")));
+  const allowed = run(["init", target, "--state", "../../fuori", "--allow-outside"]);
+  assert.equal(allowed.status, 0, allowed.stderr);
+  assert.ok(fs.existsSync(path.join(dir, "fuori", "INDEX.md")));
+  const inside = run(["init", path.join(dir, "b"), "--state", "stato/wiki"]);
+  assert.equal(inside.status, 0, inside.stderr);
+  assert.ok(fs.existsSync(path.join(dir, "b", "stato", "wiki", "INDEX.md")));
+});
+
+test("a read-only target gives a one-line error and no stack trace", { skip: typeof process.getuid === "function" && process.getuid() === 0 }, () => {
+  const dir = tempDir();
+  const ro = path.join(dir, "ro");
+  fs.mkdirSync(ro);
+  fs.chmodSync(ro, 0o555);
+  try {
+    for (const argv of [["init", path.join(ro, "x")], ["install", "--target", path.join(ro, "skill")], ["bundle", "--out", ro]]) {
+      const result = run(argv);
+      assert.equal(result.status, 1, argv.join(" ") + " → " + result.status);
+      assert.match(result.stderr, /operazione sui file non riuscita/);
+      assert.doesNotMatch(result.stderr, /\n\s+at /);
+    }
+  } finally {
+    fs.chmodSync(ro, 0o755);
+  }
+});
+
+test("an entity name with a double quote keeps the YAML front matter valid", () => {
+  const dir = tempDir();
+  assert.equal(run(["init", dir, "--entity", 'Alfa "Esempio" Srl']).status, 0);
+  const index = fs.readFileSync(path.join(dir, "wiki", "INDEX.md"), "utf8");
+  assert.match(index, /^entity: "Alfa 'Esempio' Srl"$/m);
+});
+
+test("templates restate the sixty-day crisis rule only as record CCII-012 states it", () => {
+  const files = [...mdFiles(path.join(ROOT, "templates")), path.join(ROOT, "SKILL.md")];
+  let seen = 0;
+  for (const file of files) {
+    for (const line of fs.readFileSync(file, "utf8").split("\n")) {
+      if (!/(sessanta|60) giorni/.test(line) || !/segnalazione/i.test(line) || /INPS|INAIL|creditori pubblici/.test(line)) continue;
+      seen++;
+      const where = path.basename(file) + ": " + line.trim().slice(0, 80);
+      assert.match(line, /\[fonte: [^\]]*CCII-012[^\]]*\]/, where);
+      assert.match(line, /sola crisi/, where);
+      assert.match(line, /tempestiva/, where);
+      assert.doesNotMatch(line, /scritta entro 60 giorni|60 giorni dalla conoscenza per la segnalazione/, where);
+    }
+  }
+  assert.ok(seen >= 3, "lines checked: " + seen);
+  const module11 = fs.readFileSync(path.join(ROOT, "core", "11-organo-di-controllo.md"), "utf8");
+  assert.doesNotMatch(module11, /sessanta giorni dalla conoscenza per la segnalazione/);
+  assert.match(module11, /soglia di sicurezza, non termine/);
+});

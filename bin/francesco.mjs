@@ -54,21 +54,36 @@ function fail(message) {
   process.exitCode = 1;
 }
 
+// Usage errors (bad flags, missing values, unsafe paths) exit with code 2.
+function usageError(message) {
+  process.stderr.write(`${C.red}error${C.reset} ${message}\n`);
+  process.stderr.write("Vedi: node bin/francesco.mjs help\n");
+  process.exit(2);
+}
+
+const BOOLEAN_FLAGS = new Set(["help", "version", "force", "compact", "allow-outside"]);
+const VALUE_FLAGS = new Set(["entity", "period", "state", "out", "agent", "target"]);
+
 function parseArgs(argv) {
   const args = { _: [] };
   for (let i = 0; i < argv.length; i++) {
     const token = argv[i];
-    if (token.startsWith("--")) {
-      const key = token.slice(2);
-      if (key === "help" || key === "version" || key === "force" || key === "compact") {
-        args[key] = true;
-      } else if (i + 1 < argv.length && !argv[i + 1].startsWith("--")) {
-        args[key] = argv[++i];
-      } else {
-        args[key] = true;
-      }
-    } else {
+    if (!token.startsWith("--")) {
       args._.push(token);
+      continue;
+    }
+    const key = token.slice(2);
+    if (BOOLEAN_FLAGS.has(key)) {
+      args[key] = true;
+    } else if (VALUE_FLAGS.has(key)) {
+      const value = argv[i + 1];
+      if (value === undefined || value === "" || value.startsWith("--")) {
+        usageError(`l'opzione --${key} richiede un valore`);
+      }
+      args[key] = value;
+      i++;
+    } else {
+      usageError(`opzione sconosciuta: ${token}`);
     }
   }
   return args;
@@ -119,8 +134,10 @@ function today() {
 }
 
 function renderTemplate(text, vars) {
+  // The entity lands inside double-quoted YAML front matter: keep it valid.
+  const entity = vars.entity.replaceAll('"', "'").replace(/[\r\n]+/g, " ");
   return text
-    .replaceAll("{{ENTE}}", vars.entity)
+    .replaceAll("{{ENTE}}", entity)
     .replaceAll("{{PERIODO}}", vars.period)
     .replaceAll("{{DATA}}", vars.date);
 }
@@ -135,6 +152,10 @@ function cmdInit(args) {
   const date = today();
   const stateName = String(args.state || "wiki");
   const stateDir = path.isAbsolute(stateName) ? stateName : path.join(target, stateName);
+  const stateRel = path.relative(target, path.resolve(stateDir));
+  if ((stateRel.startsWith("..") || path.isAbsolute(stateRel)) && !args["allow-outside"]) {
+    usageError(`--state punta fuori dalla cartella dell'incarico (${stateName}); se è voluto aggiungi --allow-outside`);
+  }
 
   ensureDir(target);
   ensureDir(stateDir);
@@ -480,7 +501,8 @@ Comandi:
 Opzioni init:
   --entity NOME     Nome ente (default: nome cartella)
   --period 2025     Periodo (default: anno corrente)
-  --state DIR       Cartella stato Wiki (default: wiki)
+  --state DIR       Cartella stato Wiki (default: wiki), dentro la cartella dell'incarico
+  --allow-outside   Consente a --state di puntare fuori dalla cartella dell'incarico
   --force           Sovrascrive i file esistenti
 
 Opzioni bundle:
@@ -504,34 +526,40 @@ Esempi:
 const args = parseArgs(process.argv.slice(2));
 const command = args._.shift() || (args.version ? "version" : "help");
 
-if (args.version) {
-  out(VERSION);
-} else {
+function main() {
+  if (args.version) return out(VERSION);
+  if (args.help) return cmdHelp();
   switch (command) {
     case "init":
-      cmdInit(args);
-      break;
+      return cmdInit(args);
     case "bundle":
-      cmdBundle(args);
-      break;
+      return cmdBundle(args);
     case "install":
-      cmdInstall(args);
-      break;
+      return cmdInstall(args);
     case "doctor":
-      cmdDoctor();
-      break;
+      return cmdDoctor();
     case "info":
-      cmdInfo();
-      break;
+      return cmdInfo();
     case "help":
-    case "--help":
-      cmdHelp();
-      break;
+      return cmdHelp();
     case "version":
-      out(VERSION);
-      break;
+      return out(VERSION);
     default:
       fail(`comando sconosciuto: ${command}`);
       cmdHelp();
   }
+}
+
+try {
+  main();
+} catch (error) {
+  // File-system problems (read-only folder, path is a directory, ...) get one clear line, no stack trace.
+  const fsCodes = new Set(["EACCES", "EPERM", "EROFS", "ENOENT", "EISDIR", "ENOTDIR", "EEXIST", "ENOSPC"]);
+  if (error && fsCodes.has(error.code)) {
+    fail(`operazione sui file non riuscita (${error.code}): ${error.path || error.message}`);
+    process.stderr.write("Controlla che la cartella esista e sia scrivibile.\n");
+  } else {
+    fail(error && error.message ? error.message : String(error));
+  }
+  process.exitCode = 1;
 }
