@@ -89,8 +89,8 @@ Requisiti: Node.js 18 o successivo, solo per la CLI. Senza Node, copia a mano
 rinviano i marcatori `[fonte: …]`) nella cartella delle skill del tuo agente:
 la skill è semplice Markdown.
 
-> **Non ancora su npm.** Il nome `francesco-audit` è riservato in
-> `package.json`, ma il pacchetto non è stato pubblicato: `npx francesco-audit`
+> **Non ancora su npm.** `francesco-audit` è il nome previsto, ma il
+> pacchetto non è stato pubblicato: `npx francesco-audit`
 > oggi **non** funziona. Sarà documentato qui quando funzionerà. Se il ramo
 > principale del repository mostra ancora la versione originale multi-skill,
 > usa il ramo che contiene questa versione: i comandi qui sopra funzionano solo
