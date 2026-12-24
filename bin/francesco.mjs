@@ -238,12 +238,13 @@ Licenza: MIT
 Generato da: \`node bin/francesco.mjs bundle${compact ? " --compact" : ""}\`
 
 Questo documento è una skill completa e autosufficiente. Caricalo come
-istruzione di progetto in Claude Projects/Skills, ChatGPT Projects o Gemini Gems.
+file di conoscenza in Claude Projects, ChatGPT Projects o Gemini Gems.
 Non richiede file esterni, OCR, librerie Office o connessioni obbligatorie.
 
 ## Come usarlo
 
-1. Incolla o carica questo documento come istruzioni del progetto.
+1. Carica questo documento come file di conoscenza del progetto e scrivi nelle
+   istruzioni del progetto di seguirlo.
 2. Scrivi cosa devi fare: ente, periodo, documenti disponibili.
 3. Allega i PDF o incolla i dati. Francesco usa la vision nativa.
 4. Mantieni la Wiki in una sezione \`WIKI\` della conversazione.

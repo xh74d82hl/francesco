@@ -124,7 +124,8 @@ node bin/francesco.mjs bundle --out francesco-cloud.md
 node bin/francesco.mjs bundle --compact --out francesco-cloud-compact.md
 ```
 
-Upload the bundle as project instructions / custom skill / gem knowledge, then
+Upload the bundle as a knowledge file of the project or gem. It is about
+260 kB; the size limits of the single services have not been tested. Then
 write:
 
 > "Francesco, we need to audit Entity X for 2025. Here are the documents."
