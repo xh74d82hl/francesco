@@ -10,6 +10,7 @@
 
 - Verificatore diverso dal ricercatore; fonti riscaricate e rilette in modo indipendente. Ogni record ha la riga `Verifica indipendente`.
 - Record esaminati: 22. Confermati sulla fonte primaria: 18 (ISA-001…017, 022; ISA-014, direttiva (UE) 2026/470, con una seconda lettura successiva). Corretti: 0. Declassati: 0. Rimasti `da verificare`: 4 (ISA-018, 019, 020, 021).
+- Seconda sessione, stesso giorno: riletti da un secondo lettore i 5 record ISA-023 … ISA-027. Confermati: 5 (ISA-027 con un'integrazione). Corretti: 0. Fonti non aperte: nessuna. Le aggiunte fatte in questa rilettura (ISA-026, ISA-027) sono state rilette da un altro lettore e confermate.
 - Atti recenti: D.L. 95/2025 conv. L. 118/2025, D.L. 193/2026 conv. L. 235/2026 e D.Lgs. 28/2026 esistono su Normattiva con numero, data e contenuto citati; D.L. 193/2026 e L. 235/2026 anche sulla Gazzetta Ufficiale (dettagli in ISA-001, 005, 012).
 - Non aperti: `revisionelegale.mef.gov.it` (timeout, 5 tentativi), percorsi RGS (404). Gli URL EUR-Lex rispondono HTTP 202 senza contenuto: le direttive sono state lette su `publications.europa.eu/resource/celex/…`.
 - Punti aggiunti con una sola lettura (un solo agente ha letto la fonte): comma 6 dell'art. 13 (ISA-002), art. 6 D.Lgs. 28/2026 (ISA-005), testo vigente dell'art. 2409-bis c.c. (ISA-010), allegato della L. 235/2026 (ISA-012).
@@ -270,7 +271,8 @@
 ## F. Giudizio, verifiche in corso d'anno e scambio di informazioni
 
 Sezione aggiunta il 24-12-2026 da un secondo ricercatore: articoli aperti su
-Normattiva con il suffisso `!vig=2026-12-24` e letti da un solo lettore.
+Normattiva con il suffisso `!vig=2026-12-24` e riletti lo stesso giorno da un
+secondo lettore: esito nella riga `Verifica indipendente` di ogni record.
 
 ### ISA-023 — Art. 14, comma 1, lett. a): la relazione con il giudizio sul bilancio
 - Affermazione: il revisore legale o la società di revisione incaricati della revisione legale esprimono con apposita relazione un giudizio sul bilancio di esercizio e sul bilancio consolidato, se redatto, e illustrano i risultati della revisione. Il giudizio indica chiaramente se il bilancio è conforme alle norme che ne disciplinano la redazione e se rappresenta in modo veritiero e corretto la situazione patrimoniale e finanziaria e il risultato economico dell'esercizio.
@@ -279,8 +281,9 @@ Normattiva con il suffisso `!vig=2026-12-24` e letti da un solo lettore.
 - In vigore dal / versione: testo in vigore dal 6-3-2026 (versione 7; l'ultima modifica riguarda la lettera g-bis del comma 2, ISA-005)
 - Consultato: 2026-12-24
 - Estratto: "a) esprimono con apposita relazione un giudizio sul bilancio di esercizio e sul bilancio consolidato, ove redatto ed illustrano i risultati della revisione legale;"
-- Stato: confermato in verifica (una sola lettura, 2026-12-24)
+- Stato: confermato
 - Note: contenuto completo della relazione in ISA-004. Vale per chi ha l'incarico di revisione legale, quindi anche per il collegio sindacale che la esercita (ISA-010), non per il collegio con sola vigilanza.
+- Verifica indipendente (2026-12-24): confermata — art. 14 riaperto (in vigore dal 6-3-2026) e letto per intero: comma 1, lett. a), e comma 2, lett. c): "un giudizio sul bilancio che indica chiaramente se questo è conforme alle norme che ne disciplinano la redazione".
 
 ### ISA-024 — Art. 14, comma 1, lett. b): verifica della regolare tenuta della contabilità nel corso dell'esercizio
 - Affermazione: chi ha l'incarico di revisione legale verifica nel corso dell'esercizio la regolare tenuta della contabilità sociale e la corretta rilevazione dei fatti di gestione nelle scritture contabili.
@@ -289,8 +292,9 @@ Normattiva con il suffisso `!vig=2026-12-24` e letti da un solo lettore.
 - In vigore dal / versione: testo in vigore dal 6-3-2026
 - Consultato: 2026-12-24
 - Estratto: "b) verificano nel corso dell'esercizio la regolare tenuta della contabilità sociale e la corretta rilevazione dei fatti di gestione nelle scritture contabili."
-- Stato: confermato in verifica (una sola lettura, 2026-12-24)
+- Stato: confermato
 - Note: la legge dice «nel corso dell'esercizio» e **non fissa una cadenza**: «trimestrale» o «ogni novanta giorni» non è nel testo. I novanta giorni riguardano le riunioni dell'organo di controllo (SOC-006), non questa verifica. La frequenza secondo i principi di revisione adottati in Italia (ISA-019) non è stata aperta: in tabella «Da verificare». Regole civilistiche sulla tenuta: OIC-039.
+- Verifica indipendente (2026-12-24): confermata — stesso art. 14, comma 1, lett. b): "verificano nel corso dell'esercizio la regolare tenuta della contabilità sociale". Nell'articolo non compaiono «trimestrale» né un numero di giorni.
 
 ### ISA-025 — Art. 14, comma 6: diritto del revisore a documenti e notizie
 - Affermazione: chi è incaricato della revisione legale ha diritto di ottenere dagli amministratori documenti e notizie utili alla revisione e può procedere ad accertamenti, controlli ed esame di atti e documentazione.
@@ -299,8 +303,9 @@ Normattiva con il suffisso `!vig=2026-12-24` e letti da un solo lettore.
 - In vigore dal / versione: testo in vigore dal 6-3-2026
 - Consultato: 2026-12-24
 - Estratto: "I soggetti incaricati della revisione legale hanno diritto ad ottenere dagli amministratori documenti e notizie utili all'attività di revisione legale e possono procedere ad accertamenti, controlli ed esame di atti e documentazione."
-- Stato: confermato in verifica (una sola lettura, 2026-12-24)
+- Stato: confermato
 - Note: è la base da citare nelle richieste documenti del revisore. Per l'organo di controllo la base è un'altra: art. 2396-sexies c.c. (SOC-004).
+- Verifica indipendente (2026-12-24): confermata — stesso art. 14, comma 6: "hanno diritto ad ottenere dagli amministratori documenti e notizie utili all'attività di revisione legale". Il diritto è verso gli amministratori della società revisionata: il comma non nomina controllate né terzi.
 
 ### ISA-026 — Art. 2409-septies c.c.: scambio di informazioni tra collegio e revisore
 - Affermazione: il collegio sindacale e i soggetti incaricati della revisione legale dei conti si scambiano tempestivamente le informazioni rilevanti per l'espletamento dei rispettivi compiti.
@@ -309,18 +314,20 @@ Normattiva con il suffisso `!vig=2026-12-24` e letti da un solo lettore.
 - In vigore dal / versione: 7-4-2010 (versione 2, vigente al 24-12-2026; stesso testo al 15-01-2026: il D.Lgs. 47/2026 **non** lo ha spostato né modificato)
 - Consultato: 2026-12-24
 - Estratto: "Il collegio sindacale e i soggetti incaricati della revisione legale dei conti si scambiano tempestivamente le informazioni rilevanti per l'espletamento dei rispettivi compiti."
-- Stato: confermato in verifica (una sola lettura, 2026-12-24)
-- Note: l'obbligo è reciproco e la legge dice «tempestivamente», senza cadenza. L'articolo parla ancora di «collegio sindacale», non di «organo di controllo». Per la s.r.l. passa dal rinvio dell'art. 2477, quarto comma (SOC-032). Diverso è lo scambio con gli organi delle controllate (art. 2396-sexies, SOC-004).
+- Stato: confermato
+- Note: l'obbligo è reciproco e la legge dice «tempestivamente», senza cadenza. L'articolo parla ancora di «collegio sindacale», non di «organo di controllo»: nel sistema con consiglio di sorveglianza dal 29-4-2026 la norma da citare è l'art. 2409-quinquiesdecies, non questa. Per la s.r.l. passa dal rinvio dell'art. 2477, quarto comma (SOC-032). Diverso è lo scambio con gli organi delle controllate (art. 2396-sexies, SOC-004).
+- Verifica indipendente (2026-12-24): confermata — art. 2409-septies riaperto (in vigore dal 7-4-2010, senza data finale; stesso testo anche alla vigenza 30-6-2027): "si scambiano tempestivamente le informazioni rilevanti". L'art. 9 del D.Lgs. 47/2026 non lo cita. In più: lo stesso decreto ha riscritto la regola parallela per il consiglio di sorveglianza, art. 2409-quinquiesdecies c.c. (in vigore dal 29-4-2026). Integrazioni rilette da un altro lettore (2026-12-24): art. 2409-quinquiesdecies aperto nelle due versioni; dal 29-4-2026 "Il consiglio di sorveglianza e i soggetti incaricati della revisione legale dei conti si scambiano tempestivamente le informazioni rilevanti", fino al 28-4-2026 solo "La revisione legale dei conti è svolta a norma dell'articolo 2409-bis, primo comma".
 
 ### ISA-027 — Art. 14, comma 5: deposito della relazione di revisione
-- Affermazione: per la relazione di revisione si osservano i termini e le modalità di deposito degli artt. 2429, terzo comma, e 2435, primo comma, c.c.: la relazione resta depositata in sede, con il bilancio, durante i quindici giorni che precedono l'assemblea e finché il bilancio non è approvato, e poi è depositata al registro delle imprese con il bilancio approvato.
-- Fonte: D.Lgs. 27 gennaio 2010, n. 39, art. 14, comma 5; codice civile, art. 2429, terzo comma
-- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-01-27;39~art14!vig=2026-12-24 ; https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2429!vig=2026-12-24
-- In vigore dal / versione: art. 14 dal 6-3-2026; art. 2429 dal 18-3-2016
+- Affermazione: per la relazione di revisione si osservano i termini e le modalità di deposito degli artt. 2429, terzo comma, e 2435, primo comma, c.c.: la relazione resta depositata in sede, con il bilancio, durante i quindici giorni che precedono l'assemblea e finché il bilancio non è approvato, e poi, entro trenta giorni dall'approvazione, è depositata al registro delle imprese con il bilancio approvato.
+- Fonte: D.Lgs. 27 gennaio 2010, n. 39, art. 14, comma 5; codice civile, artt. 2429, terzo comma, e 2435, primo comma
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-01-27;39~art14!vig=2026-12-24 ; https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2429!vig=2026-12-24 ; https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2435!vig=2026-12-24
+- In vigore dal / versione: art. 14 dal 6-3-2026; art. 2429 dal 18-3-2016; art. 2435 dal 1-1-2004
 - Consultato: 2026-12-24
 - Estratto: "Si osservano i termini e le modalità di deposito di cui agli articoli 2429, terzo comma, e 2435, primo comma, del codice civile." […] "insieme con le relazioni degli amministratori, dei sindaci e del soggetto incaricato della revisione legale dei conti, durante i quindici giorni che precedono l'assemblea, e finchè sia approvato" (art. 2429)
-- Stato: confermato in verifica (una sola lettura, 2026-12-24)
-- Note: su Normattiva il comma 5 riporta la frase due volte, la seconda con «salvo quanto disposto dall'articolo 154-ter del TUF» (società quotate). Deposito presso il registro delle imprese: SOC-027. Il termine di quindici giorni è quello del deposito in sede, non un termine per firmare: la data di consegna alla società si concorda nell'incarico.
+- Stato: confermato (integrato in verifica)
+- Note: su Normattiva il comma 5 riporta la frase due volte, la seconda con «salvo quanto disposto dall'articolo 154-ter del TUF» (società quotate). Deposito presso il registro delle imprese: SOC-027. Il termine di quindici giorni è quello del deposito in sede; la legge non fissa a parte una data per firmare. In pratica però la relazione deve essere già datata e sottoscritta (comma 4) quando il deposito inizia: consegnarla dopo impedisce di rispettare i quindici giorni (deduzione dai due testi).
+- Verifica indipendente (2026-12-24): confermata — riaperti art. 14, comma 5, art. 2429 (in vigore dal 18-3-2016) e art. 2435 (in vigore dal 1-1-2004). Aggiunto il termine di trenta giorni, che il record non diceva: "Entro trenta giorni dall'approvazione una copia del bilancio, corredata dalle relazioni previste dagli articoli 2428 e 2429 e dal verbale di approvazione". Precisata la nota sui quindici giorni. Integrazioni rilette da un altro lettore (2026-12-24): art. 2435, primo comma ("Entro trenta giorni dall'approvazione"), art. 2429, terzo comma ("insieme con le relazioni degli amministratori, dei sindaci e del soggetto incaricato della revisione legale dei conti, durante i quindici giorni che precedono l'assemblea") e art. 14, comma 4 ("La relazione è datata e sottoscritta"). Che la relazione debba essere firmata quando il deposito inizia resta una deduzione dai tre commi, non una frase della legge.
 
 ## Da verificare
 
