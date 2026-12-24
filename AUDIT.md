@@ -41,12 +41,12 @@ sub-skill, 1 orchestratore, 1 direzione), 3 entry point skill, 1 server MCP,
 | `commands/bilancio_check.md` | Convertito | `core/06-controlli-sostanza.md` + `templates/wiki/carte-lavoro/bilancio.md` |
 | `commands/estratto_check.md` | Convertito | `core/06-controlli-sostanza.md` + `templates/wiki/carte-lavoro/banche.md` |
 | `commands/normativa.md` | Convertito | `core/10-principi-e-normativa.md` (fonti citate nella Wiki, nessun archivio cablato) |
-| `commands/setup.md` | Rimosso | Nessun setup: zero dipendenze. `npx francesco-audit doctor` verifica solo l'integrità del pacchetto |
+| `commands/setup.md` | Rimosso | Nessun setup: zero dipendenze. `node bin/francesco.mjs doctor` verifica solo l'integrità del pacchetto |
 | `skills/francesco-*` (3) | Rimossi | Un solo `SKILL.md` + moduli `core/` caricati on demand |
 | `scripts/docling-server.py` | Rimosso | Vision/multimodal nativo dei modelli (Claude, Gemini, GPT) |
 | skill `docx` / `xlsx` | Rimossi | Markdown, CSV, HTML self-contained con CSS `@media print` |
-| `install.sh` / `install.ps1` | Rimossi | `bin/francesco.mjs` via `npx francesco-audit` |
-| `DIRECTION.md` | Riscritto | Direzione prodotto 2.0, senza riferimenti legacy |
+| `install.sh` / `install.ps1` | Rimossi | `bin/francesco.mjs` (`node bin/francesco.mjs`; pacchetto npm previsto, non pubblicato) |
+| `DIRECTION.md` | Riscritto | Direzione prodotto 2.0 in `DIRECTION.md` (ripristinato: mancava dall'albero 2.0) |
 | `normative/` | Rimosso dal repo | Conoscenza normativa dentro la Wiki, citata con fonte e data |
 
 Nessun file di dominio (contratti, bilanci, dati cliente) era presente nel

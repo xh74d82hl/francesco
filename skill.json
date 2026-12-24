@@ -1,8 +1,8 @@
 {
   "name": "francesco",
-  "displayName": "Francesco — Revisione Legale",
+  "displayName": "Francesco — Revisione legale e organo di controllo",
   "version": "2.0.0",
-  "description": "Skill AI-first per il ciclo completo di revisione legale: onboarding incarico, analisi rischi, verifiche periodiche, carte di lavoro, controlli di sostanza, relazione finale. Wiki Markdown incrementale, vision nativa, output Markdown/CSV/HTML.",
+  "description": "Skill AI-first per revisione legale e organo di controllo (collegio sindacale, sindaco unico): verifiche trimestrali, verbali, scadenziario, relazione ex art. 2429 c.c., normativa verificata su fonti ufficiali con registro datato; ciclo completo di revisione con onboarding incarico, analisi rischi, carte di lavoro, controlli di sostanza, relazione finale. Wiki Markdown incrementale, vision nativa, output Markdown/CSV/HTML.",
   "license": "MIT",
   "entrypoint": "SKILL.md",
   "type": "skill",
@@ -28,22 +28,42 @@
     "multimodal-ingestion",
     "markdown-output",
     "csv-output",
-    "print-ready-html"
+    "print-ready-html",
+    "supervisory-body",
+    "quarterly-check-minutes",
+    "deadline-calendar",
+    "annual-report-to-shareholders",
+    "regulation-register"
   ],
   "outputs": ["markdown", "csv", "html"],
   "dependencies": [],
   "runtime": {
-    "languages": ["it", "en", "de", "fr", "es"],
+    "languages": [
+      "it",
+      "en",
+      "de",
+      "fr",
+      "es"
+    ],
     "requiresNode": false,
     "requiresOcr": false,
     "requiresOffice": false,
     "requiresNetwork": false
   },
   "distribution": {
-    "npx": "npx francesco-audit init",
+    "cli": "node bin/francesco.mjs init <dir>",
+    "cliRequires": "a local copy of this repository and Node.js >= 18 (optional: the skill itself is Markdown)",
+    "npm": {
+      "package": "francesco-audit",
+      "status": "planned-not-published"
+    },
     "cloud": "bundle/CLOUD-BUNDLE.md",
     "cloudCompact": "bundle/CLOUD-BUNDLE.compact.md",
-    "agents": ["opencode", "claude-code", "cursor"]
+    "agents": [
+      "opencode",
+      "claude-code",
+      "cursor"
+    ]
   },
   "files": {
     "core": [
@@ -57,12 +77,17 @@
       "core/07-relazione-finale.md",
       "core/08-output-universali.md",
       "core/09-guida-utente.md",
-      "core/10-principi-e-normativa.md"
+      "core/10-principi-e-normativa.md",
+      "core/11-organo-di-controllo.md",
+      "core/12-normativa-aggiornamento.md"
     ],
     "templates": {
       "wiki": "templates/wiki/",
-      "output": "templates/output/"
-    }
+      "output": "templates/output/",
+      "organoControllo": "templates/wiki/organo-controllo/"
+    },
+    "regulationRegister": "docs/research/",
+    "direction": "DIRECTION.md"
   },
   "topics": [
     "audit",
@@ -74,7 +99,9 @@
     "ai-skill",
     "markdown",
     "zero-dependency",
-    "npx"
+    "collegio-sindacale",
+    "sindaco-unico",
+    "organo-di-controllo"
   ],
   "keywords": [
     "audit",
@@ -82,6 +109,8 @@
     "accounting",
     "working-papers",
     "wiki",
-    "agent-skill"
+    "agent-skill",
+    "collegio-sindacale",
+    "sindaco-unico"
   ]
 }

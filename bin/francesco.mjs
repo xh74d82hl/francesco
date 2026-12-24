@@ -2,6 +2,10 @@
 /**
  * Francesco 2.0 — zero-dependency CLI.
  *
+ * Run it from a local copy of the repository: `node bin/francesco.mjs <command>`.
+ * The npm package `francesco-audit` is planned but not published yet, so `npx`
+ * is not a supported way to run it today.
+ *
  * Commands:
  *   init      initialize a working wiki in the current/selected directory
  *   bundle    export the single-file cloud bundle
@@ -148,7 +152,7 @@ function cmdInit(args) {
   if (fs.existsSync(kitDir) && force) fs.rmSync(kitDir, { recursive: true, force: true });
   ensureDir(kitDir);
   let kit = 0;
-  for (const entry of ["SKILL.md", "skill.json", "README.md", "README.it.md", "LICENSE", "core", "templates"]) {
+  for (const entry of ["SKILL.md", "skill.json", "README.md", "README.it.md", "LICENSE", "core", "templates", "docs/research"]) {
     const src = path.join(ROOT, entry);
     if (!fs.existsSync(src)) continue;
     if (fs.statSync(src).isDirectory()) kit += copyDir(src, path.join(kitDir, entry), true);
@@ -177,7 +181,7 @@ function cmdInit(args) {
   out("Prossimi passi:");
   out(`   1. Apri l'agente in ${target}`);
   out("   2. Di': \"usa la skill in .francesco/skill e leggi wiki/INDEX.md\"");
-  out("   3. Oppure esporta il bundle cloud: npx francesco-audit bundle --out bundle.md");
+  out(`   3. Oppure esporta il bundle cloud: node ${path.join(ROOT, "bin", "francesco.mjs")} bundle --out bundle.md`);
 }
 
 /* ---------------------------------------------------------------- bundle */
@@ -192,7 +196,7 @@ function bundleBody({ compact }) {
 
 Versione: ${VERSION}
 Licenza: MIT
-Generato da: \`npx francesco-audit bundle${compact ? " --compact" : ""}\`
+Generato da: \`node bin/francesco.mjs bundle${compact ? " --compact" : ""}\`
 
 Questo documento è una skill completa e autosufficiente. Caricalo come
 istruzione di progetto in Claude Projects/Skills, ChatGPT Projects o Gemini Gems.
@@ -212,6 +216,9 @@ Non richiede file esterni, OCR, librerie Office o connessioni obbligatorie.
   contiene tutte, non serve leggerle "da file".
 - Tratta \`templates/wiki/\` come pagine iniziali della Wiki.
 - Tratta \`templates/output/\` come modelli di output.
+- Tratta \`docs/research/\`, se presente in questo bundle, come registro
+  normativo di serie; se assente, ogni riferimento normativo è \`da verificare\`
+  (vedi \`core/12-normativa-aggiornamento.md\`).
 - Se un template contiene segnaposto \`{{...}}\`, sostituiscili con i dati reali.
 - Non inventare moduli mancanti: se una sezione non c'è, dichiaralo.
 
@@ -224,6 +231,11 @@ ${walk(path.join(ROOT, "core")).map((f) => `- ${rel(f)}`).join("\n")}
   for (const file of walk(path.join(ROOT, "core"))) add("CORE", file);
 
   for (const file of walk(path.join(ROOT, "templates", "wiki"))) add("WIKI TEMPLATE", file);
+
+  // Shipped regulation register (docs/research), full bundle only, when present.
+  if (!compact) {
+    for (const file of walk(path.join(ROOT, "docs", "research")).filter((f) => f.endsWith(".md"))) add("REGULATION REGISTER", file);
+  }
 
   if (!compact) {
     for (const file of walk(path.join(ROOT, "templates", "output"))) add("OUTPUT TEMPLATE", file);
@@ -274,7 +286,7 @@ function cmdInstall(args) {
     if (!mapped) {
       fail(`agente non supportato per install su disco: ${agent}`);
       out("Usa --target <dir> oppure --agent opencode|claude-code|cursor.");
-      out("Per Claude Web, ChatGPT o Gemini usa: npx francesco-audit bundle");
+      out("Per Claude Web, ChatGPT o Gemini usa: node bin/francesco.mjs bundle");
       return;
     }
     target = expandHome(mapped);
@@ -286,7 +298,7 @@ function cmdInstall(args) {
 
   ensureDir(target);
   let copied = 0;
-  for (const entry of ["SKILL.md", "skill.json", "README.md", "README.it.md", "AUDIT.md", "LICENSE", "core", "templates"]) {
+  for (const entry of ["SKILL.md", "skill.json", "README.md", "README.it.md", "AUDIT.md", "DIRECTION.md", "LICENSE", "core", "templates", "docs/research"]) {
     const src = path.join(ROOT, entry);
     if (!fs.existsSync(src)) continue;
     if (fs.statSync(src).isDirectory()) copied += copyDir(src, path.join(target, entry), true);
@@ -317,7 +329,13 @@ function cmdDoctor() {
     "core/08-output-universali.md",
     "core/09-guida-utente.md",
     "core/10-principi-e-normativa.md",
+    "core/11-organo-di-controllo.md",
+    "core/12-normativa-aggiornamento.md",
     "templates/wiki/INDEX.md",
+    "templates/wiki/organo-controllo/verbale-verifica-trimestrale.md",
+    "templates/wiki/organo-controllo/relazione-annuale-art-2429.md",
+    "templates/wiki/organo-controllo/scadenziario.md",
+    "templates/wiki/organo-controllo/checklist-verifica-trimestrale.md",
     "templates/wiki/contesto-ente.md",
     "templates/wiki/rischi-controlli.md",
     "templates/wiki/anomalie-findings.md",
@@ -393,14 +411,14 @@ function cmdDoctor() {
 /* ------------------------------------------------------------------ info */
 
 function cmdInfo() {
-  out(`${C.bold}Francesco ${VERSION}${C.reset} — revisione legale AI-first, zero dipendenze`);
+  out(`${C.bold}Francesco ${VERSION}${C.reset} — revisione legale e organo di controllo, AI-first, zero dipendenze`);
   out("");
-  out("Comandi:");
-  out("  npx francesco-audit init [dir] [--entity Nome] [--period 2025] [--state wiki] [--force]");
-  out("  npx francesco-audit bundle [--compact] [--out FILE]");
-  out("  npx francesco-audit install [--agent opencode|claude-code|cursor] [--target DIR]");
-  out("  npx francesco-audit doctor");
-  out("  npx francesco-audit info");
+  out("Comandi (dalla cartella del repository; npm non ancora pubblicato):");
+  out("  node bin/francesco.mjs init [dir] [--entity Nome] [--period 2025] [--state wiki] [--force]");
+  out("  node bin/francesco.mjs bundle [--compact] [--out FILE]");
+  out("  node bin/francesco.mjs install [--agent opencode|claude-code|cursor] [--target DIR]");
+  out("  node bin/francesco.mjs doctor");
+  out("  node bin/francesco.mjs info");
   out("");
   out("Percorsi:");
   out(`  package: ${ROOT}`);
@@ -418,11 +436,14 @@ function cmdInfo() {
 function cmdHelp() {
   out(`${C.bold}francesco-audit${C.reset} — CLI zero-dependency per la skill Francesco 2.0
 
-Uso:
-  npx francesco-audit <comando> [opzioni]
+Uso (dalla cartella del repository clonato o scaricato):
+  node bin/francesco.mjs <comando> [opzioni]
+
+Nota: il pacchetto npm "francesco-audit" è previsto ma non ancora pubblicato;
+"npx francesco-audit" oggi non funziona.
 
 Comandi:
-  init [dir]        Inizializza la Wiki e il kit skill nel workspace
+  init <dir>        Inizializza la Wiki e il kit skill nel workspace indicato
   bundle            Esporta il bundle unico per cloud (stdout o --out)
   install           Copia la skill in una cartella agente
   doctor            Verifica integrità, frontmatter e zero dipendenze
@@ -444,10 +465,10 @@ Opzioni install:
   --target DIR      Cartella di destinazione esplicita
 
 Esempi:
-  npx francesco-audit init . --entity "Casa di Riposo Esempio" --period 2025
-  npx francesco-audit bundle --out bundle/CLOUD-BUNDLE.md
-  npx francesco-audit install --agent opencode
-  npx francesco-audit doctor
+  node bin/francesco.mjs init ../incarico-esempio --entity "Casa di Riposo Esempio" --period 2025
+  node bin/francesco.mjs bundle --out bundle/CLOUD-BUNDLE.md
+  node bin/francesco.mjs install --agent opencode
+  node bin/francesco.mjs doctor
 `);
 }
 

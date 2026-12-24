@@ -1,7 +1,12 @@
 # 10 — Principi, giurisdizioni e fonti
 
-Questa skill non incorpora un database normativo. Rileva la giurisdizione,
-applica il framework dichiarato e cita fonti ufficiali verificabili.
+Questa skill non si fida di un database normativo chiuso. Rileva la
+giurisdizione, applica il framework dichiarato e cita fonti ufficiali
+verificabili. La procedura per verificare una regola, tenere il registro
+datato (`confermato` / `da verificare`) e aggiornarlo è in
+`core/12-normativa-aggiornamento.md`; il registro di serie è in
+`docs/research/`. Per l'organo di controllo italiano vedi
+`core/11-organo-di-controllo.md`.
 
 ---
 

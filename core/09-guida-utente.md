@@ -154,3 +154,25 @@ Non interpretare il silenzio come consenso.
 - Non chiudere una carta senza conferma.
 - Non promettere formati che non produci.
 - Non inventare scadenze normative: cita la fonte o dichiara il dubbio.
+
+---
+
+## Triage: lo stato dell'incarico in dieci secondi
+
+Quando l'utente chiede "a che punto siamo?" o riapre un lavoro dopo tempo,
+non ripartire da zero e non fare domande: leggi `wiki/INDEX.md`, l'ultima
+riga di `registro-attivita.md`, `richieste-documenti.md` e, se c'è,
+`organo-controllo/scadenziario.md`. Se nel workspace ci sono più enti,
+elencali e chiedi quale. Poi rispondi così, e basta:
+
+```
+## Triage — [ente]
+- Ultima sessione: AAAA-MM-GG — [cosa è stato fatto, una riga]
+- Fase: [N/8 nome]
+- Mancanze aperte: [N] — critiche: [elenco breve]
+- Scadenze: [prossima data limite, o "nessuna in calendario"]
+- Prossimo passo consigliato: [una riga]
+```
+
+Se la Wiki non esiste: dillo e proponi l'intake. Se una scadenza è superata,
+è la prima riga della risposta.

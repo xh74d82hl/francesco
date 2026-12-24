@@ -23,6 +23,11 @@ In `piano-revisione.md`:
 Se il mandato prevede verifiche trimestrali, scrivilo. Se non le prevede, non
 inventarle.
 
+**Collegio sindacale / sindaco unico (Italia):** l'intervallo massimo tra le
+riunioni è di legge, non concordato. Sezioni della verifica, verbale e
+scadenziario sono in `core/11-organo-di-controllo.md`; questo modulo resta il
+riferimento su *come* si eseguono cassa, banche e inventario.
+
 ### Esempi di cadenza (da confermare, non imporre)
 
 | Contesto | Cadenza tipica | Note |

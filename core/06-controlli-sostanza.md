@@ -21,6 +21,26 @@ formule esplicite, dati tracciabili, risultati ricalcolabili.
 Per ogni scarto: importo esatto, voci coinvolte, fonte, possibile causa.
 Non arrotondare per far quadrare.
 
+Agganci nota → schemi da non dimenticare: immobilizzazioni nette, TFR,
+imposte, ammortamenti (nota = SP/CE). Se riclassifichi: totale fonti =
+totale impieghi.
+
+### 1.1 Scelte contabili: dichiarate, coerenti, applicate
+
+Per ogni voce verifica **dichiarazione in nota + coerenza con l'esercizio
+precedente + applicazione effettiva**:
+
+- principi adottati (OIC / IFRS / altri GAAP) e perimetro di consolidamento;
+- criteri di valutazione: costo vs valore recuperabile, fair value, metodo di
+  magazzino (FIFO / LIFO / costo medio), cambi;
+- ammortamenti: aliquote e fondi coerenti con il piano e con l'anno prima;
+- accantonamenti (TFR, rischi) e imposte differite;
+- riconoscimento dei ricavi e dei contributi;
+- eventi successivi e continuità aziendale.
+
+Esito per voce: `OK` / `CAMBIATA: [effetto quantificato]` /
+`NON DOCUMENTATA`. Un cambio di criterio non spiegato in nota è un finding.
+
 ---
 
 ## 2. Riconciliazione bancaria
@@ -43,6 +63,22 @@ Classificazione movimenti:
 
 Differenza ≠ 0: quantifica, elenca le voci sospette, chiedi conferma.
 Attenzione a: duplicati, storni, valuta estera, giroconti, conti di transito.
+
+Per ogni voce «solo banca» o «discorde» indica la natura: commissioni, bolli
+e interessi non contabilizzati; accrediti non registrati; duplicato; errore
+di segno (incasso registrato come uscita o viceversa); valuta non
+riconvertita. Ogni incongruenza riporta data, descrizione, importo, lato,
+fonte.
+
+Dopo i singoli conti chiudi il **perimetro complessivo** (somma dei conti) e,
+se esiste una verifica di cassa, l'incrocio di liquidità:
+
+```
+liquidità contabile = cassa fisica + saldi bancari riconciliati
+```
+
+Un buco tra contabile, fisico e bancario è un finding, non un arrotondamento.
+Verdetto per conto: OK / WARNING / BLOCCANTE, con l'azione consigliata.
 
 ---
 
@@ -133,11 +169,12 @@ Non è una prova di frode: è un test di anomalia.
 
 Usa quando la popolazione è numerosa e adatta (importi eterogenei, più ordini
 di grandezza). Non applicarlo a totali, percentuali, codici o dati con range
-stretto.
+stretto. Prendi solo importi elementari sopra una soglia di significatività
+concordata e dichiarata; escludi subtotali e righe calcolate.
 
 ### 7.1 Prima cifra
 
-Attesi:
+Attesi, `P(d) = log10(1 + 1/d)`:
 
 | d | P(d) |
 |---|---|
@@ -163,6 +200,7 @@ Soglie indicative:
 
 - χ²(8) ≈ 20,09 a p = 0,01; ≈ 15,51 a p = 0,05.
 - |Z| > 2,5 → cifra anomala.
+- **Flag** se χ² supera la soglia **oppure** almeno due cifre hanno |Z| > 2,5.
 - Popolazione minima consigliata: 100–300 importi; sotto, conclusioni prudenti.
 
 ### 7.2 Pattern complementari
@@ -215,7 +253,11 @@ Salva in `wiki/carte-lavoro/CL-###.md` e, se serve, CSV in `output/`:
 - Pattern: ...
 - Findings aperti: F-...
 - Conclusione: soddisfacente / con eccezioni / non soddisfacente
+- Verdetto: OK / WARNING / BLOCCANTE — azione consigliata: ...
 ```
+
+`BLOCCANTE` = uno scarto di quadratura non spiegato o un'area non
+verificabile: non si passa alla relazione finché resta aperto.
 
 ---
 

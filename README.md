@@ -34,8 +34,16 @@ self-contained HTML ready for browser printing.
   printable HTML output.
 - **Guided UX**: phase banner, plain-language document requests, confirmation
   gates before closing working papers and the report.
-- **Cloud + CLI distribution**: `npx francesco-audit` and a single-file bundle
-  for Claude Projects, ChatGPT Projects and Gemini Gems.
+- **Supervisory body (Italy)**: collegio sindacale and sindaco unico —
+  quarterly checks, minutes, deadline calendar, annual report to the
+  shareholders (art. 2429 c.c.), crisis-code duties, for the three mandate
+  shapes. See [`core/11-organo-di-controllo.md`](core/11-organo-di-controllo.md).
+- **Dated regulation register**: every rule is either `confermato` on an
+  official source, with URL and date last checked, or `da verificare`. See
+  [`core/12-normativa-aggiornamento.md`](core/12-normativa-aggiornamento.md).
+- **Cloud + CLI distribution**: a zero-dependency Node CLI run from a local
+  copy (`node bin/francesco.mjs`) and a single-file bundle for Claude Projects,
+  ChatGPT Projects and Gemini Gems. npm publication is planned, not done.
 
 ---
 
@@ -44,16 +52,30 @@ self-contained HTML ready for browser printing.
 ### 1. Agentic CLI / IDE (OpenCode, Claude Code, Cursor)
 
 ```bash
-# initialize a working wiki in the current directory
-npx francesco-audit init . --entity "Casa di Riposo Esempio" --period 2025
+# 1. get a local copy (git clone, or download the ZIP from GitHub)
+git clone https://github.com/xh74d82hl/francesco.git
+cd francesco
 
-# install the skill into your agent
-npx francesco-audit install --agent opencode
+# 2. check package integrity
+node bin/francesco.mjs doctor
+
+# 3. install the skill into your agent
+node bin/francesco.mjs install --agent opencode
 # or: --agent claude-code / --agent cursor / --target <dir>
 
-# check package integrity
-npx francesco-audit doctor
+# 4. (optional) initialize a working wiki for an engagement
+node bin/francesco.mjs init ../my-engagement --entity "Casa di Riposo Esempio" --period 2025
 ```
+
+Requirements: Node.js 18 or later for the CLI only. Without Node, copy
+`SKILL.md`, `core/` and `templates/` into your agent's skills folder by hand:
+the skill itself is plain Markdown.
+
+> **Not on npm yet.** The package name `francesco-audit` is reserved in
+> `package.json`, but it has not been published: `node bin/francesco.mjs` does
+> **not** work today. It will be documented here once it does. If the default
+> branch of the repository still shows the original multi-skill version, check
+> out the branch that contains this README.
 
 `init` creates only what the skill needs:
 
@@ -75,10 +97,15 @@ Then tell the agent:
 
 ### 2. Cloud (Claude Projects/Skills, ChatGPT Projects, Gemini Gems)
 
+The bundles are already committed: upload
+[`bundle/CLOUD-BUNDLE.md`](bundle/CLOUD-BUNDLE.md) or the smaller
+[`bundle/CLOUD-BUNDLE.compact.md`](bundle/CLOUD-BUNDLE.compact.md). To
+regenerate them from a local copy:
+
 ```bash
-npx francesco-audit bundle --out francesco-cloud.md
+node bin/francesco.mjs bundle --out francesco-cloud.md
 # smaller context:
-npx francesco-audit bundle --compact --out francesco-cloud-compact.md
+node bin/francesco.mjs bundle --compact --out francesco-cloud-compact.md
 ```
 
 Upload the bundle as project instructions / custom skill / gem knowledge, then
@@ -199,11 +226,11 @@ cloud and local agents.
 ## CLI reference
 
 ```
-npx francesco-audit init [dir] [--entity NAME] [--period 2025] [--state wiki] [--force]
-npx francesco-audit bundle [--compact] [--out FILE]
-npx francesco-audit install [--agent opencode|claude-code|cursor] [--target DIR]
-npx francesco-audit doctor
-npx francesco-audit info
+node bin/francesco.mjs init [dir] [--entity NAME] [--period 2025] [--state wiki] [--force]
+node bin/francesco.mjs bundle [--compact] [--out FILE]
+node bin/francesco.mjs install [--agent opencode|claude-code|cursor] [--target DIR]
+node bin/francesco.mjs doctor
+node bin/francesco.mjs info
 ```
 
 - `init` never overwrites existing wiki pages unless `--force`.
@@ -239,9 +266,11 @@ vision, paste the text or provide a text-based PDF.
   declarations.
 - Suggested GitHub topics (also listed in `skill.json`): `audit`,
   `revisione-legale`, `accounting`, `commercialista`, `revisore`,
-  `agent-skill`, `ai-skill`, `markdown`, `zero-dependency`, `npx`.
-- The package is publishable as `francesco-audit` with `npm publish`; no build
-  step and no runtime dependencies.
+  `agent-skill`, `ai-skill`, `markdown`, `zero-dependency`,
+  `collegio-sindacale`, `sindaco-unico`.
+- The npm package `francesco-audit` is **planned and not published yet**; the
+  manifest marks it as `planned-not-published`. No build step and no runtime
+  dependencies.
 
 ---
 
@@ -250,10 +279,13 @@ vision, paste the text or provide a text-based PDF.
 ```
 SKILL.md                     universal entry point
 skill.json                   registry manifest
-package.json                 zero-dependency npx package
+package.json                 zero-dependency package manifest (npm: planned)
 bin/francesco.mjs            CLI: init | bundle | install | doctor | info
-core/                        eleven operational modules
+core/                        thirteen operational modules (00–12)
 templates/wiki/              incremental wiki templates
+templates/wiki/organo-controllo/  minutes, annual report, deadlines, checklist
+docs/research/               shipped regulation register (record IDs)
+DIRECTION.md                 product direction
 templates/output/            printable HTML + checklist
 bundle/                      committed cloud bundles
 test/                        zero-dependency smoke tests

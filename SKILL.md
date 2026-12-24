@@ -1,6 +1,6 @@
 ---
 name: francesco
-description: "Revisione legale e controllo contabile end-to-end, AI-first e zero-dipendenze. Onboarding incarico, analisi rischi, verifiche periodiche, carte di lavoro, controlli di sostanza, relazione finale. Mantiene una Wiki Markdown incrementale con audit trail, legge PDF e scansioni con la vision nativa del modello, produce Markdown/CSV/HTML pronti per la stampa. Nessuna cartella obbligatoria, nessun OCR, nessuna libreria Office. Usa quando l'utente chiede: revisione legale, revisione contabile, audit, verifica bilancio, controllo cassa, riconciliazione bancaria, carte di lavoro, rischi e controlli, relazione del revisore, incarico di revisione."
+description: "Revisione legale, collegio sindacale e sindaco unico: controllo contabile end-to-end, AI-first e zero-dipendenze. Verifiche trimestrali, verbali, scadenziario e relazione ex art. 2429 c.c. dell'organo di controllo; normativa verificata su fonti ufficiali con registro datato. Onboarding incarico, analisi rischi, verifiche periodiche, carte di lavoro, controlli di sostanza, relazione finale. Mantiene una Wiki Markdown incrementale con audit trail, legge PDF e scansioni con la vision nativa del modello, produce Markdown/CSV/HTML pronti per la stampa. Nessuna cartella obbligatoria, nessun OCR, nessuna libreria Office. Usa quando l'utente chiede: revisione legale, revisione contabile, audit, verifica bilancio, controllo cassa, riconciliazione bancaria, carte di lavoro, rischi e controlli, relazione del revisore, incarico di revisione, collegio sindacale, sindaco unico, organo di controllo, verbale trimestrale, verifica trimestrale, scadenze del collegio, relazione all'assemblea, normativa aggiornata."
 license: MIT
 version: 2.0.0
 compatibility: opencode, claude-code, cursor, claude-web, chatgpt, gemini
@@ -8,7 +8,7 @@ allowed-tools: Read, Glob, Grep, Write, Edit, WebFetch, WebSearch
 metadata:
   domain: audit
   role: senior-audit-manager
-  scope: legal-audit-full-cycle
+  scope: legal-audit-full-cycle, supervisory-body-italy
   output-format: markdown,csv,html
   dependencies: none
   languages: it,en,de,fr,es
@@ -186,6 +186,8 @@ non è disponibile, il bundle cloud contiene già tutti i moduli.
 | Formato output, CSV, HTML stampa | `core/08-output-universali.md` |
 | Tono, domande, avanzamento, utenti non tecnici | `core/09-guida-utente.md` |
 | Framework, giurisdizioni, fonti ufficiali | `core/10-principi-e-normativa.md` |
+| Collegio sindacale / sindaco unico: verifica trimestrale, verbali, scadenze, relazione art. 2429 | `core/11-organo-di-controllo.md` |
+| Verificare o aggiornare una norma; registro normativo datato | `core/12-normativa-aggiornamento.md` |
 | Ingestione documenti | `core/01-ingestione.md` |
 | Wiki e audit trail | `core/00-motore-wiki.md` |
 
@@ -214,6 +216,17 @@ La frequenza non è imposta: dipende da mandato, giurisdizione, ente e
 calendario approvato. Registra il calendario in `piano-revisione.md` e
 aggiorna lo stato dopo ogni verifica. Non usare un calendario fisso Q1-Q4
 se il mandato non lo prevede.
+
+**Eccezione italiana:** se l'utente è sindaco (collegio sindacale o sindaco
+unico), l'intervallo tra le verifiche e i termini di bilancio sono di legge:
+carica `core/11-organo-di-controllo.md` e tieni lo scadenziario.
+
+### 5.3 Normativa
+
+Nessuna norma, soglia o termine si cita a memoria. Prima di appoggiarti a una
+regola controlla il registro e la fonte ufficiale con
+`core/12-normativa-aggiornamento.md`; ciò che non è verificato si scrive
+`da verificare`.
 
 ---
 
@@ -291,6 +304,9 @@ tabella come fallback, non come parser.
 | esportare per la stampa o in CSV | `core/08-output-universali.md` |
 | sapere a che punto siamo | `wiki/INDEX.md` + banner |
 | normativa / framework del paese | `core/10-principi-e-normativa.md` |
+| lavorare come collegio sindacale / sindaco unico (verifica trimestrale, verbale, relazione ai soci) | `core/11-organo-di-controllo.md` |
+| sapere quando scade la prossima verifica o il bilancio | `core/11-organo-di-controllo.md` §8 |
+| controllare se una norma è vigente / aggiornare la normativa | `core/12-normativa-aggiornamento.md` |
 
 Se l'intenzione è ambigua, chiedi: "vuoi che parta dall'incarico o che
 controlli un documento specifico?".
@@ -344,7 +360,9 @@ Un controllo fallito non si "aggiusta" in silenzio: si registra e si rifà.
 
 **CLI/IDE con filesystem**
 
-1. Leggi `wiki/INDEX.md`; se non esiste, proponi `npx francesco-audit init`.
+1. Leggi `wiki/INDEX.md`; se non esiste, crea la Wiki dai template oppure
+   proponi `node bin/francesco.mjs init <cartella>` dalla cartella della skill
+   (il pacchetto npm non è ancora pubblicato: non proporre `npx`).
 2. Chiedi ente, periodo e obiettivo.
 3. Carica il modulo della fase corrente.
 4. Aggiorna la Wiki e mostra il banner.
