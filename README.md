@@ -90,8 +90,8 @@ the skill itself is plain Markdown.
 > **Not on npm yet.** The package name `francesco-audit` is reserved in
 > `package.json`, but it has not been published: `npx francesco-audit` does
 > **not** work today. It will be documented here once it does. If the default
-> branch of the repository still shows the original multi-skill version, check
-> out the branch that contains this README.
+> branch of the repository still shows the original multi-skill version, use
+> the branch that contains this version: the commands above work only there.
 
 `init` creates only what the skill needs:
 

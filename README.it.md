@@ -92,7 +92,8 @@ la skill è semplice Markdown.
 > `package.json`, ma il pacchetto non è stato pubblicato: `npx francesco-audit`
 > oggi **non** funziona. Sarà documentato qui quando funzionerà. Se il ramo
 > principale del repository mostra ancora la versione originale multi-skill,
-> usa il ramo che contiene questo README.
+> usa il ramo che contiene questa versione: i comandi qui sopra funzionano solo
+> lì.
 
 `init` crea solo ciò che serve:
 
