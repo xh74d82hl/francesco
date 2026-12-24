@@ -1,0 +1,254 @@
+# 02 — Principi di revisione (D.Lgs. 39/2010, ISA Italia, IAASB, CSRD)
+
+- Ambito: norme sulla revisione legale (D.Lgs. 39/2010), attestazione della rendicontazione di sostenibilità (D.Lgs. 125/2024 e rinvii UE), principi IAASB rivisti e loro adozione in Italia, guida CNDCEC per il collegio sindacale.
+- Data di consultazione: 2026-12-24 (tutte le fonti aperte in questa data).
+- Come riverificare: aprire l'URL del record e cercare nella pagina la stringa in "Estratto". Per Normattiva controllare la riga "Testo in vigore dal:" in testa all'articolo: se la data è diversa da quella annotata, il record va riletto.
+- Regola di stato: `confermato` solo se la fonte primaria è stata aperta in sessione e l'estratto è sulla pagina. Tutto il resto è `da verificare`.
+- Limite noto di questa sessione: il sito MEF/RGS `revisionelegale.mef.gov.it` non ha risposto (timeout di connessione, più tentativi). Nessuna determina del Ragioniere generale dello Stato è stata aperta: l'intero blocco "ISA Italia in vigore" è `da verificare` e NON va usato come regola finché non è riaperto.
+
+## A. D.Lgs. 27 gennaio 2010, n. 39
+
+### ISA-001 — Con quali principi si svolge la revisione legale
+- Affermazione: la revisione legale si svolge secondo i principi di revisione internazionali adottati dalla Commissione europea; finché la Commissione non li adotta, si applicano i principi elaborati da ordini e associazioni professionali con MEF e Consob e adottati dal MEF sentita la Consob (in pratica: gli ISA Italia). Lo stesso schema vale per i principi di attestazione della rendicontazione di sostenibilità (commi 1-bis e 2-bis).
+- Fonte: D.Lgs. 39/2010, art. 11, commi 1, 1-bis, 2, 2-bis, 3
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-01-27;39~art11
+- In vigore dal / versione: testo in vigore dal 10-8-2025 (commi 1-bis e 2-bis introdotti dal D.Lgs. 125/2024; aggiornamento da D.L. 95/2025 conv. L. 118/2025)
+- Consultato: 2026-12-24
+- Estratto: "Fino all'adozione dei principi di cui al comma 1 da parte della Commissione europea, la revisione legale è svolta in conformità ai principi di revisione elaborati, tenendo conto dei principi di revisione internazionali"
+- Stato: confermato
+- Note: la norma non nomina gli "ISA Italia": il nome e l'elenco vengono dalle determine MEF/RGS (vedi ISA-020, non verificato).
+
+### ISA-002 — Conferimento, durata triennale, revoca
+- Affermazione: l'assemblea conferisce l'incarico di revisione su proposta motivata dell'organo di controllo e fissa il corrispettivo per l'intera durata; l'incarico dura tre esercizi e scade alla data dell'assemblea che approva il bilancio del terzo esercizio (salvo EIP, art. 17). La revoca richiede giusta causa, sentito l'organo di controllo, con contestuale nuovo conferimento; la divergenza di opinioni su un trattamento contabile o su una procedura di revisione non è giusta causa.
+- Fonte: D.Lgs. 39/2010, art. 13, commi 1, 2, 3
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-01-27;39~art13
+- In vigore dal / versione: testo in vigore dal 10-8-2025
+- Consultato: 2026-12-24
+- Estratto: "l'incarico ha la durata di tre esercizi, con scadenza alla data dell'assemblea convocata per l'approvazione del bilancio relativo al terzo esercizio dell'incarico"
+- Stato: confermato
+- Note: comma 2-bis: nulla la clausola che limita la scelta del revisore a categorie o elenchi. Dimissioni e risoluzione: comma 4 rinvia a regolamento MEF (non aperto in sessione).
+
+### ISA-003 — Incarico di attestazione della sostenibilità: durata e rinnovi
+- Affermazione: l'incarico di attestazione della rendicontazione di sostenibilità è conferito dall'assemblea su proposta motivata dell'organo di controllo, dura tre esercizi; per EIP ed enti sottoposti a regime intermedio può essere rinnovato non più di due volte e riconferito allo stesso soggetto solo dopo quattro esercizi. Se affidato al revisore del bilancio può avere durata inferiore per allineare le scadenze.
+- Fonte: D.Lgs. 39/2010, art. 13, commi 2-ter e 2-quater
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-01-27;39~art13
+- In vigore dal / versione: testo in vigore dal 10-8-2025 (commi introdotti dal D.Lgs. 125/2024)
+- Consultato: 2026-12-24
+- Estratto: "l'incarico può essere rinnovato per non più di due volte e può essere nuovamente conferito allo stesso soggetto solo dopo il decorso di quattro esercizi"
+- Stato: confermato
+- Note: nessuna.
+
+### ISA-004 — Contenuto della relazione di revisione
+- Affermazione: la relazione comprende: a) paragrafo introduttivo (bilancio e quadro normativo); b) portata della revisione e principi osservati; c) giudizio sul bilancio; d) richiami di informativa; e) giudizio di coerenza della relazione sulla gestione con il bilancio; e-bis) giudizio di conformità della relazione sulla gestione alle norme di legge, esclusa la sezione di rendicontazione di sostenibilità; e-ter) dichiarazione su eventuali errori significativi nella relazione sulla gestione; f) dichiarazione su incertezze significative sulla continuità aziendale; g) sede del revisore; g-bis) vedi ISA-005.
+- Fonte: D.Lgs. 39/2010, art. 14, comma 2
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-01-27;39~art14
+- In vigore dal / versione: testo in vigore dal 6-3-2026
+- Consultato: 2026-12-24
+- Estratto: "un giudizio sulla conformità della relazione sulla gestione alle norme di legge, esclusa la sezione relativa alla rendicontazione di sostenibilità"
+- Stato: confermato
+- Note: l'esclusione della sezione di sostenibilità dal giudizio e-bis) è la modifica del D.Lgs. 125/2024: la sostenibilità ha la sua relazione separata (art. 14-bis). Giudizio con rilievi, negativo o impossibilità: motivi illustrati analiticamente (comma 3). Firma del responsabile dell'incarico (comma 4).
+
+### ISA-005 — Nuova lettera g-bis): attestazione sulla comunicazione delle imposte sul reddito
+- Affermazione: per le imprese di cui all'art. 5-ter, comma 1, del D.Lgs. 139/2015 la relazione di revisione sul bilancio d'esercizio deve contenere l'attestazione sull'eventuale obbligo di redigere la comunicazione di cui all'art. 5-quinquies dello stesso decreto a partire dall'esercizio precedente, e sull'avvenuta predisposizione e pubblicazione da parte degli amministratori. La violazione è sanzionata ex art. 5-novies, comma 1, D.Lgs. 139/2015.
+- Fonte: D.Lgs. 39/2010, art. 14, comma 2, lettera g-bis)
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-01-27;39~art14
+- In vigore dal / versione: testo in vigore dal 6-3-2026 (la lettera compare tra doppie parentesi, cioè è l'ultima modifica)
+- Consultato: 2026-12-24
+- Estratto: "l'attestazione circa l'eventuale sussistenza dell'obbligo di redigere la comunicazione di cui all'articolo 5-quinquies del medesimo decreto legislativo a partire dall'esercizio finanziario precedente"
+- Stato: confermato
+- Note: confermato il testo; NON identificati in sessione l'atto che ha inserito o modificato la lettera, né il perimetro dell'art. 5-ter D.Lgs. 139/2015 (non aperto). Vedi tabella "Da verificare".
+
+### ISA-006 — Relazione di attestazione della rendicontazione di sostenibilità (art. 14-bis)
+- Affermazione: l'art. 14-bis esiste. Il revisore della sostenibilità (o la società di revisione), abilitato e appositamente incaricato, esprime con relazione separata conclusioni su: conformità della rendicontazione alle norme di redazione, obbligo di marcatura, obblighi informativi dell'art. 8 del Reg. (UE) 2020/852 (tassonomia). La relazione contiene paragrafo introduttivo, portata delle attività con i principi di attestazione usati, conclusioni; è datata e firmata dal responsabile dell'incarico.
+- Fonte: D.Lgs. 39/2010, art. 14-bis, commi 1-6
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-01-27;39~art14bis
+- In vigore dal / versione: testo in vigore dal 10-8-2025 (articolo introdotto dal D.Lgs. 125/2024)
+- Consultato: 2026-12-24
+- Estratto: "esprimono con apposita relazione di attestazione le proprie conclusioni circa la conformità della rendicontazione di sostenibilità alle norme del decreto legislativo adottato in attuazione dell' articolo 13 della legge 21 febbraio 2024, n. 15"
+- Stato: confermato
+- Note: sono "conclusioni", non un "giudizio": vedi ISA-007 sul livello di sicurezza.
+
+### ISA-007 — Chi attesta e con quale livello di sicurezza
+- Affermazione: attesta un revisore della rendicontazione di sostenibilità abilitato ai sensi del D.Lgs. 39/2010 e appositamente incaricato; può essere lo stesso revisore legale del bilancio o uno diverso. Una società di revisione può assumere l'incarico se la relazione è firmata da un revisore della sostenibilità. L'incarico mira a un livello di sicurezza limitato; diventerà ragionevole dopo l'atto delegato della Commissione ex art. 26-bis, par. 3, comma 2, dir. 2006/43/CE.
+- Fonte: D.Lgs. 6 settembre 2024, n. 125, art. 8, commi 1-4
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-09-06;125~art8
+- In vigore dal / versione: testo in vigore dal 25-9-2024
+- Consultato: 2026-12-24
+- Estratto: "Le conclusioni della relazione di cui all' articolo 14-bis del decreto legislativo 27 gennaio 2010, n. 39 , sono basate su un incarico finalizzato ad acquisire un livello di sicurezza limitato."
+- Stato: confermato
+- Note: i requisiti di abilitazione del revisore della sostenibilità (formazione, regime transitorio per gli iscritti al registro) NON sono stati aperti: da verificare negli artt. 2-4 e 9-bis D.Lgs. 39/2010 e nell'art. 18 D.Lgs. 125/2024. Se le modifiche Omnibus hanno eliminato il passaggio alla sicurezza ragionevole, il comma 4 andrà riletto.
+
+### ISA-008 — Indipendenza
+- Affermazione: revisore, società di revisione e chiunque possa influenzare l'esito della revisione devono essere indipendenti dalla società revisionata e non coinvolti nel suo processo decisionale; il requisito copre sia il periodo cui si riferisce il bilancio sia il periodo in cui si svolge la revisione. L'incarico non si svolge se ci sono rischi di autoriesame, interesse personale, patrocinio legale, familiarità o intimidazione.
+- Fonte: D.Lgs. 39/2010, art. 10, commi 1, 1-bis, 1-ter, 2
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-01-27;39~art10
+- In vigore dal / versione: testo in vigore dal 10-8-2025
+- Consultato: 2026-12-24
+- Estratto: "Il requisito di indipendenza deve sussistere durante il periodo cui si riferiscono i bilanci da sottoporre a revisione legale e durante il periodo in cui viene eseguita la revisione legale stessa."
+- Stato: confermato
+- Note: letti solo i commi 1-2 (inizio). Corrispettivi, misure di salvaguardia, artt. 10-bis e seguenti: non verificati in sessione.
+
+### ISA-009 — Deontologia e scetticismo professionale
+- Affermazione: i soggetti abilitati rispettano i principi di deontologia professionale elaborati da ordini e associazioni con MEF e Consob e adottati dal MEF; il revisore esercita lo scetticismo professionale per tutta la revisione.
+- Fonte: D.Lgs. 39/2010, art. 9, commi 1 e 2
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-01-27;39~art9
+- In vigore dal / versione: testo in vigore dal 10-8-2025
+- Consultato: 2026-12-24
+- Estratto: "esercita nel corso dell'intera revisione lo scetticismo professionale, riconoscendo la possibilità che si verifichi un errore significativo"
+- Stato: confermato
+- Note: art. 9-bis (riservatezza e segreto professionale) non aperto.
+
+### ISA-010 — Controllo della qualità: vale anche per il sindaco-revisore
+- Affermazione: sono soggetti a controllo della qualità tutti gli iscritti al Registro che svolgono incarichi di revisione legale, compresi i componenti del collegio sindacale che esercita la revisione legale (art. 2409-bis, comma 2, o art. 2477 c.c.). Per i non-EIP il controllo avviene in base a un'analisi del rischio e, per chi ha revisionato imprese sopra i limiti dell'art. 1, comma 1, lett. s-bis), almeno ogni sei anni.
+- Fonte: D.Lgs. 39/2010, art. 20, commi 1, 2, 5
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-01-27;39~art20
+- In vigore dal / versione: testo in vigore dal 5-8-2016
+- Consultato: 2026-12-24
+- Estratto: "ivi inclusi i componenti del collegio sindacale che esercitano la revisione legale ai sensi del comma 2 dell'articolo 2409-bis o dell' articolo 2477 del codice civile , sono soggetti a controllo della qualità"
+- Stato: confermato
+- Note: i limiti della lett. s-bis) non sono stati aperti (da verificare). Lo stato di avvio effettivo dei controlli MEF sui non-EIP non è stato verificato.
+
+## B. Rendicontazione di sostenibilità: chi e da quando
+
+### ISA-011 — Calendario italiano dopo lo "stop-the-clock"
+- Affermazione: il D.Lgs. 125/2024 si applica: a) dagli esercizi che iniziano il 1° gennaio 2024 alle grandi imprese EIP con più di 500 dipendenti medi e agli EIP capogruppo di grandi gruppi con più di 500 dipendenti su base consolidata; b) dagli esercizi che iniziano il 1° gennaio 2027 alle altre grandi imprese e alle altre società madri; c) dagli esercizi che iniziano il 1° gennaio 2028 alle PMI quotate (escluse le micro), agli enti piccoli e non complessi e alle captive assicurative.
+- Fonte: D.Lgs. 125/2024, art. 17, comma 1, come modificato dal D.L. 30 giugno 2025, n. 95, conv. L. 8 agosto 2025, n. 118
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-09-06;125~art17
+- In vigore dal / versione: testo in vigore dal 24-10-2026. Testo originario (25-9-2024): lettera b) dal 1° gennaio 2025, lettera c) dal 1° gennaio 2026.
+- Consultato: 2026-12-24
+- Estratto: "b) per gli esercizi aventi inizio il 1° gennaio 2027 o in data successiva: 1) alle imprese di grandi dimensioni diverse da quelle di cui al comma 1, lettera a), numero 1)"
+- Stato: confermato
+- Note: il rinvio di due anni è confermato anche dalla nota di aggiornamento (12) in calce agli artt. 11, 13, 14-bis del D.Lgs. 39/2010 su Normattiva.
+
+### ISA-012 — Esclusione sotto 450 milioni di ricavi / 1.000 dipendenti (esercizi 2026-2027)
+- Affermazione: per gli esercizi che iniziano tra il 1° gennaio 2026 e il 31 dicembre 2027 il D.Lgs. 125/2024 non si applica "in ogni caso" alle imprese che, su base individuale o consolidata, hanno ricavi netti non superiori a 450.000.000 euro "ovvero" un numero medio di dipendenti non superiore a 1.000. Resta fermo l'art. 5 per le imprese di paesi terzi.
+- Fonte: D.Lgs. 125/2024, art. 17, comma 3-bis
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-09-06;125~art17
+- In vigore dal / versione: testo in vigore dal 24-10-2026 (comma tra doppie parentesi: è l'ultima modifica)
+- Consultato: 2026-12-24
+- Estratto: "per gli esercizi finanziari aventi inizio tra il 1° gennaio 2026 e il 31 dicembre 2027, il presente decreto non si applica in ogni caso alle imprese che [...] presentano ricavi netti delle vendite e delle prestazioni non superiori a euro 450.000.000"
+- Stato: confermato
+- Note: confermato il testo vigente; NON identificato in sessione l'atto che ha inserito il comma 3-bis (da leggere negli "aggiornamenti all'articolo" su Normattiva). Dubbio interpretativo da non risolvere nella skill: "ovvero" letto come disgiuntivo esclude l'impresa che sta sotto anche a una sola delle due soglie; serve la lettura dell'atto modificativo e della direttiva Omnibus. Il comma copre solo gli esercizi 2026 e 2027: il regime dal 2028 non risulta da questo testo.
+
+### ISA-013 — Direttiva (UE) 2025/794 "stop-the-clock"
+- Affermazione: la direttiva del 14 aprile 2025 (GU UE serie L del 16.4.2025) modifica l'art. 5, par. 2, della direttiva (UE) 2022/2464 spostando la seconda ondata CSRD agli esercizi che iniziano dal 1° gennaio 2027 e la terza a quelli dal 1° gennaio 2028; rinvia inoltre il recepimento della direttiva (UE) 2024/1760 (CSDDD) al 26 luglio 2027.
+- Fonte: Direttiva (UE) 2025/794, artt. 1 e 2
+- URL: https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=OJ:L_202500794
+- In vigore dal / versione: adottata 14-4-2025, pubblicata 16-4-2025
+- Consultato: 2026-12-24
+- Estratto: "alla lettera b), la frase introduttiva è sostituita dalla seguente: «per gli esercizi aventi inizio il 1 o gennaio 2027 o in data successiva:»"
+- Stato: confermato
+- Note: recepimento italiano: D.L. 95/2025 conv. L. 118/2025 (vedi ISA-011). L'articolo esatto del D.L. 95/2025 non è stato aperto.
+
+### ISA-014 — Direttiva Omnibus di semplificazione (contenuti CSRD/CSDDD)
+- Affermazione: NON verificata. Pista: dopo lo "stop-the-clock" l'UE ha lavorato a una direttiva di semplificazione che restringe il perimetro CSRD (soglie nell'ordine di 1.000 dipendenti e 450 milioni di ricavi). Numero, data di pubblicazione, termine di recepimento e stato del recepimento italiano non sono stati aperti.
+- Fonte: da individuare su EUR-Lex (proposta COM(2025) 81 e atto finale)
+- URL: https://eur-lex.europa.eu/ (atto non aperto)
+- In vigore dal / versione: non verificato
+- Consultato: 2026-12-24
+- Estratto: n/d
+- Stato: da verificare (fonte primaria non aperta in sessione)
+- Note: l'unico dato confermato è indiretto: il comma 3-bis dell'art. 17 D.Lgs. 125/2024 (ISA-012) usa già le soglie 450 milioni / 1.000 dipendenti per gli esercizi 2026-2027. Non scrivere nella skill che il perimetro definitivo è "oltre 1.000 dipendenti e oltre 450 milioni" finché l'atto UE e il recepimento non sono riaperti.
+
+## C. Principi IAASB rivisti
+
+### ISA-015 — ISA 570 (Revised 2024) Going Concern: data IAASB
+- Affermazione: l'ISA 570 (Revised 2024), pubblicato dallo IAASB il 9 aprile 2025, è efficace per le revisioni dei bilanci dei periodi che iniziano dal 15 dicembre 2026 (in pratica: bilanci 2027 per esercizi solari).
+- Fonte: IAASB, pagina di pubblicazione "ISA 570 (Revised 2024), Going Concern"
+- URL: https://www.iaasb.org/publications/isa-570-revised-2024-going-concern
+- In vigore dal / versione: periodi che iniziano dal 15-12-2026
+- Consultato: 2026-12-24
+- Estratto: "ISA 570 (Revised 2024), Going Concern , is effective for audits of financial statements for periods beginning on or after December 15, 2026."
+- Stato: confermato
+- Note: la pagina IAASB elenca l'italiano tra le traduzioni disponibili. Traduzione non significa adozione: in Italia vale la versione ISA Italia 570 adottata con determina MEF (vedi ISA-021).
+
+### ISA-016 — ISA 240 (Revised) Fraud: data IAASB
+- Affermazione: l'ISA 240 (Revised), pubblicato l'8 luglio 2025, è efficace per i periodi che iniziano dal 15 dicembre 2026, come l'ISA 570 (Revised 2024); lo IAASB li presenta come pacchetto unico e incoraggia l'adozione anticipata.
+- Fonte: IAASB, pagina di pubblicazione "ISA 240 (Revised)"
+- URL: https://www.iaasb.org/publications/isa-240-revised-auditor-s-responsibilities-relating-fraud-audit-financial-statements
+- In vigore dal / versione: periodi che iniziano dal 15-12-2026
+- Consultato: 2026-12-24
+- Estratto: "ISA 240 (Revised) also becomes effective at the same time as ISA 570 (Revised 240): for periods beginning on or after December 15, 2026."
+- Stato: confermato
+- Note: l'estratto riporta il refuso della pagina ("Revised 240" per "Revised 2024"). Italiano tra le traduzioni disponibili. Adozione italiana: vedi ISA-021.
+
+### ISA-017 — ISA for LCE: data IAASB e condizione di utilizzo
+- Affermazione: l'ISA for LCE (pubblicato il 6 dicembre 2023) è un principio autonomo per entità meno complesse, con sicurezza ragionevole; è efficace per le revisioni che iniziano dal 15 dicembre 2025 solo nelle giurisdizioni che lo adottano o ne permettono l'uso.
+- Fonte: IAASB, pagina di pubblicazione "The ISA for LCE"
+- URL: https://www.iaasb.org/publications/international-standard-auditing-audits-financial-statements-less-complex-entities
+- In vigore dal / versione: revisioni che iniziano dal 15-12-2025, se la giurisdizione adotta o permette
+- Consultato: 2026-12-24
+- Estratto: "The standard is effective for audits beginning on or after December 15, 2025 for jurisdictions that adopt or permit its use."
+- Stato: confermato
+- Note: alla data di consultazione la pagina IAASB indica la traduzione italiana come "In progress". Non è stata trovata in sessione alcuna determina MEF che lo adotti: fino a prova contraria in Italia NON è utilizzabile per la revisione legale, che resta sugli ISA Italia (vedi ISA-021).
+
+### ISA-018 — Progetto ISA 500 (elementi probativi)
+- Affermazione: NON verificata. Stato del progetto di revisione dell'ISA 500 (approvazione, data di efficacia) non aperto in sessione.
+- Fonte: IAASB, pagina di progetto ISA 500
+- URL: https://www.iaasb.org/consultations-projects (pagina di progetto non aperta)
+- In vigore dal / versione: non verificato
+- Consultato: 2026-12-24
+- Estratto: n/d
+- Stato: da verificare (fonte primaria non aperta in sessione)
+- Note: finché non verificato, vale ISA Italia 500 nella versione adottata dal MEF.
+
+## D. ISA Italia in vigore e gestione della qualità (blocco NON verificato)
+
+### ISA-020 — Elenco delle determine MEF/RGS e versioni vigenti degli ISA Italia
+- Affermazione: NON verificata. Piste da controllare (da memoria del ricercatore, non da fonte): prima adozione con determina RGS del 23 dicembre 2014 (esercizi dal 1° gennaio 2015); aggiornamento 2017 dei principi sulla relazione (700, 701, 705, 706, 710, 720, 260, 570); set aggiornato adottato nel 2022 con ISA Italia 315 rivisto e versioni aggiornate degli altri principi, più 250B e 720B. Date, protocolli e decorrenze esatte di ciascuna determina e la versione vigente di ISA Italia 700/701/705/706, 570, 240, 260, 265, 320, 330, 450, 500, 505, 520, 530, 540, 550, 560, 580 NON sono state lette.
+- Fonte: determine del Ragioniere generale dello Stato, sito revisione legale MEF
+- URL: https://www.revisionelegale.mef.gov.it/opencms/opencms/Revisione-legale/principiRevisione/ (non raggiungibile: timeout)
+- In vigore dal / versione: non verificato
+- Consultato: 2026-12-24 (tentativi falliti)
+- Estratto: n/d
+- Stato: da verificare (fonte primaria non raggiungibile; nessuna fonte secondaria consultata)
+- Note: non usare queste piste come regola. Chi riverifica deve compilare la tabella determina → principi → decorrenza direttamente dal sito MEF.
+
+### ISA-021 — Adozione italiana di ISA 570 (Revised 2024), ISA 240 (Revised), ISA for LCE
+- Affermazione: NON verificata. In sessione non è stata trovata né esclusa una determina MEF che adotti questi principi. Regola prudente per la skill: il professionista usa la versione ISA Italia adottata con determina MEF per l'esercizio in revisione; i testi IAASB rivisti non si applicano in Italia per effetto della sola pubblicazione IAASB (art. 11, comma 2, D.Lgs. 39/2010, ISA-001).
+- Fonte: sito revisione legale MEF (determine); D.Lgs. 39/2010 art. 11
+- URL: https://www.revisionelegale.mef.gov.it/ (non raggiungibile: timeout)
+- In vigore dal / versione: non verificato
+- Consultato: 2026-12-24 (tentativi falliti)
+- Estratto: n/d
+- Stato: da verificare (fonte primaria non raggiungibile)
+- Note: punto ad alto rischio: i bilanci 2026 (relazioni firmate nel 2027) e soprattutto i bilanci 2027 cadono a cavallo della data IAASB del 15-12-2026. Va chiuso prima di toccare i template di relazione.
+
+### ISA-022 — ISQM Italia 1, ISQM Italia 2, ISA Italia 220 (Revised)
+- Affermazione: NON verificata. Piste: adozione italiana con determina MEF e decorrenza successiva a quella IAASB (IAASB: sistemi di gestione della qualità operativi dal 15 dicembre 2022); obbligo per ogni soggetto incaricato, compreso il professionista singolo e il sindaco-revisore, di avere un sistema di gestione della qualità proporzionato, con valutazione annuale. Date italiane e contenuto delle semplificazioni per i piccoli studi non letti.
+- Fonte: determina MEF/RGS di adozione di ISQM Italia 1 e 2 e ISA Italia 220
+- URL: https://www.revisionelegale.mef.gov.it/ (non raggiungibile: timeout)
+- In vigore dal / versione: non verificato
+- Consultato: 2026-12-24 (tentativi falliti)
+- Estratto: n/d
+- Stato: da verificare (fonte primaria non raggiungibile)
+- Note: l'unico dato confermato collegato è normativo: il sindaco-revisore è soggetto a controllo della qualità (ISA-010).
+
+## E. Guida CNDCEC per il collegio sindacale
+
+### ISA-023 — "Approccio metodologico ... imprese di minori dimensioni": l'edizione 2018 è superata
+- Affermazione: sul sito CNDCEC il documento "Approccio metodologico alla revisione legale affidata al collegio sindacale nelle imprese di minori dimensioni" pubblicato il 30/04/2018 è contrassegnato "Documento superato". L'edizione corrente e la sua data non sono state individuate in sessione.
+- Fonte: CNDCEC, scheda del documento di studio (area "Sistemi di controllo e revisione legale")
+- URL: https://commercialisti.it/documenti-studio/approccio-metodologico-alla-revisione-legale-affidata-al-collegio-sindacale-nelle-imprese-di-minori-dimensioni/
+- In vigore dal / versione: edizione 30-4-2018, superata
+- Consultato: 2026-12-24
+- Estratto: "Data pubblicazione: 30/04/2018 ⚠️ Documento superato"
+- Stato: confermato
+- Note: confermato solo che l'edizione 2018 è superata. Titolo e data dell'edizione che la sostituisce: da verificare (la ricerca interna del sito non ha restituito risultati leggibili). La skill non deve citare l'edizione 2018 come riferimento corrente.
+
+## Da verificare
+
+| Record | Cosa manca | Dove guardare |
+|---|---|---|
+| ISA-005 | Atto che ha introdotto/modificato la lett. g-bis) dell'art. 14 (vigente dal 6-3-2026); perimetro art. 5-ter D.Lgs. 139/2015 | Normattiva, "aggiornamenti all'articolo"; D.Lgs. 139/2015 artt. 5-ter, 5-quinquies, 5-novies |
+| ISA-007 | Requisiti di abilitazione del revisore della sostenibilità e regime transitorio | D.Lgs. 39/2010 artt. 2-5; D.Lgs. 125/2024 art. 18 |
+| ISA-008 | Art. 10 commi successivi al 2, artt. 10-bis e ss. | Normattiva |
+| ISA-010 | Limiti art. 1, co. 1, lett. s-bis) D.Lgs. 39/2010 | Normattiva |
+| ISA-012 | Atto che ha inserito il comma 3-bis (vigente dal 24-10-2026); lettura di "ovvero"; regime dal 2028 | Normattiva, aggiornamenti art. 17 D.Lgs. 125/2024 |
+| ISA-013 | Articolo del D.L. 95/2025 che recepisce lo stop-the-clock | Normattiva, D.L. 95/2025 e L. 118/2025 |
+| ISA-014 | Direttiva Omnibus: numero, data, contenuto, recepimento italiano | EUR-Lex; Normattiva |
+| ISA-018 | Stato progetto ISA 500 | iaasb.org |
+| ISA-020 | Elenco determine MEF/RGS, decorrenze, versioni vigenti di ogni ISA Italia, modelli di relazione | revisionelegale.mef.gov.it |
+| ISA-021 | Adozione italiana di ISA 570 (Rev. 2024), ISA 240 (Rev.), ISA for LCE | revisionelegale.mef.gov.it |
+| ISA-022 | ISQM Italia 1 e 2, ISA Italia 220: date italiane e obblighi per piccoli studi | revisionelegale.mef.gov.it |
+| ISA-023 | Edizione corrente della guida CNDCEC e data | commercialisti.it, documenti di studio |
