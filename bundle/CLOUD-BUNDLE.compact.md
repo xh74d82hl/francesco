@@ -113,7 +113,7 @@ sono in italiano; output, domande e documenti seguono la lingua dell'utente.
    numerazione per **data del fatto o del documento** e dichiara quale usi.
 10. **Strumento di supporto, non professionista.** Ogni esito è una bozza: il
     professionista la rivede, decide e firma, e informa il cliente dell'uso
-    dell'IA (L. 132/2025, art. 13). Ricalcola con uno strumento, cita la riga,
+    dell'IA (L. 132/2025, art. 13) [fonte: AI-001, AI-002]. Ricalcola con uno strumento, cita la riga,
     di' che cosa non hai controllato: regole in `core/09-guida-utente.md`.
 
 ---
@@ -267,7 +267,7 @@ non è disponibile, il bundle cloud contiene già tutti i moduli.
 2. **Incarico** — profilo ente, mandato, framework, indipendenza, perimetro,
    materialità, calendario. Output: `contesto-ente`, `piano-revisione`,
    `richieste-documenti`.
-3. **Rischi** — cicli, assertioni, rischio inerente, frode, controlli chiave,
+3. **Rischi** — cicli, asserzioni, rischio inerente, frode, controlli chiave,
    risposte. Output: `rischi-controlli`.
 4. **Evidenze** — leggi i documenti, estrai fatti, aggiorna mappa e Wiki.
 5. **Carte di lavoro** — una carta per area/asserzione, con procedura,
@@ -933,7 +933,11 @@ Definisci in `piano-revisione.md`:
 
 - **Materialità complessiva:** base (utile, ricavi, attivo, patrimonio) e
   percentuale, con motivazione.
-- **Materialità di performance:** 50–75% della complessiva, in base al rischio.
+- **Materialità di performance** (significatività operativa): percentuale di
+  prassi motivata in base al rischio; il principio impone solo di
+  determinarla. Intervallo di prassi e fonte in `core/05-carte-lavoro.md`
+  §9.1 [fonte: ANA-021]. «Materialità» in questa skill corrisponde alla
+  «significatività» dei principi di revisione.
 - **Soglia di rilevazione:** importo sotto il quale non si indaga, salvo pattern.
 - **Soglia di comunicazione:** importo sopra il quale si informa il management.
 - **Rivalutazione:** se cambiano i dati o il rischio.
@@ -1054,7 +1058,7 @@ Non serve un numero preciso: serve una graduatoria motivata e una risposta.
 
 Per ogni rischio registra:
 
-- ciclo/area e assertioni coinvolte;
+- ciclo/area e asserzioni coinvolte;
 - fattori di rischio inerente;
 - controlli esistenti e loro affidabilità;
 - rischio significativo sì/no;
@@ -1087,7 +1091,7 @@ manifatturiero, non-profit).
 
 ---
 
-## 3. Assertioni
+## 3. Asserzioni
 
 Per le voci di bilancio:
 
@@ -1414,9 +1418,9 @@ sources: [D-003, D-007]
 ## 1. Obiettivo
 Verificare che i ricavi 2025 siano registrati nel periodo di competenza.
 
-## 2. Perimetro e assertioni
+## 2. Perimetro e asserzioni
 - Periodo: 01/01/2025–31/12/2025
-- Assertioni: occorrenza, cut-off
+- Asserzioni: occorrenza, cut-off
 - Rischio collegato: R-001
 - Controllo collegato: C-001
 
@@ -1460,7 +1464,7 @@ Verificare che i ricavi 2025 siano registrati nel periodo di competenza.
 - Conferma utente: sì/no, data
 ```
 
-Campi minimi: ID, ente, periodo, area, assertioni, rischio, fonti, procedura,
+Campi minimi: ID, ente, periodo, area, asserzioni, rischio, fonti, procedura,
 risultati, eccezioni, conclusione, stato, firme.
 
 ---
@@ -2917,7 +2921,7 @@ Chi cita a memoria sbaglia articolo:
 
 | Regola | Fino al 28-04-2026 | **Dal 29-04-2026** | Fonte |
 |---|---|---|---|
-| Doveri di vigilanza | art. 2403 | **art. 2396-quinquies** | [fonte: SOC-002] |
+| Doveri di vigilanza (il testo nuovo aggiunge controllo interno e gestione dei rischi) | art. 2403 | **art. 2396-quinquies** | [fonte: SOC-002] |
 | Poteri: ispezioni, notizie, convocazione dell'assemblea per fatti gravi | art. 2406, c. 2 (convocazione); per il resto collocazione anteriore non riportata nel registro: `da verificare` | **art. 2396-sexies** (ispezioni individuali: art. 2403-bis) | [fonte: SOC-004, SOC-005] |
 | Riunione almeno ogni novanta giorni; verbale, quorum, dissenso | art. 2404 | **art. 2396-octies** | [fonte: SOC-006, SOC-007] |
 | Ineleggibilità e decadenza | art. 2399 c. 1 | **art. 2396-septies** (art. 2399: testo residuo) | [fonte: SOC-012] |
@@ -2978,15 +2982,18 @@ Per verbali e relazioni. Due colonne: **scegli per data del fatto o del
 documento** (regola di §0) e dichiara quale hai usato. Lo stesso record
 documenta lo spostamento; «stesso articolo» significa che la riforma del
 2026 non ha cambiato numero (per fatti molto anteriori controlla comunque la
-versione dell'epoca). Verificate il 2026-12-24; ricontrolla prima dell'uso
-se sono passati i termini di `core/12` §5.
+versione dell'epoca). **La data in «Verificato» riguarda la sola colonna
+«Dal 29-04-2026»**: il registro non ha riletto i testi anteriori, quindi la
+colonna «Fino al» dà il numero dell'articolo, non la garanzia del suo
+contenuto. Ricontrolla prima dell'uso se sono passati i termini di `core/12`
+§5.
 
 | Regola | Fino al 28-04-2026 | Dal 29-04-2026 | Record | Verificato |
 |---|---|---|---|---|
 | L'organo si riunisce almeno ogni novanta giorni | art. 2404 c.c. | art. 2396-octies, c. 1, c.c. | SOC-006 | 2026-12-24 |
 | Verbale di ogni riunione, trascritto nel libro e sottoscritto; quorum; dissenso | art. 2404 c.c. | art. 2396-octies c.c., commi successivi al primo | SOC-007 | 2026-12-24 |
 | Libro delle adunanze e deliberazioni del collegio sindacale | stesso articolo | art. 2421, c. 1, n. 5, c.c. | SOC-028 | 2026-12-24 |
-| Doveri di vigilanza: legge e statuto, corretta amministrazione, adeguatezza e funzionamento degli assetti, controllo interno e rischi | art. 2403 c.c. | art. 2396-quinquies, c. 1, c.c. | SOC-002 | 2026-12-24 |
+| Doveri di vigilanza: legge e statuto, corretta amministrazione, adeguatezza e funzionamento degli assetti; dal 29-04-2026 anche sistema di controllo interno e di gestione dei rischi | art. 2403 c.c. — senza controllo interno e gestione dei rischi, novità del testo nuovo; resto del testo dell'epoca non riletto nel registro: `da verificare` | art. 2396-quinquies, c. 1, c.c. | SOC-002 | 2026-12-24 |
 | Poteri di ispezione, richiesta di notizie, convocazione dell'assemblea | convocazione per fatti gravi: art. 2406, c. 2, c.c.; resto: `da verificare` | art. 2396-sexies c.c. | SOC-004 | 2026-12-24 |
 | Ispezioni individuali e ausiliari | stesso articolo | art. 2403-bis c.c. | SOC-005 | 2026-12-24 |
 | Obbligo di assistere a consigli, assemblee, comitato esecutivo; decadenza | stesso articolo | art. 2405 c.c. | SOC-009 | 2026-12-24 |
@@ -3001,11 +3008,11 @@ se sono passati i termini di `core/12` §5.
 | S.r.l.: organo monocratico salvo statuto; si applicano le regole del collegio delle s.p.a. | stesso articolo | art. 2477, c. 1 e 4, c.c. | SOC-032 | 2026-12-24 |
 | Tetto di responsabilità dei sindaci: 15 / 12 / 10 volte il compenso annuo secondo lo scaglione; non in caso di dolo | stesso articolo dal 12-04-2025; testo anteriore non letto: `da verificare` | art. 2407, c. 2, c.c. | SOC-016, SOC-017 | 2026-12-24 |
 | Prescrizione: cinque anni dal deposito della relazione ex art. 2429 | stesso articolo dal 12-04-2025; testo anteriore non letto: `da verificare` | art. 2407, c. 4, c.c. | SOC-018 | 2026-12-24 |
-| Segnalazione scritta e motivata di crisi o insolvenza all'organo amministrativo, da organo di controllo **e** revisore; termine fino a trenta giorni per riferire | stesso articolo | art. 25-octies, c. 1, CCII | CCII-011 | 2026-12-24 |
-| Segnalazione sempre tempestiva se entro sessanta giorni dalla conoscenza della crisi | stesso articolo | art. 25-octies, c. 2, CCII | CCII-012 | 2026-12-24 |
+| Segnalazione scritta e motivata di crisi o insolvenza all'organo amministrativo, da organo di controllo **e** revisore; termine fino a trenta giorni per riferire | stesso articolo dal 28-09-2024; prima: `da verificare` | art. 25-octies, c. 1, CCII | CCII-011 | 2026-12-24 |
+| Segnalazione sempre tempestiva se entro sessanta giorni dalla conoscenza della crisi (non dell'insolvenza); soglia di sicurezza, non termine | stesso articolo dal 28-09-2024; prima: `da verificare` | art. 25-octies, c. 2, CCII | CCII-012 | 2026-12-24 |
 | Soglie di segnalazione dei creditori pubblici (INPS, INAIL, Agenzia delle entrate, AdER) | stesso articolo | art. 25-novies, c. 1, CCII | CCII-013 … CCII-016 | 2026-12-24 |
 | Assetti organizzativi, amministrativi e contabili adeguati (dovere degli amministratori) | stesso articolo | art. 2086, c. 2, c.c. | CCII-001 | 2026-12-24 |
-| Vigilanza dell'organo sugli assetti | art. 2403 c.c. | art. 2396-quinquies, c. 1, c.c. | CCII-024 | 2026-12-24 |
+| Vigilanza dell'organo sugli assetti (dal 29-04-2026 compreso il sistema di controllo interno e di gestione dei rischi) | art. 2403 c.c. — testo dell'epoca non riletto nel registro: `da verificare` | art. 2396-quinquies, c. 1, c.c. | CCII-024 | 2026-12-24 |
 | Segnali di crisi | stesso articolo | art. 3, c. 4, CCII | CCII-005 … CCII-008 | 2026-12-24 |
 | Denunzia dei soci all'organo | art. 2408 c.c. | art. 2396-ter c.c. | SOC-021 | 2026-12-24 |
 | Denunzia al tribunale, anche su richiesta dell'organo | art. 2409 c.c. | art. 2396-quater c.c. | SOC-022 | 2026-12-24 |
@@ -3343,7 +3350,11 @@ revisione: regole in `core/05-carte-lavoro.md` §9.
   volte da 10.000 a 50.000 euro; 10 volte oltre 50.000 euro (art. 2407, c. 2,
   c.c., come sostituito dalla L. 35/2025, in vigore dal 12-04-2025)
   [fonte: SOC-016, SOC-019]. Vale anche quando il collegio esercita la
-  revisione legale [fonte: SOC-017].
+  revisione legale [fonte: SOC-017]. L'art. 2407 continua a rinviare
+  all'«articolo 2409-bis, secondo comma», mentre il primo comma dell'art.
+  2409-bis è abrogato [fonte: SOC-023]: se il rinvio sia ancora coordinato
+  con il testo residuo non è documentato nel registro — `da verificare`,
+  come gli altri rinvii di §0.
 - Prescrizione: cinque anni dal deposito della relazione ex art. 2429
   relativa all'esercizio del danno (art. 2407, c. 4, c.c.) [fonte: SOC-018].
 - Il tetto **non** vale per il revisore legale o la società di revisione
@@ -3448,7 +3459,8 @@ calcolo:
 - conta dalla data della verifica **eseguita**, non da quella pianificata;
 - pianifica con margine (data prevista prima della data limite): la data
   limite è un massimo, non un appuntamento;
-- se statuto o regolamento fissano un intervallo più breve, vale quello;
+- se statuto o regolamento fissano un intervallo più breve, vale quello
+  (deduzione della skill, non testo di legge);
 - oggi > data limite → dillo subito, prima di ogni altra cosa, e proponi la
   prima data utile. Non retrodatare mai un verbale.
 - scrivi sempre il calcolo: «ultima 2026-03-12 + 90 gg = 2026-06-10».
@@ -3484,8 +3496,12 @@ La rinuncia ai termini da parte dei sindaci è prassi, non testo di legge
   (art. 2400 c.c.) [fonte: SOC-013];
 - s.r.l.: verifica annuale delle soglie di nomina sugli ultimi due e tre
   esercizi (art. 2477 c.c.) [fonte: SOC-030, SOC-031];
-- se crisi nota: sessanta giorni dalla conoscenza per la segnalazione; termine
-  dato agli amministratori, fino a trenta giorni [fonte: CCII-011, CCII-012];
+- se crisi o insolvenza nota: segnalazione scritta e motivata, con termine
+  agli amministratori non superiore a trenta giorni [fonte: CCII-011]; per la
+  **sola crisi** la segnalazione è sempre tempestiva se interviene entro
+  sessanta giorni dalla conoscenza — soglia di sicurezza, non termine: oltre,
+  la tempestività si valuta in concreto; per l'insolvenza la legge non indica
+  i sessanta giorni [fonte: CCII-012];
 - se `REV`/`VIG+REV`: scadenza dell'incarico di revisione all'assemblea sul
   bilancio del terzo esercizio [fonte: ISA-002]; pianificazione, interim,
   inventario fisico, conferme esterne, attestazioni della direzione,
@@ -3979,9 +3995,9 @@ sources: []
 ## 1. Obiettivo
 {{obiettivo}}
 
-## 2. Perimetro e assertioni
+## 2. Perimetro e asserzioni
 - Periodo:
-- Assertioni:
+- Asserzioni:
 - Rischio collegato: [[R-001]]
 - Controllo collegato: [[C-001]]
 
@@ -4826,7 +4842,8 @@ owner: agente
 > 28-04-2026 valgono i vecchi articoli (art. 2403, 2404, 2408, 2409 c.c.);
 > dal 29-04-2026 quelli del D.Lgs. 47/2026 (art. 2396-quinquies, 2396-octies,
 > 2396-ter, 2396-quater c.c.), con «già art. …» alla prima citazione. Usa la
-> tabella «Citazioni rapide» di `core/11` §0-bis e non citare a memoria.
+> tabella «Citazioni rapide» di `core/11` §0-bis e non citare a memoria
+> [fonte: SOC-001, SOC-002, SOC-006, SOC-021, SOC-022].
 >
 > Procedura: `core/11-organo-di-controllo.md` §3. Togli le voci non
 > pertinenti al mandato (`VIG` / `REV` / `VIG+REV`) e aggiungi i follow-up
@@ -4909,7 +4926,7 @@ owner: agente
 - [ ] Budget di tesoreria a dodici mesi: flussi adeguati alle obbligazioni [fonte: CCII-004, CCII-009] — esito:
 - [ ] Patrimonio netto e perdite rispetto al capitale — esito:
 - [ ] Segnalazioni di creditori pubblici e comunicazioni delle banche ricevute dall'organo [fonte: CCII-017, CCII-019] — esito:
-- [ ] Se crisi o insolvenza: data di conoscenza verbalizzata; segnalazione scritta entro 60 giorni [fonte: CCII-011, CCII-012] — esito:
+- [ ] Se crisi o insolvenza: data di conoscenza verbalizzata; segnalazione scritta e motivata all'organo amministrativo [fonte: CCII-011]. Per la sola crisi la segnalazione è sempre tempestiva se interviene entro 60 giorni dalla conoscenza: soglia di sicurezza, non termine; oltre, la tempestività si valuta in concreto; per l'insolvenza la legge non indica i sessanta giorni [fonte: CCII-012] — esito:
 - [ ] Se segnali presenti: scala di reazione valutata (`core/11` §6–7) — esito:
 
 ### G. Follow-up
@@ -4954,7 +4971,8 @@ Bilancio d'esercizio chiuso al [AAAA-MM-GG] — {{ENTE}}
 > 28-04-2026 valgono i vecchi articoli (art. 2403, 2404, 2408, 2409 c.c.);
 > dal 29-04-2026 quelli del D.Lgs. 47/2026 (art. 2396-quinquies, 2396-octies,
 > 2396-ter, 2396-quater c.c.), con «già art. …» alla prima citazione. Usa la
-> tabella «Citazioni rapide» di `core/11` §0-bis e non citare a memoria.
+> tabella «Citazioni rapide» di `core/11` §0-bis e non citare a memoria
+> [fonte: SOC-001, SOC-002, SOC-006, SOC-021, SOC-022].
 > In una relazione su un esercizio a cavallo del 29-04-2026 cita, per ogni
 > riunione o fatto, l'articolo in vigore alla sua data. La regola temporale
 > dell'art. 11, c. 10, D.Lgs. 47/2026 sulle relazioni riferite all'esercizio
@@ -5079,7 +5097,8 @@ owner: agente
 > 28-04-2026 valgono i vecchi articoli (art. 2403, 2404, 2408, 2409 c.c.);
 > dal 29-04-2026 quelli del D.Lgs. 47/2026 (art. 2396-quinquies, 2396-octies,
 > 2396-ter, 2396-quater c.c.), con «già art. …» alla prima citazione. Usa la
-> tabella «Citazioni rapide» di `core/11` §0-bis e non citare a memoria.
+> tabella «Citazioni rapide» di `core/11` §0-bis e non citare a memoria
+> [fonte: SOC-001, SOC-002, SOC-006, SOC-021, SOC-022].
 >
 > Regole di calcolo: `core/11-organo-di-controllo.md` §8. I termini di legge
 > si scrivono qui **solo dopo** averli confermati su norma e statuto
@@ -5093,8 +5112,8 @@ owner: agente
 - **Ruolo dell'utente:** [presidente / sindaco effettivo / sindaco unico / revisore]
 - **Nomina:** [AAAA-MM-GG] — **scadenza:** assemblea di approvazione del bilancio [AAAA]
 - **Chiusura esercizio:** [MM-GG]
-- **Intervallo tra verifiche:** [90] giorni — massimo di legge: art. 2396-octies, c. 1, c.c. (già art. 2404 c.c.); lo statuto può solo accorciarlo [fonte: SOC-006]
-- **Termine dell'assemblea di bilancio:** [120 giorni / fino a 180 se previsto dallo statuto e ne ricorrono i presupposti] [fonte: SOC-026, SOC-029]
+- **Intervallo tra verifiche:** [90] giorni — massimo di legge: art. 2396-octies, c. 1, c.c. (già art. 2404 c.c.); [fonte: SOC-006]; un intervallo statutario più breve prevale (deduzione della skill, non testo di legge)
+- **Termine dell'assemblea di bilancio:** [120 giorni / fino a 180 se previsto dallo statuto, per società tenute al consolidato o per particolari esigenze di struttura e oggetto] [fonte: SOC-026, SOC-029]
 - **Compenso annuo deliberato:** [importo] (base del tetto di responsabilità) [fonte: SOC-015, SOC-016]
 - **Referente per i documenti:** [ruolo — contatto fornito dall'utente]
 
@@ -5117,7 +5136,7 @@ Stati: `pianificata → documenti richiesti → documenti ricevuti → eseguita 
 | Relazione dell'organo ai soci | art. 2429, c. 2, c.c. | pronta per il deposito in sede [fonte: SOC-025] | | | |
 | Relazione di revisione (se `REV` / `VIG+REV`) | disciplina della revisione legale | stesso deposito [fonte: da verificare] | | | |
 | Deposito presso la sede | art. 2429, c. 3, c.c. | nei 15 giorni che precedono l'assemblea [fonte: SOC-025] | | | |
-| Assemblea di approvazione | art. 2364, c. 2, c.c.; s.r.l.: art. 2478-bis, c. 1, c.c. | entro 120 giorni dalla chiusura; fino a 180 se lo statuto lo prevede [fonte: SOC-026, SOC-029] | | | |
+| Assemblea di approvazione | art. 2364, c. 2, c.c.; s.r.l.: art. 2478-bis, c. 1, c.c. | entro 120 giorni dalla chiusura; fino a 180 se lo statuto lo prevede, per società tenute al consolidato o per particolari esigenze di struttura e oggetto [fonte: SOC-026, SOC-029] | | | |
 | Deposito al registro delle imprese | art. 2435, c. 1, c.c.; s.r.l.: art. 2478-bis, c. 2, c.c. | entro 30 giorni dall'approvazione [fonte: SOC-027, SOC-029] | | | |
 
 ## Riunioni di consiglio e assemblee
@@ -5140,7 +5159,7 @@ Stati: `pianificata → documenti richiesti → documenti ricevuti → eseguita 
 | Scadenza del mandato (assemblea sul bilancio del terzo esercizio) [fonte: SOC-013] | | sempre | | |
 | Scadenza dell'incarico di revisione (tre esercizi) e proposta motivata per il nuovo conferimento [fonte: ISA-002] | | `REV` / `VIG+REV` / revisore esterno | | |
 | S.r.l.: verifica delle soglie di nomina [fonte: SOC-030, SOC-031] | | s.r.l. | | |
-| Crisi nota: 60 giorni dalla conoscenza per la segnalazione [fonte: CCII-012] | | se crisi | | |
+| Crisi o insolvenza nota: segnalazione scritta e motivata all'organo amministrativo [fonte: CCII-011]. Per la sola crisi la segnalazione è sempre tempestiva se interviene entro 60 giorni dalla conoscenza: soglia di sicurezza, non termine; oltre, la tempestività si valuta in concreto; per l'insolvenza la legge non indica i sessanta giorni [fonte: CCII-012] | | se crisi o insolvenza | | |
 
 ## Controllo dello scadenziario — [AAAA-MM-GG]
 
@@ -5174,7 +5193,8 @@ owner: agente
 > 28-04-2026 valgono i vecchi articoli (art. 2403, 2404, 2408, 2409 c.c.);
 > dal 29-04-2026 quelli del D.Lgs. 47/2026 (art. 2396-quinquies, 2396-octies,
 > 2396-ter, 2396-quater c.c.), con «già art. …» alla prima citazione. Usa la
-> tabella «Citazioni rapide» di `core/11` §0-bis e non citare a memoria.
+> tabella «Citazioni rapide» di `core/11` §0-bis e non citare a memoria
+> [fonte: SOC-001, SOC-002, SOC-006, SOC-021, SOC-022].
 >
 > Bozza preparata da Francesco. Trascrizione sul libro e firma spettano
 > all'organo. Procedura: `core/11-organo-di-controllo.md`. Ogni riferimento
@@ -5260,7 +5280,7 @@ Esito: [testo]. F24 attesi e non reperiti: [elenco]
 - Budget / piano di tesoreria prospettico: presente / assente — orizzonte: [mesi]
 - Segnali dell'art. 3, c. 4, CCII misurati (retribuzioni, fornitori, banche, creditori pubblici): [nessuno / elenco con importo, soglia e fonte] [fonte: CCII-005, CCII-006, CCII-007, CCII-008]
 - Segnalazioni di creditori pubblici o comunicazioni bancarie ricevute dall'organo: [nessuna / elenco] [fonte: CCII-017, CCII-019]
-- Se crisi o insolvenza: data in cui l'organo ne ha avuto conoscenza [AAAA-MM-GG]; segnalazione scritta inviata il [AAAA-MM-GG] [fonte: CCII-011, CCII-012]
+- Se crisi o insolvenza: data in cui l'organo ne ha avuto conoscenza [AAAA-MM-GG]; segnalazione scritta e motivata inviata il [AAAA-MM-GG] [fonte: CCII-011]; per la sola crisi è sempre tempestiva se entro 60 giorni dalla conoscenza (soglia di sicurezza, non termine) [fonte: CCII-012]
 - Valutazione: [testo motivato]
 
 ### G. Follow-up dei rilievi precedenti
@@ -5657,7 +5677,7 @@ Revisore: {{REVISORE}}
 ## Carte di lavoro
 
 - [ ] Ogni area significativa ha una carta
-- [ ] Obiettivo, assertioni, rischio presenti
+- [ ] Obiettivo, asserzioni, rischio presenti
 - [ ] Procedura eseguita e documentata
 - [ ] Risultati ricalcolati
 - [ ] Eccezioni quantificate
