@@ -357,3 +357,106 @@ test("tax rules carry their record and the sanction article depends on the date 
   assert.match(m10, /\[fonte: GIU-010 — da verificare\]/);
   assert.match(m10, /\[fonte: GIU-012 — da verificare\]/);
 });
+
+/** Table rows and checklist items one by one, other text by list item or paragraph. */
+function textUnits(text) {
+  const units = [];
+  let open = false;
+  for (const line of text.split("\n")) {
+    if (!line.trim()) { open = false; continue; }
+    if (/^\|/.test(line)) { units.push(line); open = false; continue; }
+    if (!open || /^\s*(?:[-*]|\d+\.) /.test(line)) { units.push(line); open = true; continue; }
+    units[units.length - 1] += " " + line.trim();
+  }
+  return units;
+}
+
+test("no template or module ties income-tax payments to day 16 (G1)", () => {
+  const files = [...mdFiles(path.join(ROOT, "core")), ...mdFiles(path.join(ROOT, "templates")), path.join(ROOT, "SKILL.md"), path.join(ROOT, "README.md"), path.join(ROOT, "README.it.md")];
+  let day16 = 0;
+  for (const file of files) {
+    for (const unit of textUnits(fs.readFileSync(file, "utf8"))) {
+      if (!/giorno\**\s+\**16/.test(unit)) continue;
+      day16++;
+      if (!/IRES|IRAP|sald[oi]|\(imposte|imposte,|imposte sui redditi/i.test(unit)) continue;
+      if (/F24 di ritenute, contributi INPS e IVA/.test(unit) && !/IRES|IRAP/.test(unit)) continue;
+      const vatOnly = /IVA periodica e acconto IVA/.test(unit) && !/IRES|IRAP/.test(unit);
+      assert.ok(vatOnly || /non\**(?: seguono| segue)? il giorno 16/.test(unit), path.basename(file) + ": " + unit.slice(0, 140));
+    }
+  }
+  assert.ok(day16 >= 6, "units naming day 16: " + day16);
+  for (const f of ["core/11-organo-di-controllo.md", "templates/wiki/organo-controllo/checklist-verifica-trimestrale.md", "templates/wiki/organo-controllo/scadenziario.md"]) {
+    const text = fs.readFileSync(path.join(ROOT, f), "utf8");
+    assert.match(text, /IRES e IRAP[^\n]*sesto mese[^\n]*\[fonte: TAX-028\]/i, f);
+  }
+});
+
+test("checklist and scadenziario state the weekend and August deferral above the tax dates (G2)", () => {
+  for (const [name, heading] of [["checklist-verifica-trimestrale.md", "### B. Versamenti fiscali"], ["scadenziario.md", "## Scadenze fiscali e previdenziali"]]) {
+    const text = fs.readFileSync(path.join(ROOT, "templates", "wiki", "organo-controllo", name), "utf8");
+    const from = text.indexOf(heading);
+    assert.ok(from >= 0, name);
+    const first = text.slice(from).split("\n").slice(1).find((l) => l.trim());
+    assert.match(first, /sabato o in un giorno festivo.*primo giorno lavorativo successivo.*20 agosto.*\[fonte: TAX-004, TAX-005\]/, name);
+    // no tax date may sit above the deferral line
+    assert.doesNotMatch(text.slice(0, from), /\[fonte: [^\]]*TAX-(?:00[1-9]|010|018|019|02[01]|028)/, name);
+    assert.match(text, /27 dicembre[^\n]*2026[^\n]*lunedì 28/, name);
+  }
+});
+
+test("--period accepts a year or a range and rejects anything else with exit code 2 (G6)", () => {
+  const dir = tempDir();
+  for (const bad of ["abc", "garbage/2026", '2026"\nx: y', "2026\n", "20"]) {
+    const result = run(["init", path.join(dir, "x"), "--period", bad]);
+    assert.equal(result.status, 2, JSON.stringify(bad) + " → " + result.status);
+    assert.match(result.stderr, /--period non valido/);
+  }
+  assert.deepEqual(fs.readdirSync(dir), []);
+  for (const [i, good] of ["2025", "2024-2025", "2024/25"].entries()) {
+    const target = path.join(dir, "ok" + i);
+    assert.equal(run(["init", target, "--period", good]).status, 0, good);
+    assert.ok(fs.readFileSync(path.join(target, "wiki", "INDEX.md"), "utf8").includes('period: "' + good + '"'));
+  }
+});
+
+test("init does not follow a wiki symlink that leaves the target; copy errors name the destination (G19)", () => {
+  const dir = tempDir();
+  const target = path.join(dir, "incarico");
+  const outside = path.join(dir, "fuori");
+  fs.mkdirSync(target);
+  fs.mkdirSync(outside);
+  fs.symlinkSync(outside, path.join(target, "wiki"));
+  const refused = run(["init", target]);
+  assert.equal(refused.status, 2, refused.stderr);
+  assert.deepEqual(fs.readdirSync(outside), []);
+  assert.equal(run(["init", target, "--allow-outside"]).status, 0);
+  assert.ok(fs.existsSync(path.join(outside, "INDEX.md")));
+  if (typeof process.getuid === "function" && process.getuid() !== 0) {
+    const ro = path.join(dir, "ro");
+    fs.mkdirSync(ro);
+    fs.chmodSync(ro, 0o555);
+    try {
+      const result = run(["install", "--target", ro]);
+      assert.equal(result.status, 1);
+      assert.ok(result.stderr.includes(ro), result.stderr);
+    } finally {
+      fs.chmodSync(ro, 0o755);
+    }
+  }
+});
+
+test("page and READMEs agree on the default-branch warning, the register claim and the bundle size", () => {
+  const page = fs.readFileSync(path.join(ROOT, "site", "index.html"), "utf8");
+  const it = fs.readFileSync(path.join(ROOT, "README.it.md"), "utf8").replace(/\n> ?/g, " ").replace(/\s+/g, " ");
+  const en = fs.readFileSync(path.join(ROOT, "README.md"), "utf8").replace(/\n> ?/g, " ").replace(/\s+/g, " ");
+  assert.match(page.replace(/<[^>]+>/g, ""), /usa il ramo che contiene questa versione: i comandi qui sopra funzionano solo lì/);
+  assert.match(it, /usa il ramo che contiene questa versione: i comandi qui sopra funzionano solo lì/);
+  assert.match(en, /use the branch that contains this version: the commands above work only there/);
+  assert.match(it, /due lettori indipendenti, salvo le voci segnate «una sola lettura»/);
+  assert.match(en, /two independent readers, except the entries marked as read once/);
+  const kb = fs.statSync(path.join(ROOT, "bundle", "CLOUD-BUNDLE.md")).size / 1000;
+  for (const [name, text] of [["page", page], ["it", it], ["en", en]]) {
+    const stated = Number((text.match(/(\d+) kB/) || [])[1]);
+    assert.ok(Math.abs(stated - kb) <= 15, name + " says " + stated + " kB, bundle is " + kb.toFixed(0));
+  }
+});
