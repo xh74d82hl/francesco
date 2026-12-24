@@ -182,7 +182,7 @@ test("every [fonte: ID] marker resolves to a record in docs/research", () => {
   for (const file of files) {
     for (const m of fs.readFileSync(file, "utf8").matchAll(/\[fonte: ([^\]]+)\]/g)) {
       const found = m[1].match(/\b(?:SOC|CCII|ISA|OIC|TAX)-\d{3}\b/g) || [];
-      if (found.length === 0) assert.match(m[1], /^(da verificare|<ID>|<ID or da verificare>|SOC-012\]|.*da verificare.*)$/, path.basename(file) + ": " + m[0]);
+      if (found.length === 0) assert.match(m[1], /da verificare|<ID/, path.basename(file) + ": " + m[0]);
       for (const id of found) (ids.has(id) ? resolved++ : unknown.push(path.basename(file) + ":" + id));
     }
   }

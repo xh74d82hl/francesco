@@ -39,6 +39,12 @@ const C = process.stdout.isTTY
     }
   : { reset: "", bold: "", dim: "", green: "", red: "", yellow: "", blue: "" };
 
+// Piping into a pager or `head` closes stdout early: exit quietly instead of crashing.
+process.stdout.on("error", (error) => {
+  if (error.code === "EPIPE") process.exit(0);
+  throw error;
+});
+
 function out(line = "") {
   process.stdout.write(line + "\n");
 }
