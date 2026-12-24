@@ -12,8 +12,8 @@ di `core/12-normativa-aggiornamento.md`.
 |---|---|---|
 | senza record | affermazione che nessun record del registro copre | 21 |
 | record aperto | il record esiste ma il suo stato è `da verificare` | 31 |
-| una sola lettura | record letto da un solo lettore | 4 |
-| **Totale** | | **56** |
+| una sola lettura | record letto da un solo lettore | 1 |
+| **Totale** | | **53** |
 
 ## 1. Marcatori aperti nella skill
 
@@ -51,29 +51,26 @@ di `core/12-normativa-aggiornamento.md`.
 | `core/11-organo-di-controllo.md:305` | senza record | — | in §7), uso del contante rispetto ai limiti di legge. |
 | `core/11-organo-di-controllo.md:323` | senza record | — | - compensazioni: esistenza del credito, limiti, eventuale visto di conformità; |
 | `core/11-organo-di-controllo.md:339` | una sola lettura | TAX-028 | / Saldo di IRES e IRAP / **non** segue il giorno 16: entro l'ultimo giorno del **sesto mese** successivo alla chiusura del periodo d'imposta (eserc… |
-| `core/11-organo-di-controllo.md:388` | una sola lettura | TAX-014 | chiesta o comunicata l'adesione. Per i tributi non amministrati dall'Agenzia delle |
-| `core/11-organo-di-controllo.md:471` | senza record | — | ; libro delle adunanze e deliberazioni del collegio |
-| `core/11-organo-di-controllo.md:475` | senza record | — | , coerenza tra delibere e informazioni ricevute. |
-| `core/11-organo-di-controllo.md:481` | senza record | — | - informativa periodica degli organi delegati ricevuta; |
-| `core/11-organo-di-controllo.md:589` | record aperto | SOC-034 | ; |
-| `core/11-organo-di-controllo.md:590` | senza record | — | 7. impugnazione delle delibere e azione di responsabilità nei casi di legge. |
-| `core/11-organo-di-controllo.md:647` | record aperto | CCII-026 | non è nel registro. **Verbalizza la data |
-| `core/11-organo-di-controllo.md:650` | record aperto | CCII-018 | «art. 2396-quinquies c.c. (già art. 2403)». |
-| `core/11-organo-di-controllo.md:692` | record aperto | CCII-023 | del 2019: nel testo vigente non compaiono; |
-| `core/11-organo-di-controllo.md:694` | senza record | — | di inerzia, dell'organo; |
-| `core/11-organo-di-controllo.md:701` | record aperto | ISA-020 | MEF/RGS: falla controllare all'utente. |
-| `core/11-organo-di-controllo.md:742` | senza record | — | / Relazione di revisione (`REV`, `VIG+REV`) / art. 14, c. 2, D.Lgs. 39/2010 (contenuto) / stesso deposito: termine non in registro / / |
-| `core/11-organo-di-controllo.md:754` | senza record | — | - scambio di informazioni con il revisore esterno, se `VIG`; |
-| `core/11-organo-di-controllo.md:767` | record aperto | CCII-026 | registro; |
-| `core/11-organo-di-controllo.md:771` | senza record | — | eventuale sottoscrizione delle dichiarazioni fiscali; |
-| `core/11-organo-di-controllo.md:813` | senza record | — | ; |
-| `core/11-organo-di-controllo.md:825` | record aperto | ISA-019 | . Le |
-| `core/11-organo-di-controllo.md:876` | senza record | — | `core/12` per costruirne il registro prima di operare. |
-| `templates/wiki/organo-controllo/checklist-verifica-trimestrale.md:67` | una sola lettura | TAX-028 | - [ ] Saldo e acconti di IRES e IRAP: termini propri, non il giorno 16. Saldo entro l'ultimo giorno del sesto mese dopo la chiusura (esercizio sola… |
+| `core/11-organo-di-controllo.md:476` | senza record | — | ; libro delle adunanze e deliberazioni del collegio |
+| `core/11-organo-di-controllo.md:480` | senza record | — | , coerenza tra delibere e informazioni ricevute. |
+| `core/11-organo-di-controllo.md:486` | senza record | — | - informativa periodica degli organi delegati ricevuta; |
+| `core/11-organo-di-controllo.md:594` | record aperto | SOC-034 | ; |
+| `core/11-organo-di-controllo.md:595` | senza record | — | 7. impugnazione delle delibere e azione di responsabilità nei casi di legge. |
+| `core/11-organo-di-controllo.md:652` | record aperto | CCII-026 | non è nel registro. **Verbalizza la data |
+| `core/11-organo-di-controllo.md:655` | record aperto | CCII-018 | «art. 2396-quinquies c.c. (già art. 2403)». |
+| `core/11-organo-di-controllo.md:697` | record aperto | CCII-023 | del 2019: nel testo vigente non compaiono; |
+| `core/11-organo-di-controllo.md:699` | senza record | — | di inerzia, dell'organo; |
+| `core/11-organo-di-controllo.md:706` | record aperto | ISA-020 | MEF/RGS: falla controllare all'utente. |
+| `core/11-organo-di-controllo.md:747` | senza record | — | / Relazione di revisione (`REV`, `VIG+REV`) / art. 14, c. 2, D.Lgs. 39/2010 (contenuto) / stesso deposito: termine non in registro / / |
+| `core/11-organo-di-controllo.md:759` | senza record | — | - scambio di informazioni con il revisore esterno, se `VIG`; |
+| `core/11-organo-di-controllo.md:772` | record aperto | CCII-026 | registro; |
+| `core/11-organo-di-controllo.md:776` | senza record | — | eventuale sottoscrizione delle dichiarazioni fiscali; |
+| `core/11-organo-di-controllo.md:818` | senza record | — | ; |
+| `core/11-organo-di-controllo.md:830` | record aperto | ISA-019 | . Le |
+| `core/11-organo-di-controllo.md:881` | senza record | — | `core/12` per costruirne il registro prima di operare. |
 | `templates/wiki/organo-controllo/relazione-annuale-art-2429.md:46` | record aperto | ISA-019 | - **Principi di revisione osservati:** [versione ISA Italia adottata con determina MEF/RGS per l'esercizio — da controllare sulla fonte, non a memo… |
 | `templates/wiki/organo-controllo/relazione-annuale-art-2429.md:95` | senza record | — | - **Consensi dell'organo all'iscrizione di voci dell'attivo:** [non richiesti / dettaglio] |
 | `templates/wiki/organo-controllo/scadenziario.md:53` | senza record | — | / Relazione di revisione (se `REV` / `VIG+REV`) / disciplina della revisione legale / stesso deposito / / / / |
-| `templates/wiki/organo-controllo/scadenziario.md:90` | una sola lettura | TAX-028 | / Saldo di IRES e IRAP: ultimo giorno del sesto mese dopo la chiusura (esercizio solare: 30 giugno); se per legge il bilancio si approva oltre quat… |
 | `templates/wiki/organo-controllo/scadenziario.md:94` | senza record | — | / Sottoscrizione dichiarazioni fiscali / / se prevista / / / |
 
 ## 2. Record del registro con stato `da verificare`
