@@ -455,7 +455,11 @@ revisione: regole in `core/05-carte-lavoro.md` §9.
   volte da 10.000 a 50.000 euro; 10 volte oltre 50.000 euro (art. 2407, c. 2,
   c.c., come sostituito dalla L. 35/2025, in vigore dal 12-04-2025)
   [fonte: SOC-016, SOC-019]. Vale anche quando il collegio esercita la
-  revisione legale [fonte: SOC-017].
+  revisione legale [fonte: SOC-017]. L'art. 2407 continua a rinviare
+  all'«articolo 2409-bis, secondo comma», mentre il primo comma dell'art.
+  2409-bis è abrogato [fonte: SOC-023]: se il rinvio sia ancora coordinato
+  con il testo residuo non è documentato nel registro — `da verificare`,
+  come gli altri rinvii di §0.
 - Prescrizione: cinque anni dal deposito della relazione ex art. 2429
   relativa all'esercizio del danno (art. 2407, c. 4, c.c.) [fonte: SOC-018].
 - Il tetto **non** vale per il revisore legale o la società di revisione
