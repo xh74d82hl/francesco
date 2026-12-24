@@ -3,6 +3,9 @@
 Synthetic companies with planted defects and a separate answer key, used to
 compare versions of the skill on the same cases.
 
+Results so far: [RESULTS.md](RESULTS.md). Do not read them if you are going to be a
+runner.
+
 ## Blindness rules
 
 1. Runners see only one case folder and one skill folder. They never see
