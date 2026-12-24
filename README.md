@@ -89,9 +89,10 @@ Requirements: Node.js 18 or later for the CLI only. Without Node, copy
 the skill itself is plain Markdown.
 
 > **Not on npm yet.** `francesco-audit` is the planned package name, but nothing
-> has been published: `npx francesco-audit` does **not** work today. It will be documented here once it does. If the default
-> branch of the repository still shows the original multi-skill version, use
-> the branch that contains this version: the commands above work only there.
+> has been published: `npx francesco-audit` does **not** work today. It will be
+> documented here once it does. If the default branch of the repository still
+> shows the original multi-skill version, use the branch that contains this
+> version: the commands above work only there.
 
 `init` creates only what the skill needs:
 
