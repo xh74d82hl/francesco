@@ -317,7 +317,10 @@ test("templates restate the sixty-day crisis rule only as record CCII-012 states
       seen++;
       const where = path.basename(file) + ": " + line.trim().slice(0, 80);
       assert.match(line, /\[fonte: [^\]]*CCII-012[^\]]*\]/, where);
-      assert.match(line, /sola crisi/, where);
+      assert.match(line, /sola crisi|conoscenza della crisi/, where);
+      assert.match(line, /insolvenza/, where);
+      assert.match(line, /non scadenza/, where);
+      assert.doesNotMatch(line, /senza indugio/, where);
       assert.match(line, /tempestiva/, where);
       assert.doesNotMatch(line, /scritta entro 60 giorni|60 giorni dalla conoscenza per la segnalazione/, where);
     }
@@ -325,7 +328,9 @@ test("templates restate the sixty-day crisis rule only as record CCII-012 states
   assert.ok(seen >= 3, "lines checked: " + seen);
   const module11 = fs.readFileSync(path.join(ROOT, "core", "11-organo-di-controllo.md"), "utf8");
   assert.doesNotMatch(module11, /sessanta giorni dalla conoscenza per la segnalazione/);
-  assert.match(module11, /soglia di sicurezza, non termine/);
+  assert.match(module11, /soglia di sicurezza, non scadenza/);
+  assert.match(module11, /La legge non fissa una scadenza per segnalare/);
+  assert.doesNotMatch(module11, /senza indugio/);
 });
 
 test("docs/research/DA-VERIFICARE.md is in sync with the open markers of the skill", async () => {

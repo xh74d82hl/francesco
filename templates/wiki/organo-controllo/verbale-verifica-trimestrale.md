@@ -109,7 +109,7 @@ stima etichettata come tale (`core/11`, B.3) [fonte: TAX-011, TAX-014]:
 - Budget / piano di tesoreria prospettico: presente / assente — orizzonte: [mesi]
 - Segnali dell'art. 3, c. 4, CCII misurati (retribuzioni, fornitori, banche, creditori pubblici): [nessuno / elenco con importo, soglia e fonte] [fonte: CCII-005, CCII-006, CCII-007, CCII-008]
 - Segnalazioni di creditori pubblici o comunicazioni bancarie ricevute dall'organo: [nessuna / elenco] [fonte: CCII-017, CCII-019]
-- Se crisi o insolvenza: data in cui l'organo ne ha avuto conoscenza [AAAA-MM-GG]; segnalazione scritta e motivata inviata il [AAAA-MM-GG] [fonte: CCII-011]; per la sola crisi è sempre tempestiva se entro 60 giorni dalla conoscenza (soglia di sicurezza, non termine) [fonte: CCII-012]
+- Se crisi o insolvenza: data in cui l'organo ne ha avuto conoscenza [AAAA-MM-GG]; segnalazione scritta e motivata inviata il [AAAA-MM-GG] [fonte: CCII-011]. La legge non fissa una scadenza per segnalare: per la sola crisi la segnalazione è in ogni caso considerata tempestiva se interviene entro 60 giorni dalla conoscenza (soglia di sicurezza, non scadenza); per l'insolvenza questa soglia non è prevista [fonte: CCII-012]
 - Valutazione: [testo motivato]
 
 ### G. Follow-up dei rilievi precedenti

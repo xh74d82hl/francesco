@@ -115,7 +115,7 @@ contenuto. Ricontrolla prima dell'uso se sono passati i termini di `core/12`
 | Tetto di responsabilità dei sindaci: 15 / 12 / 10 volte il compenso annuo secondo lo scaglione; non in caso di dolo | stesso articolo dal 12-04-2025; testo anteriore non letto: `da verificare` | art. 2407, c. 2, c.c. | SOC-016, SOC-017 | 2026-12-24 |
 | Prescrizione: cinque anni dal deposito della relazione ex art. 2429 | stesso articolo dal 12-04-2025; testo anteriore non letto: `da verificare` | art. 2407, c. 4, c.c. | SOC-018 | 2026-12-24 |
 | Segnalazione scritta e motivata di crisi o insolvenza all'organo amministrativo, da organo di controllo **e** revisore; termine fino a trenta giorni per riferire | stesso articolo dal 28-09-2024; prima: `da verificare` | art. 25-octies, c. 1, CCII | CCII-011 | 2026-12-24 |
-| Segnalazione sempre tempestiva se entro sessanta giorni dalla conoscenza della crisi (non dell'insolvenza); soglia di sicurezza, non termine | stesso articolo dal 28-09-2024; prima: `da verificare` | art. 25-octies, c. 2, CCII | CCII-012 | 2026-12-24 |
+| La legge non fissa una scadenza per segnalare; segnalazione in ogni caso considerata tempestiva se interviene entro sessanta giorni dalla conoscenza della crisi (soglia di sicurezza, non scadenza; non prevista per l'insolvenza) | stesso articolo dal 28-09-2024; prima: `da verificare` (CCII-027) | art. 25-octies, c. 2, CCII | CCII-012 | 2026-12-24 |
 | Soglie di segnalazione dei creditori pubblici (INPS, INAIL, Agenzia delle entrate, AdER) | stesso articolo | art. 25-novies, c. 1, CCII | CCII-013 … CCII-016 | 2026-12-24 |
 | Assetti organizzativi, amministrativi e contabili adeguati (dovere degli amministratori) | stesso articolo | art. 2086, c. 2, c.c. | CCII-001 | 2026-12-24 |
 | Vigilanza dell'organo sugli assetti (dal 29-04-2026 compreso il sistema di controllo interno e di gestione dei rischi) | art. 2403 c.c. — testo dell'epoca non riletto nel registro: `da verificare` | art. 2396-quinquies, c. 1, c.c. | CCII-024 | 2026-12-24 |
@@ -610,11 +610,15 @@ trenta giorni** entro cui gli amministratori riferiscono sulle iniziative
 [fonte: CCII-011]. Il presupposto è la crisi o l'insolvenza, non il semplice
 squilibrio [fonte: CCII-011, CCII-020].
 
-**Tempestività.** La segnalazione è sempre tempestiva se interviene **entro
-sessanta giorni** dalla conoscenza della crisi; segnalazione tempestiva e
-vigilanza sulle trattative sono valutate per attenuare o escludere la
+**Tempestività.** La legge non fissa una scadenza per segnalare: chiede una
+segnalazione tempestiva. La segnalazione è **in ogni caso considerata
+tempestiva se interviene entro sessanta giorni** dalla conoscenza della
+crisi; per l'insolvenza questa soglia non è prevista. Segnalazione tempestiva
+e vigilanza sulle trattative sono valutate per attenuare o escludere la
 responsabilità (art. 25-octies, c. 2, CCII) [fonte: CCII-012]. I sessanta
-giorni sono una soglia di sicurezza, non una decadenza: **verbalizza la data
+giorni sono una soglia di sicurezza, non una scadenza; come si valuti la
+tempestività per l'insolvenza, e per la crisi dopo il sessantesimo giorno,
+non è nel registro [fonte: CCII-026 — da verificare]. **Verbalizza la data
 in cui l'organo ha avuto conoscenza della crisi**. Durante le trattative il
 dovere di vigilanza resta fermo: il testo rinvia ancora all'art. 2403; cita
 «art. 2396-quinquies c.c. (già art. 2403)» [fonte: CCII-018 — da verificare].
@@ -728,12 +732,13 @@ La rinuncia ai termini da parte dei sindaci è prassi, non testo di legge
   (art. 2400 c.c.) [fonte: SOC-013];
 - s.r.l.: verifica annuale delle soglie di nomina sugli ultimi due e tre
   esercizi (art. 2477 c.c.) [fonte: SOC-030, SOC-031];
-- se crisi o insolvenza nota: segnalazione scritta e motivata, con termine
-  agli amministratori non superiore a trenta giorni [fonte: CCII-011]; per la
-  **sola crisi** la segnalazione è sempre tempestiva se interviene entro
-  sessanta giorni dalla conoscenza — soglia di sicurezza, non termine: oltre,
-  la tempestività si valuta in concreto; per l'insolvenza la legge non indica
-  i sessanta giorni [fonte: CCII-012];
+- se crisi nota: segnalazione tempestiva, in ogni caso tale se entro sessanta
+  giorni dalla conoscenza della crisi (soglia di sicurezza, non scadenza; non
+  prevista per l'insolvenza); termine dato agli amministratori per riferire,
+  fino a trenta giorni [fonte: CCII-011, CCII-012];
+- se insolvenza nota: stessa segnalazione scritta e motivata [fonte: CCII-011];
+  la legge non fissa una scadenza e come si valuti la tempestività non è nel
+  registro [fonte: CCII-026 — da verificare];
 - se `REV`/`VIG+REV`: scadenza dell'incarico di revisione all'assemblea sul
   bilancio del terzo esercizio [fonte: ISA-002]; pianificazione, interim,
   inventario fisico, conferme esterne, attestazioni della direzione,
