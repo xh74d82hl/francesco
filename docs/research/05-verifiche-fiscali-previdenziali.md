@@ -96,7 +96,7 @@
 - URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2010-05-31;78~art21bis!vig=2026-12-24
 - In vigore dal / versione: testo in vigore dal 22-6-2022 al 31-12-2026 (Normattiva indica una nuova versione dal 1-1-2027, non letta)
 - Consultato: 2026-12-24
-- Estratto: "entro l'ultimo giorno del secondo mese successivo a ogni trimestre […] La comunicazione dei dati relativi al secondo trimestre è effettuata entro il ((30 settembre))."
+- Estratto: "entro l'ultimo giorno del secondo mese successivo a ogni trimestre […] La comunicazione dei dati relativi al secondo trimestre è effettuata entro il ((30 settembre))"
 - Stato: confermato
 - Note: "[…]" sostituisce il resto del primo periodo. Le date 31 maggio / 30 novembre / fine febbraio sono calcolo derivato dalla regola generale. La sanzione per omessa o errata LIPE non è stata verificata.
 
@@ -128,7 +128,7 @@
 - URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-05;173:1~art102
 - In vigore dal / versione: decreto in vigore dal 29-11-2024; art. 102 modificato dal D.L. 200/2025 (TAX-013)
 - Consultato: 2026-12-24
-- Estratto: "Le disposizioni del presente testo unico si applicano a decorrere dal ((1° gennaio 2027))."
+- Estratto: "Le disposizioni del presente testo unico si applicano a decorrere dal ((1° gennaio 2027))"
 - Stato: confermato
 - Note: rubriche lette agli URL `…;173:1~art38` ("Art. 38. Ritardati od omessi versamenti diretti e altre violazioni in materia di compensazione ( articolo 13 del decreto legislativo n. 471 del 1997 )") e `…;173:1~art14` ("Art. 14. Ravvedimento ( articolo 13 del decreto legislativo n. 472 del 1997 )"). Normattiva indica per gli articoli dell'allegato "Testo in vigore dal: 7-8-2026": esiste una modifica del 2026 il cui atto NON è stato identificato; le misure dell'art. 38 del testo unico non sono state rilette. I numeri degli articoli del testo unico che sostituiscono gli artt. 10-bis e 10-ter D.Lgs. 74/2000 non sono stati verificati.
 
@@ -176,7 +176,7 @@
 - Affermazione: l'omesso versamento delle ritenute previdenziali operate sui dipendenti oltre 10.000 euro annui è reato (reclusione fino a tre anni e multa fino a 1.032 euro); fino a 10.000 euro annui si applica la sanzione amministrativa da una volta e mezza a quattro volte l'importo omesso; nessuna punibilità né sanzione se il datore versa entro tre mesi dalla contestazione o notifica dell'accertamento.
 - Fonte: D.L. 12 settembre 1983, n. 463 (conv. L. 638/1983), art. 2, comma 1-bis
 - URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:1983-09-12;463~art2!vig=2026-12-24
-- In vigore dal / versione: testo in vigore dal 5-5-2023 (sanzione amministrativa modificata dal D.L. 48/2023)
+- In vigore dal / versione: testo in vigore dal 5-5-2023 (atto modificativo della sanzione amministrativa non riletto; a memoria D.L. 48/2023)
 - Consultato: 2026-12-24
 - Estratto: "L'omesso versamento delle ritenute di cui al comma 1, per un importo superiore a euro 10.000 annui, è punito con la reclusione fino a tre anni e con la multa fino a euro 1.032."
 - Stato: confermato

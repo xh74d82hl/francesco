@@ -13,9 +13,9 @@
 - URL: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202302775
 - In vigore dal / versione: GU L del 21.12.2023
 - Consultato: 2026-12-24
-- Estratto: "Member States may define thresholds exceeding the thresholds in points (a) and (b) of the first subparagraph. However, the thresholds shall not exceed EUR 7 500 000 for the balance sheet total and EUR 15 000 000 for the net turnover."
+- Estratto: "However, the thresholds shall not exceed EUR 7 500 000 for the balance sheet total and EUR 15 000 000 for the net turnover."
 - Stato: confermato
-- Note: stessa pagina, art. 2: "by 24 December 2024 at the latest" e "for financial years beginning on or after 1 January 2024". La direttiva fissa le categorie dimensionali; l'obbligo di revisione per le imprese non piccole è nell'art. 34 della direttiva 2013/34/UE (non aperto). Le soglie del numero di dipendenti (10 / 50 / 250) non sono state modificate dalla direttiva delegata e non sono state rilette.
+- Note: stessa pagina, art. 1, punto 2 (piccole imprese): "(a) balance sheet total: EUR 5 000 000; (b) net turnover: EUR 10 000 000;"; art. 2: "by 24 December 2024 at the latest" e "for financial years beginning on or after 1 January 2024". La direttiva fissa le categorie dimensionali; l'obbligo di revisione per le imprese non piccole è nell'art. 34 della direttiva 2013/34/UE (non aperto). Le soglie del numero di dipendenti (10 / 50 / 250) non sono state modificate dalla direttiva delegata e non sono state rilette.
 
 ## Germania
 
