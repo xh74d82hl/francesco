@@ -478,7 +478,8 @@ test("every template line on the 2020-2022 losses says what is not suspended", (
     for (const line of fs.readFileSync(file, "utf8").split("\n")) {
       if (!/perdit/i.test(line) || !/202[0-2]|23\/2020/.test(line)) continue;
       const where = path.basename(file) + ": " + line.trim().slice(0, 90);
-      assert.match(line, /\*\*non\*\* sono sospesi convocazione, relazione, osservazioni e deposito/, where);
+      const inert = "\\(anche da parte dell'organo, se gli amministratori sono inerti\\), relazione, osservazioni e deposito";
+      assert.match(line, new RegExp("\\*\\*non\\*\\* sono sospesi convocazione " + inert + "|Convocazione " + inert + " \\*\\*non\\*\\* sono mai stati sospesi"), where);
       assert.match(line, /\[fonte: SOC-052\]/, where);
       seen.push(path.basename(file));
     }
@@ -490,14 +491,52 @@ test("capital losses: the module prevents the five misreadings of the records", 
   const text = fs.readFileSync(path.join(ROOT, "core", "11-organo-di-controllo.md"), "utf8");
   const part = text.slice(text.indexOf("## 7-bis."), text.indexOf("## 8. Scadenziario")).replace(/\s+/g, " ");
   assert.ok(part.length > 2000);
-  assert.match(part, /\*\*convocazione senza indugio, relazione, osservazioni dell'organo o del revisore, deposito\*\*/);
+  assert.match(part, /\*\*convocazione senza indugio \(anche da parte dell'organo, se gli amministratori sono inerti\), relazione, osservazioni dell'organo o del revisore, deposito\*\*/);
+  assert.match(part, /In tutti i casi i passi da 3 a 6 restano dovuti/);
   assert.match(part, /serve una \*\*delibera di rinvio\*\*.*orientamento notarile T\.A\.9/);
   assert.match(part, /opera senza una delibera apposita \[fonte: SOC-052\]; l'assemblea va comunque convocata/);
   assert.match(part, /nella primavera 2027 scadono \*\*solo\*\* le perdite 2021/);
-  assert.match(part, /orientamento notarile \(T\.A\.5\) \[fonte: SOC-060 — una sola lettura\]/);
+  assert.match(part, /orientamento notarile \(T\.A\.5\) \[fonte: SOC-060\]/);
   assert.match(part, /nessuno degli articoli letti gli dà il potere di convocare/);
   assert.match(part, /l'art\. 2446 \*\*non contiene\*\*: non usarla per omettere la convocazione/);
   assert.match(part, /massima 196.*T\.A\.1.*\*\*Non scegliere:\*\*/);
   const skill = fs.readFileSync(path.join(ROOT, "SKILL.md"), "utf8");
   assert.match(skill, /perdita rilevante[^\n]*`core\/11-organo-di-controllo\.md` §7-bis/);
+});
+
+test("capital losses: net equity is compared with the legal minimum, and small s.r.l. keep the duty to convene", () => {
+  const read = (...p) => fs.readFileSync(path.join(ROOT, ...p), "utf8").replace(/\s+/g, " ");
+  const raw = fs.readFileSync(path.join(ROOT, "core", "11-organo-di-controllo.md"), "utf8");
+  const part = raw.slice(raw.indexOf("## 7-bis."), raw.indexOf("## 8. Scadenziario"));
+  assert.match(part.replace(/\s+/g, " "), /\*\*Confronta con il minimo il patrimonio netto, non il capitale nominale\*\*/);
+  assert.match(part.replace(/\s+/g, " "), /l'art\. 2482-bis valgono comunque, perché l'articolo non fa eccezioni/);
+
+  // Recompute the worked examples: the numbers must lead to the article written beside them.
+  const num = (s) => Number(s.trim().replace(/\./g, ""));
+  const rows = part.split("\n").filter((l) => /^\| s\.[pr]\.[al]\./.test(l)).map((l) => l.split("|").slice(1, -1));
+  const seen = [];
+  for (const [who, capital, equity, twoThirds, rule] of rows) {
+    const [c, e, min] = [num(capital), num(equity), /s\.p\.a\./.test(who) ? 50000 : 10000];
+    assert.equal(num(twoThirds.match(/[\d.]+/)[0]), Math.round((c * 2) / 3), who + capital);
+    const over = e < (c * 2) / 3;
+    const below = over && e < min && c >= min;
+    const spa = min === 50000;
+    const expected = !over ? /nessun obbligo di convocare/ : below ? (spa ? /art\. 2447/ : /art\. 2482-ter/) : spa ? /art\. 2446/ : /art\. 2482-bis/;
+    assert.match(rule, expected, who + capital + equity);
+    seen.push(c + "/" + e);
+  }
+  for (const pair of ["100000/8000", "5000/2000", "10000/7000"]) assert.ok(seen.includes(pair), "example missing: " + pair);
+
+  // The checklist and core/04 must reach art. 2482-ter and art. 2482-bis on their own.
+  const T = ["templates", "wiki", "organo-controllo"];
+  const alone = { "core/04": read("core", "04-verifiche-periodiche.md"), checklist: read(...T, "checklist-verifica-trimestrale.md") };
+  for (const [name, text] of Object.entries(alone)) {
+    assert.match(text, /2482-bis \(s\.r\.l\., anche con capitale nominale inferiore a 10\.000 euro\)/, name);
+    assert.match(text, /\*\*patrimonio netto\*\* è anche sotto il minimo di legge \([^)]*10\.000 euro( s\.r\.l\.)?\)[^.]{0,20}art\. 2447 o 2482-ter/, name);
+  }
+  assert.match(read(...T, "verbale-verifica-trimestrale.md"), /il patrimonio netto è inferiore al minimo di legge/);
+  assert.match(read(...T, "relazione-annuale-art-2429.md"), /patrimonio netto inferiore al minimo di legge/);
+  for (const dir of ["core", "templates"]) {
+    for (const file of mdFiles(path.join(ROOT, dir))) assert.doesNotMatch(fs.readFileSync(file, "utf8"), /capitale sotto il minimo\?/, file);
+  }
 });
