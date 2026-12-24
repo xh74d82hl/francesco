@@ -417,7 +417,9 @@ Fatti e regola, non consulenza:
 
 1. **il fatto:** tributo o contributo, periodo, importo dovuto, scadenza,
    data e importo del pagamento oppure «non versato alla data della
-   verifica», con il documento da cui viene ogni dato;
+   verifica», con il documento da cui viene ogni dato. Scrivi «non versato»
+   solo se risulta da un documento. Se manca soltanto la quietanza, scrivi
+   «F24 non reperito: verifica non conclusa»;
 2. **la regola** con il suo record (termine, eventuale rinvio applicato);
 3. **la regolarizzazione:** ravvedimento o rateazione documentati (documento
    e data) oppure «non documentata»;
