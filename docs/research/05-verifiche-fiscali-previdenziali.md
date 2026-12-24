@@ -3,7 +3,7 @@
 - Ambito: ciò che un sindaco / revisore controlla ogni trimestre su versamenti F24, IVA, dichiarazioni, sanzioni e registri.
 - Data della ricerca: 2026-12-24. Le norme sono state lette su Normattiva **alla data di vigenza 2026-12-24** (suffisso `!vig=2026-12-24` nell'URL).
 - Attenzione al cambio d'anno: dal **1° gennaio 2027** si applicano i testi unici (sanzioni D.Lgs. 173/2024; versamenti e riscossione D.Lgs. 33/2025). Molti articoli citati qui risultano su Normattiva "in vigore … al 31-12-2026": per controlli su fatti dal 2027 vanno riletti gli articoli corrispondenti dei testi unici (vedi TAX-012, TAX-013).
-- Come riverificare: aprire l'URL del record; l'estratto è testuale. I segni `(( ))` sono i marcatori di Normattiva per il testo modificato e sono riportati come nella pagina. Senza il suffisso `!vig=` Normattiva mostra l'ultima versione (dal 2027: "articolo abrogato").
+- Come riverificare: aprire l'URL del record; l'estratto è testuale. Leggere sempre anche le note "AGGIORNAMENTO" in fondo alla pagina Normattiva: alcune modifiche non sono riportate nel corpo dell'articolo (esempi trovati: aliquota della ritenuta in TAX-026, misura dell'acconto IVA in TAX-010, termine INAIL in TAX-006). I segni `(( ))` sono i marcatori di Normattiva per il testo modificato e sono riportati come nella pagina. Senza il suffisso `!vig=` Normattiva mostra l'ultima versione (dal 2027: "articolo abrogato").
 - `confermato` = fonte primaria aperta in questa sessione e estratto presente nella pagina. Le righe "Calcolo derivato" nelle note sono aritmetica sulle regole citate, non testo di legge.
 
 ## A. Versamenti con F24
@@ -232,7 +232,7 @@
 - Consultato: 2026-12-24
 - Estratto: "la dichiarazione di cui al comma 1, relativa all'anno solare precedente, tra il 15 aprile e il 31 ottobre di ciascun anno"
 - Stato: confermato
-- Note: il termine rileva anche per TAX-015 (il reato si consuma il 31 dicembre dell'anno successivo a quello di presentazione).
+- Note: nota di aggiornamento (49) sulla stessa pagina: il D.Lgs. 8 gennaio 2024, n. 1, come modificato dal D.Lgs. 5 agosto 2024, n. 108, "ha disposto (con l'art. 11, comma 3, alinea) che la presente modifica ha effetto dal 15 aprile 2025". Il termine rileva anche per TAX-015 (il reato si consuma il 31 dicembre dell'anno successivo a quello di presentazione).
 
 ### TAX-020 — Certificazione Unica: trasmissione entro il 16 marzo
 - Affermazione: le certificazioni uniche sono trasmesse telematicamente all'Agenzia delle entrate entro il 16 marzo dell'anno successivo a quello di corresponsione delle somme.
