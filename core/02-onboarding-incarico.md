@@ -121,7 +121,11 @@ Definisci in `piano-revisione.md`:
 
 - **Materialità complessiva:** base (utile, ricavi, attivo, patrimonio) e
   percentuale, con motivazione.
-- **Materialità di performance:** 50–75% della complessiva, in base al rischio.
+- **Materialità di performance** (significatività operativa): percentuale di
+  prassi motivata in base al rischio; il principio impone solo di
+  determinarla. Intervallo di prassi e fonte in `core/05-carte-lavoro.md`
+  §9.1 [fonte: ANA-021]. «Materialità» in questa skill corrisponde alla
+  «significatività» dei principi di revisione.
 - **Soglia di rilevazione:** importo sotto il quale non si indaga, salvo pattern.
 - **Soglia di comunicazione:** importo sopra il quale si informa il management.
 - **Rivalutazione:** se cambiano i dati o il rischio.
