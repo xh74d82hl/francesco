@@ -122,13 +122,13 @@
 
 ### ISA-012 — Esclusione sotto 450 milioni di ricavi / 1.000 dipendenti (esercizi 2026-2027)
 - Affermazione: per gli esercizi che iniziano tra il 1° gennaio 2026 e il 31 dicembre 2027 il D.Lgs. 125/2024 non si applica "in ogni caso" alle imprese che, su base individuale o consolidata, hanno ricavi netti non superiori a 450.000.000 euro "ovvero" un numero medio di dipendenti non superiore a 1.000. Resta fermo l'art. 5 per le imprese di paesi terzi.
-- Fonte: D.Lgs. 125/2024, art. 17, comma 3-bis
+- Fonte: D.Lgs. 125/2024, art. 17, comma 3-bis, introdotto dal D.L. 23 ottobre 2026, n. 193, art. 10, comma 1 (G.U. 23-10-2026, n. 247), convertito con modificazioni dalla L. 21 dicembre 2026, n. 235 (G.U. 21-12-2026, n. 296)
 - URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-09-06;125~art17
-- In vigore dal / versione: testo in vigore dal 24-10-2026 (comma tra doppie parentesi: è l'ultima modifica)
+- In vigore dal / versione: comma 3-bis in vigore dal 24-10-2026 (data di entrata in vigore del D.L. 193/2026)
 - Consultato: 2026-12-24
 - Estratto: "il presente decreto non si applica in ogni caso alle imprese che [...] presentano ricavi netti delle vendite e delle prestazioni non superiori a euro 450.000.000 ovvero un numero medio di dipendenti occupati durante l'esercizio non superiore a 1.000"
 - Stato: confermato
-- Note: confermato il testo vigente; NON identificato in sessione l'atto che ha inserito il comma 3-bis (da leggere negli "aggiornamenti all'articolo" su Normattiva). Dubbio interpretativo da non risolvere nella skill: "ovvero" letto come disgiuntivo esclude l'impresa che sta sotto anche a una sola delle due soglie; serve la lettura dell'atto modificativo e della direttiva Omnibus. Il comma copre solo gli esercizi 2026 e 2027: il regime dal 2028 non risulta da questo testo.
+- Note: atto modificativo confermato su Normattiva (aggiornamenti all'articolo 17 e pagina del D.L. 193/2026, art. 10: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-10-23;193~art10 ). La pagina del D.L. riporta "Decreto-Legge convertito con modificazioni dalla L. 21 dicembre 2026, n. 235"; l'art. 10 risulta ancora nel testo in vigore dal 24-10-2026. La legge di conversione è di tre giorni fa: riaprire l'art. 10 per escludere modifiche in conversione non ancora riportate. Dubbio interpretativo da non risolvere nella skill: "ovvero" letto come disgiuntivo esclude l'impresa che sta sotto anche a una sola delle due soglie; serve la relazione illustrativa o la direttiva Omnibus. Il comma copre solo gli esercizi che iniziano nel 2026 e nel 2027: il regime dal 2028 non risulta da questo testo. Effetto pratico con ISA-011: la seconda ondata parte dagli esercizi 2027, ma nel 2027 solo per chi supera entrambe le soglie (se "ovvero" è disgiuntivo).
 
 ### ISA-013 — Direttiva (UE) 2025/794 "stop-the-clock"
 - Affermazione: la direttiva del 14 aprile 2025 (GU UE serie L del 16.4.2025) modifica l'art. 5, par. 2, della direttiva (UE) 2022/2464 spostando la seconda ondata CSRD agli esercizi che iniziano dal 1° gennaio 2027 e la terza a quelli dal 1° gennaio 2028; rinvia inoltre il recepimento della direttiva (UE) 2024/1760 (CSDDD) al 26 luglio 2027.
@@ -148,7 +148,7 @@
 - Consultato: 2026-12-24
 - Estratto: n/d
 - Stato: da verificare (fonte primaria non aperta in sessione)
-- Note: l'unico dato confermato è indiretto: il comma 3-bis dell'art. 17 D.Lgs. 125/2024 (ISA-012) usa già le soglie 450 milioni / 1.000 dipendenti per gli esercizi 2026-2027. Non scrivere nella skill che il perimetro definitivo è "oltre 1.000 dipendenti e oltre 450 milioni" finché l'atto UE e il recepimento non sono riaperti.
+- Note: l'unico dato confermato è indiretto: il comma 3-bis dell'art. 17 D.Lgs. 125/2024 (ISA-012), introdotto dal D.L. 193/2026, usa già le soglie 450 milioni / 1.000 dipendenti per gli esercizi 2026-2027. È una norma ponte per due esercizi, non il recepimento organico della direttiva. Non scrivere nella skill che il perimetro definitivo è "oltre 1.000 dipendenti e oltre 450 milioni" finché l'atto UE e il recepimento non sono riaperti.
 
 ## C. Principi IAASB rivisti
 
@@ -244,7 +244,7 @@
 | ISA-007 | Requisiti di abilitazione del revisore della sostenibilità e regime transitorio | D.Lgs. 39/2010 artt. 2-5; D.Lgs. 125/2024 art. 18 |
 | ISA-008 | Art. 10 commi successivi al 2, artt. 10-bis e ss. | Normattiva |
 | ISA-010 | Limiti art. 1, co. 1, lett. s-bis) D.Lgs. 39/2010 | Normattiva |
-| ISA-012 | Atto che ha inserito il comma 3-bis (vigente dal 24-10-2026); lettura di "ovvero"; regime dal 2028 | Normattiva, aggiornamenti art. 17 D.Lgs. 125/2024 |
+| ISA-012 | Eventuali modifiche all'art. 10 D.L. 193/2026 nella L. 235/2026 di conversione; lettura di "ovvero"; regime dal 2028 | Normattiva, aggiornamenti art. 17 D.Lgs. 125/2024 |
 | ISA-013 | Contenuto dell'art. 3, co. 10 (abrogato) e dell'art. 18, co. 11 D.Lgs. 125/2024 | Normattiva |
 | ISA-014 | Direttiva Omnibus: numero, data, contenuto, recepimento italiano | EUR-Lex; Normattiva |
 | ISA-018 | Stato progetto ISA 500 | iaasb.org |
