@@ -153,6 +153,9 @@ Mi serve: notes to the financial statements (a scan is fine)
 Prossimo: balance sheet tie-out
 ```
 
+There are nine phases, numbered 0 to 8: "Fase 3/8" is the phase number, not a
+count.
+
 | Phase | What happens | Output |
 |---|---|---|
 | 0 | Intake: entity, period, goal, available docs | scope summary |

@@ -149,6 +149,9 @@ function cmdInit(args) {
   const force = Boolean(args.force);
   const entity = String(args.entity || path.basename(target) || "Ente");
   const period = String(args.period || new Date().getFullYear());
+  if (!/^\d{4}([-/]\d{2,4})?$/.test(period)) {
+    usageError("--period non valido: usa un anno (2025) o un intervallo (2024-2025, 2024/25)");
+  }
   const date = today();
   const stateName = String(args.state || "wiki");
   const stateDir = path.isAbsolute(stateName) ? stateName : path.join(target, stateName);
@@ -500,7 +503,7 @@ Comandi:
 
 Opzioni init:
   --entity NOME     Nome ente (default: nome cartella)
-  --period 2025     Periodo (default: anno corrente)
+  --period 2025     Periodo: anno o intervallo, es. 2024-2025 (default: anno corrente)
   --state DIR       Cartella stato Wiki (default: wiki), dentro la cartella dell'incarico
   --allow-outside   Consente a --state di puntare fuori dalla cartella dell'incarico
   --force           Sovrascrive i file esistenti

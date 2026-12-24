@@ -302,6 +302,9 @@ Mi serve: nota integrativa (anche scan)
 Prossimo: quadratura SP/CE
 ```
 
+Le fasi sono nove, numerate da 0 a 8: «Fase 3/8» è il numero della fase, non
+un conteggio.
+
 Dettaglio: `core/09-guida-utente.md`.
 
 ---

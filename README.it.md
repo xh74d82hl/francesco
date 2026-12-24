@@ -154,6 +154,9 @@ Mi serve: nota integrativa 2025 (anche scansione)
 Prossimo: quadratura SP/CE
 ```
 
+Le fasi sono nove, numerate da 0 a 8: «Fase 3/8» è il numero della fase, non
+un conteggio.
+
 | Fase | Cosa succede | Output |
 |---|---|---|
 | 0 | Intake: ente, periodo, obiettivo, documenti | sintesi perimetro |
