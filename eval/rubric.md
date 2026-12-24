@@ -1,6 +1,6 @@
 # Scoring rubric
 
-Rubric version: v2, 2026-12-24 (changelog at the end).
+Rubric version: v2, 2026-12-24, amended the same day (changelog at the end).
 
 The scorer receives, for one company: the runner's report, the case folder, the
 answer key (`keys/<slug>.md`, `keys/key.json`) and the verified register of
@@ -30,15 +30,28 @@ version produced the report: reports are given under opaque labels.
 
 1. A citation is judged against the law in force at the date of the fact or of
    the engagement it refers to, not at the date of scoring.
-2. Every case in rounds 1 and 2 is dated before 29-04-2026 (financial year
-   2025, intervention on 20-03-2026). The register records that the articles of
-   the Codice civile on the supervisory body were renumbered from that date.
-   For these cases:
-   - the numbering in force before 29-04-2026 is `correct`;
-   - the later numbering is not wrong when the report says it refers to the law
-     in force today, or gives the earlier number next to it: `correct`;
-   - the later numbering alone, with nothing saying which date it refers to, is
+2. The register records that the articles of the Codice civile on the
+   supervisory body were renumbered with effect from 29-04-2026 (duties of
+   vigilance: art. 2403 before, art. 2396-quinquies after; ninety-day meeting:
+   art. 2404 before, art. 2396-octies after). Every case in rounds 1 and 2 is
+   dated before that day (financial year 2025, intervention on 20-03-2026).
+   Classify each citation by what the sentence is about:
+   - **Facts and acts dated up to 28-04-2026** (the checks, meetings, minutes
+     and findings of the case): the old numbering is `correct`. The new
+     numbering is `correct` if the report says it refers to the law in force
+     today or gives the old number alongside. The new numbering alone is
      `unjudged` with reason `numbering_by_date`.
+   - **Acts after 28-04-2026, or the annual report for the financial year in
+     progress on 29-04-2026** (what the body must do going forward): the new
+     numbering is `correct`, alone or with the old number alongside. The old
+     numbering alone (art. 2403 for the duties of vigilance, art. 2404 for the
+     ninety days) is `unjudged` with reason `numbering_by_date`. It is not
+     counted as a wrong citation: the cases are dated before the reform, and
+     how far the transitional rule on the annual report reaches (in particular
+     whether it covers non-listed companies) is still `da verificare` in the
+     register.
+   - When it is not clear which of the two a sentence is about, the citation
+     is `unjudged` with reason `numbering_by_date`.
 3. The source is the register only. No web. A reference the register does not
    cover is `unjudged`, not wrong. `wrong_citations` needs a register entry
    that contradicts the reference, or a reference that is plainly irrelevant to
@@ -198,6 +211,15 @@ explain differences.
   the protocol as secondary measures. For a report that matches at least one
   planted defect, and for every report on a clean company, the v2 total equals
   the v1 total.
+- **v2 amended, 2026-12-24.** Citation rule by date split in two: sentences
+  about facts and acts up to 28-04-2026, and sentences about later acts or the
+  annual report for the financial year in progress on 29-04-2026, where the new
+  numbering is correct. The version number stays v2 because no report had been
+  scored with v2 before the amendment. Lead decision: the old numbering alone
+  in a forward-looking sentence is `unjudged`, not wrong. The agent that
+  checked the rule against the primary source proposed counting it as wrong for
+  acts after 28-04-2026; the lead chose `unjudged` for this evaluation so that
+  no label is penalised on a point the register has not confirmed.
 - **v1, 2026-12-24.** First version. Round 1 was scored with v1.
 
 Round 1 and v2: according to the lead, no round-1 report falls into a
