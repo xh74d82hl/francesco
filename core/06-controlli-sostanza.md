@@ -57,16 +57,26 @@ Italia, codice civile:
 
 - i criteri restano costanti; deroga solo in casi eccezionali, motivata in nota
   con gli effetti [fonte: OIC-028];
-- immobilizzazioni al costo [fonte: OIC-029]; ammortamento secondo la residua
-  possibilità di utilizzazione, non secondo l'aliquota fiscale
+- immobilizzazioni al costo di acquisto, con i costi accessori, o di
+  produzione; titoli immobilizzati al costo ammortizzato, ove applicabile
+  [fonte: OIC-029]; se l'utilizzazione è limitata nel tempo, ammortamento
+  sistematico secondo la residua possibilità di utilizzazione, non secondo
+  l'aliquota fiscale; le modifiche di criteri e coefficienti si motivano in nota
   [fonte: OIC-030]; svalutazione se il valore è durevolmente inferiore al costo
   al netto degli ammortamenti, ripristino se i motivi cessano, salvo
   l'avviamento [fonte: OIC-031];
-- crediti al presumibile realizzo **anche** nel bilancio abbreviato; la legge
-  non dà percentuali di svalutazione [fonte: OIC-032];
-- rimanenze al minore tra costo e valore di mercato [fonte: OIC-033];
-- riserva legale: almeno il 5% degli utili netti fino al 20% del capitale;
-  s.r.l. con capitale sotto 10.000 euro: regola diversa [fonte: OIC-036].
+- crediti e debiti al costo ammortizzato, tenendo conto per i crediti del
+  presumibile realizzo; nel bilancio abbreviato e delle micro-imprese è ammesso
+  iscrivere i crediti al presumibile realizzo e i debiti al nominale. Un credito
+  inesigibile si svaluta in tutti i casi; la legge non dà percentuali. Alle
+  operazioni anteriori non ancora esaurite le regole del 2015 possono non essere
+  applicate [fonte: OIC-032];
+- rimanenze al costo di acquisto o di produzione o, se minore, al valore di
+  realizzazione desumibile dall'andamento del mercato [fonte: OIC-033];
+- riserva legale: almeno il 5% degli utili netti finché la riserva non arriva al
+  20% del capitale; se diminuisce va reintegrata [fonte: OIC-036]. S.r.l. con
+  capitale sotto 10.000 euro: almeno un quinto degli utili netti finché riserva
+  e capitale insieme non arrivano a 10.000 euro [fonte: SOC-050].
 
 ---
 
@@ -324,21 +334,31 @@ importi_tondi,importi_mastri,420,quota,0.63,da_approfondire_estratte_25_registra
 - imposte: competenza dell'esercizio.
 
 **Italia: il momento IVA non decide la competenza.** Proventi e oneri seguono
-la competenza, non l'incasso o il pagamento; rischi e perdite di competenza
-contano anche se conosciuti dopo la chiusura (art. 2423-bis, nn. 3 e 4, c.c.)
-[fonte: OIC-028]. Per leggere le date delle fatture:
+la competenza, non l'incasso o il pagamento; gli utili contano solo se
+realizzati alla chiusura; rischi e perdite di competenza contano anche se
+conosciuti dopo (art. 2423-bis, nn. 2, 3 e 4, c.c.) [fonte: OIC-028]. Per
+leggere le date delle fatture:
 
-- beni mobili: consegna o spedizione [fonte: OIC-040]; servizi: pagamento. Una
-  fattura o un pagamento anticipati spostano la data, per quell'importo. Un
+- beni mobili: di regola consegna o spedizione; immobili: stipulazione;
+  eccezioni nel record, tra cui effetti traslativi posteriori, somministrazione,
+  contratti estimatori [fonte: OIC-040]. Il ricavo da vendita di beni segue
+  invece il trasferimento sostanziale di rischi e benefici [fonte: OIC-013];
+- servizi: di regola pagamento del corrispettivo; i servizi generici con
+  l'estero hanno una regola diversa. Una fattura o un pagamento anticipati
+  spostano la data, per quell'importo (con l'estero solo il pagamento). Un
   servizio di dicembre pagato e fatturato a febbraio resta di dicembre: cercalo
   tra le fatture da emettere o da ricevere [fonte: OIC-041];
-- fattura entro dodici giorni, o differita entro il 15 del mese successivo: una
-  fattura di gennaio può riguardare, regolarmente, consegne di dicembre. Guarda
-  la data dell'operazione o il documento di trasporto [fonte: OIC-042];
+- fattura entro dodici giorni dall'operazione (per i servizi, di regola, dal
+  pagamento), o differita entro il 15 del mese successivo, per beni con
+  documento di trasporto o servizi con idonea documentazione, dello stesso mese
+  e verso lo stesso cliente; altre deroghe nel record. Una fattura di gennaio
+  può quindi riguardare, regolarmente, consegne di dicembre: guarda la data
+  dell'operazione o il documento di trasporto [fonte: OIC-042];
 - **dal 1° gennaio 2027** cambiano gli articoli: 24 e 72 del testo unico IVA
   (D.Lgs. 10/2026) al posto di 6 e 21 del D.P.R. 633/1972. Termini di fattura
-  uguali; cita secondo la data dell'operazione e a inizio 2027 controlla che la
-  decorrenza non sia stata rinviata [fonte: OIC-043];
+  uguali; per i regimi speciali degli artt. 149 e 150 non valgono le deroghe
+  dell'art. 24, c. 2, 3, 4 e 5. Cita secondo la data dell'operazione e a inizio
+  2027 controlla che la decorrenza non sia stata rinviata [fonte: OIC-043];
 - **autotrasportatori per conto terzi:** nel testo unico la regola sull'imposta
   esigibile al pagamento non è stata trovata. Non dare per scontato che
   continui, né che sia abolita: punto aperto, fallo controllare
@@ -415,6 +435,6 @@ Controlli di schema:
 - [ ] Emendamenti OIC dell'8 dicembre 2025 (OIC 13, 16, 24, 25, 31): si applicano dagli esercizi che iniziano dal 1° gennaio 2026, anticipabili al 2025; contenuto non letto nel registro, leggilo prima di trarre conclusioni [fonte: OIC-015].
 - [ ] Sospensione degli ammortamenti e altri regimi derogatori: non affermare che siano o non siano utilizzabili senza riaprire la norma [fonte: OIC-022 — da verificare].
 
-- [ ] Costi di impianto e ampliamento, sviluppo, avviamento nell'attivo: consenso del collegio sindacale, se esiste [fonte: OIC-044]; vedi `core/11` §9.
+- [ ] Nell'attivo costi di impianto e ampliamento, costi di sviluppo aventi utilità pluriennale, avviamento acquisito a titolo oneroso (nei limiti del costo): consenso del collegio sindacale, se esiste. Ammortamento: impianto e ampliamento entro cinque anni; sviluppo e avviamento secondo la vita utile o, nei casi eccezionali in cui non è stimabile, entro cinque e dieci anni [fonte: OIC-044]; vedi `core/11` §9.
 
 Base di legge della quadratura: §1.

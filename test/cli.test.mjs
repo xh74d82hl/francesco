@@ -534,9 +534,38 @@ test("capital losses: net equity is compared with the legal minimum, and small s
     assert.match(text, /2482-bis \(s\.r\.l\., anche con capitale nominale inferiore a 10\.000 euro\)/, name);
     assert.match(text, /\*\*patrimonio netto\*\* è anche sotto il minimo di legge \([^)]*10\.000 euro( s\.r\.l\.)?\)[^.]{0,20}art\. 2447 o 2482-ter/, name);
   }
+  // Cases b, e, g, h: each source on its own must not lead to a wrong conclusion.
+  const caseB = { "core/04": /Sotto il capitale, ma non sotto i due terzi: nessun obbligo di convocare per perdite \[fonte: SOC-044, SOC-047\]; nessuna distribuzione di utili/, checklist: /anche di poco: nessuna distribuzione di utili .*Se no: nessun obbligo di convocare per perdite .*Se è sotto i due terzi, con o senza il minimo: assemblea convocata/ };
+  const caseE = { "core/04": /sospensione finisce: per le perdite 2021 con l'assemblea che approva il bilancio 2026/, checklist: /la sospensione finisce: perdite 2021, assemblea che approva il bilancio 2026; perdite 2022, bilancio 2027/ };
+  const caseG = { "core/04": /Prima di concludere apri .core\/11. §7-bis: .*start-up e PMI innovative, con termini più lunghi \[fonte: SOC-062\]/, checklist: /regimi speciali \(codice della crisi, start-up e PMI innovative\): .core\/11. §7-bis\.3, passo 2/ };
+  for (const [name, text] of Object.entries(alone)) {
+    assert.match(text, caseB[name], "case b, " + name);
+    assert.doesNotMatch(text, /In tutti i casi: assemblea/, "case b, " + name);
+    assert.match(text, caseE[name], "case e, " + name);
+    assert.match(text, caseG[name], "case g, " + name);
+    assert.match(text, /\(s\.p\.a\.: (patrimonio netto )?senza la riserva di copertura dei flussi finanziari attesi[^)]*; s\.r\.l\.: punto aperto/, "case h, " + name);
+  }
+  assert.match(part.replace(/\s+/g, " "), /ne approva il bilancio \*\*deve\*\* deliberare ai sensi degli artt\. 2447 o 2482-ter/, "case g, core/11");
+  assert.match(part.replace(/\s+/g, " "), /per start-up e PMI innovative non è scritto se il ricorso torni dovuto/, "case g, court application");
   assert.match(read(...T, "verbale-verifica-trimestrale.md"), /il patrimonio netto è inferiore al minimo di legge/);
   assert.match(read(...T, "relazione-annuale-art-2429.md"), /patrimonio netto inferiore al minimo di legge/);
   for (const dir of ["core", "templates"]) {
     for (const file of mdFiles(path.join(ROOT, dir))) assert.doesNotMatch(fs.readFileSync(file, "utf8"), /capitale sotto il minimo\?/, file);
   }
+});
+
+test("accounting sentences keep the conditions of their records", () => {
+  const read = (...p) => fs.readFileSync(path.join(ROOT, ...p), "utf8").replace(/\s+/g, " ");
+  const paper = (name) => read("templates", "wiki", "carte-lavoro", name + ".md");
+  assert.match(paper("magazzino"), /nel costo di produzione non entrano i costi di distribuzione/); // OIC-033
+  assert.match(paper("ricavi"), /servizi resi e non ancora fatturati: fatture da emettere/); // OIC-041
+  assert.match(paper("acquisti"), /servizi ricevuti e non ancora fatturati dal fornitore: fatture da ricevere/);
+  assert.match(paper("acquisti"), /differita è emessa regolarmente entro il 15 del mese dopo e può arrivare più tardi/); // OIC-042
+  assert.match(paper("personale"), /prezzi al consumo per le famiglie di operai e impiegati, dicembre su dicembre precedente/); // OIC-038
+  assert.match(paper("personale"), /ridotta in proporzione per le frazioni di anno/); // OIC-037
+  assert.match(paper("personale"), /esclusi i rimborsi spese, salvo diversa previsione del contratto collettivo/);
+  const checks = read("core", "06-controlli-sostanza.md");
+  assert.match(checks, /crediti e debiti al costo ammortizzato, tenendo conto per i crediti del presumibile realizzo/); // OIC-032
+  assert.match(checks, /beni con documento di trasporto o servizi con idonea documentazione, dello stesso mese e verso lo stesso cliente/); // OIC-042
+  assert.match(read("core", "11-organo-di-controllo.md"), /dividendi solo se restano riserve disponibili sufficienti a coprire i costi non ammortizzati; il limite non vale per l'avviamento/); // OIC-044
 });

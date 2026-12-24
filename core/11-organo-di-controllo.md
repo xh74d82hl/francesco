@@ -152,9 +152,9 @@ bilancio la decorrenza per esercizio in Italia è un punto aperto.
 | Contenuto della relazione di revisione (giudizio, richiami, coerenza e conformità della relazione sulla gestione, errori significativi, continuità) | art. 14, c. 2, D.Lgs. 39/2010 | ISA-004 | 2026-12-24 |
 | Giudizio sul bilancio: conformità alle norme, rappresentazione veritiera e corretta | art. 14, c. 1, lett. a), e c. 2, lett. c), D.Lgs. 39/2010 | ISA-023 | 2026-12-24 |
 | Regolare tenuta della contabilità, verificata dal revisore nel corso dell'esercizio: nessuna cadenza di legge | art. 14, c. 1, lett. b), D.Lgs. 39/2010 | ISA-024 | 2026-12-24 |
-| Diritto del revisore a documenti e notizie dagli amministratori | art. 14, c. 6, D.Lgs. 39/2010 | ISA-025 | 2026-12-24 |
-| Scambio tempestivo di informazioni tra collegio e revisore | art. 2409-septies c.c. | ISA-026 | 2026-12-24 |
-| Relazione di revisione: deposito in sede nei quindici giorni prima dell'assemblea, poi al registro delle imprese | art. 14, c. 5, D.Lgs. 39/2010 | ISA-027 | 2026-12-24 |
+| Diritto del revisore a documenti e notizie dagli amministratori, utili alla revisione; accertamenti e controlli | art. 14, c. 6, D.Lgs. 39/2010 | ISA-025 | 2026-12-24 |
+| Scambio tempestivo delle informazioni rilevanti tra collegio e revisore | art. 2409-septies c.c. | ISA-026 | 2026-12-24 |
+| Relazione di revisione: deposito in sede nei quindici giorni prima dell'assemblea e finché il bilancio non è approvato, poi al registro delle imprese entro trenta giorni | art. 14, c. 5, D.Lgs. 39/2010 | ISA-027 | 2026-12-24 |
 | Indipendenza del revisore | art. 10 D.Lgs. 39/2010 | ISA-008 | 2026-12-24 |
 | Controllo della qualità anche per il collegio che esercita la revisione | art. 20 D.Lgs. 39/2010 | ISA-010 | 2026-12-24 |
 | Responsabilità del revisore esterno: nessun tetto | art. 15 D.Lgs. 39/2010 | SOC-020 | 2026-12-24 |
@@ -166,7 +166,7 @@ bilancio la decorrenza per esercizio in Italia è un punto aperto.
 | Composizione del bilancio e principio di irrilevanza | art. 2423, c. 1 e 4, c.c. | OIC-023 | 2026-12-24 |
 | Chiarezza, rappresentazione veritiera e corretta; deroga eccezionale motivata in nota (non per le micro) | art. 2423, c. 2, 3 e **5**, c.c. (l'art. 2429 la chiama ancora «quarto comma») | OIC-027 | 2026-12-24 |
 | Principi di redazione: prudenza, sostanza, competenza, criteri costanti | art. 2423-bis c.c. | OIC-028 | 2026-12-24 |
-| Consenso del collegio sindacale: impianto e ampliamento, sviluppo, avviamento | art. 2426, nn. 5 e 6, c.c. | OIC-044 | 2026-12-24 |
+| Consenso del collegio sindacale: costi di impianto e ampliamento, costi di sviluppo aventi utilità pluriennale, avviamento acquisito a titolo oneroso | art. 2426, nn. 5 e 6, c.c. | OIC-044 | 2026-12-24 |
 | Quota annua e rivalutazione del TFR | art. 2120 c.c. | OIC-037, OIC-038 | 2026-12-24 |
 | Comparativi per ogni voce; divieto di compensazione | art. 2423-ter c.c. | OIC-025 | 2026-12-24 |
 | OIC 34 Ricavi: bilanci degli esercizi che iniziano dal 1° gennaio 2024 | OIC 34, par. 43 | OIC-010 | 2026-12-24 |
@@ -199,7 +199,7 @@ dal 7-8-2026: riaprili prima di citarli per un fatto del 2027.
 | Ravvedimento | art. 13 D.Lgs. 472/1997 | art. 14 del testo unico | TAX-014, TAX-012 | 2026-12-24 |
 | Reato di omesso versamento di ritenute certificate (oltre 150.000 euro per periodo d'imposta) | art. 10-bis D.Lgs. 74/2000 | art. 82 del testo unico | TAX-015, TAX-012 | 2026-12-24 |
 | Reato di omesso versamento IVA (oltre 250.000 euro per periodo d'imposta) | art. 10-ter D.Lgs. 74/2000 | art. 83 del testo unico | TAX-016, TAX-012 | 2026-12-24 |
-| IVA: momento dell'operazione; fattura entro dodici giorni o differita entro il 15 del mese successivo (autotrasportatori: `core/06` §8) | artt. 6 e 21 D.P.R. 633/1972 | artt. 24 e 72 del testo unico IVA, D.Lgs. 10/2026 | OIC-040, OIC-041, OIC-042, OIC-043 | 2026-12-24 |
+| IVA: momento dell'operazione; fattura entro dodici giorni, o differita entro il 15 del mese successivo per beni con documento di trasporto o servizi con idonea documentazione (condizioni e autotrasportatori: `core/06` §8) | artt. 6 e 21 D.P.R. 633/1972 | artt. 24 e 72 del testo unico IVA, D.Lgs. 10/2026 | OIC-040, OIC-041, OIC-042, OIC-043 | 2026-12-24 |
 | Decorrenza del testo unico sulle sanzioni: 1° gennaio 2027 (rinviata dal 1° gennaio 2026) | art. 4 D.L. 200/2025 | art. 102, c. 1, del testo unico | TAX-013, TAX-012 | 2026-12-24 |
 
 Ciò che non è in queste tabelle o nel registro **non si cita con il numero
@@ -296,7 +296,8 @@ si verifica anche la regolare tenuta della contabilità e la corretta
 rilevazione dei fatti di gestione (art. 14, c. 1, lett. b, D.Lgs. 39/2010). È
 una scelta pratica: per quella verifica la legge dice «nel corso
 dell'esercizio» e **non fissa una cadenza**; i novanta giorni riguardano le
-riunioni dell'organo [fonte: ISA-024].
+riunioni dell'organo [fonte: ISA-024]. Che cosa chiedano i principi di
+revisione adottati in Italia non è verificato [fonte: ISA-019 — da verificare].
 
 Flusso:
 
@@ -497,7 +498,7 @@ Libro giornale, libro inventari, registri IVA, libro cespiti, libri sociali
 [fonte: da verificare]; libro delle adunanze e deliberazioni del collegio
 sindacale, tenuto a cura del collegio, numerato e bollato prima dell'uso
 (art. 2421, c. 1, n. 5, c.c.) [fonte: SOC-028]. Controlla: ordinata
-contabilità, niente spazi in bianco o abrasioni (art. 2219 c.c., scritto per i
+contabilità, niente spazi in bianco, interlinee o abrasioni (art. 2219 c.c., scritto per i
 registri cartacei) [fonte: OIC-039]; continuità temporale, termini di stampa o conservazione digitale, bollo ove dovuto
 [fonte: da verificare], coerenza tra delibere e informazioni ricevute.
 
@@ -750,12 +751,12 @@ sociale**, con uno strumento, e scrivi data della situazione, importi, fonte.
 - **La legge dà però una regola:** la riserva per operazioni di copertura dei
   flussi finanziari attesi, positiva o negativa, **si esclude** dal patrimonio
   netto (art. 2426, c. 1, n. 11-bis, c.c., che cita gli artt. 2446 e 2447 e non
-  quelli della s.r.l.) [fonte: SOC-061]. È la voce A.VII del passivo
-  [fonte: SOC-061 — una sola lettura]. S.r.l.: punto aperto; se il risultato
+  quelli della s.r.l.); è la voce A.VII del passivo [fonte: SOC-061]. S.r.l.: punto aperto; se il risultato
   cambia, fai il conto nei due modi e chiedi un parere [fonte: SOC-061].
 - Le altre riserve sono già nel patrimonio netto: non confrontare la sola perdita
   dell'esercizio con il capitale. Il capitale è **intaccato** quando il
-  patrimonio netto è inferiore al capitale sociale.
+  patrimonio netto è inferiore al capitale sociale (lettura, non parole della
+  legge) [fonte: SOC-059].
 
 | Patrimonio netto | Che cosa comporta |
 |---|---|
@@ -764,8 +765,8 @@ sociale**, con uno strumento, e scrivi data della situazione, importi, fonte.
 | inferiore ai due terzi del capitale **e** al minimo di legge (50.000 euro s.p.a.; 10.000 euro s.r.l.), anche negativo | artt. 2447 (s.p.a.) o 2482-ter (s.r.l.) [fonte: SOC-046, SOC-049, SOC-050] |
 
 **Confronta con il minimo il patrimonio netto, non il capitale nominale**
-(deduzione della skill). Servono insieme le due condizioni. Esempi con numeri
-inventati:
+(deduzione della skill). Servono insieme le due condizioni
+[fonte: SOC-046, SOC-049]. Esempi con numeri inventati:
 
 | Società | Capitale | Patrimonio netto | Due terzi del capitale | Norma |
 |---|---|---|---|---|
@@ -823,13 +824,18 @@ Solo revisore di s.r.l.: valgono i passi 1, 2, 3, 4, 5 e 7; non i passi 6 e 8.
      preventivo [fonte: SOC-058]; domanda con riserva, piano di
      ristrutturazione soggetto a omologazione
      [fonte: SOC-058 — una sola lettura]. Sono sospesi gli stessi commi di
-     7-bis.4, non i primi;
+     7-bis.4, non i primi [fonte: SOC-058];
    - start-up innovative e PMI innovative: termine al **secondo** esercizio
      successivo, senza delibera; sotto il minimo, possibile delibera di rinvio
      alla chiusura dell'esercizio successivo (art. 26, c. 1, D.L. 179/2012; art.
      4, c. 9, D.L. 3/2015) [fonte: SOC-062]. La convocazione senza indugio resta
      dovuta; lo scioglimento è sospeso fino alla **chiusura** di quell'esercizio,
-     non fino all'assemblea come in 7-bis.4 [fonte: SOC-062 — una sola lettura].
+     non fino all'assemblea come in 7-bis.4 [fonte: SOC-062]. Se entro
+     quell'esercizio il capitale non è tornato sopra il minimo, l'assemblea che
+     ne approva il bilancio **deve** deliberare ai sensi degli artt. 2447 o
+     2482-ter [fonte: SOC-062]. Controlla prima che la società sia iscritta nella
+     sezione speciale del registro delle imprese e abbia ancora i requisiti
+     [fonte: SOC-062 — una sola lettura].
 3. **Chiedi per iscritto agli amministratori** la convocazione senza indugio e
    la relazione. Un termine per rispondere lo sceglie l'organo: non è di legge.
 4. **Scrivi le osservazioni.** Contenuto secondo la Norma 10.2 (prassi):
@@ -850,8 +856,10 @@ Solo revisore di s.r.l.: valgono i passi 1, 2, 3, 4, 5 e 7; non i passi 6 e 8.
    [fonte: SOC-057].
 7. **Metti in scadenziario** l'assemblea che approva il bilancio
    dell'esercizio successivo (perdita emersa nel 2026: bilancio 2027, assemblea
-   della primavera 2028; è un calcolo). Se non riduce il capitale, ricorso al
-   tribunale [fonte: SOC-045, SOC-048].
+   della primavera 2028; è un calcolo; start-up e PMI innovative: secondo
+   esercizio successivo [fonte: SOC-062]). Se non riduce il capitale, ricorso al
+   tribunale [fonte: SOC-045, SOC-048]; per start-up e PMI innovative non è
+   scritto se il ricorso torni dovuto: chiedi un parere [fonte: SOC-062].
 8. **Scioglimento non accertato dagli amministratori:** la legge dà ai sindaci
    il potere di chiederlo al tribunale [fonte: SOC-051]; per la prassi CNDCEC
    presentano l'istanza, solo se la causa è fuori dubbio [fonte: SOC-056].
@@ -889,7 +897,8 @@ giorni [fonte: SOC-026]. Per le perdite 2021 conta il patrimonio netto al 31
 dicembre 2026 (esercizio solare; lettura del comma 2) [fonte: SOC-052, SOC-053].
 
 - **Capitale sopra il minimo:** il rinvio della riduzione opera senza una
-  delibera apposita [fonte: SOC-052]; l'assemblea va comunque convocata.
+  delibera apposita [fonte: SOC-052]; l'assemblea va comunque convocata
+  [fonte: SOC-052].
 - **Capitale sotto il minimo:** serve una **delibera di rinvio**. Cercala nel
   libro delle assemblee [fonte: SOC-052]. Se manca, la causa di scioglimento
   opera: orientamento notarile T.A.9 (Tre Venezie), non testo di legge
@@ -1032,10 +1041,13 @@ Costruzione:
    e controllo interno, operazioni di maggior rilievo, parti correlate,
    denunzie ricevute, pareri rilasciati, eventuali segnalazioni ex §7;
 4. consenso del collegio sindacale (non del revisore) a iscrivere nell'attivo
-   **tre** voci: costi di impianto e ampliamento, costi di sviluppo, avviamento
-   acquisito a titolo oneroso (art. 2426, nn. 5 e 6, c.c.). Il limite ai
-   dividendi finché non sono ammortizzati vale **solo per le prime due**. Forma
-   e data non sono nella legge: verbalizzarlo è buona pratica [fonte: OIC-044];
+   **tre** voci: costi di impianto e ampliamento, costi di sviluppo aventi
+   utilità pluriennale, avviamento acquisito a titolo oneroso (art. 2426, nn. 5
+   e 6, c.c.). Finché le **prime due** non sono ammortizzate si distribuiscono
+   dividendi solo se restano riserve disponibili sufficienti a coprire i costi
+   non ammortizzati; il limite non vale per l'avviamento. Forma e data del
+   consenso non sono nella legge: verbalizzarlo è buona pratica
+   [fonte: OIC-044];
 5. osservazioni sul bilancio e proposta sull'approvazione e sulla
    destinazione del risultato.
 

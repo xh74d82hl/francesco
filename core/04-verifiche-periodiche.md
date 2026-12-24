@@ -148,15 +148,25 @@ Non sostituirti al consulente fiscale: verifica coerenza e documenta i limiti.
 - Leggi il piano industriale e i flussi di cassa previsti.
 - Verifica covenant, linee di credito, scadenze, garanzie.
 - Analizza perdite, patrimonio netto, liquidità. Italia, società di capitali:
-  **a ogni verifica** confronta patrimonio netto e capitale sociale. Sotto i
-  due terzi del capitale (misura di prassi, non di legge) [fonte: SOC-055] vale
-  l'art. 2446 c.c. (s.p.a.) o 2482-bis (s.r.l., anche con capitale nominale
-  inferiore a 10.000 euro) [fonte: SOC-044, SOC-047]. Se il **patrimonio
-  netto** è anche sotto il minimo di legge (50.000 euro s.p.a.; 10.000 euro
-  s.r.l.) vale l'art. 2447 o 2482-ter: riduzione e aumento, o trasformazione
-  [fonte: SOC-046, SOC-049, SOC-050]; con capitale nominale inferiore a 10.000
-  euro su questo secondo punto chiedi un parere. Chi deve agire, regimi
-  speciali, perdite 2020–2022: `core/11` §7-bis.
+  **a ogni verifica** confronta patrimonio netto e capitale sociale (s.p.a.:
+  patrimonio netto senza la riserva di copertura dei flussi finanziari attesi;
+  s.r.l.: punto aperto, `core/11` §7-bis.1) [fonte: SOC-061].
+  - Sotto il capitale, ma non sotto i due terzi: nessun obbligo di convocare per
+    perdite [fonte: SOC-044, SOC-047]; nessuna distribuzione di utili
+    [fonte: SOC-059].
+  - Sotto i due terzi del capitale (misura di prassi, non di legge)
+    [fonte: SOC-055] vale l'art. 2446 c.c. (s.p.a.) o 2482-bis (s.r.l., anche
+    con capitale nominale inferiore a 10.000 euro) [fonte: SOC-044, SOC-047].
+    Se il **patrimonio netto** è anche sotto il minimo di legge (50.000 euro
+    s.p.a.; 10.000 euro s.r.l.) vale l'art. 2447 o 2482-ter: riduzione e
+    aumento, o trasformazione [fonte: SOC-046, SOC-049, SOC-050]; con capitale
+    nominale inferiore a 10.000 euro su questo secondo punto chiedi un parere
+    [fonte: da verificare].
+  - Prima di concludere apri `core/11` §7-bis: chi deve agire; start-up e PMI
+    innovative, con termini più lunghi [fonte: SOC-062]; codice della crisi
+    [fonte: SOC-058]; perdite 2020, 2021 e 2022, la cui sospensione finisce: per
+    le perdite 2021 con l'assemblea che approva il bilancio 2026
+    [fonte: SOC-053].
 - Eventi successivi alla chiusura: contratti, cause, danni, ristrutturazioni.
 - Se ci sono dubbi significativi, chiedi rappresentazioni scritte e valuta
   l'impatto sulla relazione.

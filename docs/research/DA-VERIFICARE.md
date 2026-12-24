@@ -10,23 +10,24 @@ di `core/12-normativa-aggiornamento.md`.
 
 | Tipo | Significato | Voci |
 |---|---|---|
-| senza record | affermazione che nessun record del registro copre | 14 |
-| record aperto | il record esiste ma il suo stato è `da verificare` | 31 |
-| una sola lettura | record letto da un solo lettore | 5 |
-| **Totale** | | **50** |
+| senza record | affermazione che nessun record del registro copre | 16 |
+| record aperto | il record esiste ma il suo stato è `da verificare` | 32 |
+| una sola lettura | record letto da un solo lettore | 4 |
+| **Totale** | | **52** |
 
 ## 1. Marcatori aperti nella skill
 
 | File:riga | Tipo | Record | Testo |
 |---|---|---|---|
 | `core/02-onboarding-incarico.md:43` | record aperto | AI-007 | - Documenti del cliente caricabili su servizi esterni: [sì, verificati contratto e trattamento / no] |
-| `core/06-controlli-sostanza.md:231` | record aperto | ANA-009 | . |
-| `core/06-controlli-sostanza.md:267` | record aperto | ANA-009 | / Z per cifra / solo per scegliere quali cifre estrarre e guardare; nessuna soglia di Z ha una fonte verificata / / |
-| `core/06-controlli-sostanza.md:270` | record aperto | ANA-001 | verificate sul testo di Nigrini**. Usabili |
-| `core/06-controlli-sostanza.md:284` | record aperto | ANA-008 | società. |
-| `core/06-controlli-sostanza.md:288` | record aperto | ANA-009 | ha fonte in letteratura e non va usata. |
-| `core/06-controlli-sostanza.md:398` | record aperto | OIC-004 | . Le soglie di nomina dell'organo di controllo |
-| `core/06-controlli-sostanza.md:416` | record aperto | OIC-022 | - [ ] Sospensione degli ammortamenti e altri regimi derogatori: non affermare che siano o non siano utilizzabili senza riaprire la norma. |
+| `core/04-verifiche-periodiche.md:164` | senza record | — | . |
+| `core/06-controlli-sostanza.md:241` | record aperto | ANA-009 | . |
+| `core/06-controlli-sostanza.md:277` | record aperto | ANA-009 | / Z per cifra / solo per scegliere quali cifre estrarre e guardare; nessuna soglia di Z ha una fonte verificata / / |
+| `core/06-controlli-sostanza.md:280` | record aperto | ANA-001 | verificate sul testo di Nigrini**. Usabili |
+| `core/06-controlli-sostanza.md:294` | record aperto | ANA-008 | società. |
+| `core/06-controlli-sostanza.md:298` | record aperto | ANA-009 | ha fonte in letteratura e non va usata. |
+| `core/06-controlli-sostanza.md:418` | record aperto | OIC-004 | . Le soglie di nomina dell'organo di controllo |
+| `core/06-controlli-sostanza.md:436` | record aperto | OIC-022 | - [ ] Sospensione degli ammortamenti e altri regimi derogatori: non affermare che siano o non siano utilizzabili senza riaprire la norma. |
 | `core/07-relazione-finale.md:215` | record aperto | ISA-019 | . Chiedi all'utente di controllare la |
 | `core/07-relazione-finale.md:223` | record aperto | ISA-020 | scrivere che sono applicabili o adottati. Lo |
 | `core/07-relazione-finale.md:224` | record aperto | ISA-021 | stesso per la gestione della qualità. La |
@@ -46,27 +47,28 @@ di `core/12-normativa-aggiornamento.md`.
 | `core/11-organo-di-controllo.md:273` | senza record | — | - [ ] Se `REV`/`VIG+REV`: incarico conferito dall'assemblea su proposta motivata dell'organo di controllo, corrispettivo fissato per l'intera durat… |
 | `core/11-organo-di-controllo.md:274` | senza record | — | - [ ] Passaggio di consegne con l'organo o il revisore uscente: verbali, rilievi aperti, carte rilevanti, saldi di apertura. |
 | `core/11-organo-di-controllo.md:275` | senza record | — | - [ ] Antiriciclaggio: obblighi del professionista valutati per l'incarico. |
-| `core/11-organo-di-controllo.md:326` | senza record | — | in §7), uso del contante rispetto ai limiti di legge. |
-| `core/11-organo-di-controllo.md:344` | senza record | — | - compensazioni: esistenza del credito, limiti, eventuale visto di conformità; |
-| `core/11-organo-di-controllo.md:360` | una sola lettura | TAX-028 | / Saldo di IRES e IRAP / **non** segue il giorno 16: entro l'ultimo giorno del **sesto mese** successivo alla chiusura del periodo d'imposta (eserc… |
-| `core/11-organo-di-controllo.md:497` | senza record | — | ; libro delle adunanze e deliberazioni del collegio |
-| `core/11-organo-di-controllo.md:502` | senza record | — | , coerenza tra delibere e informazioni ricevute. |
-| `core/11-organo-di-controllo.md:508` | senza record | — | - informativa periodica degli organi delegati ricevuta; |
-| `core/11-organo-di-controllo.md:616` | record aperto | SOC-034 | ; |
-| `core/11-organo-di-controllo.md:617` | senza record | — | 7. impugnazione delle delibere e azione di responsabilità nei casi di legge. |
-| `core/11-organo-di-controllo.md:674` | record aperto | CCII-026 | non è nel registro. **Verbalizza la data |
-| `core/11-organo-di-controllo.md:677` | record aperto | CCII-018 | «art. 2396-quinquies c.c. (già art. 2403)». |
-| `core/11-organo-di-controllo.md:719` | record aperto | CCII-023 | del 2019: nel testo vigente non compaiono; |
-| `core/11-organo-di-controllo.md:727` | record aperto | ISA-020 | MEF/RGS: falla controllare all'utente. |
-| `core/11-organo-di-controllo.md:738` | una sola lettura | SOC-051 | . |
-| `core/11-organo-di-controllo.md:754` | una sola lettura | SOC-061 | . S.r.l.: punto aperto; se il risultato |
-| `core/11-organo-di-controllo.md:781` | senza record | — | dell'art. 2482-ter: su questo chiedi un parere. |
-| `core/11-organo-di-controllo.md:825` | una sola lettura | SOC-058 | . Sono sospesi gli stessi commi di |
-| `core/11-organo-di-controllo.md:832` | una sola lettura | SOC-062 | non fino all'assemblea come in 7-bis.4. |
-| `core/11-organo-di-controllo.md:986` | record aperto | CCII-026 | registro; |
-| `core/11-organo-di-controllo.md:990` | senza record | — | eventuale sottoscrizione delle dichiarazioni fiscali; |
-| `core/11-organo-di-controllo.md:1050` | record aperto | ISA-019 | . Le |
-| `core/11-organo-di-controllo.md:1101` | senza record | — | `core/12` per costruirne il registro prima di operare. |
+| `core/11-organo-di-controllo.md:300` | record aperto | ISA-019 | revisione adottati in Italia non è verificato. |
+| `core/11-organo-di-controllo.md:327` | senza record | — | in §7), uso del contante rispetto ai limiti di legge. |
+| `core/11-organo-di-controllo.md:345` | senza record | — | - compensazioni: esistenza del credito, limiti, eventuale visto di conformità; |
+| `core/11-organo-di-controllo.md:361` | una sola lettura | TAX-028 | / Saldo di IRES e IRAP / **non** segue il giorno 16: entro l'ultimo giorno del **sesto mese** successivo alla chiusura del periodo d'imposta (eserc… |
+| `core/11-organo-di-controllo.md:498` | senza record | — | ; libro delle adunanze e deliberazioni del collegio |
+| `core/11-organo-di-controllo.md:503` | senza record | — | , coerenza tra delibere e informazioni ricevute. |
+| `core/11-organo-di-controllo.md:509` | senza record | — | - informativa periodica degli organi delegati ricevuta; |
+| `core/11-organo-di-controllo.md:617` | record aperto | SOC-034 | ; |
+| `core/11-organo-di-controllo.md:618` | senza record | — | 7. impugnazione delle delibere e azione di responsabilità nei casi di legge. |
+| `core/11-organo-di-controllo.md:675` | record aperto | CCII-026 | non è nel registro. **Verbalizza la data |
+| `core/11-organo-di-controllo.md:678` | record aperto | CCII-018 | «art. 2396-quinquies c.c. (già art. 2403)». |
+| `core/11-organo-di-controllo.md:720` | record aperto | CCII-023 | del 2019: nel testo vigente non compaiono; |
+| `core/11-organo-di-controllo.md:728` | record aperto | ISA-020 | MEF/RGS: falla controllare all'utente. |
+| `core/11-organo-di-controllo.md:739` | una sola lettura | SOC-051 | . |
+| `core/11-organo-di-controllo.md:782` | senza record | — | dell'art. 2482-ter: su questo chiedi un parere. |
+| `core/11-organo-di-controllo.md:826` | una sola lettura | SOC-058 | . Sono sospesi gli stessi commi di |
+| `core/11-organo-di-controllo.md:838` | una sola lettura | SOC-062 | . |
+| `core/11-organo-di-controllo.md:995` | record aperto | CCII-026 | registro; |
+| `core/11-organo-di-controllo.md:999` | senza record | — | eventuale sottoscrizione delle dichiarazioni fiscali; |
+| `core/11-organo-di-controllo.md:1062` | record aperto | ISA-019 | . Le |
+| `core/11-organo-di-controllo.md:1113` | senza record | — | `core/12` per costruirne il registro prima di operare. |
+| `templates/wiki/organo-controllo/checklist-verifica-trimestrale.md:104` | senza record | — | - [ ] Patrimonio netto [importo] (s.p.a.: senza la riserva di copertura dei flussi finanziari attesi, se c'è; s.r.l.: punto aperto, se il risultato… |
 | `templates/wiki/organo-controllo/relazione-annuale-art-2429.md:46` | record aperto | ISA-019 | - **Principi di revisione osservati:** [versione ISA Italia adottata con determina MEF/RGS per l'esercizio — da controllare sulla fonte, non a memo… |
 | `templates/wiki/organo-controllo/scadenziario.md:96` | senza record | — | / Sottoscrizione dichiarazioni fiscali / / se prevista / / / |
 
