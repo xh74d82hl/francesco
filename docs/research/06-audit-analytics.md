@@ -292,7 +292,7 @@
 
 | ID | Cosa manca | Motivo |
 | --- | --- | --- |
-| ANA-001 | Lettura della tabella 7.1 nel libro Nigrini (2012), cap. 7 (p. 160), per tutte le dodici soglie; in particolare il limite di non conformità della seconda cifra | Libro Wiley non consultabile (HTTP 403); soglie viste solo in riproduzioni; il pacchetto R benford.analysis usa 0,011 anziché 0,012 per la seconda cifra |
+| ANA-001 | Lettura della tabella 7.1 nel libro Nigrini (2012), cap. 7 (p. 160), per tutte le dodici soglie; in particolare il limite di non conformità della seconda cifra | Libro Wiley non consultabile (HTTP 403); la copia su Internet Archive (benfordslawappli0000nigr) è in solo prestito e la ricerca nel testo risponde HTTP 403; soglie viste solo in riproduzioni; il pacchetto R benford.analysis usa 0,011 anziché 0,012 per la seconda cifra |
 | ANA-001, ANA-004 | Indicazioni di Nigrini sul numero minimo di record | Non trovate in alcuna fonte aperta; 110 e 1.146 sono di Cerqueti & Lupi |
 | ANA-002 | Critica a Kolmogorov–Smirnov con N grande; formula dello Z-statistic e valore critico | Abstract Wiley del cap. 7 (https://doi.org/10.1002/9781119203094.ch7) visto solo come estratto di ricerca |
 | ANA-006 | Tabella delle frequenze attese in una fonte citabile | Exhibit dell'articolo non presente nel testo estratto |
