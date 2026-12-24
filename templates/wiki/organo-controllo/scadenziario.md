@@ -78,7 +78,7 @@ Stati: `pianificata → documenti richiesti → documenti ricevuti → eseguita 
 
 ## Scadenze fiscali e previdenziali
 
-Vale per tutti i termini fiscali di questa sezione, versamenti e comunicazioni: se cadono di sabato o in un giorno festivo slittano al primo giorno lavorativo successivo; dal 1° al 20 agosto, al 20 agosto [fonte: TAX-004, TAX-005]. Applica il rinvio prima di scrivere «tardivo».
+Vale per tutti i versamenti con F24, contributi compresi [fonte: TAX-001, TAX-002], e per gli adempimenti fiscali di questa sezione: se cadono di sabato o in un giorno festivo slittano al primo giorno lavorativo successivo; dal 1° al 20 agosto, al 20 agosto [fonte: TAX-004, TAX-005]. Applica il rinvio prima di scrivere «tardivo».
 
 | Scadenza | Data | Applicabile se | Stato | Note |
 |---|---|---|---|---|
@@ -87,8 +87,8 @@ Vale per tutti i termini fiscali di questa sezione, versamenti e comunicazioni: 
 | Importi IVA fino a 100 euro: si versano con il periodo successivo, comunque entro il 16 dicembre (mensile) o il 16 novembre (trimestrale) [fonte: TAX-007, TAX-008] | | soggetti IVA | | non è un omesso versamento |
 | Comunicazioni delle liquidazioni periodiche IVA: 31 maggio, 30 settembre, 30 novembre, fine febbraio (quarto trimestre anche con la dichiarazione IVA annuale presentata entro febbraio) [fonte: TAX-009] | | soggetti IVA | | |
 | Acconto IVA: 27 dicembre [fonte: TAX-010]; nel 2026 è domenica, quindi lunedì 28 dicembre [fonte: TAX-004] | | soggetti IVA | | |
-| Saldo di IRES e IRAP: ultimo giorno del sesto mese dopo la chiusura (esercizio solare: 30 giugno) [fonte: TAX-028]; se per legge il bilancio si approva oltre quattro mesi dalla chiusura: ultimo giorno del mese successivo all'approvazione; entro i trenta giorni successivi con lo 0,40% [fonte: TAX-028 — una sola lettura] | | soggetti IRES / IRAP | | termini propri, non il giorno 16; controlla le proroghe dell'anno |
-| Acconti di IRES e IRAP: seconda rata a novembre (esercizio solare) [fonte: TAX-028]; prima rata nel termine del saldo [fonte: TAX-028 — una sola lettura] | | soggetti IRES / IRAP | | termini propri, non il giorno 16 |
+| Saldo di IRES e IRAP: ultimo giorno del sesto mese dopo la chiusura (esercizio solare: 30 giugno) [fonte: TAX-028]; se per legge il bilancio si approva oltre quattro mesi dalla chiusura: ultimo giorno del mese successivo all'approvazione; entro i trenta giorni successivi con lo 0,40% [fonte: TAX-028]; nel 2026 il termine del 30 giugno è prorogato al 20 luglio per i soggetti ISA e forfetari entro i limiti di ricavi (`core/11`, B.1) [fonte: TAX-028 — una sola lettura] | | soggetti IRES / IRAP | | termini propri, non il giorno 16; negli altri anni controlla le proroghe |
+| Acconti di IRES e IRAP: seconda rata a novembre (esercizio solare) [fonte: TAX-028]; prima rata nel termine del saldo [fonte: TAX-028] | | soggetti IRES / IRAP | | termini propri, non il giorno 16 |
 | INAIL, autoliquidazione: 16 febbraio; se rateizzata anche 16 maggio, 20 agosto, 16 novembre [fonte: TAX-005, TAX-006] | | datori di lavoro | | |
 | Dichiarazioni: IVA annuale 1° febbraio–30 aprile; Certificazione Unica 16 marzo (30 aprile per le CU con soli redditi di lavoro autonomo abituale o provvigioni); Redditi SC, IRAP e modello 770 31 ottobre (esercizio solare) [fonte: TAX-018, TAX-019, TAX-020, TAX-021] | | sempre | | |
 | Sottoscrizione dichiarazioni fiscali | | se prevista | | [fonte: da verificare] |

@@ -60,14 +60,15 @@ esaminando, non alla data di oggi, e scrivi quale hai usato.**
 - Statuti, delibere di nomina e lettere di incarico anteriori al 29-04-2026
   citano i vecchi articoli: si leggono con la tabella, non si riscrivono.
 - Il registro ha letto il **testo vigente**. Il contenuto esatto dei vecchi
-  articoli non è stato riletto: per un fatto anteriore al 29-04-2026 il
+  articoli non è stato riletto, salvo gli artt. 2403 e 2404 [fonte: SOC-042,
+  SOC-043]: per un fatto anteriore al 29-04-2026 il
   numero è quello della colonna «fino al», ma prima di citarne il *contenuto*
   apri la versione dell'epoca (multivigenza di Normattiva, `core/12` §4).
 - **Questioni transitorie non risolte dal registro: non scegliere, scrivi
   `da verificare`.** In particolare: l'art. 11, c. 10, del decreto dispone
   che le informazioni dovute per i doveri dell'organo di controllo ai sensi
   dell'art. 2396-quinquies siano fornite nelle relazioni riferite
-  all'esercizio in corso al 29-04-2026 [fonte: SOC-040 — una sola lettura];
+  all'esercizio in corso al 29-04-2026 [fonte: SOC-040];
   se valga anche per le società non quotate, e se i nuovi articoli regolino
   gli incarichi in corso, non è verificato [fonte: SOC-041 — da verificare];
   restano aperti anche i due rinvii qui sotto [fonte: SOC-001].
@@ -95,8 +96,8 @@ documenta lo spostamento; «stesso articolo» significa che la riforma del
 versione dell'epoca). **La data in «Verificato» riguarda la sola colonna
 «Dal 29-04-2026»**: il registro non ha riletto i testi anteriori, quindi la
 colonna «Fino al» dà il numero dell'articolo, non la garanzia del suo
-contenuto; fanno eccezione i vecchi artt. 2403 e 2404, letti una volta
-[fonte: SOC-042, SOC-043 — una sola lettura]. Ricontrolla prima dell'uso se sono passati i termini di `core/12`
+contenuto; fanno eccezione i vecchi artt. 2403 e 2404, letti da due
+lettori [fonte: SOC-042, SOC-043]. Ricontrolla prima dell'uso se sono passati i termini di `core/12`
 §5.
 
 | Regola | Fino al 28-04-2026 | Dal 29-04-2026 | Record | Verificato |
@@ -104,11 +105,11 @@ contenuto; fanno eccezione i vecchi artt. 2403 e 2404, letti una volta
 | L'organo si riunisce almeno ogni novanta giorni | art. 2404 c.c. | art. 2396-octies, c. 1, c.c. | SOC-006 | 2026-12-24 |
 | Verbale di ogni riunione, trascritto nel libro e sottoscritto; quorum; dissenso | art. 2404 c.c. | art. 2396-octies c.c., commi successivi al primo | SOC-007 | 2026-12-24 |
 | Libro delle adunanze e deliberazioni del collegio sindacale | stesso articolo | art. 2421, c. 1, n. 5, c.c. | SOC-028 | 2026-12-24 |
-| Doveri di vigilanza: legge e statuto, corretta amministrazione, adeguatezza e concreto funzionamento dell'assetto organizzativo, amministrativo e contabile; dal 29-04-2026 il testo nomina anche il sistema di controllo interno e di gestione dei rischi e il coordinamento delle sue funzioni (menzione espressa solo nel nuovo articolo) | art. 2403 c.c. | art. 2396-quinquies, c. 1, c.c. | SOC-002, SOC-042 (una sola lettura) | 2026-12-24 |
+| Doveri di vigilanza: legge e statuto, corretta amministrazione, adeguatezza e concreto funzionamento dell'assetto organizzativo, amministrativo e contabile; dal 29-04-2026 il testo nomina anche il sistema di controllo interno e di gestione dei rischi e il coordinamento delle sue funzioni (menzione espressa solo nel nuovo articolo) | art. 2403 c.c. | art. 2396-quinquies, c. 1, c.c. | SOC-002, SOC-042 | 2026-12-24 |
 | Poteri di ispezione, richiesta di notizie, convocazione dell'assemblea | convocazione per fatti gravi: art. 2406, c. 2, c.c.; resto: `da verificare` | art. 2396-sexies c.c. | SOC-004 | 2026-12-24 |
 | Ispezioni individuali e ausiliari | stesso articolo | art. 2403-bis c.c. | SOC-005 | 2026-12-24 |
 | Obbligo di assistere a consigli, assemblee, comitato esecutivo; decadenza | stesso articolo | art. 2405 c.c. | SOC-009 | 2026-12-24 |
-| Decadenza per due assenze ingiustificate alle riunioni del collegio in un esercizio | art. 2404 c.c. (testo dell'epoca, con i novanta giorni) | art. 2404 c.c. | SOC-008, SOC-043 (una sola lettura) | 2026-12-24 |
+| Decadenza per due assenze ingiustificate alle riunioni del collegio in un esercizio | art. 2404 c.c. (testo dell'epoca, con i novanta giorni) | art. 2404 c.c. | SOC-008, SOC-043 | 2026-12-24 |
 | Relazione all'assemblea: risultati, attività svolta, osservazioni e proposte | art. 2429, c. 2, c.c. | art. 2429, c. 2, c.c.; art. 2396-quinquies, c. 2, c.c. | SOC-025, SOC-002 | 2026-12-24 |
 | Bilancio comunicato all'organo almeno trenta giorni prima dell'assemblea | stesso articolo | art. 2429, c. 1, c.c. | SOC-024 | 2026-12-24 |
 | Bilancio e relazioni depositati in sede nei quindici giorni prima dell'assemblea | stesso articolo | art. 2429, c. 3, c.c. | SOC-025 | 2026-12-24 |
@@ -160,14 +161,14 @@ bilancio la decorrenza per esercizio in Italia è un punto aperto.
 | Test sulle scritture contabili | ISA 240, par. 32(a) (Handbook IAASB 2013); ISA Italia 240 versione 15.06.2022, par. 33 — versione successiva non verificata | ANA-016, ANA-024 | 2026-12-24 |
 | Significatività: il principio non prescrive percentuali; gli intervalli sono prassi | ISA 320, par. A7; manuale CNDCEC | ANA-019, ANA-020 | 2026-12-24 |
 | Versamenti con F24 di ritenute, contributi INPS e IVA periodica: giorno 16; sabato o festivo, primo giorno lavorativo successivo | art. 18, c. 1, D.Lgs. 241/1997; art. 7, c. 1, lett. h), D.L. 70/2011 | TAX-001, TAX-002, TAX-004, TAX-007 | 2026-12-24 |
-| Saldo di IRES e IRAP: ultimo giorno del sesto mese successivo alla chiusura; seconda rata di acconto a novembre (esercizio solare) — termini propri, non il giorno 16 | art. 17, c. 1 e 3, D.P.R. 435/2001 | TAX-028 | 2026-12-24 |
-| Scadenze dal 1° al 20 agosto: entro il 20 agosto | art. 37, c. 11-bis, D.L. 223/2006 | TAX-005 | 2026-12-24 |
+| Saldo di IRES e IRAP: ultimo giorno del sesto mese successivo alla chiusura; seconda rata di acconto a novembre (esercizio solare) — termini propri, non il giorno 16; trenta giorni in più con lo 0,40% e proroga del 2026: §4 B.1 | art. 17, c. 1 e 3, D.P.R. 435/2001 | TAX-028 | 2026-12-24 |
+| Adempimenti fiscali e versamenti con F24 in scadenza dal 1° al 20 agosto: entro il 20 agosto | art. 37, c. 11-bis, D.L. 223/2006 | TAX-005 | 2026-12-24 |
 | Comunicazione delle liquidazioni periodiche IVA | art. 21-bis, c. 1 e 3, D.L. 78/2010 | TAX-009 | 2026-12-24 |
 | Ritenuta sui compensi di lavoro autonomo: 20% — aliquota nelle note di aggiornamento, non nel corpo dell'articolo; esonero per i fornitori in regime forfetario | art. 25 D.P.R. 600/1973; art. 21, c. 11, L. 449/1997; esonero: art. 1, c. 67, L. 190/2014 | TAX-026, TAX-029 | 2026-12-24 |
 | Acconto IVA: 27 dicembre, 88% — misura nelle note di aggiornamento | art. 6, c. 2, L. 405/1990; art. 15, c. 1, D.L. 155/1993 | TAX-010 | 2026-12-24 |
 | INAIL, autoliquidazione: 16 febbraio — termine nelle note di aggiornamento | art. 44 D.P.R. 1124/1965; art. 55, c. 5, L. 144/1999 | TAX-006 | 2026-12-24 |
 | Omesso versamento di ritenute previdenziali: reato oltre 10.000 euro annui | art. 2, c. 1-bis, D.L. 463/1983 | TAX-017 | 2026-12-24 |
-| Direttiva Omnibus (UE) 2026/470: nuovo perimetro, da recepire entro il 19 marzo 2027; cambierà il calendario sopra | direttiva (UE) 2026/470 | ISA-014 (una sola lettura) | 2026-12-24 |
+| Direttiva Omnibus (UE) 2026/470: nuovo perimetro, da recepire entro il 19 marzo 2027; cambierà il calendario sopra | direttiva (UE) 2026/470 | ISA-014 | 2026-12-24 |
 
 Sanzioni tributarie: **scegli per data della violazione** e dichiaralo. Il
 testo unico si applica dal 1° gennaio 2027 [fonte: TAX-012, TAX-013]; gli
@@ -335,12 +336,12 @@ soglie dei creditori pubblici di §7: superarle è un segnale di crisi
 | Che cosa | Regola | Fonte |
 |---|---|---|
 | Versamenti con F24 di ritenute, contributi INPS e IVA periodica | entro il **giorno 16** del mese di scadenza | [fonte: TAX-001, TAX-002, TAX-007] |
-| Saldo di IRES e IRAP | **non** segue il giorno 16: entro l'ultimo giorno del **sesto mese** successivo alla chiusura del periodo d'imposta (esercizio solare: 30 giugno) [fonte: TAX-028]. Se per legge il bilancio si approva oltre quattro mesi dalla chiusura: ultimo giorno del mese successivo all'approvazione o, se manca, alla scadenza del termine. In ogni caso è ammesso entro i trenta giorni successivi con lo 0,40% in più. Eventuali proroghe dell'anno non sono nel registro: controllale prima di scrivere «tardivo» | [fonte: TAX-028 — una sola lettura] |
-| Acconti di IRES e IRAP | **non** seguono il giorno 16: seconda rata nel mese di **novembre** (esercizio solare) [fonte: TAX-028]; prima rata nel termine del saldo dell'anno precedente; esercizio non solare: seconda rata entro l'ultimo giorno dell'undicesimo mese del periodo | [fonte: TAX-028 — una sola lettura] |
+| Saldo di IRES e IRAP | **non** segue il giorno 16: entro l'ultimo giorno del **sesto mese** successivo alla chiusura del periodo d'imposta (esercizio solare: 30 giugno) [fonte: TAX-028]. Se per legge il bilancio si approva oltre quattro mesi dalla chiusura: ultimo giorno del mese successivo all'approvazione o, se manca, alla scadenza del termine. In ogni caso è ammesso entro i trenta giorni successivi con lo 0,40% in più [fonte: TAX-028]. **Proroga 2026:** chi rientra nei soggetti ISA (compresi esclusi dagli ISA e forfetari, nei limiti di ricavi) e doveva versare entro il 30 giugno 2026 poteva farlo entro il **20 luglio 2026** senza maggiorazione, o entro il 20 agosto 2026 con lo 0,80%; vale anche per la prima rata di acconto e per l'IVA da dichiarazione [fonte: TAX-028 — una sola lettura]. Le proroghe di altri anni non sono nel registro: controllale prima di scrivere «tardivo» | [fonte: TAX-005, TAX-028] |
+| Acconti di IRES e IRAP | **non** seguono il giorno 16: seconda rata nel mese di **novembre** (esercizio solare) [fonte: TAX-028]; prima rata nel termine del saldo dell'anno precedente; esercizio non solare: seconda rata entro l'ultimo giorno dell'undicesimo mese del periodo | [fonte: TAX-028] |
 | Ritenute operate (lavoro dipendente e autonomo) | nel mese successivo a quello in cui sono operate; il testo della norma dice «primi quindici giorni», per i versamenti unitari il giorno è il 16 (lettura combinata: dichiarala) | [fonte: TAX-003] |
-| Ritenuta d'acconto sui compensi di lavoro autonomo a residenti | **20%**, all'atto del pagamento, salvo esoneri: per esempio i fornitori in regime forfetario [fonte: TAX-029], che rilasciano un'apposita dichiarazione [fonte: TAX-029 — una sola lettura] | [fonte: TAX-026] |
-| Scadenza di sabato o festiva: versamenti, comunicazioni e dichiarazioni | primo giorno lavorativo successivo: applica il rinvio prima di scrivere «tardivo» | [fonte: TAX-001, TAX-004] |
-| Scadenze dal 1° al 20 agosto | eseguibili entro il **20 agosto** senza maggiorazione | [fonte: TAX-005] |
+| Ritenuta d'acconto sui compensi di lavoro autonomo a residenti | **20%**, all'atto del pagamento, salvo esoneri: per esempio i fornitori in regime forfetario, che rilasciano un'apposita dichiarazione [fonte: TAX-029] | [fonte: TAX-026] |
+| Scadenza di sabato o festiva: versamenti con F24, comunicazioni e dichiarazioni fiscali | primo giorno lavorativo successivo: applica il rinvio prima di scrivere «tardivo». Non estenderlo ai termini di diritto societario (novanta giorni, depositi) | [fonte: TAX-001, TAX-004] |
+| Adempimenti fiscali e versamenti con F24 (contributi compresi) in scadenza dal 1° al 20 agosto | eseguibili entro il **20 agosto** senza maggiorazione | [fonte: TAX-005] |
 | IVA mensile | liquidazione e versamento entro il 16 del mese, riferiti al mese precedente | [fonte: TAX-007] |
 | IVA trimestrale per opzione | 16 del secondo mese successivo ai primi tre trimestri (16 maggio; 16 agosto, che diventa 20 agosto; 16 novembre), con maggiorazione dell'1% a titolo di interessi; quarto trimestre entro il 16 marzo, oppure nei termini del saldo delle imposte da dichiarazione, con la maggiorazione dello 0,40% per mese o frazione | [fonte: TAX-008] |
 | Importi IVA fino a 100 euro | si versano con il periodo successivo, comunque entro il 16 dicembre (mensile) o il 16 novembre (trimestrale): non è un omesso versamento | [fonte: TAX-007, TAX-008] |
@@ -383,7 +384,8 @@ logica di §0):
   altre:** 1/6 dopo la comunicazione dello schema di atto non preceduto da un
   verbale di constatazione; 1/5 dopo il verbale di constatazione e prima dello
   schema di atto; 1/4 dopo lo schema di atto relativo alla violazione
-  constatata con verbale. Per i tributi non amministrati dall'Agenzia delle
+  constatata con verbale; in tutti e tre i casi solo se non è già stata
+  chiesta o comunicata l'adesione. Per i tributi non amministrati dall'Agenzia delle
   entrate il ravvedimento è precluso se la violazione è già constatata o i
   controlli sono iniziati e formalmente conosciuti; tributi doganali e accise
   hanno una regola propria: leggi il record. L'applicabilità ai contributi INPS
