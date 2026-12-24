@@ -128,7 +128,7 @@ node bin/francesco.mjs bundle --compact --out francesco-cloud-compact.md
 ```
 
 Carica il bundle come file di conoscenza del progetto o del gem. Pesa circa
-285 kB; i limiti di dimensione dei singoli servizi non sono stati provati. Poi
+300 kB; i limiti di dimensione dei singoli servizi non sono stati provati. Poi
 scrivi:
 
 > "Francesco, dobbiamo revisionare l'ente X per il 2025. Ecco i documenti."
