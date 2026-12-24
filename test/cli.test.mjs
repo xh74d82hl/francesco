@@ -460,3 +460,34 @@ test("page and READMEs agree on the default-branch warning, the register claim a
     assert.ok(Math.abs(stated - kb) <= 15, name + " says " + stated + " kB, bundle is " + kb.toFixed(0));
   }
 });
+
+test("every template line on the 2020-2022 losses says what is not suspended", () => {
+  const dir = path.join(ROOT, "templates", "wiki", "organo-controllo");
+  const seen = [];
+  for (const file of mdFiles(path.join(ROOT, "templates"))) {
+    for (const line of fs.readFileSync(file, "utf8").split("\n")) {
+      if (!/perdit/i.test(line) || !/202[0-2]|23\/2020/.test(line)) continue;
+      const where = path.basename(file) + ": " + line.trim().slice(0, 90);
+      assert.match(line, /\*\*non\*\* sono sospesi convocazione, relazione, osservazioni e deposito/, where);
+      assert.match(line, /\[fonte: SOC-052\]/, where);
+      seen.push(path.basename(file));
+    }
+  }
+  for (const name of fs.readdirSync(dir)) assert.ok(seen.includes(name), name + " has no line on the 2020-2022 losses");
+});
+
+test("capital losses: the module prevents the five misreadings of the records", () => {
+  const text = fs.readFileSync(path.join(ROOT, "core", "11-organo-di-controllo.md"), "utf8");
+  const part = text.slice(text.indexOf("## 7-bis."), text.indexOf("## 8. Scadenziario")).replace(/\s+/g, " ");
+  assert.ok(part.length > 2000);
+  assert.match(part, /\*\*convocazione senza indugio, relazione, osservazioni dell'organo o del revisore, deposito\*\*/);
+  assert.match(part, /serve una \*\*delibera di rinvio\*\*.*orientamento notarile T\.A\.9/);
+  assert.match(part, /opera senza una delibera apposita \[fonte: SOC-052\]; l'assemblea va comunque convocata/);
+  assert.match(part, /nella primavera 2027 scadono \*\*solo\*\* le perdite 2021/);
+  assert.match(part, /orientamento notarile \(T\.A\.5\) \[fonte: SOC-060 — una sola lettura\]/);
+  assert.match(part, /nessuno degli articoli letti gli dà il potere di convocare/);
+  assert.match(part, /l'art\. 2446 \*\*non contiene\*\*: non usarla per omettere la convocazione/);
+  assert.match(part, /massima 196.*T\.A\.1.*\*\*Non scegliere:\*\*/);
+  const skill = fs.readFileSync(path.join(ROOT, "SKILL.md"), "utf8");
+  assert.match(skill, /perdita rilevante[^\n]*`core\/11-organo-di-controllo\.md` §7-bis/);
+});
