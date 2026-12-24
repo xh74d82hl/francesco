@@ -137,7 +137,7 @@
 - Consultato: 2026-12-24
 - Estratto: "La segnalazione è in ogni caso considerata tempestiva se interviene nel termine di sessanta giorni dalla conoscenza delle condizioni di cui all'articolo 2, comma 1, lettera a), da parte dell'organo di controllo o di revisione."
 - Stato: confermato
-- Note: I sessanta giorni sono una soglia di sicurezza, non un termine di decadenza: oltre, la tempestività va valutata in concreto. Decorrono dalla "conoscenza" della crisi: è prudente verbalizzare la data in cui l'organo ne ha avuto conoscenza. Il termine è riferito alla sola lettera a) (crisi). L'effetto si somma al tetto dell'art. 2407 (file 01, SOC-016), che però non opera in caso di dolo.
+- Note: I sessanta giorni sono una soglia di sicurezza, non un termine di decadenza: oltre, la tempestività va valutata in concreto. Decorrono dalla "conoscenza" della crisi: è prudente verbalizzare la data in cui l'organo ne ha avuto conoscenza. Il termine è riferito alla sola lettera a) (crisi). L'effetto si somma al tetto dell'art. 2407 (file 01, SOC-016), che però non opera in caso di dolo. Per il revisore esterno l'art. 15 D.Lgs. 39/2010 non prevede alcun tetto (file 01, SOC-020): la segnalazione tempestiva è per lui l'unica attenuazione prevista dal testo.
 
 ### CCII-013 — Creditori pubblici: INPS
 - Affermazione: L'INPS segnala il ritardo di oltre novanta giorni nel versamento di contributi di ammontare superiore: per le imprese con lavoratori subordinati e parasubordinati, al 30 per cento di quelli dovuti nell'anno precedente e a 15.000 euro; per le imprese senza tali lavoratori, a 5.000 euro.
@@ -196,7 +196,7 @@
 - In vigore dal / versione: art. 25-octies 28-9-2024; artt. 2403 e 2396-quinquies c.c. 29-4-2026.
 - Consultato: 2026-12-24
 - Estratto: "In pendenza delle trattative, rimane fermo il dovere di vigilanza di cui all'articolo 2403 del codice civile."
-- Stato: da verificare (i tre testi sono confermati; non è stata letta la norma di coordinamento del D.Lgs. 47/2026 che dovrebbe convertire il rinvio)
+- Stato: da verificare (i tre testi sono confermati; nell'art. 10 del D.Lgs. 47/2026, "disposizioni di coordinamento", una ricerca testuale non trova né il D.Lgs. 14/2019 né l'art. 2403: il rinvio non risulta aggiornato e resta una questione interpretativa)
 - Note: Nei modelli citare "art. 2396-quinquies c.c. (già art. 2403)" finché il coordinamento non è verificato.
 
 ### CCII-019 — Obbligo di comunicazione di banche e intermediari
@@ -282,7 +282,7 @@
 | CCII-002 | Origine e decorrenza del secondo comma dell'art. 2086 | Artt. 375 e 389 D.Lgs. 14/2019 |
 | CCII-008, 011, 019 | Attribuzione delle modifiche al D.Lgs. 136/2024 | D.Lgs. 136/2024 su Normattiva / GU |
 | CCII-015 | Atto che ha fissato le soglie IVA 5.000 / 10 per cento / 20.000 | "aggiornamenti all'articolo" di art. 25-novies su Normattiva |
-| CCII-018 | Rinvio all'art. 2403 c.c. dopo il D.Lgs. 47/2026 | Norme di coordinamento del D.Lgs. 47/2026 |
+| CCII-018 | Rinvio all'art. 2403 c.c. dopo il D.Lgs. 47/2026: conseguenze | Relazione illustrativa del D.Lgs. 47/2026; eventuali correttivi successivi |
 | CCII-021 | Decreto dirigenziale vigente (test pratico, lista di controllo, protocollo) | Ministero della giustizia; piattaforma composizionenegoziata.camcom.it |
 | CCII-022 | Elenco completo dei documenti dell'art. 17, comma 3 | Art. 17 CCII |
 | CCII-023 | Storia degli indici di allerta e dell'OCRI | Versione originaria artt. 12-15 CCII; D.Lgs. 83/2022 |

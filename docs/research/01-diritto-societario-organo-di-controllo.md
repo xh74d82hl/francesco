@@ -27,7 +27,7 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Consultato: 2026-12-24
 - Estratto: "Attuazione della delega di cui all'articolo 19 della legge 5 marzo 2024, n. 21, per la riforma organica delle disposizioni in materia di mercati dei capitali […] e delle disposizioni in materia di società di capitali contenute nel codice civile"
 - Stato: confermato
-- Note: Letti il titolo, la data di entrata in vigore e gli articoli del codice risultanti. **Non** sono state lette le disposizioni transitorie e di coordinamento del decreto (vedi tabella finale): non è verificato se la nuova disciplina si applichi agli organi in carica dal 29/04/2026 o da un momento successivo.
+- Note: Le modifiche al codice civile sono nell'art. 9 del decreto ("gli articoli 2408 e 2409 sono abrogati"). L'art. 11 fissa l'entrata in vigore a quindici giorni dalla pubblicazione, "salvo quanto disposto dai commi 2, 3, 4 e 5": i commi 2-4 letti riguardano il TUF (D.Lgs. 58/1998); il comma 5 non è stato letto per intero. Gli artt. 12-16 contengono disposizioni transitorie solo per GEFIA, EuVECA/EuSEF, Sicav/Sicaf, crisi di gestori e OICR, emittenti di nuova quotazione e PMI. Una ricerca testuale nei 17 articoli non ha trovato una norma transitoria per gli organi di controllo in carica né una clausola generale che converta i rinvii ai vecchi articoli: in mancanza, le nuove regole valgono dal 29/04/2026 anche per gli incarichi in corso (deduzione, non testo espresso).
 
 ### SOC-002 — Doveri dell'organo di controllo (ex art. 2403)
 - Affermazione: L'organo di controllo vigila su osservanza di legge e statuto, rispetto dei principi di corretta amministrazione, adeguatezza e concreto funzionamento dell'assetto organizzativo, amministrativo e contabile, incluso il sistema di controllo interno e di gestione dei rischi. Riferisce all'assemblea di bilancio sull'attività svolta e su omissioni e fatti censurabili.
@@ -213,15 +213,15 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Stato: confermato
 - Note: L'applicazione del tetto e della nuova prescrizione ai fatti anteriori al 12/04/2025 non è regolata dal testo: è questione rimessa alla giurisprudenza, non verificata qui (tabella finale).
 
-### SOC-020 — Il tetto non è scritto per il revisore legale esterno
-- Affermazione: L'art. 2407 parla solo dei "sindaci", anche quando il collegio esercita la revisione. La responsabilità del revisore o della società di revisione esterni è disciplinata dall'art. 15 del D.Lgs. 39/2010, non letto in questa sessione.
-- Fonte: Codice civile, art. 2407; D.Lgs. 27 gennaio 2010, n. 39, art. 15 (non aperto).
+### SOC-020 — Il tetto non vale per il revisore legale esterno
+- Affermazione: L'art. 2407 limita la responsabilità dei soli "sindaci", anche quando il collegio esercita la revisione. Il revisore legale o la società di revisione esterni rispondono secondo l'art. 15 del D.Lgs. 39/2010, che non prevede alcun tetto: responsabilità solidale tra loro e con gli amministratori, e prescrizione di cinque anni dalla data della relazione di revisione.
+- Fonte: D.Lgs. 27 gennaio 2010, n. 39, art. 15, commi 1 e 3; Codice civile, art. 2407.
 - URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-01-27;39~art15
-- In vigore dal / versione: da accertare.
-- Consultato: 2026-12-24 (solo art. 2407)
-- Estratto: "anche nei casi in cui la revisione legale è esercitata dal collegio sindacale a norma dell'articolo 2409-bis, secondo comma"
-- Stato: da verificare (art. 15 D.Lgs. 39/2010 non aperto; non è accertato se sia stato modificato dopo la L. 35/2025)
-- Note: Non affermare che il tetto si estende al revisore esterno, né che non si estende, senza leggere il testo vigente dell'art. 15.
+- In vigore dal / versione: 5-8-2016 (versione vigente dell'art. 15 mostrata da Normattiva: non modificato dalla L. 35/2025 né dal D.Lgs. 47/2026).
+- Consultato: 2026-12-24
+- Estratto: "I revisori legali e le società di revisione legale rispondono in solido tra loro e con gli amministratori nei confronti della società che ha conferito l'incarico di revisione legale, dei suoi soci e dei terzi"
+- Stato: confermato
+- Note: Decorrenze diverse della prescrizione: per i sindaci dal deposito della relazione ex art. 2429 (SOC-018); per il revisore dalla "data della relazione di revisione sul bilancio d'esercizio o consolidato". Per il sindaco unico che è anche revisore della s.r.l. il testo dell'art. 2407 parla di "collegio sindacale" che esercita la revisione "a norma dell'articolo 2409-bis, secondo comma": l'estensione al sindaco unico-revisore passa per il rinvio dell'art. 2477 ed è un'interpretazione.
 
 ## D. Denunzie e revisione legale
 
@@ -325,7 +325,7 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2477
 - In vigore dal / versione: 18-6-2019 (versione vigente mostrata da Normattiva).
 - Consultato: 2026-12-24
-- Estratto: "ha superato per due esercizi consecutivi almeno uno dei seguenti limiti: 1) totale dell'attivo dello stato patrimoniale: 4 milioni di euro; 2) ricavi delle vendite e delle prestazioni: 4 milioni di euro; 3) dipendenti occupati in media durante l'esercizio: 20 unità"
+- Estratto: "ha superato per due esercizi consecutivi almeno uno dei seguenti limiti: 1) totale dell'attivo dello stato patrimoniale: 4 milioni di euro; 2) ricavi delle vendite e delle prestazioni: 4 milioni di euro; 3) dipendenti occupati in media durante l'esercizio: 20"
 - Stato: confermato
 - Note: Basta **un** limite superato per due esercizi consecutivi. Non confondere con i criteri dimensionali del bilancio abbreviato (art. 2435-bis, non letto in questa sessione).
 
@@ -366,7 +366,7 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - In vigore dal / versione: art. 2477 versione dal 18-6-2019; art. 2409 abrogato dal 29-4-2026.
 - Consultato: 2026-12-24
 - Estratto: "Si applicano le disposizioni dell'articolo 2409 anche se la società è priva di organo di controllo."
-- Stato: da verificare (il testo dei due articoli è confermato; non è stata letta la norma di coordinamento del D.Lgs. 47/2026 che dovrebbe convertire i rinvii)
+- Stato: da verificare (i testi sono confermati; l'art. 9 del D.Lgs. 47/2026 non contiene la stringa "2477" e l'art. 10 "disposizioni di coordinamento" non cita gli artt. 2403, 2408, 2409: resta aperta la conseguenza giuridica del rinvio a un articolo abrogato)
 - Note: Finché non è verificato, citare per le s.r.l. "art. 2477, ultimo comma, c.c. e art. 2396-quater c.c. (già art. 2409)".
 
 ## G. Norme di comportamento CNDCEC
@@ -417,12 +417,12 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 
 | Rif. | Punto aperto | Che cosa aprire |
 |---|---|---|
-| SOC-001 | Disposizioni transitorie e di coordinamento del D.Lgs. 47/2026 (decorrenza per gli organi in carica, conversione dei rinvii) | Articoli finali del D.Lgs. 47/2026 su Normattiva o GU n. 86 del 14-04-2026, S.O. n. 14 |
+| SOC-001 | Lettura integrale degli artt. 9, 10 e 11 (comma 5) del D.Lgs. 47/2026: conferma che non esistono norme transitorie per gli organi in carica | D.Lgs. 47/2026 su Normattiva o GU n. 86 del 14-04-2026, S.O. n. 14; relazione illustrativa |
 | SOC-016 | Tetto per sindaco / evento / esercizio; valori di confine; compenso non pagato | Lavori preparatori L. 35/2025; documenti CNDCEC; giurisprudenza |
 | SOC-019 | Applicazione della L. 35/2025 ai fatti anteriori al 12/04/2025 | Giurisprudenza di legittimità e di merito 2025-2026 |
-| SOC-020 | Responsabilità del revisore esterno e prescrizione | Art. 15 D.Lgs. 39/2010, testo vigente |
+| SOC-020 | Estensione del tetto dell'art. 2407 al sindaco unico che svolge anche la revisione | Dottrina, documenti CNDCEC, giurisprudenza |
 | SOC-033 | Storia delle soglie dell'art. 2477 e proroghe | Art. 379 D.Lgs. 14/2019; L. 55/2019; versioni storiche dell'art. 2477 su Normattiva (versioni 6-8) |
-| SOC-034 | Rinvio dell'art. 2477 all'art. 2409 abrogato | Norma di coordinamento del D.Lgs. 47/2026 |
+| SOC-034 | Rinvio dell'art. 2477 all'art. 2409 abrogato: conseguenze | Relazione illustrativa del D.Lgs. 47/2026; eventuali correttivi successivi |
 | SOC-036 | Testo e numerazione delle Norme CNDCEC dicembre 2024; norma sulla pianificazione | PDF CNDCEC aperto direttamente |
 | SOC-037 | Eventuale versione 2026 delle Norme CNDCEC | Pagina CNDCEC; comunicati e informative 2026 |
 | — | Regole CNDCEC per il sindaco-revisore e per il sindaco unico (Linee guida 2015 in archivio) | Pagina CNDCEC "Revisione legale dei conti" |
