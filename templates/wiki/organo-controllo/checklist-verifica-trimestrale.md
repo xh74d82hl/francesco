@@ -69,7 +69,7 @@ Vale per tutti i termini fiscali di questa sezione, versamenti e comunicazioni: 
 - [ ] Rateazioni e ravvedimenti in corso regolari — esito:
 - [ ] Nessun F24 atteso mancante (altrimenti: verifica non conclusa) — esito:
 - [ ] Versamento tardivo o mancante: «non versato» solo se risulta da un documento, altrimenti «F24 non reperito: verifica non conclusa»; fatto, importo, scadenza, data di pagamento, regola con record, regolarizzazione documentata sì/no, richiesta agli amministratori; nessun calcolo di sanzioni se non come stima etichettata (`core/11`, B.3) [fonte: TAX-011, TAX-014] — esito:
-- [ ] Importi non versati rispetto alle soglie penali (ritenute certificate oltre 150.000 euro e IVA oltre 250.000 euro per periodo d'imposta; ritenute previdenziali oltre 10.000 euro annui): segnale da riferire, non qualificazione del reato [fonte: TAX-015, TAX-016, TAX-017] — esito:
+- [ ] Importi non versati rispetto alle soglie penali (ritenute certificate oltre 150.000 euro e IVA oltre 250.000 euro per periodo d'imposta; ritenute previdenziali oltre 10.000 euro annui). Ritenute certificate e IVA rilevano solo se non versate entro il 31 dicembre dell'anno successivo a quello della dichiarazione e se il debito non è in corso di estinzione mediante rateazione. Segnale da riferire, non qualificazione del reato [fonte: TAX-015, TAX-016, TAX-017] — esito:
 - [ ] Comunicazioni delle liquidazioni periodiche IVA trasmesse entro 31 maggio, 30 settembre, 30 novembre, fine febbraio (quarto trimestre anche con la dichiarazione IVA annuale presentata entro febbraio) [fonte: TAX-009] — esito:
 
 ### C. Liquidazioni IVA
