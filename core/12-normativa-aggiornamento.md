@@ -13,13 +13,13 @@ paese; questo modulo dice **come ci si fida di una regola**.
 
 | Registro | Dove | Cosa contiene | Chi lo aggiorna |
 |---|---|---|---|
-| **Di serie** | `docs/research/` nel repository della skill: indice in `README.md`; `01-diritto-societario-organo-di-controllo.md` (SOC-001 … SOC-039); `02-principi-di-revisione.md` (ISA-001 … ISA-022); `03-oic-e-bilancio.md` (OIC-001 … OIC-026); `04-codice-della-crisi.md` (CCII-001 … CCII-025); `06-audit-analytics.md` (ANA-001 … ANA-024); `07-ai-nella-professione.md` (AI-001 … AI-018). Ultima verifica: **2026-12-24** | regole lette su fonti ufficiali e rilette da un verificatore indipendente, con ID stabili | i manutentori della skill, a ogni rilascio |
+| **Di serie** | `docs/research/` nel repository della skill: indice in `README.md`; `01-diritto-societario-organo-di-controllo.md` (SOC-001 … SOC-039); `02-principi-di-revisione.md` (ISA-001 … ISA-022); `03-oic-e-bilancio.md` (OIC-001 … OIC-026); `04-codice-della-crisi.md` (CCII-001 … CCII-025); `06-audit-analytics.md` (ANA-001 … ANA-024); `07-ai-nella-professione.md` (AI-001 … AI-018); `05-verifiche-fiscali-previdenziali.md` (TAX-001 … TAX-027); `08-altre-giurisdizioni.md` (GIU-001 … GIU-012); elenco generato di ciò che resta da verificare: `DA-VERIFICARE.md`. Ultima verifica: **2026-12-24** | regole lette su fonti ufficiali e rilette da un verificatore indipendente, con ID stabili | i manutentori della skill, a ogni rilascio |
 | **Dell'incarico** | `wiki/normativa/` nel workspace (o sezione `WIKI › normativa` in chat) | le sole regole che servono a questo ente, ricontrollate, più quelle non coperte dal registro di serie | Francesco, durante il lavoro |
 
 Prefissi degli ID del registro di serie (oggi sono pubblicati `SOC-`,
 `CCII-`, `ISA-`, `OIC-`, `ANA-` analitiche di revisione, `AI-` intelligenza
-artificiale nella professione; in verifica `TAX-` fisco e previdenza e
-`GIU-` altre giurisdizioni: i loro marcatori restano `da verificare`): `SOC-` diritto societario, `ISA-`
+artificiale nella professione, `TAX-` fisco e previdenza, `GIU-` altre
+giurisdizioni): `SOC-` diritto societario, `ISA-`
 principi di revisione, `OIC-` principi contabili, `CCII-` codice della crisi,
 `TAX-` fisco e previdenza. I moduli `core/` citano le regole così:
 `[fonte: SOC-012]`. Un marcatore `[fonte: da verificare]` è un debito: la
@@ -74,7 +74,9 @@ Stati, con la **regola dei due lettori**:
   non ufficiale, fonte non raggiungibile, controllo scaduto (§5), oppure
   testo confermato ma conseguenza giuridica aperta (oggi: SOC-034, CCII-018,
   CCII-023, ISA-018 … ISA-021, OIC-004, OIC-018, OIC-020, OIC-022, ANA-001,
-  ANA-008, ANA-009, AI-007, AI-010, AI-017). Per
+  ANA-008, ANA-009, AI-007, AI-010, AI-017, GIU-010, GIU-012). L'elenco
+  completo, con file e riga di ogni marcatore aperto, è in
+  `docs/research/DA-VERIFICARE.md`. Per
   queste la skill **non afferma la regola**: dice che non è verificata e
   indica all'utente la fonte da aprire.
 

@@ -87,13 +87,16 @@
       "organoControllo": "templates/wiki/organo-controllo/"
     },
     "regulationRegister": [
-      "docs/research/README.md",
       "docs/research/01-diritto-societario-organo-di-controllo.md",
       "docs/research/02-principi-di-revisione.md",
       "docs/research/03-oic-e-bilancio.md",
       "docs/research/04-codice-della-crisi.md",
+      "docs/research/05-verifiche-fiscali-previdenziali.md",
       "docs/research/06-audit-analytics.md",
-      "docs/research/07-ai-nella-professione.md"
+      "docs/research/07-ai-nella-professione.md",
+      "docs/research/08-altre-giurisdizioni.md",
+      "docs/research/DA-VERIFICARE.md",
+      "docs/research/README.md"
     ],
     "direction": "DIRECTION.md"
   },
@@ -129,13 +132,26 @@
       "ISA",
       "OIC",
       "CCII",
-      "ANA",
-      "AI"
-    ],
-    "pending": [
       "TAX",
+      "ANA",
+      "AI",
       "GIU"
     ],
-    "inCloudBundle": "index and quick-citation tables only"
+    "pending": [],
+    "inCloudBundle": "index and quick-citation tables only",
+    "registers": 8,
+    "openRecords": {
+      "total": 19,
+      "byPrefix": {
+        "SOC": 1,
+        "ISA": 4,
+        "OIC": 4,
+        "CCII": 2,
+        "ANA": 3,
+        "AI": 3,
+        "GIU": 2
+      }
+    },
+    "openList": "docs/research/DA-VERIFICARE.md"
   }
 }

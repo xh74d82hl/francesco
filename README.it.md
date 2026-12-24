@@ -41,8 +41,12 @@ per la stampa da browser.
 - **Registro normativo datato**: ogni regola è `confermato` su fonte ufficiale,
   con URL e data dell'ultimo controllo, oppure `da verificare`. Vedi
   [`core/12-normativa-aggiornamento.md`](core/12-normativa-aggiornamento.md).
-  Il registro di serie ([`docs/research/`](docs/research/README.md),
-  verificato il 2026-12-24 da due lettori indipendenti) recepisce già il
+  Il registro di serie ([`docs/research/`](docs/research/README.md): otto
+  file su diritto societario, principi di revisione, OIC, codice della crisi,
+  fisco e previdenza, analitiche di revisione, IA nella professione e altre
+  giurisdizioni; verificato il 2026-12-24 da due lettori indipendenti; ciò
+  che resta aperto è elencato, con file e riga, in
+  [`docs/research/DA-VERIFICARE.md`](docs/research/DA-VERIFICARE.md)) recepisce già il
   D.Lgs. 47/2026, che dal 29-04-2026 ha rinumerato gli articoli del codice
   civile sull'organo di controllo; Francesco sceglie la numerazione in base
   alla data del fatto esaminato e non cita mai un articolo a memoria.
