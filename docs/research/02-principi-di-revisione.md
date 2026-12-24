@@ -56,7 +56,7 @@
 - Consultato: 2026-12-24
 - Estratto: "l'attestazione circa l'eventuale sussistenza dell'obbligo di redigere la comunicazione di cui all'articolo 5-quinquies del medesimo decreto legislativo a partire dall'esercizio finanziario precedente"
 - Stato: confermato
-- Note: confermato il testo; NON identificati in sessione l'atto che ha inserito o modificato la lettera, né il perimetro dell'art. 5-ter D.Lgs. 139/2015 (non aperto). Vedi tabella "Da verificare".
+- Note: perimetro confermato su Normattiva: l'art. 5-ter, comma 1, D.Lgs. 139/2015 (testo in vigore dal 27-9-2024, https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2015-08-18;139~art5ter ) obbliga alla "comunicazione sulle imposte sul reddito" capogruppo e società autonome con ricavi oltre 750.000.000 di euro per ciascuno degli ultimi due esercizi consecutivi, più controllate e succursali di gruppi di paesi terzi (lettere c e d lette solo in parte). Quindi la lettera g-bis) non tocca le PMI. Ultima modifica della lettera: D.Lgs. 9 febbraio 2026, n. 28, art. 6, comma 1 (G.U. 5-3-2026, n. 53), dall'elenco "aggiornamenti all'articolo" di Normattiva; il D.Lgs. 28/2026 e l'atto che ha introdotto in origine la lettera non sono stati aperti. Artt. 5-quinquies e 5-novies non aperti.
 
 ### ISA-006 — Relazione di attestazione della rendicontazione di sostenibilità (art. 14-bis)
 - Affermazione: l'art. 14-bis esiste. Il revisore della sostenibilità (o la società di revisione), abilitato e appositamente incaricato, esprime con relazione separata conclusioni su: conformità della rendicontazione alle norme di redazione, obbligo di marcatura, obblighi informativi dell'art. 8 del Reg. (UE) 2020/852 (tassonomia). La relazione contiene paragrafo introduttivo, portata delle attività con i principi di attestazione usati, conclusioni; è datata e firmata dal responsabile dell'incarico.
@@ -240,7 +240,7 @@
 
 | Record | Cosa manca | Dove guardare |
 |---|---|---|
-| ISA-005 | Atto che ha introdotto/modificato la lett. g-bis) dell'art. 14 (vigente dal 6-3-2026); perimetro art. 5-ter D.Lgs. 139/2015 | Normattiva, "aggiornamenti all'articolo"; D.Lgs. 139/2015 artt. 5-ter, 5-quinquies, 5-novies |
+| ISA-005 | Testo del D.Lgs. 28/2026 art. 6 (cosa ha cambiato nella lett. g-bis); atto che l'ha introdotta; artt. 5-quinquies e 5-novies D.Lgs. 139/2015 | Normattiva |
 | ISA-007 | Requisiti di abilitazione del revisore della sostenibilità e regime transitorio | D.Lgs. 39/2010 artt. 2-5; D.Lgs. 125/2024 art. 18 |
 | ISA-008 | Art. 10 commi successivi al 2, artt. 10-bis e ss. | Normattiva |
 | ISA-010 | Limiti art. 1, co. 1, lett. s-bis) D.Lgs. 39/2010 | Normattiva |
