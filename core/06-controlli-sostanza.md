@@ -21,6 +21,10 @@ formule esplicite, dati tracciabili, risultati ricalcolabili.
 Per ogni scarto: importo esatto, voci coinvolte, fonte, possibile causa.
 Non arrotondare per far quadrare.
 
+Quando il patrimonio netto quadra, confrontalo con il capitale sociale: una
+perdita di oltre un terzo fa scattare obblighi precisi, anche per il solo
+revisore di s.r.l. (Italia: `core/11` §7-bis) [fonte: SOC-044, SOC-047].
+
 Agganci nota → schemi da non dimenticare: immobilizzazioni nette, TFR,
 imposte, ammortamenti (nota = SP/CE). Se riclassifichi: totale fonti =
 totale impieghi.

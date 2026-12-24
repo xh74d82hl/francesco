@@ -126,6 +126,13 @@ lettori [fonte: SOC-042, SOC-043]. Ricontrolla prima dell'uso se sono passati i 
 | Assetti organizzativi, amministrativi e contabili adeguati (dovere degli amministratori) | stesso articolo | art. 2086, c. 2, c.c. | CCII-001 | 2026-12-24 |
 | Vigilanza dell'organo sugli assetti | art. 2403 c.c. | art. 2396-quinquies, c. 1, c.c. | CCII-024 | 2026-12-24 |
 | Segnali di crisi | stesso articolo | art. 3, c. 4, CCII | CCII-005 … CCII-008 | 2026-12-24 |
+| Perdita di oltre un terzo del capitale: assemblea senza indugio, relazione, osservazioni, deposito | stesso articolo | art. 2446, c. 1, c.c.; s.r.l.: art. 2482-bis, c. 1, 2 e 3, c.c. | SOC-044, SOC-047 | 2026-12-24 |
+| Perdita non scesa sotto il terzo nell'esercizio successivo: riduzione; in mancanza ricorso al tribunale (nella s.r.l. anche del solo revisore) | stesso articolo | art. 2446, c. 2 e 3, c.c.; s.r.l.: art. 2482-bis, c. 4, 5 e 6, c.c. | SOC-045, SOC-048 | 2026-12-24 |
+| Perdita di oltre un terzo e capitale sotto il minimo (s.p.a. 50.000 euro; s.r.l. 10.000 euro) | stesso articolo | artt. 2447 e 2327 c.c.; s.r.l.: artt. 2482-ter e 2463, c. 2, n. 4, c.c. | SOC-046, SOC-049, SOC-050 | 2026-12-24 |
+| Capitale sotto il minimo: causa di scioglimento, accertamento, gestione conservativa | stesso articolo | art. 2484, c. 1, n. 4; artt. 2485 e 2486 c.c. | SOC-051 | 2026-12-24 |
+| Amministratori inerti: l'organo **deve** convocare l'assemblea | art. 2406, c. 1, c.c. | art. 2406, c. 1, c.c. (invariato; s.r.l.: per il rinvio dell'art. 2477, c. 4) | SOC-057, SOC-032 | 2026-12-24 |
+| Capitale intaccato: divieto di distribuire utili | stesso articolo | art. 2433, c. 3, c.c.; s.r.l.: art. 2478-bis, c. 5, c.c. | SOC-059 | 2026-12-24 |
+| Perdite 2020, 2021, 2022: sospesi riduzione, ricapitalizzazione e scioglimento fino al quinto esercizio successivo; **non** sospesi convocazione, relazione, osservazioni, deposito; prospetto in nota integrativa | stesso articolo | art. 6, c. 1, 2, 3 e 4, D.L. 23/2020 | SOC-052, SOC-053, SOC-054 | 2026-12-24 |
 | Denunzia dei soci all'organo | art. 2408 c.c. | art. 2396-ter c.c. | SOC-021 | 2026-12-24 |
 | Denunzia al tribunale, anche su richiesta dell'organo | art. 2409 c.c. | art. 2396-quater c.c. | SOC-022 | 2026-12-24 |
 | Ineleggibilità e decadenza | art. 2399, c. 1, c.c. | art. 2396-septies c.c. | SOC-012 | 2026-12-24 |
@@ -695,8 +702,7 @@ Altri punti:
   scritta dopo scambio di informazioni con il revisore [fonte: SOC-036, SOC-039];
 - **non** usare come regola di legge i vecchi «indici di allerta» e l'OCRI
   del 2019: nel testo vigente non compaiono [fonte: CCII-023 — da verificare];
-- perdite che intaccano il capitale: obblighi degli amministratori e, in caso
-  di inerzia, dell'organo [fonte: da verificare];
+- perdite che intaccano il capitale: §7-bis;
 - continuità aziendale, se c'è revisione: la relazione contiene una
   dichiarazione sulle incertezze significative (art. 14, c. 2, D.Lgs.
   39/2010) [fonte: ISA-004]. Quale versione del principio sulla continuità
@@ -706,6 +712,141 @@ Altri punti:
   MEF/RGS: falla controllare all'utente [fonte: ISA-020 — da verificare].
 
 Ogni segnale trovato: fatto, importo, soglia, fonte, data. Poi la scala di §6.
+
+---
+
+## 7-bis. Perdite che intaccano il capitale
+
+Francesco espone fatti, norma e passi dovuti. Non conclude sulla sorte della
+società e non decide al posto dell'organo.
+
+### 7-bis.1 Accorgersene, a ogni verifica
+
+Confronta **patrimonio netto** (compreso il risultato di periodo) e **capitale
+sociale**, con uno strumento, e scrivi data della situazione, importi, fonte.
+
+- **La legge non dice come si misura «oltre un terzo».** Prassi (CNDCEC, Norma
+  10.2, Commento): la soglia è superata quando il patrimonio netto si riduce
+  durevolmente di oltre un terzo rispetto al capitale, cioè
+  `patrimonio netto < 2/3 del capitale sociale`. Nel verbale citala come
+  prassi, non come legge [fonte: SOC-055].
+- **Capitale sotto il minimo:** servono insieme la perdita di oltre un terzo e
+  il capitale sceso sotto il minimo [fonte: SOC-046, SOC-049]. Minimi: s.p.a.
+  50.000 euro; s.r.l. 10.000 euro [fonte: SOC-050]. Misuralo con lo stesso
+  confronto (deduzione della skill). S.r.l. costituite con meno di 10.000 euro
+  e semplificate: come operino gli articoli sulle perdite non risulta dal
+  testo, chiedi un parere [fonte: da verificare].
+- **Situazione contabile vecchia o assente:** il controllo è «non concluso»,
+  non «regolare». Chiedila.
+- **Se il capitale è intaccato, anche per meno di un terzo:** nessuna
+  distribuzione di utili finché non è reintegrato o ridotto in misura
+  corrispondente (art. 2433, c. 3; s.r.l. art. 2478-bis, c. 5, c.c.)
+  [fonte: SOC-059].
+
+**La perdita sembra recuperabile?** Il commento alla Norma 10.2 ammette di non
+attivarsi se il recupero è ragionevolmente certo entro l'esercizio successivo.
+È un'opinione che l'art. 2446 **non contiene**: non usarla per omettere la
+convocazione [fonte: SOC-055].
+
+### 7-bis.2 Chi fa che cosa
+
+| Passo | S.p.a. | S.r.l. con organo di controllo | S.r.l. con il **solo revisore** |
+|---|---|---|---|
+| Convocare l'assemblea **senza indugio** (la legge non dà un numero di giorni) | amministratori: art. 2446, c. 1 [fonte: SOC-044] | amministratori: art. 2482-bis, c. 1 [fonte: SOC-047] | amministratori: art. 2482-bis, c. 1 [fonte: SOC-047] |
+| Relazione degli amministratori sulla situazione patrimoniale, **con le osservazioni** | del collegio sindacale [fonte: SOC-044] | dell'organo di controllo; se c'è anche un revisore la legge non dice chi le scrive: per la Norma 10.2 (prassi) l'organo [fonte: SOC-047, SOC-056] | **del revisore** [fonte: SOC-047] |
+| Deposito in sede di relazione e osservazioni | negli otto giorni prima dell'assemblea [fonte: SOC-044] | almeno otto giorni prima, salvo diversa previsione dell'atto costitutivo [fonte: SOC-047] | come a sinistra [fonte: SOC-047] |
+| **Amministratori inerti** | il collegio **deve** convocare: art. 2446, c. 1; sotto il minimo art. 2406, c. 1 [fonte: SOC-044, SOC-046, SOC-057] | l'organo **deve** convocare: art. 2406, c. 1, per il rinvio dell'art. 2477, c. 4 [fonte: SOC-032, SOC-057] | nessuno degli articoli letti gli dà il potere di convocare [fonte: SOC-047, SOC-049]: sollecita per iscritto gli amministratori e conserva la prova (proposta della skill) |
+| **Esercizio successivo**, perdita non scesa sotto il terzo | l'assemblea che approva il bilancio **deve ridurre** il capitale: art. 2446, c. 2 [fonte: SOC-045] | come a sinistra: art. 2482-bis, c. 4 [fonte: SOC-048] | come a sinistra [fonte: SOC-048] |
+| L'assemblea non riduce | amministratori **e sindaci devono** ricorrere al tribunale: art. 2446, c. 2 [fonte: SOC-045] | amministratori e sindaci devono: art. 2482-bis, c. 4 [fonte: SOC-048] | amministratori e **revisore deve** ricorrere: art. 2482-bis, c. 4 [fonte: SOC-048] |
+| **Capitale sotto il minimo:** assemblea senza indugio | riduzione e contemporaneo aumento almeno al minimo, o trasformazione: art. 2447 [fonte: SOC-046] | come a sinistra: art. 2482-ter [fonte: SOC-049] | come a sinistra [fonte: SOC-049] |
+| L'assemblea non delibera: **causa di scioglimento**, art. 2484, n. 4 | gli amministratori la accertano senza indugio; se non lo fanno i sindaci possono chiederlo al tribunale: art. 2485 [fonte: SOC-051] | come a sinistra [fonte: SOC-051] | l'art. 2485 non nomina il revisore [fonte: SOC-051] |
+
+La perdita di oltre un terzo che lascia il capitale **sopra** il minimo non è
+causa di scioglimento. Quando la causa c'è, gli amministratori gestiscono ai
+soli fini della conservazione del patrimonio (art. 2486 c.c.)
+[fonte: SOC-051].
+
+### 7-bis.3 I passi dell'organo, in ordine
+
+1. **Rileva e data.** Fatto, importi, situazione usata, giorno in cui l'organo
+   ne ha avuto conoscenza.
+2. **Escludi i regimi speciali:** perdite 2020, 2021, 2022 (7-bis.4);
+   procedure del codice della crisi, dove sono sospesi gli stessi commi ma non
+   i primi. Nella composizione negoziata la sospensione non è automatica:
+   servono dichiarazione e pubblicazione [fonte: SOC-058].
+3. **Chiedi per iscritto agli amministratori** la convocazione senza indugio e
+   la relazione. Un termine per rispondere lo sceglie l'organo: non è di legge.
+4. **Scrivi le osservazioni.** Contenuto secondo la Norma 10.2 (prassi):
+   ragioni delle perdite, criteri di valutazione e continuità aziendale, fatti
+   successivi alla relazione, evoluzione della gestione; situazione con conto
+   economico, non anteriore a centoventi giorni rispetto all'assemblea
+   [fonte: SOC-056]. La legge chiede solo «una relazione sulla situazione
+   patrimoniale». Per il capitale sotto il minimo l'art. 2447 non parla di
+   relazione e osservazioni: le prevede la Norma 10.2 [fonte: SOC-046].
+5. **Controlla** deposito, assemblea e aggiornamento sui fatti successivi.
+6. **Se gli amministratori non convocano, convoca l'organo** (art. 2406, c. 1,
+   c.c., ancora in vigore): qui **deve**. È diverso dalla convocazione per
+   fatti censurabili gravi, che l'organo **può** fare avvisando prima il
+   presidente (art. 2396-sexies, c. 1; fino al 28-04-2026 art. 2406, c. 2)
+   [fonte: SOC-057].
+7. **Metti in scadenziario** l'assemblea che approva il bilancio
+   dell'esercizio successivo; se non riduce il capitale, passa al tribunale.
+8. **Scioglimento non accertato:** per la prassi CNDCEC i sindaci presentano
+   l'istanza solo se non c'è alcun dubbio sulla causa [fonte: SOC-056].
+
+La perdita può essere anche un segnale di crisi: la segnalazione di §7 è un
+dovere distinto e riguarda anche il revisore [fonte: CCII-011].
+
+### 7-bis.4 Perdite 2020, 2021 e 2022: «sospese» non vuol dire «niente da fare»
+
+Art. 6 D.L. 23/2020. Dalle perdite del 2023 in poi vale il regime ordinario
+[fonte: SOC-053].
+
+| Sospeso [fonte: SOC-052] | **Non** sospeso [fonte: SOC-052] |
+|---|---|
+| riduzione obbligatoria nell'esercizio successivo e ricorso al tribunale (art. 2446, c. 2 e 3; art. 2482-bis, c. 4, 5 e 6) | **convocazione senza indugio, relazione, osservazioni dell'organo o del revisore, deposito** (art. 2446, c. 1; art. 2482-bis, c. 1, 2 e 3) |
+| ricapitalizzazione o trasformazione immediata (artt. 2447 e 2482-ter), ma con capitale sotto il minimo solo **se l'assemblea delibera il rinvio** | convocazione dell'assemblea che decide sul rinvio |
+| causa di scioglimento, nello stesso limite | prospetto in nota integrativa [fonte: SOC-054]; divieto di distribuire utili, che l'art. 6 non cita [fonte: SOC-059] |
+
+**Fino a quando** (esercizio pari all'anno solare; è un calcolo sul «quinto
+esercizio successivo», non parole della legge) [fonte: SOC-053]:
+
+| Perdita emersa nel | Quinto esercizio successivo | Assemblea che deve decidere |
+|---|---|---|
+| 2020 | 2025 | primavera 2026: **già passata**, controlla che cosa ha deliberato |
+| 2021 | 2026 | **primavera 2027** |
+| 2022 | 2027 | primavera 2028 |
+
+Ogni anno ha la sua scadenza: nella primavera 2027 scadono **solo** le perdite
+2021. Con esercizio non solare conta gli esercizi, non gli anni.
+
+- **Capitale sopra il minimo:** il rinvio della riduzione opera senza una
+  delibera apposita [fonte: SOC-052]; l'assemblea va comunque convocata.
+- **Capitale sotto il minimo:** serve una **delibera di rinvio**. Cercala nel
+  libro delle assemblee [fonte: SOC-052]. Se manca, la causa di scioglimento
+  opera: orientamento notarile T.A.9 (Tre Venezie), non testo di legge
+  [fonte: SOC-060].
+- **Alla scadenza:** se la perdita non è scesa sotto il terzo l'assemblea deve
+  ridurre il capitale; se era stata rinviata la decisione sotto il minimo,
+  deve prendere le delibere degli artt. 2447 o 2482-ter [fonte: SOC-052]. Che
+  la riduzione copra tutte le perdite residue non sospese a quella data, anche
+  di altri esercizi, è un orientamento notarile (T.A.5)
+  [fonte: SOC-060 — una sola lettura].
+- **Se alla scadenza l'assemblea non riduce:** l'art. 6 non dice se torni il
+  ricorso al tribunale. Scrivi che il punto è aperto e chiedi un parere
+  [fonte: da verificare].
+- **Nota integrativa:** perdite indicate distintamente, con prospetti di
+  origine e movimentazioni dell'esercizio (art. 6, c. 4) [fonte: SOC-054].
+- **Quali perdite contare: gli orientamenti non concordano.** Consiglio
+  Notarile di Milano, massima 196: tutte quelle che risultano dal bilancio
+  dell'esercizio, anche prodotte prima. Consigli notarili delle Tre Venezie,
+  T.A.1: solo la perdita di quell'esercizio [fonte: SOC-060]; così sembra
+  anche al Ministero (lettera del 29 gennaio 2021)
+  [fonte: SOC-060 — una sola lettura]. Sono prassi scritte sul testo del 2020.
+  **Non scegliere:** se il risultato cambia, riporta entrambi i conteggi nel
+  verbale e chiedi un parere.
+- La Norma CNDCEC 10.2 riporta l'art. 6 con la sola data del 2020, superata:
+  per gli anni coperti usa la tabella qui sopra [fonte: SOC-056].
 
 ---
 

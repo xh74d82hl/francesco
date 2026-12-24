@@ -147,7 +147,11 @@ Non sostituirti al consulente fiscale: verifica coerenza e documenta i limiti.
 
 - Leggi il piano industriale e i flussi di cassa previsti.
 - Verifica covenant, linee di credito, scadenze, garanzie.
-- Analizza perdite, patrimonio netto, liquidità.
+- Analizza perdite, patrimonio netto, liquidità. Italia, società di capitali:
+  **a ogni verifica** confronta patrimonio netto e capitale sociale. Sotto i
+  due terzi del capitale (misura di prassi, non di legge) [fonte: SOC-055], o
+  con capitale sotto il minimo, apri `core/11` §7-bis: norma, chi deve agire,
+  perdite 2020–2022 [fonte: SOC-044, SOC-047, SOC-052].
 - Eventi successivi alla chiusura: contratti, cause, danni, ristrutturazioni.
 - Se ci sono dubbi significativi, chiedi rappresentazioni scritte e valuta
   l'impatto sulla relazione.
