@@ -1,0 +1,275 @@
+# 05 — Verifiche fiscali e previdenziali (Italia)
+
+- Ambito: ciò che un sindaco / revisore controlla ogni trimestre su versamenti F24, IVA, dichiarazioni, sanzioni e registri.
+- Data della ricerca: 2026-12-24. Le norme sono state lette su Normattiva **alla data di vigenza 2026-12-24** (suffisso `!vig=2026-12-24` nell'URL).
+- Attenzione al cambio d'anno: dal **1° gennaio 2027** si applicano i testi unici (sanzioni D.Lgs. 173/2024; versamenti e riscossione D.Lgs. 33/2025). Molti articoli citati qui risultano su Normattiva "in vigore … al 31-12-2026": per controlli su fatti dal 2027 vanno riletti gli articoli corrispondenti dei testi unici (vedi TAX-012, TAX-013).
+- Come riverificare: aprire l'URL del record; l'estratto è testuale. I segni `(( ))` sono i marcatori di Normattiva per il testo modificato e sono riportati come nella pagina. Senza il suffisso `!vig=` Normattiva mostra l'ultima versione (dal 2027: "articolo abrogato").
+- `confermato` = fonte primaria aperta in questa sessione e estratto presente nella pagina. Le righe "Calcolo derivato" nelle note sono aritmetica sulle regole citate, non testo di legge.
+
+## A. Versamenti con F24
+
+### TAX-001 — Termine generale dei versamenti unitari: giorno 16
+- Affermazione: le somme versate con F24 (art. 17) si pagano entro il giorno 16 del mese di scadenza; se il 16 cade di sabato o festivo il versamento è tempestivo il primo giorno lavorativo successivo.
+- Fonte: D.Lgs. 9 luglio 1997, n. 241, art. 18, comma 1
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1997-07-09;241~art18!vig=2026-12-24
+- In vigore dal / versione: testo in vigore dal 24-12-1998 al 31-12-2026; dal 1-1-2027 articolo abrogato dal D.Lgs. 24 marzo 2025, n. 33 (come modificato dal D.L. 200/2025)
+- Consultato: 2026-12-24
+- Estratto: "Le somme di cui all'articolo 17 devono essere versate entro il giorno ((sedici)) del mese di scadenza. Se il termine scade di sabato o di giorno festivo il versamento è tempestivo se effettuato il primo giorno lavorativo successivo."
+- Stato: confermato
+- Note: il comma 3 lascia invariati i termini di saldo e acconto da dichiarazione e l'acconto IVA di dicembre (TAX-010).
+
+### TAX-002 — Il versamento unitario comprende imposte, ritenute e contributi INPS
+- Affermazione: il versamento unitario (F24) riguarda imposte, ritenute alla fonte, contributi dovuti all'INPS e altre somme verso Stato, regioni ed enti previdenziali, con eventuale compensazione; quindi ritenute e contributi INPS del mese seguono il termine del giorno 16 (TAX-001).
+- Fonte: D.Lgs. 9 luglio 1997, n. 241, art. 17, commi 1 e 2
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1997-07-09;241~art17!vig=2026-12-24
+- In vigore dal / versione: testo in vigore dal 1-1-2024 al 31-12-2026
+- Consultato: 2026-12-24
+- Estratto: "I contribuenti eseguono versamenti unitari delle imposte, dei contributi dovuti all'INPS e delle altre somme a favore dello Stato, delle regioni e degli enti previdenziali, con eventuale compensazione dei crediti"
+- Stato: confermato
+- Note: il termine di trasmissione della denuncia Uniemens e i codici/causali INPS (DM10) non sono stati verificati: vedi tabella finale.
+
+### TAX-003 — Ritenute operate: versamento nel mese successivo
+- Affermazione: le ritenute operate dal sostituto (lavoro dipendente, lavoro autonomo) si versano nel mese successivo a quello in cui sono state operate. Il testo dell'art. 8 dice "primi quindici giorni"; per i versamenti unitari il giorno è il 16 (TAX-001).
+- Fonte: D.P.R. 29 settembre 1973, n. 602, art. 8, primo comma, n. 1); D.Lgs. 241/1997, art. 18, comma 1
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1973-09-29;602~art8!vig=2026-12-24
+- In vigore dal / versione: versione vigente al 2026-12-24
+- Consultato: 2026-12-24
+- Estratto: "entro i primi quindici giorni del mese successivo a quello in cui è stata operata la ritenuta"
+- Stato: confermato
+- Note: il coordinamento "quindici giorni" → "giorno 16" deriva dalla lettura combinata con TAX-001. L'obbligo di ritenuta è negli artt. 23 (lavoro dipendente) e 25 (lavoro autonomo) del D.P.R. 600/1973: aperto solo l'art. 23 (rubrica "Ritenute sui redditi di lavoro dipendente"), non citato testualmente oltre la rubrica.
+
+### TAX-004 — Scadenze di sabato o festive: rinvio generale
+- Affermazione: versamenti e adempimenti verso l'Amministrazione economico-finanziaria, anche solo telematici, che scadono di sabato o in giorno festivo sono rinviati al primo giorno lavorativo successivo.
+- Fonte: D.L. 13 maggio 2011, n. 70 (conv. L. 106/2011), art. 7, comma 1, lett. h)
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2011-05-13;70~art7!vig=2026-12-24
+- In vigore dal / versione: versione vigente al 2026-12-24
+- Consultato: 2026-12-24
+- Estratto: "i versamenti e gli adempimenti, anche se solo telematici, previsti da norme riguardanti l'Amministrazione economico-finanziaria che scadono il sabato o in un giorno festivo sono sempre rinviati al primo giorno lavorativo successivo"
+- Stato: confermato
+- Note: il comma 1 enuncia il principio; la disposizione operativa è nel comma 2, lett. l), dello stesso articolo (stessa pagina: "i cui termini scadono di sabato o di giorno festivo, sono prorogati al primo giorno lavorativo successivo").
+
+### TAX-005 — Scadenze dal 1° al 20 agosto: differimento al 20 agosto
+- Affermazione: adempimenti fiscali e versamenti F24 che scadono dal 1° al 20 agosto possono essere eseguiti entro il 20 agosto senza maggiorazione.
+- Fonte: D.L. 4 luglio 2006, n. 223 (conv. L. 248/2006), art. 37, comma 11-bis
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2006-07-04;223~art37!vig=2026-12-24
+- In vigore dal / versione: versione vigente al 2026-12-24
+- Consultato: 2026-12-24
+- Estratto: "che hanno scadenza dal 1º al 20 agosto di ogni anno, possono essere effettuati entro il giorno 20 dello stesso mese, senza alcuna maggiorazione"
+- Stato: confermato
+- Note: lo stesso comma sospende dal 1° agosto al 4 settembre i termini per l'invio di documenti richiesti dall'Agenzia (non quelli di accessi e verifiche). Se il 20 agosto è sabato o festivo si applica TAX-004.
+
+### TAX-006 — INAIL: autoliquidazione entro il 16 febbraio
+- Affermazione: la rata anticipata del premio e la regolazione dell'anno precedente si pagano entro il 16 febbraio. Il testo dell'art. 44 riporta ancora "20 febbraio": i termini sono stati unificati al giorno 16 dalla L. 144/1999. Rateazione possibile in quattro rate (febbraio, maggio, agosto, novembre) con interessi; la regolazione va pagata in unica soluzione.
+- Fonte: D.P.R. 30 giugno 1965, n. 1124, art. 44, commi secondo-quarto; L. 17 maggio 1999, n. 144, art. 55, comma 5 (nota di aggiornamento 63 all'art. 44)
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1965-06-30;1124~art44!vig=2026-12-24
+- In vigore dal / versione: versione vigente al 2026-12-24
+- Consultato: 2026-12-24
+- Estratto: "I termini di pagamento previsti dai commi secondo, terzo e quarto dell'articolo 44 del testo unico […] sono unificati al giorno 16 dei rispettivi mesi di scadenza"
+- Stato: confermato
+- Note: nell'estratto "[…]" sostituisce l'inciso "come integrato dal comma 19, secondo periodo, dell'articolo 59 della legge 27 dicembre 1997, n. 449,". Per effetto dell'unificazione le rate successive cadono il 16 di maggio, agosto e novembre. Il termine per la dichiarazione delle retribuzioni (art. 28: testo "20 febbraio"; prassi INAIL: fine febbraio in via telematica) NON è stato verificato su fonte INAIL.
+
+## B. IVA
+
+### TAX-007 — Liquidazione IVA mensile: entro il giorno 16
+- Affermazione: il contribuente mensile liquida l'IVA entro il giorno 16 di ciascun mese con riferimento al mese precedente; il versamento segue lo stesso termine (TAX-001).
+- Fonte: D.P.R. 23 marzo 1998, n. 100, art. 1, comma 1
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1998-03-23;100~art1!vig=2026-12-24
+- In vigore dal / versione: testo in vigore dal 6-8-2024
+- Consultato: 2026-12-24
+- Estratto: "Entro il giorno 16 di ciascun mese, il contribuente determina la differenza tra l'ammontare complessivo dell'imposta sul valore aggiunto esigibile nel mese precedente"
+- Stato: confermato
+- Note: il comma 4 (versamento e importo minimo) non è stato citato testualmente: prima di usare soglie di importo minimo riaprire l'articolo.
+
+### TAX-008 — Liquidazione IVA trimestrale per opzione: 16 del secondo mese successivo, interessi 1%
+- Affermazione: chi opta per la liquidazione trimestrale versa entro il 16 del secondo mese successivo a ciascuno dei primi tre trimestri (16 maggio, 16 agosto → 20 agosto per TAX-005, 16 novembre); l'imposta del quarto trimestre si versa entro il 16 marzo (o nei termini delle imposte da dichiarazione con lo 0,40% per mese o frazione); le somme sono maggiorate dell'1% a titolo di interessi.
+- Fonte: D.P.R. 14 ottobre 1999, n. 542, art. 7, commi 1 e 3
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1999-10-14;542~art7!vig=2026-12-24
+- In vigore dal / versione: testo in vigore dal 6-8-2024
+- Consultato: 2026-12-24
+- Estratto: "Per i soggetti che esercitano l'opzione di cui al comma 1 le somme devono essere maggiorate degli interessi nella misura dell'1 per cento."
+- Stato: confermato
+- Note: sulla stessa pagina, comma 1 lett. a): "dei relativi versamenti dell'imposta entro il 16 del secondo mese successivo a ciascuno dei primi tre trimestri solari; qualora l'imposta non superi il limite di euro 100 il versamento è effettuato insieme a quello dovuto per il trimestre successivo e comunque entro il ((16 novembre)) dello stesso anno". I limiti di volume d'affari nel testo sono ancora in lire (600 milioni / 1 miliardo): i limiti correnti in euro NON sono stati verificati (tabella finale).
+
+### TAX-009 — Comunicazione liquidazioni periodiche IVA (LIPE)
+- Affermazione: la comunicazione va trasmessa entro l'ultimo giorno del secondo mese successivo a ogni trimestre: 1° trimestre 31 maggio, 2° trimestre 30 settembre (termine espresso), 3° trimestre 30 novembre, 4° trimestre fine febbraio; il 4° trimestre può essere comunicato con la dichiarazione IVA annuale se questa è presentata entro febbraio. Va presentata anche se a credito.
+- Fonte: D.L. 31 maggio 2010, n. 78 (conv. L. 122/2010), art. 21-bis, commi 1 e 3
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2010-05-31;78~art21bis!vig=2026-12-24
+- In vigore dal / versione: testo in vigore dal 22-6-2022 al 31-12-2026 (Normattiva indica una nuova versione dal 1-1-2027, non letta)
+- Consultato: 2026-12-24
+- Estratto: "entro l'ultimo giorno del secondo mese successivo a ogni trimestre […] La comunicazione dei dati relativi al secondo trimestre è effettuata entro il ((30 settembre))."
+- Stato: confermato
+- Note: "[…]" sostituisce il resto del primo periodo. Le date 31 maggio / 30 novembre / fine febbraio sono calcolo derivato dalla regola generale. La sanzione per omessa o errata LIPE non è stata verificata.
+
+### TAX-010 — Acconto IVA: 27 dicembre
+- Affermazione: i contribuenti soggetti a liquidazione periodica versano entro il 27 dicembre l'acconto IVA.
+- Fonte: L. 29 dicembre 1990, n. 405, art. 6, comma 2 (richiamato dall'art. 18, comma 3, D.Lgs. 241/1997)
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-12-29;405~art6!vig=2026-12-24
+- In vigore dal / versione: versione vigente al 2026-12-24
+- Consultato: 2026-12-24
+- Estratto: "devono versare entro il giorno 27 del mese di dicembre, a titolo di acconto del versamento relativo al mese stesso"
+- Stato: confermato (solo la data)
+- Note: il testo del comma riporta le percentuali originarie ("65 per cento, elevato al 70 per cento"); la misura oggi applicata (88% nella prassi) e i metodi storico / previsionale / analitico NON sono stati verificati in questa sessione: da verificare prima di ricalcolare un acconto.
+
+## C. Sanzioni, ravvedimento, soglie penali
+
+### TAX-011 — Omesso o ritardato versamento: sanzione 25%
+- Affermazione: chi non versa alle scadenze acconti, versamenti periodici, conguaglio o saldo è soggetto a sanzione del 25% dell'importo non versato; ridotta alla metà (12,5%) se il ritardo non supera 90 giorni; entro 15 giorni ulteriormente ridotta a 1/15 per ciascun giorno di ritardo.
+- Fonte: D.Lgs. 18 dicembre 1997, n. 471, art. 13, comma 1 (come modificato dal D.Lgs. 14 giugno 2024, n. 87)
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1997-12-18;471~art13!vig=2026-12-24
+- In vigore dal / versione: testo in vigore dal 29-6-2024 al 31-12-2026; dal 1-1-2027 abrogato e sostituito dall'art. 38 del testo unico D.Lgs. 173/2024 (TAX-012)
+- Consultato: 2026-12-24
+- Estratto: "è soggetto a sanzione amministrativa ((pari al venticinque)) per cento di ogni importo non versato"
+- Stato: confermato
+- Note: stessa pagina: "Per i versamenti effettuati con un ritardo non superiore a novanta giorni, la sanzione di cui al primo periodo è ridotta alla metà." Calcolo derivato: 12,5% / 15 = 0,8333% per giorno nei primi 15 giorni. La decorrenza della misura del 25% (violazioni commesse dal 1° settembre 2024, art. 5 D.Lgs. 87/2024; prima 30%) NON è stata verificata sul testo: da verificare.
+
+### TAX-012 — Testo unico sanzioni tributarie: si applica dal 1° gennaio 2027, non dal 2026
+- Affermazione: le disposizioni del testo unico delle sanzioni tributarie amministrative e penali (allegato al D.Lgs. 173/2024) si applicano dal 1° gennaio 2027. Per tutto il 2026 restano applicabili D.Lgs. 471/1997, D.Lgs. 472/1997 e D.Lgs. 74/2000. Nel testo unico l'art. 38 riproduce l'art. 13 D.Lgs. 471/1997 e l'art. 14 riproduce l'art. 13 D.Lgs. 472/1997 (ravvedimento).
+- Fonte: D.Lgs. 5 novembre 2024, n. 173, allegato (testo unico), art. 102, comma 1; artt. 14 e 38 (rubriche)
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-05;173:1~art102
+- In vigore dal / versione: decreto in vigore dal 29-11-2024; art. 102 modificato dal D.L. 200/2025 (TAX-013)
+- Consultato: 2026-12-24
+- Estratto: "Le disposizioni del presente testo unico si applicano a decorrere dal ((1° gennaio 2027))."
+- Stato: confermato
+- Note: rubriche lette agli URL `…;173:1~art38` ("Art. 38. Ritardati od omessi versamenti diretti e altre violazioni in materia di compensazione ( articolo 13 del decreto legislativo n. 471 del 1997 )") e `…;173:1~art14` ("Art. 14. Ravvedimento ( articolo 13 del decreto legislativo n. 472 del 1997 )"). Normattiva indica per gli articoli dell'allegato "Testo in vigore dal: 7-8-2026": esiste una modifica del 2026 il cui atto NON è stato identificato; le misure dell'art. 38 del testo unico non sono state rilette. I numeri degli articoli del testo unico che sostituiscono gli artt. 10-bis e 10-ter D.Lgs. 74/2000 non sono stati verificati.
+
+### TAX-013 — Rinvio al 2027 dei testi unici (D.L. 200/2025)
+- Affermazione: il D.L. 31 dicembre 2025, n. 200, art. 4, ha spostato dal 1° gennaio 2026 al 1° gennaio 2027 la decorrenza del testo unico sanzioni (D.Lgs. 173/2024, art. 102), del testo unico tributi erariali minori (D.Lgs. 174/2024), del testo unico giustizia tributaria (D.Lgs. 175/2024), del testo unico versamenti e riscossione (D.Lgs. 33/2025, art. 243) e del testo unico registro e altri tributi indiretti (D.Lgs. 123/2025).
+- Fonte: D.L. 31 dicembre 2025, n. 200, art. 4, commi 1-5
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2025-12-31;200~art4
+- In vigore dal / versione: versione mostrata da Normattiva al 2026-12-24
+- Consultato: 2026-12-24
+- Estratto: "All'articolo 102, comma 1, del testo unico delle sanzioni tributarie amministrative e penali, di cui al decreto legislativo 5 novembre 2024, n. 173 , le parole: «1° gennaio 2026» sono sostituite dalle seguenti: «1° gennaio 2027»."
+- Stato: confermato
+- Note: la legge di conversione del D.L. 200/2025 non è stata aperta; la conferma indiretta è che gli articoli vigenti (TAX-001, TAX-011, TAX-015, TAX-016) risultano su Normattiva in vigore "al 31-12-2026". Verificare a inizio 2027 che non sia intervenuto un ulteriore rinvio.
+
+### TAX-014 — Ravvedimento operoso (testo applicabile nel 2026)
+- Affermazione: se la violazione non è già stata constatata e non sono iniziati accessi, ispezioni o verifiche formalmente conosciuti, la sanzione è ridotta a: 1/10 del minimo per il mancato pagamento regolarizzato entro 30 giorni; 1/9 entro 90 giorni; 1/8 entro il termine della dichiarazione dell'anno della violazione (o entro un anno); 1/7 oltre tale termine; 1/6 dopo la comunicazione dello schema di atto (art. 6-bis L. 212/2000) non preceduto da verbale di constatazione.
+- Fonte: D.Lgs. 18 dicembre 1997, n. 472, art. 13, comma 1, lett. a), a-bis), b), b-bis), b-ter)
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1997-12-18;472~art13!vig=2026-12-24
+- In vigore dal / versione: testo in vigore dal 29-6-2024 al 31-12-2026 (modificato dal D.Lgs. 87/2024); dal 1-1-2027 art. 14 del testo unico D.Lgs. 173/2024
+- Consultato: 2026-12-24
+- Estratto: "a) ad un decimo del minimo nei casi di mancato pagamento del tributo o di un acconto, se esso viene eseguito nel termine di trenta giorni dalla data della sua commissione"
+- Stato: confermato (lettere da a) a b-ter)); da verificare le lettere successive (b-quater e seguenti: lette solo in parte) e il comma 2 (interessi legali)
+- Note: Calcolo derivato su TAX-011: entro 14 giorni 1/10 di (0,8333% × giorni) = 0,0833% per giorno; dal 15° al 30° giorno 1/10 di 12,5% = 1,25%; fino a 90 giorni 1/9 di 12,5% = 1,39%; entro il termine della dichiarazione 1/8 di 25% = 3,125%; oltre 1/7 di 25% = 3,57%. Al ravvedimento si aggiungono gli interessi al tasso legale: il tasso dell'anno NON è stato verificato.
+
+### TAX-015 — Reato di omesso versamento di ritenute certificate: soglia 150.000 euro
+- Affermazione: reclusione da sei mesi a due anni per chi non versa, entro il 31 dicembre dell'anno successivo a quello di presentazione del modello 770, ritenute risultanti dalle certificazioni per oltre 150.000 euro per periodo d'imposta, se il debito non è in corso di estinzione mediante rateazione (art. 3-bis D.Lgs. 462/1997); in caso di decadenza dalla rateazione è punito se il debito residuo supera 50.000 euro.
+- Fonte: D.Lgs. 10 marzo 2000, n. 74, art. 10-bis (come sostituito dal D.Lgs. 87/2024)
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2000-03-10;74~art10bis!vig=2026-12-24
+- In vigore dal / versione: testo in vigore dal 29-6-2024 al 31-12-2026; dal 1-1-2027 abrogato dal D.Lgs. 173/2024 (testo unico)
+- Consultato: 2026-12-24
+- Estratto: "ritenute risultanti dalla certificazione rilasciata ai sostituiti per un ammontare superiore a centocinquantamila euro per ciascun periodo d'imposta, se il debito tributario non è in corso di estinzione mediante rateazione"
+- Stato: confermato
+- Note: il termine penale non è più quello di presentazione del 770 ma il 31 dicembre dell'anno successivo: per le ritenute 2025 (770 presentato nel 2026) il termine è il 31-12-2027.
+
+### TAX-016 — Reato di omesso versamento IVA: soglia 250.000 euro
+- Affermazione: reclusione da sei mesi a due anni per chi non versa, entro il 31 dicembre dell'anno successivo a quello di presentazione della dichiarazione annuale, l'IVA dovuta in base alla dichiarazione per oltre 250.000 euro per periodo d'imposta, se il debito non è in corso di estinzione mediante rateazione; in caso di decadenza dalla rateazione è punito se il debito residuo supera 75.000 euro.
+- Fonte: D.Lgs. 10 marzo 2000, n. 74, art. 10-ter (come sostituito dal D.Lgs. 87/2024)
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2000-03-10;74~art10ter!vig=2026-12-24
+- In vigore dal / versione: testo in vigore dal 29-6-2024 al 31-12-2026; dal 1-1-2027 abrogato dal D.Lgs. 173/2024 (testo unico)
+- Consultato: 2026-12-24
+- Estratto: "l'imposta sul valore aggiunto dovuta in base alla medesima dichiarazione, per un ammontare superiore a euro duecentocinquantamila per ciascun periodo d'imposta"
+- Stato: confermato
+- Note: stessa pagina: "il colpevole è punito se l'ammontare del debito residuo è superiore a settantacinquemila euro".
+
+### TAX-017 — Omesso versamento delle ritenute previdenziali (INPS): soglia 10.000 euro annui
+- Affermazione: l'omesso versamento delle ritenute previdenziali operate sui dipendenti oltre 10.000 euro annui è reato (reclusione fino a tre anni e multa fino a 1.032 euro); fino a 10.000 euro annui si applica la sanzione amministrativa da una volta e mezza a quattro volte l'importo omesso; nessuna punibilità né sanzione se il datore versa entro tre mesi dalla contestazione o notifica dell'accertamento.
+- Fonte: D.L. 12 settembre 1983, n. 463 (conv. L. 638/1983), art. 2, comma 1-bis
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:1983-09-12;463~art2!vig=2026-12-24
+- In vigore dal / versione: testo in vigore dal 5-5-2023 (sanzione amministrativa modificata dal D.L. 48/2023)
+- Consultato: 2026-12-24
+- Estratto: "L'omesso versamento delle ritenute di cui al comma 1, per un importo superiore a euro 10.000 annui, è punito con la reclusione fino a tre anni e con la multa fino a euro 1.032."
+- Stato: confermato
+- Note: stessa pagina: "si applica la sanzione amministrativa pecuniaria ((da una volta e mezza a quattro volte l'importo omesso))". Riguarda la sola quota a carico del lavoratore trattenuta in busta paga, non i contributi a carico dell'azienda.
+
+## D. Dichiarazioni
+
+### TAX-018 — Redditi SC e IRAP: ultimo giorno del decimo mese
+- Affermazione: i soggetti IRES presentano la dichiarazione in via telematica dal 15 aprile dell'anno successivo (se il periodo coincide con l'anno solare) ed entro l'ultimo giorno del decimo mese successivo alla chiusura del periodo d'imposta (esercizio solare: 31 ottobre). La dichiarazione IRAP segue gli stessi termini.
+- Fonte: D.P.R. 22 luglio 1998, n. 322, art. 2, commi 2 e 3
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1998-07-22;322~art2!vig=2026-12-24
+- In vigore dal / versione: testo in vigore dal 18-6-2025
+- Consultato: 2026-12-24
+- Estratto: "in via telematica a partire dal 15 aprile dell'anno successivo, se il periodo d'imposta coincide con l'anno solare, ed entro l'ultimo giorno del decimo mese successivo a quello di chiusura del periodo d'imposta"
+- Stato: confermato
+- Note: il termine è stato più volte modificato (D.Lgs. 1/2024 e decreti successivi); l'atto che ha prodotto la versione del 18-6-2025 non è stato identificato. Riaprire l'articolo ogni anno.
+
+### TAX-019 — Modello 770: 31 ottobre
+- Affermazione: i sostituti d'imposta presentano il modello 770, relativo all'anno solare precedente, in via telematica tra il 15 aprile e il 31 ottobre di ciascun anno.
+- Fonte: D.P.R. 22 luglio 1998, n. 322, art. 4, commi 3-bis e 4-bis
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1998-07-22;322~art4!vig=2026-12-24
+- In vigore dal / versione: testo in vigore dal 13-6-2025
+- Consultato: 2026-12-24
+- Estratto: "la dichiarazione di cui al comma 1, relativa all'anno solare precedente, tra il 15 aprile e il 31 ottobre di ciascun anno"
+- Stato: confermato
+- Note: il termine rileva anche per TAX-015 (il reato si consuma il 31 dicembre dell'anno successivo a quello di presentazione).
+
+### TAX-020 — Certificazione Unica: trasmissione entro il 16 marzo
+- Affermazione: le certificazioni uniche sono trasmesse telematicamente all'Agenzia delle entrate entro il 16 marzo dell'anno successivo a quello di corresponsione delle somme.
+- Fonte: D.P.R. 22 luglio 1998, n. 322, art. 4, comma 6-quinquies
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1998-07-22;322~art4!vig=2026-12-24
+- In vigore dal / versione: testo in vigore dal 13-6-2025
+- Consultato: 2026-12-24
+- Estratto: "entro il 16 marzo dell'anno successivo a quello in cui le somme e i valori sono stati corrisposti"
+- Stato: confermato (termine generale); da verificare il termine diverso per le CU di soli redditi di lavoro autonomo abituale e per quelle con redditi esenti o non dichiarabili con la precompilata (periodi successivi dello stesso comma, non letti per intero)
+- Note: stessa pagina, sanzioni: "la sanzione è ridotta a un terzo, con un massimo di euro 20.000" per la correzione tardiva; importi base non riletti.
+
+### TAX-021 — Dichiarazione IVA annuale: 1° febbraio – 30 aprile
+- Affermazione: la dichiarazione IVA dell'anno solare precedente si presenta in via telematica tra il 1° febbraio e il 30 aprile.
+- Fonte: D.P.R. 22 luglio 1998, n. 322, art. 8, comma 1
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1998-07-22;322~art8!vig=2026-12-24
+- In vigore dal / versione: testo in vigore dal 3-12-2016
+- Consultato: 2026-12-24
+- Estratto: "per l'imposta sul valore aggiunto dovuta a decorrere dal 2017, tra il 1° febbraio e il 30 aprile)) in via telematica la dichiarazione relativa all'imposta sul valore aggiunto dovuta per l'anno solare precedente"
+- Stato: confermato
+- Note: se si vuole assorbire la LIPE del quarto trimestre la dichiarazione va presentata entro febbraio (TAX-009).
+
+## E. Libri e registri
+
+### TAX-022 — Registri contabili tenuti con sistemi elettronici: regolari anche senza stampa
+- Affermazione: la tenuta e la conservazione di qualsiasi registro contabile con sistemi elettronici sono in ogni caso regolari anche senza trascrizione su carta nei termini di legge o conservazione sostitutiva digitale, se in sede di accesso, ispezione o verifica i registri risultano aggiornati sui sistemi elettronici e vengono stampati su richiesta degli organi procedenti e in loro presenza. Il comma 4-ter (regola generale) richiede la stampa entro tre mesi dal termine di presentazione della dichiarazione annuale.
+- Fonte: D.L. 10 giugno 1994, n. 357 (conv. L. 489/1994), art. 7, commi 4-ter e 4-quater
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:1994-06-10;357~art7!vig=2026-12-24
+- In vigore dal / versione: versione vigente al 2026-12-24
+- Consultato: 2026-12-24
+- Estratto: "se in sede di accesso, ispezione o verifica gli stessi risultano aggiornati sui predetti sistemi elettronici e vengono stampati a seguito della richiesta avanzata dagli organi procedenti ed in loro presenza"
+- Stato: confermato
+- Note: la deroga è fiscale; non è stato verificato se e come incida sugli obblighi civilistici (art. 2215-bis c.c.) e sull'imposta di bollo del libro giornale e del libro inventari. Nella verifica trimestrale va comunque accertato che i registri siano aggiornati a sistema.
+
+### TAX-023 — Libri obbligatori e conservazione decennale (codice civile)
+- Affermazione: l'imprenditore commerciale tiene libro giornale e libro degli inventari e le altre scritture richieste da natura e dimensioni dell'impresa (art. 2214 c.c.); le scritture si conservano per dieci anni dall'ultima registrazione (art. 2220 c.c.).
+- Fonte: codice civile, artt. 2214 e 2220
+- URL: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2214!vig=2026-12-24
+- In vigore dal / versione: non rilevata
+- Consultato: 2026-12-24
+- Estratto: (nessuno: la pagina Normattiva del codice civile si è aperta senza il testo dell'articolo)
+- Stato: da verificare (fonte primaria aperta ma testo dell'articolo non visualizzato; affermazione da conoscenza pregressa)
+- Note: riaprire da browser la pagina del codice civile su Normattiva e cercare gli artt. 2214, 2215-bis, 2216, 2217, 2220. Per i termini fiscali di tenuta e conservazione vedere anche D.P.R. 600/1973, artt. 14 e 22 (non letti).
+
+## F. Rinvii (nessuna nuova ricerca)
+
+- Soglie di segnalazione dei creditori pubblici qualificati (art. 25-novies CCII): vedere `docs/research/04-codice-della-crisi.md` sul ramo `agents/research_company_law`. Le soglie non sono ripetute qui per evitare due versioni.
+- Organo di controllo: il D.Lgs. 27 marzo 2026, n. 47 ha rinumerato gli articoli del codice civile sull'organo di controllo (in vigore dal 29-04-2026); i riferimenti sono trattati nei file di ricerca societaria, non qui.
+
+## Da verificare
+
+| Record / tema | Che cosa manca | Dove guardare |
+|---|---|---|
+| TAX-010 | misura dell'acconto IVA oggi applicata (88%) e metodi di calcolo | note di aggiornamento all'art. 6 L. 405/1990 su Normattiva; istruzioni Agenzia delle entrate |
+| TAX-011 | decorrenza del 25% (violazioni dal 1-9-2024) | D.Lgs. 87/2024, art. 5 |
+| TAX-012 | atto che ha modificato l'allegato dal 7-8-2026; testo dell'art. 38 del testo unico; articoli del testo unico che sostituiscono gli artt. 10-bis e 10-ter D.Lgs. 74/2000 | Normattiva, D.Lgs. 173/2024, allegato |
+| TAX-013 | legge di conversione del D.L. 200/2025 | Normattiva / Gazzetta Ufficiale |
+| TAX-014 | lettere successive alla b-ter), cumulo giuridico, tasso legale dell'anno | D.Lgs. 472/1997 art. 13; decreto MEF sul tasso legale |
+| TAX-020 | termine CU lavoro autonomo e CU non rilevanti per la precompilata | D.P.R. 322/1998 art. 4, comma 6-quinquies, periodi successivi |
+| TAX-023 | testo degli artt. 2214-2220 c.c.; D.P.R. 600/1973 artt. 14 e 22 | Normattiva |
+| TAX-008 | limiti di volume d'affari in euro per l'opzione trimestrale | D.P.R. 542/1999 art. 7 e norme di adeguamento (L. 183/2011 art. 14, da verificare) |
+| Codici tributo F24 (1001, 1040, 6001-6012, 6031-6034, 6099) | nessuna fonte aperta: non usare come confermati | tabelle codici tributo sul sito dell'Agenzia delle entrate |
+| Uniemens / DM10 | termine di trasmissione della denuncia mensile | circolari e messaggi INPS |
+| INAIL | termine della dichiarazione delle retribuzioni; riduzione tassi | istruzioni INAIL per l'autoliquidazione dell'anno |
+| Addizionali regionale e comunale | termini e rateazione delle trattenute | D.Lgs. 446/1997 art. 50; D.Lgs. 360/1998 art. 1 |
+| Fatturazione elettronica | obbligo, termini di emissione e conservazione | D.Lgs. 127/2015 art. 1; D.P.R. 633/1972 art. 21 |
+| LIPE | sanzione per omessa / errata comunicazione | D.Lgs. 471/1997 art. 11 (fino al 31-12-2026) |
+| DURC | validità (120 giorni nella prassi) e cause ostative | D.M. 30 gennaio 2015; portali INPS / INAIL |
+| Cassetto fiscale | uso come fonte di evidenza dei versamenti F24 | pagina del servizio sul sito dell'Agenzia delle entrate |
+| LUL | tenuta e termini di aggiornamento del libro unico del lavoro | D.L. 112/2008 art. 39 |
+| Dal 2027 | tutti i record con vigenza "al 31-12-2026" vanno riletti sui testi unici | D.Lgs. 173/2024, D.Lgs. 33/2025 e altri testi unici |
