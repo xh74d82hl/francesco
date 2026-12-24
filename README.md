@@ -110,7 +110,7 @@ Then tell the agent:
 ### 2. Cloud (Claude Projects/Skills, ChatGPT Projects, Gemini Gems)
 
 The bundles are already committed: upload
-[`bundle/CLOUD-BUNDLE.md`](bundle/CLOUD-BUNDLE.md) or the smaller
+[`bundle/CLOUD-BUNDLE.md`](bundle/CLOUD-BUNDLE.md) or the slightly smaller (about 5% today: it only drops the HTML templates)
 [`bundle/CLOUD-BUNDLE.compact.md`](bundle/CLOUD-BUNDLE.compact.md). To
 regenerate them from a local copy:
 

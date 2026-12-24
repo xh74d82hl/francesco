@@ -111,7 +111,7 @@ Poi scrivi all'agente:
 ### 2. Cloud (Claude Projects/Skills, ChatGPT Projects, Gemini Gems)
 
 I bundle sono già nel repository: carica
-[`bundle/CLOUD-BUNDLE.md`](bundle/CLOUD-BUNDLE.md) oppure il più piccolo
+[`bundle/CLOUD-BUNDLE.md`](bundle/CLOUD-BUNDLE.md) oppure il poco più piccolo (oggi circa il 5%: toglie solo i template HTML)
 [`bundle/CLOUD-BUNDLE.compact.md`](bundle/CLOUD-BUNDLE.compact.md). Per
 rigenerarli da una copia locale:
 
