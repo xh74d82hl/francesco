@@ -111,7 +111,7 @@ contenuto; fanno eccezione i vecchi artt. 2403 e 2404, letti una volta
 | Relazione all'assemblea: risultati, attività svolta, osservazioni e proposte | art. 2429, c. 2, c.c. | art. 2429, c. 2, c.c.; art. 2396-quinquies, c. 2, c.c. | SOC-025, SOC-002 | 2026-12-24 |
 | Bilancio comunicato all'organo almeno trenta giorni prima dell'assemblea | stesso articolo | art. 2429, c. 1, c.c. | SOC-024 | 2026-12-24 |
 | Bilancio e relazioni depositati in sede nei quindici giorni prima dell'assemblea | stesso articolo | art. 2429, c. 3, c.c. | SOC-025 | 2026-12-24 |
-| Assemblea entro 120 giorni dalla chiusura; fino a 180 se lo statuto lo prevede (consolidato o particolari esigenze) | stesso articolo | art. 2364, c. 2, c.c.; s.r.l.: art. 2478-bis, c. 1, c.c. | SOC-026, SOC-029 | 2026-12-24 |
+| Assemblea entro 120 giorni dalla chiusura; fino a 180 solo se lo statuto lo prevede e la società è tenuta al consolidato o lo richiedono particolari esigenze di struttura e oggetto | stesso articolo | art. 2364, c. 2, c.c.; s.r.l.: art. 2478-bis, c. 1, c.c. | SOC-026, SOC-029 | 2026-12-24 |
 | Deposito al registro delle imprese entro trenta giorni dall'approvazione | stesso articolo | art. 2435, c. 1, c.c.; s.r.l.: art. 2478-bis, c. 2, c.c. | SOC-027, SOC-029 | 2026-12-24 |
 | S.r.l.: nomina obbligatoria (consolidato; controllo di società obbligata alla revisione; uno dei limiti 4 mln attivo / 4 mln ricavi / 20 dipendenti medi superato per due esercizi consecutivi) | stesso articolo | art. 2477, c. 2, c.c. | SOC-030 | 2026-12-24 |
 | S.r.l.: cessazione dell'obbligo dopo tre esercizi; nomina entro trenta giorni | stesso articolo | art. 2477, c. 3 e 5, c.c. | SOC-031 | 2026-12-24 |
