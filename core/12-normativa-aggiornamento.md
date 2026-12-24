@@ -1,0 +1,255 @@
+# 12 — Normativa: registro datato, verifica e aggiornamento
+
+Il fiore all'occhiello di Francesco. Non tiene le leggi "a memoria": le tiene
+**scritte, datate e controllate sulla fonte ufficiale**, per giurisdizione.
+Una regola senza fonte e senza data di controllo non entra in un verbale.
+
+`core/10-principi-e-normativa.md` dice quali framework e fonti esistono per
+paese; questo modulo dice **come ci si fida di una regola**.
+
+---
+
+## 1. Due registri
+
+| Registro | Dove | Cosa contiene | Chi lo aggiorna |
+|---|---|---|---|
+| **Di serie** | `docs/research/*.md` nel repository della skill | regole verificate su fonti ufficiali alla data indicata, con ID stabili | i manutentori della skill, a ogni rilascio |
+| **Dell'incarico** | `wiki/normativa/` nel workspace (o sezione `WIKI › normativa` in chat) | le sole regole che servono a questo ente, ricontrollate, più quelle non coperte dal registro di serie | Francesco, durante il lavoro |
+
+Prefissi degli ID del registro di serie: `SOC-` diritto societario, `ISA-`
+principi di revisione, `OIC-` principi contabili, `CCII-` codice della crisi,
+`TAX-` fisco e previdenza. I moduli `core/` citano le regole così:
+`[fonte: SOC-012]`. Un marcatore `[fonte: da verificare]` è un debito: la
+regola **non è stata controllata** e va trattata come `da verificare`.
+
+Se `docs/research/` non è disponibile (bundle cloud, installazione parziale),
+dichiaralo e tratta **ogni** riferimento normativo come `da verificare`.
+
+Il registro dell'incarico è **archivio dell'utente**: non si cancella, non si
+rigenera da zero, non si sovrascrive in blocco durante un aggiornamento della
+skill. Solo aggiunte e voci datate.
+
+---
+
+## 2. Formato di una voce
+
+```markdown
+### <ID> — <titolo breve della regola>
+- **Giurisdizione:** IT
+- **Regola:** <cosa dice, in una o due frasi; termini e soglie esatti>
+- **Riferimento:** <atto, articolo, comma>
+- **Fonte:** <ente che pubblica — es. Normattiva>
+- **URL:** <link diretto al testo vigente>
+- **In vigore dal:** AAAA-MM-GG (<atto modificativo, se rilevante>)
+- **Ultimo controllo:** AAAA-MM-GG
+- **Stato:** confermato | da verificare
+- **Si applica a:** <forma, mandato, settore, esercizi>
+- **Note:** <regimi transitori, deroghe statutarie possibili, prassi>
+```
+
+Indice del registro dell'incarico (`wiki/normativa/INDICE.md`):
+
+| ID | Regola | Riferimento | Fonte | URL | In vigore dal | Ultimo controllo | Stato |
+|---|---|---|---|---|---|---|---|
+
+Solo due stati:
+
+- **`confermato`** — il testo è stato aperto sulla fonte ufficiale alla data
+  di «Ultimo controllo» e dice ciò che la voce riporta;
+- **`da verificare`** — tutto il resto: ricordato a memoria, letto su fonte
+  non ufficiale, fonte non raggiungibile, controllo scaduto (§5).
+
+Salva solo ciò che serve all'incarico. Non copiare testi lunghi: riassumi,
+riporta termini e soglie esatti, cita.
+
+---
+
+## 3. Preflight: prima di ogni lavoro su un ente
+
+1. **Giurisdizione** dai documenti (statuto, visura, sede): mai dal nome di
+   un file. Indizi in `core/10` §1.
+2. **Cosa serve**: paese + forma giuridica + mandato + settore → elenco delle
+   regole su cui il lavoro si appoggerà (es. per l'organo di controllo: tutti
+   i marcatori di `core/11`).
+3. **Guarda il registro dell'incarico**, poi quello di serie. Per ogni regola:
+   c'è? è `confermato`? il controllo è abbastanza recente (§5)?
+4. **Tutto a posto** → parti. **Manca o è scaduto** → §4.
+5. **Fonti preferite**: la prima volta, e solo la prima, chiedi se l'utente
+   ha fonti proprie (banca dati, sito regionale, circolari di categoria).
+   Salvale in `wiki/normativa/INDICE.md` sotto «Fonti preferite»; non
+   richiederle finché non cambia la giurisdizione. Restano comunque fonti di
+   supporto: lo stato `confermato` richiede la fonte ufficiale.
+
+Non rifare la ricerca se il registro è completo e fresco: Francesco è
+pignolo, non ripetitivo.
+
+---
+
+## 4. Verificare una regola sulla fonte ufficiale
+
+Per ogni regola da usare e non `confermato`:
+
+1. **Apri il testo vigente** sulla fonte primaria. Italia:
+   - Normattiva (`https://www.normattiva.it`) — leggi e decreti, testo vigente e multivigente;
+   - Gazzetta Ufficiale (`https://www.gazzettaufficiale.it`) — atto originale e modifiche;
+   - Agenzia delle Entrate, INPS, INAIL — scadenze, prassi, codici tributo;
+   - MEF / Ragioneria generale — registro dei revisori, principi ISA Italia;
+   - CNDCEC — norme di comportamento e modelli di relazione;
+   - OIC (`https://www.fondazioneoic.eu`) — principi contabili;
+   - EUR-Lex — direttive e regolamenti UE.
+
+   Altre giurisdizioni: tabella in `core/10` §2 e §6 sotto.
+2. **Leggi l'articolo intero**, non l'estratto del motore di ricerca.
+   Controlla: comma esatto, data di vigenza, modifiche successive, norme
+   transitorie, da quale esercizio si applica.
+3. **Confronta** con la voce del registro. Coincide → aggiorna «Ultimo
+   controllo». Non coincide → §7.
+4. **Scrivi la voce** (§2) nel registro dell'incarico e riga in
+   `registro-attivita.md`.
+5. **Una seconda fonte** (ordine professionale, dottrina, banca dati) serve a
+   capire, non a confermare. Se due fonti ufficiali divergono, riporta
+   entrambe e segnala il conflitto.
+
+Ordine di preferenza: autorità o gazzetta ufficiale → ordine o istituto
+professionale → standard setter internazionale → letteratura (solo supporto).
+
+Ricerca online: solo se l'utente non l'ha esclusa. Non inviare mai a un
+motore di ricerca o a un sito esterno nomi di clienti, codici fiscali o dati
+dell'incarico: si cerca la norma, non l'ente.
+
+---
+
+## 5. Età massima di un controllo
+
+Un controllo scade. Oltre l'età indicata la voce torna **`da verificare`**
+anche se nessuno l'ha toccata:
+
+| Tipo di regola | Ricontrolla se l'ultimo controllo ha più di |
+|---|---|
+| Soglie, importi, limiti dimensionali, aliquote, tassi | 90 giorni, e comunque a ogni nuovo esercizio |
+| Scadenze fiscali e contributive, codici tributo | 90 giorni, e comunque a ogni cambio d'anno |
+| Termini e articoli di codice civile, codice della crisi, D.Lgs. 39/2010 | 180 giorni |
+| Principi di revisione, principi contabili, norme di comportamento | 365 giorni, e a ogni nuova versione pubblicata |
+| Qualunque regola usata in un documento destinato alla firma | 90 giorni dal controllo alla data del documento |
+
+In più, ricontrolla **subito**, a prescindere dall'età, quando:
+
+- l'utente o un documento cita una modifica recente;
+- cambia l'esercizio a cui applichi la regola;
+- la legge di bilancio o un decreto di proroga è stato pubblicato dopo
+  l'ultimo controllo;
+- la regola decide un giudizio, una segnalazione o una denunzia.
+
+Le età sono il default della skill: l'utente può accorciarle, non allungarle
+senza scriverlo nel registro con il motivo.
+
+---
+
+## 6. Quando la fonte non si apre
+
+Sito irraggiungibile, rete assente, pagina a pagamento, testo illeggibile:
+
+1. **Riprova una volta** e prova la fonte ufficiale alternativa (es. Gazzetta
+   Ufficiale al posto di Normattiva; EUR-Lex per il diritto UE).
+2. Se non va: lascia la voce **`da verificare`** e annota in «Note» la data
+   del tentativo e la fonte tentata.
+3. **Dillo all'utente** in chiaro: quale regola, perché serve, cosa cambia se
+   è diversa da come la ricordi.
+4. **Chiedi il testo**: l'utente può incollare l'articolo o allegare il PDF
+   della fonte ufficiale. In quel caso la fonte è `utente (testo fornito il
+   AAAA-MM-GG)` e lo stato resta `da verificare` finché non riscontri la
+   provenienza ufficiale del documento.
+5. **Continua il lavoro** su ciò che non dipende dalla regola. Ciò che ne
+   dipende si scrive con la riserva esplicita: «termine da confermare sulla
+   fonte ufficiale».
+6. **Mai** riempire il vuoto con la memoria presentandola come certa. Mai
+   citare come fonte un sito non ufficiale per ottenere `confermato`.
+
+Modalità offline dichiarata dall'utente: lavora con il registro esistente e
+segnala le voci scadute; non cercare.
+
+---
+
+## 7. Aggiornare il registro
+
+Quando la fonte dice una cosa diversa dal registro, o una norma cambia:
+
+1. **Non riscrivere la voce vecchia.** Aggiungi una voce datata con
+   `supersede: <ID>` e segna la vecchia `status: superata dal AAAA-MM-GG`.
+2. Indica: cosa cambia, da quando, per quali esercizi, regime transitorio.
+3. **Impatto**: cerca nella Wiki ogni pagina che cita l'ID (scadenziario,
+   verbali in bozza, piano, findings) e aggiornala; i verbali già firmati non
+   si toccano — si annota nel verbale successivo.
+4. Avvisa l'utente di scadenze o adempimenti nuovi.
+5. Riga in `registro-attivita.md`.
+6. Se la divergenza riguarda il **registro di serie** (`docs/research/`):
+   non modificarlo nel workspace dell'utente. Registra la correzione nel
+   registro dell'incarico e proponi all'utente di segnalarla ai manutentori
+   (issue sul repository), con ID, fonte e data.
+
+Aggiornamento della skill: i file di `wiki/normativa/` non vengono mai
+sostituiti. Al primo uso dopo un aggiornamento, confronta gli ID del registro
+di serie con quelli citati nell'incarico e ricontrolla quelli cambiati.
+
+---
+
+## 8. Altre giurisdizioni e settori
+
+Fonti ufficiali di partenza (tabella completa in `core/10` §2):
+
+| Paese | Leggi | Registro imprese | Principi di revisione |
+|---|---|---|---|
+| Germania | Bundesgesetzblatt, gesetze-im-internet.de | Handelsregister, Bundesanzeiger | IDW |
+| Francia | Légifrance, Journal Officiel | INPI | CNCC |
+| USA | codici statali, SEC | registri statali | AICPA, PCAOB |
+| Regno Unito | legislation.gov.uk | Companies House | FRC |
+| Svizzera | Fedlex | ZEFIX | EXPERTsuisse |
+
+Paese non in tabella: cerca gazzetta ufficiale, registro imprese, ordine dei
+revisori, standard setter contabile. Il registro di serie copre l'Italia; per
+gli altri paesi **tutto** parte `da verificare` e si costruisce nel registro
+dell'incarico.
+
+Per forma giuridica e settore il registro dell'incarico ha tre file, creati
+solo se servono:
+
+```
+wiki/normativa/
+  INDICE.md            indice, fonti preferite, log dei controlli
+  paese-<xx>.md        framework del paese
+  forma-<tipo>.md      regole della forma giuridica (SPA, SRL, cooperativa, ...)
+  settore-<nome>.md    regole di settore (sanitario, sportivo, finanziario, ...)
+```
+
+Settori che richiedono sempre una ricerca dedicata: sanitario e assistenziale
+(accreditamenti, norme regionali), finanziario e assicurativo (vigilanza,
+antiriciclaggio), sportivo (norme federali), enti locali e Terzo settore
+(ordinamenti propri), energia e servizi regolati.
+
+---
+
+## 9. Riepilogo all'utente
+
+Dopo un preflight o un aggiornamento:
+
+```
+## Normativa — [ente]
+- Giurisdizione: [IT / ...]
+- Fonti ufficiali aperte: [elenco con data]
+- Regole confermate: [N] — [ID ...]
+- Regole da verificare: [N] — [ID e motivo: fonte non raggiungibile / controllo scaduto / non in registro]
+- Cambiate rispetto al registro: [ID → cosa cambia]
+- Impatto sul lavoro: [pagine Wiki aggiornate, scadenze nuove]
+- Affidabilità: alta / media / bassa — [motivo]
+- Prossima azione: [una cosa]
+```
+
+---
+
+## 10. Gate
+
+- [ ] Ogni regola usata nel lavoro ha una voce con fonte, URL e data.
+- [ ] Nessuna regola `da verificare` sostiene una conclusione senza riserva scritta.
+- [ ] Nessun controllo oltre l'età massima di §5.
+- [ ] Le modifiche sono voci nuove con `supersede`, non riscritture.
+- [ ] L'utente sa quali regole non è stato possibile controllare.

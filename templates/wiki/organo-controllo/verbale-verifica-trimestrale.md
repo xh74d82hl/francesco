@@ -1,0 +1,134 @@
+---
+page: verbale-verifica-trimestrale
+id: VB-AAAA-NN
+entity: "{{ENTE}}"
+period: "{{PERIODO}}"
+status: bozza
+updated: "{{DATA}}"
+owner: agente
+---
+
+# Verbale n. [NN/AAAA] — verifica periodica dell'organo di controllo
+
+> Bozza preparata da Francesco. Trascrizione sul libro e firma spettano
+> all'organo. Procedura: `core/11-organo-di-controllo.md`. Ogni riferimento
+> normativo va confermato sul registro (`core/12-normativa-aggiornamento.md`)
+> prima della firma. Elimina le sezioni non pertinenti al mandato.
+
+## 1. Intestazione
+
+- **Società:** {{ENTE}} — [forma giuridica] — [sede]
+- **Organo:** collegio sindacale / sindaco unico
+- **Data e luogo:** [AAAA-MM-GG], [luogo o modalità a distanza se consentita dallo statuto]
+- **Ora di inizio:** [HH:MM]
+
+## 2. Presenti
+
+| Nome | Ruolo | Presente | Modalità |
+|---|---|---|---|
+| [nome] | presidente / sindaco effettivo / sindaco unico | sì/no | in presenza / collegato |
+
+Altri intervenuti (amministratori, responsabile amministrativo, consulenti): [elenco]
+
+## 3. Mandato e rispetto dell'intervallo
+
+- **Mandato:** `VIG` sola vigilanza / `REV` sola revisione legale / `VIG+REV`
+- **Verbale precedente:** n. [NN] del [AAAA-MM-GG]
+- **Giorni trascorsi:** [N] — intervallo massimo rispettato: sì/no [fonte: da verificare]
+- Se no: motivo e misure adottate: [testo]
+
+## 4. Documenti esaminati
+
+| ID | Documento | Periodo | Fonte | Note |
+|---|---|---|---|---|
+| D-### | | | | |
+
+Documenti richiesti e non ricevuti: [elenco] → sezioni non eseguite: [elenco]
+
+## 5. Verifiche svolte
+
+### A. Cassa e banche
+
+| Conto / cassa | Data | Saldo contabile | Saldo riscontrato | Differenza | Riconciliata? | Fonte |
+|---|---|---|---|---|---|---|
+| | | | | | | D-### |
+
+Esito: [regolare / differenze / non eseguita perché ...]
+
+### B. Versamenti fiscali e previdenziali (F24)
+
+| Tributo / codice | Periodo | Dovuto | Versato | Data versamento | Scadenza | Differenza / ritardo | Fonte |
+|---|---|---|---|---|---|---|---|
+| | | | | | | | D-### |
+
+Esito: [testo]. F24 attesi e non reperiti: [elenco]
+
+### C. Liquidazioni IVA
+
+| Periodo | IVA a debito | IVA a credito | Saldo | Versato / riportato | Comunicazione inviata | Fonte |
+|---|---|---|---|---|---|---|
+| | | | | | sì/no/N.d. | D-### |
+
+### D. Libri sociali e contabili
+
+| Libro / registro | Aggiornato al | Ultima registrazione | Regolarità formale | Note |
+|---|---|---|---|---|
+| Libro giornale | | | | |
+| Libro inventari | | | | |
+| Registri IVA | | | | |
+| Libro adunanze assemblea | | | | |
+| Libro adunanze organo amministrativo | | | | |
+| Libro dell'organo di controllo | | | | |
+
+### E. Atti degli amministratori e riunioni
+
+| Data | Organo | Materie | Sindaci presenti | Osservazioni |
+|---|---|---|---|---|
+| | CdA / assemblea | | | |
+
+### F. Assetti organizzativi, amministrativi e contabili — continuità
+
+- Situazione contabile aggiornata al: [data]
+- Budget / piano di tesoreria prospettico: presente / assente — orizzonte: [mesi]
+- Segnali di squilibrio rilevati: [nessuno / elenco con importo e fonte]
+- Valutazione: [testo motivato]
+
+### G. Follow-up dei rilievi precedenti
+
+| Rilievo | Verbale di origine | Azione richiesta | Stato | Evidenza | Nuova scadenza |
+|---|---|---|---|---|---|
+| F-### | VB-AAAA-NN | | aperto / chiuso | D-### | |
+
+## 6. Rilievi e raccomandazioni
+
+### 6.1 Vigilanza (legalità, amministrazione, assetti)
+
+| ID | Rilievo | Evidenza | Richiesta agli amministratori | Termine |
+|---|---|---|---|---|
+| F-### | | D-### | | |
+
+### 6.2 Revisione legale (solo `REV` / `VIG+REV`)
+
+| ID | Rilievo | Evidenza | Effetto sul bilancio | Azione |
+|---|---|---|---|---|
+| F-### | | D-### | | |
+
+## 7. Limitazioni
+
+[Verifiche non svolte o svolte parzialmente, con il motivo.]
+
+## 8. Prossima verifica
+
+- **Data limite:** [AAAA-MM-GG] = data di questa verifica + [90] giorni [fonte: da verificare]
+- **Data prevista:** [AAAA-MM-GG]
+- **Documenti da richiedere entro:** [AAAA-MM-GG]
+
+## 9. Chiusura e firme
+
+La riunione si chiude alle ore [HH:MM]. Letto, approvato e sottoscritto.
+
+| Nome | Ruolo | Firma |
+|---|---|---|
+| | | |
+
+Dissenso iscritto a verbale: [nessuno / nome e motivi]
