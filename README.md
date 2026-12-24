@@ -46,7 +46,7 @@ self-contained HTML ready for browser printing.
   and social security, audit analytics, AI in the profession and other
   jurisdictions; verified 2026-12-24 by two independent readers, except the entries
   marked as read once («una sola lettura»); what is still open is listed, file and line, in
-  [`docs/research/DA-VERIFICARE.md`](docs/research/DA-VERIFICARE.md)) already reflects D.Lgs. 47/2026,
+  [`docs/research/DA-VERIFICARE.md`](docs/research/DA-VERIFICARE.md)) already reflects D.Lgs. 47/2026 (SOC-001),
   which renumbered the supervisory-body articles of the Codice civile from
   29-04-2026; Francesco picks the numbering by the date of the fact under
   review and never cites an article from memory.

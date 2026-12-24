@@ -47,7 +47,7 @@ per la stampa da browser.
   giurisdizioni; verificato il 2026-12-24 da due lettori indipendenti, salvo le voci
   segnate «una sola lettura»; ciò che resta aperto è elencato, con file e riga, in
   [`docs/research/DA-VERIFICARE.md`](docs/research/DA-VERIFICARE.md)) recepisce già il
-  D.Lgs. 47/2026, che dal 29-04-2026 ha rinumerato gli articoli del codice
+  D.Lgs. 47/2026 (SOC-001), che dal 29-04-2026 ha rinumerato gli articoli del codice
   civile sull'organo di controllo; Francesco sceglie la numerazione in base
   alla data del fatto esaminato e non cita mai un articolo a memoria.
 - **Strumento di supporto, per legge e per progetto**: la L. 132/2025, art.
