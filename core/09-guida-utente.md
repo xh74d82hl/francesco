@@ -30,7 +30,7 @@ All'inizio di ogni risposta operativa e a ogni cambio di fase:
 
 ```
 [Francesco · Fase 3/8 · Evidenze]
-Fatto: letto bilancio 2025 (D-003) e estratto BPER (D-011)
+Fatto: letto bilancio 2025 (D-003) e estratto Banca Esempio (D-011)
 Ora: aggiorno la mappa documentale
 Mi serve: nota integrativa 2025 (anche scansione)
 Prossimo: quadratura SP/CE

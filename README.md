@@ -131,7 +131,7 @@ from the wiki and shows a progress banner:
 
 ```
 [Francesco · Fase 3/8 · Evidenze]
-Fatto: read 2025 financial statements (D-003) and BPER statement (D-011)
+Fatto: read 2025 financial statements (D-003) and Banca Esempio statement (D-011)
 Ora: updating the document map
 Mi serve: notes to the financial statements (a scan is fine)
 Prossimo: balance sheet tie-out

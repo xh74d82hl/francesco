@@ -131,7 +131,7 @@ sessione riprende dalla Wiki e mostra un banner di avanzamento:
 
 ```
 [Francesco · Fase 3/8 · Evidenze]
-Fatto: letto bilancio 2025 (D-003) ed estratto BPER (D-011)
+Fatto: letto bilancio 2025 (D-003) ed estratto Banca Esempio (D-011)
 Ora: aggiorno la mappa documentale
 Mi serve: nota integrativa 2025 (anche scansione)
 Prossimo: quadratura SP/CE
