@@ -401,16 +401,6 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Stato: confermato
 - Note: Una fonte secondaria (revilaw.it, 31/03/2026) parla di "nuove Norme" approvate in via definitiva: non trova riscontro sulla pagina CNDCEC alla data di consultazione e resta da verificare (tabella finale). Esiste una commissione CNDCEC di aggiornamento per il mandato 2026-2030. Finché le Norme non sono aggiornate, i contenuti restano utilizzabili ma i riferimenti di legge vanno tradotti nei nuovi articoli.
 
-### SOC-039 — Norme CNDCEC: pianificazione, verbale, relazione, segnalazione
-- Affermazione: Norma 2.1: è opportuno che all'inizio dell'incarico il collegio concordi l'agenda degli incontri e una traccia degli argomenti. Norma 2.4: di riunioni, attività e accertamenti si redige verbale trascritto nel libro e sottoscritto dagli intervenuti. Norma 7.1: obbligo di riferire all'assemblea con una relazione. Norma 11.3: segnalazione scritta all'organo amministrativo, dopo scambio di informazioni con il revisore, con termine non superiore a trenta giorni.
-- Fonte: CNDCEC, Norme dicembre 2024, Norme 2.1 (criteri applicativi), 2.4, 7.1, 11.3 (principi).
-- URL: https://commercialisti.it/wp-content/uploads/2025/01/non-Quotate_A4.pdf
-- In vigore dal / versione: applicazione dal 1° gennaio 2025.
-- Consultato: 2026-12-24
-- Estratto: "È opportuno che all'inizio dell'incarico il collegio concordi, in primis internamente e, successivamente, con i vari soggetti interessati della società, l'agenda degli incontri e una traccia degli argomenti da approfondire."
-- Stato: confermato
-- Note: Nel PDF le parole spezzate a fine riga hanno il trattino ("succes-sivamente"): l'estratto le ricompone. Letti solo i "Principi" e l'inizio dei criteri applicativi delle norme citate, non i commenti.
-
 ### SOC-038 — Verbali e schema di relazione CNDCEC
 - Affermazione: La pagina CNDCEC elenca, tra "Verbali, procedure e schemi di relazione", il documento "Verbali del Collegio sindacale di società non quotate" e lo schema di relazione ex art. 2429, co. 2, c.c. per il bilancio chiuso al 31 dicembre 2025.
 - Fonte: CNDCEC, pagina "Norme di comportamento del Collegio Sindacale, verbali e procedure".
@@ -420,6 +410,16 @@ Il **D.Lgs. 27 marzo 2026, n. 47** (in vigore dal 29/04/2026) ha riscritto la se
 - Estratto: "La relazione del Collegio sindacale all'assemblea dei soci in occasione dell'approvazione del bilancio di esercizio chiuso al 31 dicembre 2025 redatta ai sensi dell'art. 2429, co. 2, c.c."
 - Stato: confermato (solo l'esistenza e il titolo dei due documenti; data e contenuto non verificati)
 - Note: I modelli sono stati rielaborati dopo le Norme 2024; non è verificato se tengano conto del D.Lgs. 47/2026.
+
+### SOC-039 — Norme CNDCEC: pianificazione, verbale, relazione, segnalazione
+- Affermazione: Norma 2.1: è opportuno che all'inizio dell'incarico il collegio concordi l'agenda degli incontri e una traccia degli argomenti. Norma 2.4: di riunioni, attività e accertamenti si redige verbale trascritto nel libro e sottoscritto dagli intervenuti. Norma 7.1: obbligo di riferire all'assemblea con una relazione. Norma 11.3: segnalazione scritta all'organo amministrativo, dopo scambio di informazioni con il revisore, con termine non superiore a trenta giorni.
+- Fonte: CNDCEC, Norme dicembre 2024, Norme 2.1 (criteri applicativi), 2.4, 7.1, 11.3 (principi).
+- URL: https://commercialisti.it/wp-content/uploads/2025/01/non-Quotate_A4.pdf
+- In vigore dal / versione: applicazione dal 1° gennaio 2025.
+- Consultato: 2026-12-24
+- Estratto: "È opportuno che all'inizio dell'incarico il collegio concordi, in primis internamente e, successivamente, con i vari soggetti interessati della società, l'agenda degli incontri e una traccia degli argomenti da approfondire."
+- Stato: confermato
+- Note: Nel PDF le parole spezzate a fine riga hanno il trattino ("succes-sivamente"): l'estratto le ricompone. Letti solo i "Principi" e l'inizio dei criteri applicativi delle norme citate, non i commenti.
 
 ---
 
