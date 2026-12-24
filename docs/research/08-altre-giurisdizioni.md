@@ -36,7 +36,7 @@
 - Consultato: 2026-12-24
 - Estratto: "Kleine Kapitalgesellschaften sind solche, die mindestens zwei der drei nachstehenden Merkmale nicht überschreiten: 1. 7 500 000 Euro Bilanzsumme. 2. 15 000 000 Euro Umsatzerlöse in den zwölf Monaten vor dem Abschlußstichtag. 3. Im Jahresdurchschnitt fünfzig Arbeitnehmer."
 - Stato: confermato
-- Note: l'ultimo aumento delle soglie (da 6.000.000 / 12.000.000) risale al 2024 secondo il brief; atto modificativo e decorrenza NON verificati (cercare su recht.bund.de il BGBl. 2024 I e le disposizioni transitorie dell'EGHGB). Micro-imprese: § 267a HGB, 450.000 / 900.000 / 10 (pagina https://www.gesetze-im-internet.de/hgb/__267a.html aperta: "450 000 Euro Bilanzsumme; 2. 900 000 Euro Umsatzerlöse").
+- Note: decorrenza dell'ultimo aumento letta in verifica nella norma transitoria (EGHGB Art. 93 Abs. 1: versione in vigore dal 17 aprile 2024, esercizi che iniziano dopo il 31 dicembre 2023). NON verificati: gli importi precedenti (6.000.000 / 12.000.000) e gli estremi di pubblicazione nel Bundesgesetzblatt (recht.bund.de). Micro-imprese: § 267a HGB, 450.000 / 900.000 / 10 (pagina https://www.gesetze-im-internet.de/hgb/__267a.html aperta: "450 000 Euro Bilanzsumme; 2. 900 000 Euro Umsatzerlöse").
 - Verifica indipendente (2026-12-24): confermata per importi, numero di criteri (due su tre) e regola dei due esercizi consecutivi — § 267 Abs. 1, 2, 4 e § 267a Abs. 1 riletti su gesetze-im-internet.de. La data dell'ultima modifica non risulta dalla pagina del § 267 (unica nota: "§ 267: Zur Anwendung vgl. Art. 75 Abs. 2 HGBEG") ma dalla norma transitoria, aperta in verifica: EGHGB Art. 93 (https://www.gesetze-im-internet.de/hgbeg/art_93.html), "§ 267 Absatz 1 und 2, § 267a Absatz 1 und § 293 Absatz 1 Satz 1 des Handelsgesetzbuchs in der jeweils ab dem 17. April 2024 geltenden Fassung sind erstmals auf Jahres- und Konzernabschlüsse […] für das nach dem 31. Dezember 2023 beginnende Geschäftsjahr anzuwenden"; Abs. 2 consente l'applicazione, solo in blocco, già dagli esercizi che iniziano dopo il 31 dicembre 2022. Nell'indice dell'EGHGB la sezione è intitolata "Übergangsvorschrift zum Zweiten Gesetz zur Änderung des DWD-Gesetzes sowie zur Änderung handelsrechtlicher Vorschriften". Non verificati: gli importi precedenti (6.000.000 / 12.000.000) e gli estremi del Bundesgesetzblatt.
 
 ### GIU-003 — Obbligo di revisione (§ 316 HGB)
@@ -131,7 +131,7 @@
 - In vigore dal / versione: non rilevata
 - Consultato: 2026-12-24 (tentativo fallito)
 - Estratto: (nessuno)
-- Stato: da verificare (fonte primaria non aperta; importi, articoli e decorrenza da conoscenza pregressa e dal brief)
+- Stato: da verificare (fonte primaria non aperta; importi, articoli e decorrenza da conoscenza pregressa)
 - Note: SOLO FONTE SECONDARIA (riepilogo di una ricerca web del 2026-12-24, pagine Légifrance non apribili): l'art. D821-172 fisserebbe le soglie ridotte per le società controllate (2.500.000 / 5.000.000 / 25), mentre le soglie generali 5.000.000 / 10.000.000 / 50 starebbero negli articoli per forma societaria (es. D221-5); il décret 2024-152 sarebbe in vigore dal 1° marzo 2024 per gli esercizi aperti dal 1° gennaio 2024, con prosecuzione dei mandati in corso. Indirizzo indicato dalla ricerca e non aperto: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049216656. Da browser cercare su Légifrance "décret n° 2024-152" e, nel code de commerce, gli articoli sulla "désignation du commissaire aux comptes" dopo la ricodificazione. Verificare anche le soglie per i piccoli gruppi e la decorrenza (esercizi aperti dal 1° gennaio 2024). Non verificato: PCG / ANC per la contabilità, NEP per la revisione, CNCC e autorità H2A (già H3C).
 - Verifica indipendente (2026-12-24): NON confermata — fonte primaria non apribile: Légifrance ha risposto HTTP 403 (pagina "Just a moment… Enable JavaScript and cookies") a tre tentativi (uno sulla home, due su https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049216656). Nessun importo, articolo o decorrenza di questo record è stato riscontrato.
 
@@ -155,7 +155,7 @@
 - In vigore dal / versione: non rilevata
 - Consultato: 2026-12-24 (non aperto)
 - Estratto: (nessuno)
-- Stato: da verificare (nessuna fonte primaria aperta; affermazione da conoscenza pregressa e dal brief)
+- Stato: da verificare (nessuna fonte primaria aperta; affermazione da conoscenza pregressa)
 - Note: trattandosi di un'affermazione negativa ("non esiste un obbligo generale") non ha un articolo unico di riferimento: nella skill va presentata come orientamento, chiedendo sempre quale obbligo (SEC, statale, di settore, contrattuale) origina l'incarico.
 - Verifica indipendente (2026-12-24): NON confermata — nessuna fonte primaria aperta (la pagina aicpa-cima.com restituisce solo un'applicazione JavaScript senza testo); l'affermazione resta un orientamento da conoscenza pregressa.
 

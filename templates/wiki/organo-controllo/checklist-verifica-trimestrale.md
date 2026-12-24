@@ -58,16 +58,19 @@ owner: agente
 
 ### B. Versamenti fiscali e previdenziali
 
-- [ ] Ritenute lavoro dipendente: dovuto = versato, nei termini (giorno 16 del mese successivo; sabato o festivo: primo giorno lavorativo successivo; 1°–20 agosto: entro il 20 agosto) [fonte: TAX-001, TAX-003, TAX-004, TAX-005] — esito:
-- [ ] Ritenute lavoro autonomo: dovuto = versato, nei termini; ritenuta d'acconto del 20% ai residenti (aliquota nelle note di aggiornamento, non nel corpo dell'articolo) [fonte: TAX-003, TAX-026] — esito:
-- [ ] Contributi previdenziali e assistenziali: dovuto = versato, nei termini [fonte: TAX-002]; INAIL: autoliquidazione entro il 16 febbraio [fonte: TAX-006] — esito:
-- [ ] IVA periodica, acconti e saldi d'imposta (mensile: giorno 16; trimestrale: 16 maggio, 20 agosto, 16 novembre, 16 marzo; acconto: 27 dicembre) [fonte: TAX-007, TAX-008, TAX-010] — esito:
+Vale per tutti i termini fiscali di questa sezione, versamenti e comunicazioni: se cadono di sabato o in un giorno festivo slittano al primo giorno lavorativo successivo; dal 1° al 20 agosto, al 20 agosto [fonte: TAX-004, TAX-005]. Applica il rinvio prima di scrivere «tardivo».
+
+- [ ] Ritenute lavoro dipendente: dovuto = versato, nei termini (giorno 16 del mese successivo) [fonte: TAX-001, TAX-003] — esito:
+- [ ] Ritenute lavoro autonomo: dovuto = versato, nei termini; ritenuta d'acconto del 20% ai residenti (aliquota nelle note di aggiornamento, non nel corpo dell'articolo) [fonte: TAX-003, TAX-026], salvo esoneri: per esempio i fornitori in regime forfetario [fonte: TAX-029], che rilasciano un'apposita dichiarazione [fonte: TAX-029 — una sola lettura] — esito:
+- [ ] Contributi previdenziali e assistenziali: dovuto = versato, nei termini [fonte: TAX-002]; INAIL: autoliquidazione entro il 16 febbraio; se rateizzata anche 16 maggio, 20 agosto, 16 novembre [fonte: TAX-005, TAX-006] — esito:
+- [ ] IVA periodica e acconto IVA (mensile: giorno 16; trimestrale: 16 maggio, 20 agosto, 16 novembre, 16 marzo, oppure per il quarto trimestre i termini del saldo delle imposte da dichiarazione con maggiorazione; importi fino a 100 euro: con il periodo successivo; acconto: 27 dicembre, nel 2026 domenica, quindi lunedì 28) [fonte: TAX-004, TAX-007, TAX-008, TAX-010] — esito:
+- [ ] Saldo e acconti di IRES e IRAP: termini propri, non il giorno 16. Saldo entro l'ultimo giorno del sesto mese dopo la chiusura (esercizio solare: 30 giugno), seconda rata di acconto a novembre [fonte: TAX-028]; prima rata con il saldo; bilancio che per legge si approva oltre quattro mesi, trenta giorni in più con lo 0,40% ed esercizio non solare: vedi `core/11`, B.1 [fonte: TAX-028 — una sola lettura] — esito:
 - [ ] Compensazioni: credito esistente e utilizzabile — esito:
 - [ ] Rateazioni e ravvedimenti in corso regolari — esito:
 - [ ] Nessun F24 atteso mancante (altrimenti: verifica non conclusa) — esito:
-- [ ] Versamento tardivo o mancante: fatto, importo, scadenza, data di pagamento, regola con record, regolarizzazione documentata sì/no, richiesta agli amministratori; nessun calcolo di sanzioni se non come stima etichettata (`core/11`, B.3) [fonte: TAX-011, TAX-014] — esito:
-- [ ] Importi non versati rispetto alle soglie penali (ritenute certificate oltre 150.000 euro e IVA oltre 250.000 euro per periodo d'imposta; ritenute previdenziali oltre 10.000 euro annui): segnale da riferire, non qualificazione del reato [fonte: TAX-015, TAX-016, TAX-017] — esito:
-- [ ] Comunicazioni delle liquidazioni periodiche IVA trasmesse entro 31 maggio, 30 settembre, 30 novembre, fine febbraio [fonte: TAX-009] — esito:
+- [ ] Versamento tardivo o mancante: «non versato» solo se risulta da un documento, altrimenti «F24 non reperito: verifica non conclusa»; fatto, importo, scadenza, data di pagamento, regola con record, regolarizzazione documentata sì/no, richiesta agli amministratori; nessun calcolo di sanzioni se non come stima etichettata (`core/11`, B.3) [fonte: TAX-011, TAX-014] — esito:
+- [ ] Importi non versati rispetto alle soglie penali (ritenute certificate oltre 150.000 euro e IVA oltre 250.000 euro per periodo d'imposta; ritenute previdenziali oltre 10.000 euro annui). Ritenute certificate e IVA rilevano solo se non versate entro il 31 dicembre dell'anno successivo a quello della dichiarazione e se il debito non è in corso di estinzione mediante rateazione. Segnale da riferire, non qualificazione del reato [fonte: TAX-015, TAX-016, TAX-017] — esito:
+- [ ] Comunicazioni delle liquidazioni periodiche IVA trasmesse entro 31 maggio, 30 settembre, 30 novembre, fine febbraio (quarto trimestre anche con la dichiarazione IVA annuale presentata entro febbraio) [fonte: TAX-009] — esito:
 
 ### C. Liquidazioni IVA
 

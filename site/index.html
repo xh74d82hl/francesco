@@ -223,7 +223,7 @@ footer p { margin-bottom: 0.4rem; }
         </li>
         <li class="card">
           <h3>Normativa con la data</h3>
-          <p>Un registro per giurisdizione: ogni regola porta fonte ufficiale, link e data dell'ultimo controllo, oppure il marcatore «da verificare». In questa versione ne restano diversi. Le citazioni sono datate: quando una norma cambia, si vede a quale testo ci si riferisce.</p>
+          <p>Un registro delle norme, otto file per materia: ogni regola porta fonte ufficiale, link e data dell'ultimo controllo, oppure il marcatore «da verificare». In questa versione ne restano diversi. Le citazioni sono datate: quando una norma cambia, si vede a quale testo ci si riferisce.</p>
         </li>
       </ul>
       <ul class="cards two">
@@ -298,7 +298,7 @@ footer p { margin-bottom: 0.4rem; }
   <section id="installazione" aria-labelledby="t-installazione">
     <div class="wrap">
       <h2 id="t-installazione">Installazione</h2>
-      <p class="intro">Serve Node.js 18 o successivo, solo per il comando di installazione. La skill in sé è Markdown: senza Node puoi copiare a mano <code>SKILL.md</code>, <code>core/</code> e <code>templates/</code> nella cartella delle skill del tuo agente.</p>
+      <p class="intro">Serve Node.js 18 o successivo, solo per il comando di installazione. La skill in sé è Markdown: senza Node puoi copiare a mano <code>SKILL.md</code>, <code>core/</code>, <code>templates/</code> e <code>docs/research/</code> nella cartella delle skill del tuo agente.</p>
       <div class="term">
         <p class="term-title" id="t-comandi">Terminale</p>
         <pre tabindex="0" role="region" aria-labelledby="t-comandi"><span class="dim"># 1. prendi una copia locale</span>
@@ -316,8 +316,9 @@ footer p { margin-bottom: 0.4rem; }
 <span class="prompt">$</span> node bin/francesco.mjs init ../incarico-esempio --entity "Casa di Riposo Esempio" --period 2025</pre>
       </div>
       <div class="note">
-        <p><strong>Non è su npm.</strong> Il nome <code>francesco-audit</code> è riservato nel <code>package.json</code>, ma il pacchetto non è pubblicato: <code>npx francesco-audit</code> oggi non funziona. Quando funzionerà, lo scriveremo qui.</p>
-        <p><strong>Senza terminale:</strong> per Claude Projects, ChatGPT Projects e Gemini Gems il repository contiene un bundle in un solo file, nella cartella <code>bundle/</code>, da caricare come istruzioni del progetto.</p>
+        <p><strong>Non è su npm.</strong> <code>francesco-audit</code> è il nome previsto, ma il pacchetto non è pubblicato: <code>npx francesco-audit</code> oggi non funziona. Quando funzionerà, lo scriveremo qui.</p>
+        <p><strong>Se il ramo principale mostra ancora la versione originale multi-skill</strong>, usa il ramo che contiene questa versione: i comandi qui sopra funzionano solo lì.</p>
+        <p><strong>Senza terminale:</strong> per Claude Projects, ChatGPT Projects e Gemini Gems il repository contiene un bundle in un solo file, nella cartella <code>bundle/</code>, da caricare come file di conoscenza del progetto. Pesa circa 260 kB; i limiti di dimensione dei singoli servizi non li abbiamo provati.</p>
       </div>
     </div>
   </section>
@@ -403,7 +404,7 @@ Comandi:
 
 Opzioni init:
   --entity NOME     Nome ente (default: nome cartella)
-  --period 2025     Periodo (default: anno corrente)
+  --period 2025     Periodo: anno o intervallo, es. 2024-2025 (default: anno corrente)
   --state DIR       Cartella stato Wiki (default: wiki), dentro la cartella dell'incarico
   --allow-outside   Consente a --state di puntare fuori dalla cartella dell'incarico
   --force           Sovrascrive i file esistenti

@@ -9,7 +9,8 @@ verbalizzare, rispettare le scadenze e riferire ai soci.
 > societario, `CCII-` codice della crisi, `ISA-` revisione legale, `OIC-` bilancio, `ANA-`
 > analitiche, `AI-` uso dell'IA, `TAX-` fisco e previdenza, `GIU-` altre
 > giurisdizioni).
-> Registro verificato il **2026-12-24** da due lettori indipendenti.
+> Registro verificato il **2026-12-24** da due lettori indipendenti, salvo le
+> voci segnate «una sola lettura».
 > `[fonte: da verificare]` significa: **non affidarti a questa riga** finché
 > non l'hai controllata sulla fonte ufficiale con
 > `core/12-normativa-aggiornamento.md`. In un verbale o in una relazione un
@@ -158,22 +159,24 @@ bilancio la decorrenza per esercizio in Italia è un punto aperto.
 | Uso di sistemi di IA nella professione: solo attività strumentali e di supporto, prevalenza del lavoro intellettuale; informativa al cliente in linguaggio chiaro, semplice ed esaustivo | art. 13, c. 1 e 2, L. 132/2025 | AI-001, AI-002 | 2026-12-24 |
 | Test sulle scritture contabili | ISA 240, par. 32(a) (Handbook IAASB 2013); ISA Italia 240 versione 15.06.2022, par. 33 — versione successiva non verificata | ANA-016, ANA-024 | 2026-12-24 |
 | Significatività: il principio non prescrive percentuali; gli intervalli sono prassi | ISA 320, par. A7; manuale CNDCEC | ANA-019, ANA-020 | 2026-12-24 |
-| Versamenti con F24: giorno 16; sabato o festivo, primo giorno lavorativo successivo | art. 18, c. 1, D.Lgs. 241/1997; art. 7, c. 1, lett. h), D.L. 70/2011 | TAX-001, TAX-004 | 2026-12-24 |
+| Versamenti con F24 di ritenute, contributi INPS e IVA periodica: giorno 16; sabato o festivo, primo giorno lavorativo successivo | art. 18, c. 1, D.Lgs. 241/1997; art. 7, c. 1, lett. h), D.L. 70/2011 | TAX-001, TAX-002, TAX-004, TAX-007 | 2026-12-24 |
+| Saldo di IRES e IRAP: ultimo giorno del sesto mese successivo alla chiusura; seconda rata di acconto a novembre (esercizio solare) — termini propri, non il giorno 16 | art. 17, c. 1 e 3, D.P.R. 435/2001 | TAX-028 | 2026-12-24 |
 | Scadenze dal 1° al 20 agosto: entro il 20 agosto | art. 37, c. 11-bis, D.L. 223/2006 | TAX-005 | 2026-12-24 |
 | Comunicazione delle liquidazioni periodiche IVA | art. 21-bis, c. 1 e 3, D.L. 78/2010 | TAX-009 | 2026-12-24 |
-| Ritenuta sui compensi di lavoro autonomo: 20% — aliquota nelle note di aggiornamento, non nel corpo dell'articolo | art. 25 D.P.R. 600/1973; art. 21, c. 11, L. 449/1997 | TAX-026 | 2026-12-24 |
+| Ritenuta sui compensi di lavoro autonomo: 20% — aliquota nelle note di aggiornamento, non nel corpo dell'articolo; esonero per i fornitori in regime forfetario | art. 25 D.P.R. 600/1973; art. 21, c. 11, L. 449/1997; esonero: art. 1, c. 67, L. 190/2014 | TAX-026, TAX-029 | 2026-12-24 |
 | Acconto IVA: 27 dicembre, 88% — misura nelle note di aggiornamento | art. 6, c. 2, L. 405/1990; art. 15, c. 1, D.L. 155/1993 | TAX-010 | 2026-12-24 |
 | INAIL, autoliquidazione: 16 febbraio — termine nelle note di aggiornamento | art. 44 D.P.R. 1124/1965; art. 55, c. 5, L. 144/1999 | TAX-006 | 2026-12-24 |
 | Omesso versamento di ritenute previdenziali: reato oltre 10.000 euro annui | art. 2, c. 1-bis, D.L. 463/1983 | TAX-017 | 2026-12-24 |
 | Direttiva Omnibus (UE) 2026/470: nuovo perimetro, da recepire entro il 19 marzo 2027; cambierà il calendario sopra | direttiva (UE) 2026/470 | ISA-014 (una sola lettura) | 2026-12-24 |
 
 Sanzioni tributarie: **scegli per data della violazione** e dichiaralo. Il
-testo unico si applica dal 1° gennaio 2027 [fonte: TAX-012, TAX-013]; della
-colonna «Dal 1-1-2027» sono state lette le rubriche, non le misure.
+testo unico si applica dal 1° gennaio 2027 [fonte: TAX-012, TAX-013]; gli
+articoli della colonna «Dal 1-1-2027» sono stati letti nel testo in vigore
+dal 7-8-2026: riaprili prima di citarli per un fatto del 2027.
 
 | Regola | Fino al 31-12-2026 | Dal 1-1-2027 | Record | Verificato |
 |---|---|---|---|---|
-| Omesso o ritardato versamento (misure in §4 B.2; violazioni dal 1-9-2024) | art. 13, c. 1, D.Lgs. 471/1997 | art. 38 del testo unico allegato al D.Lgs. 173/2024 — misure non rilette: `da verificare` | TAX-011, TAX-012, TAX-024 | 2026-12-24 |
+| Omesso o ritardato versamento (misure in §4 B.2; violazioni dal 1-9-2024) | art. 13, c. 1, D.Lgs. 471/1997 | art. 38, c. 1, del testo unico allegato al D.Lgs. 173/2024 — stesse misure | TAX-011, TAX-012, TAX-024 | 2026-12-24 |
 | Ravvedimento | art. 13 D.Lgs. 472/1997 | art. 14 del testo unico | TAX-014, TAX-012 | 2026-12-24 |
 | Reato di omesso versamento di ritenute certificate (oltre 150.000 euro per periodo d'imposta) | art. 10-bis D.Lgs. 74/2000 | art. 82 del testo unico | TAX-015, TAX-012 | 2026-12-24 |
 | Reato di omesso versamento IVA (oltre 250.000 euro per periodo d'imposta) | art. 10-ter D.Lgs. 74/2000 | art. 83 del testo unico | TAX-016, TAX-012 | 2026-12-24 |
@@ -313,7 +316,9 @@ Riscontra il **dovuto** (liquidazioni, cedolini, prospetti) con il **versato**
 
 - ritenute su lavoro dipendente e autonomo;
 - contributi previdenziali e assistenziali (INPS, INAIL, casse);
-- IVA periodica, acconti e saldi delle imposte;
+- IVA periodica e acconto IVA;
+- saldo e acconti di IRES e IRAP, che hanno termini propri (B.1)
+  [fonte: TAX-028];
 - compensazioni: esistenza del credito, limiti, eventuale visto di conformità [fonte: da verificare];
 - rateazioni in corso e loro regolarità; ravvedimenti;
 - regolarità contributiva e carichi affidati all'agente della riscossione.
@@ -329,17 +334,20 @@ soglie dei creditori pubblici di §7: superarle è un segnale di crisi
 
 | Che cosa | Regola | Fonte |
 |---|---|---|
-| Versamenti con F24 (imposte, ritenute, contributi INPS) | entro il **giorno 16** del mese di scadenza | [fonte: TAX-001, TAX-002] |
+| Versamenti con F24 di ritenute, contributi INPS e IVA periodica | entro il **giorno 16** del mese di scadenza | [fonte: TAX-001, TAX-002, TAX-007] |
+| Saldo di IRES e IRAP | **non** segue il giorno 16: entro l'ultimo giorno del **sesto mese** successivo alla chiusura del periodo d'imposta (esercizio solare: 30 giugno) [fonte: TAX-028]. Se per legge il bilancio si approva oltre quattro mesi dalla chiusura: ultimo giorno del mese successivo all'approvazione o, se manca, alla scadenza del termine. In ogni caso è ammesso entro i trenta giorni successivi con lo 0,40% in più. Eventuali proroghe dell'anno non sono nel registro: controllale prima di scrivere «tardivo» | [fonte: TAX-028 — una sola lettura] |
+| Acconti di IRES e IRAP | **non** seguono il giorno 16: seconda rata nel mese di **novembre** (esercizio solare) [fonte: TAX-028]; prima rata nel termine del saldo dell'anno precedente; esercizio non solare: seconda rata entro l'ultimo giorno dell'undicesimo mese del periodo | [fonte: TAX-028 — una sola lettura] |
 | Ritenute operate (lavoro dipendente e autonomo) | nel mese successivo a quello in cui sono operate; il testo della norma dice «primi quindici giorni», per i versamenti unitari il giorno è il 16 (lettura combinata: dichiarala) | [fonte: TAX-003] |
-| Ritenuta d'acconto sui compensi di lavoro autonomo a residenti | **20%**, all'atto del pagamento | [fonte: TAX-026] |
-| Scadenza di sabato o festiva | primo giorno lavorativo successivo | [fonte: TAX-001, TAX-004] |
+| Ritenuta d'acconto sui compensi di lavoro autonomo a residenti | **20%**, all'atto del pagamento, salvo esoneri: per esempio i fornitori in regime forfetario [fonte: TAX-029], che rilasciano un'apposita dichiarazione [fonte: TAX-029 — una sola lettura] | [fonte: TAX-026] |
+| Scadenza di sabato o festiva: versamenti, comunicazioni e dichiarazioni | primo giorno lavorativo successivo: applica il rinvio prima di scrivere «tardivo» | [fonte: TAX-001, TAX-004] |
 | Scadenze dal 1° al 20 agosto | eseguibili entro il **20 agosto** senza maggiorazione | [fonte: TAX-005] |
 | IVA mensile | liquidazione e versamento entro il 16 del mese, riferiti al mese precedente | [fonte: TAX-007] |
-| IVA trimestrale per opzione | 16 del secondo mese successivo ai primi tre trimestri (16 maggio; 16 agosto, che diventa 20 agosto; 16 novembre), con maggiorazione dell'1% a titolo di interessi; quarto trimestre entro il 16 marzo | [fonte: TAX-008] |
-| Acconto IVA | **27 dicembre**, misura dell'88%; metodi di calcolo e importo minimo non verificati: non ricalcolare l'acconto senza riaprire la norma | [fonte: TAX-010] |
-| Comunicazione delle liquidazioni periodiche IVA | ultimo giorno del secondo mese successivo al trimestre: 31 maggio, 30 settembre, 30 novembre, fine febbraio; dovuta anche a credito. Omessa, incompleta o infedele: sanzione da 500 a 2.000 euro, dimezzata se trasmessa entro quindici giorni dalla scadenza | [fonte: TAX-009, TAX-025] |
-| INAIL, autoliquidazione | rata anticipata e regolazione entro il **16 febbraio**; quattro rate possibili (16 febbraio, 16 maggio, 16 agosto, 16 novembre) con interessi sulle successive alla prima; termine della dichiarazione delle retribuzioni non verificato | [fonte: TAX-006] |
-| Dichiarazioni | IVA annuale dal 1° febbraio al 30 aprile; Certificazione Unica entro il 16 marzo (30 aprile, dal 2026, per le CU con soli redditi di lavoro autonomo abituale o provvigioni); Redditi SC e IRAP entro l'ultimo giorno del decimo mese dalla chiusura (esercizio solare: 31 ottobre); modello 770 entro il 31 ottobre | [fonte: TAX-018, TAX-019, TAX-020, TAX-021] |
+| IVA trimestrale per opzione | 16 del secondo mese successivo ai primi tre trimestri (16 maggio; 16 agosto, che diventa 20 agosto; 16 novembre), con maggiorazione dell'1% a titolo di interessi; quarto trimestre entro il 16 marzo, oppure nei termini del saldo delle imposte da dichiarazione, con la maggiorazione dello 0,40% per mese o frazione | [fonte: TAX-008] |
+| Importi IVA fino a 100 euro | si versano con il periodo successivo, comunque entro il 16 dicembre (mensile) o il 16 novembre (trimestrale): non è un omesso versamento | [fonte: TAX-007, TAX-008] |
+| Acconto IVA | **27 dicembre** (nel 2026 è domenica: lunedì 28 dicembre), misura dell'88%; metodi di calcolo e importo minimo non verificati: non ricalcolare l'acconto senza riaprire la norma | [fonte: TAX-004, TAX-010] |
+| Comunicazione delle liquidazioni periodiche IVA | ultimo giorno del secondo mese successivo al trimestre: 31 maggio, 30 settembre (termine espresso), 30 novembre, fine febbraio (oppure con la dichiarazione IVA annuale presentata entro febbraio); dovuta anche a credito. Omessa, incompleta o infedele: sanzione da 500 a 2.000 euro, dimezzata se trasmessa entro quindici giorni dalla scadenza | [fonte: TAX-009, TAX-025] |
+| INAIL, autoliquidazione | rata anticipata e regolazione entro il **16 febbraio**; quattro rate possibili (16 febbraio, 16 maggio, 16 agosto, che diventa 20 agosto, 16 novembre) con interessi sulle successive alla prima; termine della dichiarazione delle retribuzioni non verificato | [fonte: TAX-005, TAX-006] |
+| Dichiarazioni | IVA annuale dal 1° febbraio al 30 aprile; Certificazione Unica entro il 16 marzo (30 aprile, dal 2026, per le CU con soli redditi di lavoro autonomo abituale o provvigioni; termine del modello 770 per le CU con soli redditi esenti o non dichiarabili con la precompilata); Redditi SC e IRAP entro l'ultimo giorno del decimo mese dalla chiusura (esercizio solare: 31 ottobre); modello 770 entro il 31 ottobre | [fonte: TAX-018, TAX-019, TAX-020, TAX-021] |
 
 **Tre regole vigenti stanno solo nelle note di aggiornamento di Normattiva,
 non nel corpo dell'articolo:** l'aliquota del 20% (il corpo riporta ancora il
@@ -362,19 +370,28 @@ logica di §0):
   ridotta alla metà se il ritardo non supera novanta giorni; entro quindici
   giorni ulteriore riduzione a un quindicesimo per ciascun giorno di ritardo
   [fonte: TAX-011]. Vale per le violazioni commesse dal 1° settembre 2024;
-  per quelle anteriori valgono le misure previgenti, non rilette nel
-  registro [fonte: TAX-024];
+  per quelle anteriori valgono le misure previgenti [fonte: TAX-024]: la
+  misura base era il 30% [fonte: TAX-011], il resto del vecchio articolo non
+  è stato riletto;
 - ravvedimento: per i tributi amministrati dall'Agenzia delle entrate è
   ammesso anche dopo l'inizio di accessi e verifiche; lo impedisce la
   notifica di atti di liquidazione o di accertamento, comprese le
   comunicazioni di irregolarità. Riduzioni della sanzione: 1/10 del minimo
   entro 30 giorni, 1/9 entro 90, 1/8 entro il termine della dichiarazione
-  dell'anno della violazione, 1/7 oltre. L'applicabilità ai contributi INPS
+  dell'anno della violazione (un anno dalla violazione se non è prevista una
+  dichiarazione periodica), 1/7 oltre. **Dopo un controllo le frazioni sono
+  altre:** 1/6 dopo la comunicazione dello schema di atto non preceduto da un
+  verbale di constatazione; 1/5 dopo il verbale di constatazione e prima dello
+  schema di atto; 1/4 dopo lo schema di atto relativo alla violazione
+  constatata con verbale. Per i tributi non amministrati dall'Agenzia delle
+  entrate il ravvedimento è precluso se la violazione è già constatata o i
+  controlli sono iniziati e formalmente conosciuti; tributi doganali e accise
+  hanno una regola propria: leggi il record. L'applicabilità ai contributi INPS
   e il tasso degli interessi legali non sono verificati [fonte: TAX-014];
 - **dal 1° gennaio 2027** il testo unico riproduce le due norme in altri
-  articoli (tabella in §0-bis); le misure del nuovo articolo sugli omessi
-  versamenti non sono state rilette e il regime delle violazioni commesse
-  prima e contestate dopo non è nel registro: riapri la fonte. A inizio 2027
+  articoli (tabella in §0-bis); per gli omessi versamenti le misure sono le
+  stesse. Il regime delle violazioni commesse prima e contestate dopo non è
+  nel registro: riapri la fonte. A inizio 2027
   verifica che non sia intervenuto un altro rinvio [fonte: TAX-012, TAX-013].
 
 Soglie penali per gli omessi versamenti: sono un segnale da verbalizzare e
@@ -403,7 +420,9 @@ Fatti e regola, non consulenza:
 
 1. **il fatto:** tributo o contributo, periodo, importo dovuto, scadenza,
    data e importo del pagamento oppure «non versato alla data della
-   verifica», con il documento da cui viene ogni dato;
+   verifica», con il documento da cui viene ogni dato. Scrivi «non versato»
+   solo se risulta da un documento. Se manca soltanto la quietanza, scrivi
+   «F24 non reperito: verifica non conclusa»;
 2. **la regola** con il suo record (termine, eventuale rinvio applicato);
 3. **la regolarizzazione:** ravvedimento o rateazione documentati (documento
    e data) oppure «non documentata»;
@@ -412,6 +431,7 @@ Fatti e regola, non consulenza:
    alla verifica successiva;
 5. **nessun calcolo di sanzioni.** Se serve un ordine di grandezza, solo per
    i tributi e solo con il metodo dei record [fonte: TAX-011, TAX-014],
+   con la frazione di B.2 che corrisponde alla fase del controllo,
    calcolato con uno strumento ed etichettato «stima, non liquidazione;
    interessi esclusi (tasso non verificato)». Mai per i contributi INPS:
    sanzioni e ravvedimento sui contributi non sono nel registro;

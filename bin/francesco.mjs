@@ -144,15 +144,27 @@ function renderTemplate(text, vars) {
 
 /* ------------------------------------------------------------------ init */
 
+// Real path of `p`, also when its last components do not exist yet.
+function realPath(p) {
+  const full = path.resolve(p);
+  if (fs.existsSync(full)) return fs.realpathSync(full);
+  const parent = path.dirname(full);
+  return parent === full ? full : path.join(realPath(parent), path.basename(full));
+}
+
 function cmdInit(args) {
   const target = path.resolve(args._[0] || process.cwd());
   const force = Boolean(args.force);
   const entity = String(args.entity || path.basename(target) || "Ente");
   const period = String(args.period || new Date().getFullYear());
+  if (!/^\d{4}([-/]\d{2,4})?$/.test(period)) {
+    usageError("--period non valido: usa un anno (2025) o un intervallo (2024-2025, 2024/25)");
+  }
   const date = today();
   const stateName = String(args.state || "wiki");
   const stateDir = path.isAbsolute(stateName) ? stateName : path.join(target, stateName);
-  const stateRel = path.relative(target, path.resolve(stateDir));
+  // Compare real paths: a symlink named "wiki" may point outside the target.
+  const stateRel = path.relative(realPath(target), realPath(stateDir));
   if ((stateRel.startsWith("..") || path.isAbsolute(stateRel)) && !args["allow-outside"]) {
     usageError(`--state punta fuori dalla cartella dell'incarico (${stateName}); se è voluto aggiungi --allow-outside`);
   }
@@ -226,12 +238,13 @@ Licenza: MIT
 Generato da: \`node bin/francesco.mjs bundle${compact ? " --compact" : ""}\`
 
 Questo documento è una skill completa e autosufficiente. Caricalo come
-istruzione di progetto in Claude Projects/Skills, ChatGPT Projects o Gemini Gems.
+file di conoscenza in Claude Projects, ChatGPT Projects o Gemini Gems.
 Non richiede file esterni, OCR, librerie Office o connessioni obbligatorie.
 
 ## Come usarlo
 
-1. Incolla o carica questo documento come istruzioni del progetto.
+1. Carica questo documento come file di conoscenza del progetto e scrivi nelle
+   istruzioni del progetto di seguirlo.
 2. Scrivi cosa devi fare: ente, periodo, documenti disponibili.
 3. Allega i PDF o incolla i dati. Francesco usa la vision nativa.
 4. Mantieni la Wiki in una sezione \`WIKI\` della conversazione.
@@ -500,7 +513,7 @@ Comandi:
 
 Opzioni init:
   --entity NOME     Nome ente (default: nome cartella)
-  --period 2025     Periodo (default: anno corrente)
+  --period 2025     Periodo: anno o intervallo, es. 2024-2025 (default: anno corrente)
   --state DIR       Cartella stato Wiki (default: wiki), dentro la cartella dell'incarico
   --allow-outside   Consente a --state di puntare fuori dalla cartella dell'incarico
   --force           Sovrascrive i file esistenti
@@ -556,7 +569,7 @@ try {
   // File-system problems (read-only folder, path is a directory, ...) get one clear line, no stack trace.
   const fsCodes = new Set(["EACCES", "EPERM", "EROFS", "ENOENT", "EISDIR", "ENOTDIR", "EEXIST", "ENOSPC"]);
   if (error && fsCodes.has(error.code)) {
-    fail(`operazione sui file non riuscita (${error.code}): ${error.path || error.message}`);
+    fail(`operazione sui file non riuscita (${error.code}): ${error.dest || error.path || error.message}`);
     process.stderr.write("Controlla che la cartella esista e sia scrivibile.\n");
   } else {
     fail(error && error.message ? error.message : String(error));

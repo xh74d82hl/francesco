@@ -44,9 +44,9 @@ self-contained HTML ready for browser printing.
   The shipped register ([`docs/research/`](docs/research/README.md): eight
   files covering company law, auditing standards, OIC, the crisis code, tax
   and social security, audit analytics, AI in the profession and other
-  jurisdictions; verified 2026-12-24 by two independent readers; what is
-  still open is listed, file and line, in
-  [`docs/research/DA-VERIFICARE.md`](docs/research/DA-VERIFICARE.md)) already reflects D.Lgs. 47/2026,
+  jurisdictions; verified 2026-12-24 by two independent readers, except the entries
+  marked as read once («una sola lettura»); what is still open is listed, file and line, in
+  [`docs/research/DA-VERIFICARE.md`](docs/research/DA-VERIFICARE.md)) already reflects D.Lgs. 47/2026 (SOC-001),
   which renumbered the supervisory-body articles of the Codice civile from
   29-04-2026; Francesco picks the numbering by the date of the fact under
   review and never cites an article from memory.
@@ -84,21 +84,22 @@ node bin/francesco.mjs init ../my-engagement --entity "Casa di Riposo Esempio" -
 ```
 
 Requirements: Node.js 18 or later for the CLI only. Without Node, copy
-`SKILL.md`, `core/` and `templates/` into your agent's skills folder by hand:
+`SKILL.md`, `core/`, `templates/` and `docs/research/` (the register that the
+`[fonte: …]` markers point to) into your agent's skills folder by hand:
 the skill itself is plain Markdown.
 
-> **Not on npm yet.** The package name `francesco-audit` is reserved in
-> `package.json`, but it has not been published: `npx francesco-audit` does
-> **not** work today. It will be documented here once it does. If the default
-> branch of the repository still shows the original multi-skill version, check
-> out the branch that contains this README.
+> **Not on npm yet.** `francesco-audit` is the planned package name, but nothing
+> has been published: `npx francesco-audit` does **not** work today. It will be
+> documented here once it does. If the default branch of the repository still
+> shows the original multi-skill version, use the branch that contains this
+> version: the commands above work only there.
 
 `init` creates only what the skill needs:
 
 ```
 wiki/                 # the incremental state (templates pre-filled)
 output/               # deliverables (Markdown, CSV, HTML)
-.francesco/skill/     # SKILL.md + core/ + templates/, read by the agent
+.francesco/skill/     # SKILL.md + core/ + templates/ + docs/research/, read by the agent
 .francesco/config.json
 ```
 
@@ -124,7 +125,8 @@ node bin/francesco.mjs bundle --out francesco-cloud.md
 node bin/francesco.mjs bundle --compact --out francesco-cloud-compact.md
 ```
 
-Upload the bundle as project instructions / custom skill / gem knowledge, then
+Upload the bundle as a knowledge file of the project or gem. It is about
+260 kB; the size limits of the single services have not been tested. Then
 write:
 
 > "Francesco, we need to audit Entity X for 2025. Here are the documents."
@@ -153,6 +155,9 @@ Mi serve: notes to the financial statements (a scan is fine)
 Prossimo: balance sheet tie-out
 ```
 
+There are nine phases, numbered 0 to 8: "Fase 3/8" is the phase number, not a
+count.
+
 | Phase | What happens | Output |
 |---|---|---|
 | 0 | Intake: entity, period, goal, available docs | scope summary |
@@ -165,7 +170,7 @@ Prossimo: balance sheet tie-out
 | 7 | Report: opinion, KAM, going concern, signature | Markdown + HTML |
 | 8 | Closure: snapshot, index, archive, next action | audit trail |
 
-The full cycle is described in [`SKILL.md`](SKILL.md) and the eleven modules in
+The full cycle is described in [`SKILL.md`](SKILL.md) and the thirteen modules in
 [`core/`](core/). The agent loads a module only when the phase requires it.
 
 ---
@@ -251,7 +256,8 @@ node bin/francesco.mjs info
 
 - `init` never overwrites existing wiki pages unless `--force`.
 - `bundle` is deterministic: the same sources produce the same file.
-- `install` copies `SKILL.md`, `core/`, `templates/` and the manifest.
+- `install` copies `SKILL.md`, `core/`, `templates/`, `docs/research/` and the
+  manifest.
 - `doctor` validates required files, frontmatter, zero dependencies, print CSS,
   absence of external assets and bundle freshness.
 

@@ -44,10 +44,10 @@ per la stampa da browser.
   Il registro di serie ([`docs/research/`](docs/research/README.md): otto
   file su diritto societario, principi di revisione, OIC, codice della crisi,
   fisco e previdenza, analitiche di revisione, IA nella professione e altre
-  giurisdizioni; verificato il 2026-12-24 da due lettori indipendenti; ciò
-  che resta aperto è elencato, con file e riga, in
+  giurisdizioni; verificato il 2026-12-24 da due lettori indipendenti, salvo le voci
+  segnate «una sola lettura»; ciò che resta aperto è elencato, con file e riga, in
   [`docs/research/DA-VERIFICARE.md`](docs/research/DA-VERIFICARE.md)) recepisce già il
-  D.Lgs. 47/2026, che dal 29-04-2026 ha rinumerato gli articoli del codice
+  D.Lgs. 47/2026 (SOC-001), che dal 29-04-2026 ha rinumerato gli articoli del codice
   civile sull'organo di controllo; Francesco sceglie la numerazione in base
   alla data del fatto esaminato e non cita mai un articolo a memoria.
 - **Strumento di supporto, per legge e per progetto**: la L. 132/2025, art.
@@ -85,21 +85,23 @@ node bin/francesco.mjs init ../mio-incarico --entity "Casa di Riposo Esempio" --
 ```
 
 Requisiti: Node.js 18 o successivo, solo per la CLI. Senza Node, copia a mano
-`SKILL.md`, `core/` e `templates/` nella cartella delle skill del tuo agente:
+`SKILL.md`, `core/`, `templates/` e `docs/research/` (il registro a cui
+rinviano i marcatori `[fonte: …]`) nella cartella delle skill del tuo agente:
 la skill è semplice Markdown.
 
-> **Non ancora su npm.** Il nome `francesco-audit` è riservato in
-> `package.json`, ma il pacchetto non è stato pubblicato: `npx francesco-audit`
+> **Non ancora su npm.** `francesco-audit` è il nome previsto, ma il
+> pacchetto non è stato pubblicato: `npx francesco-audit`
 > oggi **non** funziona. Sarà documentato qui quando funzionerà. Se il ramo
 > principale del repository mostra ancora la versione originale multi-skill,
-> usa il ramo che contiene questo README.
+> usa il ramo che contiene questa versione: i comandi qui sopra funzionano solo
+> lì.
 
 `init` crea solo ciò che serve:
 
 ```
 wiki/                 # stato incrementale, template già compilati
 output/               # deliverable (Markdown, CSV, HTML)
-.francesco/skill/     # SKILL.md + core/ + templates/, letti dall'agente
+.francesco/skill/     # SKILL.md + core/ + templates/ + docs/research/, letti dall'agente
 .francesco/config.json
 ```
 
@@ -125,7 +127,8 @@ node bin/francesco.mjs bundle --out francesco-cloud.md
 node bin/francesco.mjs bundle --compact --out francesco-cloud-compact.md
 ```
 
-Carica il bundle come istruzioni di progetto / skill / conoscenza del gem, poi
+Carica il bundle come file di conoscenza del progetto o del gem. Pesa circa
+260 kB; i limiti di dimensione dei singoli servizi non sono stati provati. Poi
 scrivi:
 
 > "Francesco, dobbiamo revisionare l'ente X per il 2025. Ecco i documenti."
@@ -154,6 +157,9 @@ Mi serve: nota integrativa 2025 (anche scansione)
 Prossimo: quadratura SP/CE
 ```
 
+Le fasi sono nove, numerate da 0 a 8: «Fase 3/8» è il numero della fase, non
+un conteggio.
+
 | Fase | Cosa succede | Output |
 |---|---|---|
 | 0 | Intake: ente, periodo, obiettivo, documenti | sintesi perimetro |
@@ -166,7 +172,7 @@ Prossimo: quadratura SP/CE
 | 7 | Relazione: giudizio, KAM, continuità, firma | Markdown + HTML |
 | 8 | Chiusura: snapshot, indice, archivio, prossima azione | audit trail |
 
-Il ciclo completo è in [`SKILL.md`](SKILL.md); gli undici moduli operativi sono
+Il ciclo completo è in [`SKILL.md`](SKILL.md); i tredici moduli operativi sono
 in [`core/`](core/). L'agente carica un modulo solo quando la fase lo richiede.
 
 ---
@@ -251,7 +257,8 @@ node bin/francesco.mjs info
 
 - `init` non sovrascrive pagine Wiki esistenti senza `--force`.
 - `bundle` è deterministico: stesse fonti, stesso file.
-- `install` copia `SKILL.md`, `core/`, `templates/` e il manifest.
+- `install` copia `SKILL.md`, `core/`, `templates/`, `docs/research/` e il
+  manifest.
 - `doctor` verifica file richiesti, frontmatter, zero dipendenze, CSS di stampa,
   assenza di asset esterni e aggiornamento dei bundle.
 
