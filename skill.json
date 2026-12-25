@@ -51,11 +51,12 @@
     "requiresNetwork": false
   },
   "distribution": {
-    "cli": "node bin/francesco.mjs init <dir>",
-    "cliRequires": "a local copy of this repository and Node.js >= 18 (optional: the skill itself is Markdown)",
+    "cli": "npx francesco-audit init <dir>",
+    "cliFromClone": "node bin/francesco.mjs init <dir>",
+    "cliRequires": "Node.js >= 18 (optional: the skill itself is Markdown)",
     "npm": {
       "package": "francesco-audit",
-      "status": "planned-not-published"
+      "status": "published"
     },
     "cloud": "bundle/CLOUD-BUNDLE.md",
     "cloudCompact": "bundle/CLOUD-BUNDLE.compact.md",

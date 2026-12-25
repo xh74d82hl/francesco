@@ -191,7 +191,7 @@ footer p { margin-bottom: 0.4rem; }
         <p class="traits">35 anni. Occhialetti tondi. Sguardo assente. Precisione maniacale.</p>
         <p class="honest">Detto subito: legge e prepara, non firma. E le norme non ancora controllate sulla fonte restano segnate «da verificare».</p>
         <div class="actions">
-          <a class="btn primary" href="#installazione">Installalo in quattro comandi</a>
+          <a class="btn primary" href="#installazione">Installalo in tre comandi</a>
           <a class="btn ghost" href="https://github.com/xh74d82hl/francesco">Codice su GitHub</a>
         </div>
       </div>
@@ -298,26 +298,26 @@ footer p { margin-bottom: 0.4rem; }
   <section id="installazione" aria-labelledby="t-installazione">
     <div class="wrap">
       <h2 id="t-installazione">Installazione</h2>
-      <p class="intro">Serve Node.js 18 o successivo, solo per il comando di installazione. La skill in sé è Markdown: senza Node puoi copiare a mano <code>SKILL.md</code>, <code>core/</code>, <code>templates/</code> e <code>docs/research/</code> nella cartella delle skill del tuo agente.</p>
+      <p class="intro">Serve Node.js 18 o successivo, solo per la riga di comando. La skill in sé è Markdown: senza Node puoi copiare a mano <code>SKILL.md</code>, <code>core/</code>, <code>templates/</code> e <code>docs/research/</code> nella cartella delle skill del tuo agente.</p>
       <div class="term">
         <p class="term-title" id="t-comandi">Terminale</p>
-        <pre tabindex="0" role="region" aria-labelledby="t-comandi"><span class="dim"># 1. prendi una copia locale</span>
-<span class="prompt">$</span> git clone https://github.com/xh74d82hl/francesco.git
-<span class="prompt">$</span> cd francesco
+        <pre tabindex="0" role="region" aria-labelledby="t-comandi"><span class="dim"># 1. controlla che il pacchetto sia integro</span>
+<span class="prompt">$</span> npx francesco-audit doctor
 
-<span class="dim"># 2. controlla che il pacchetto sia integro</span>
-<span class="prompt">$</span> node bin/francesco.mjs doctor
-
-<span class="dim"># 3. installa la skill nel tuo agente (opencode, claude-code, cursor)</span>
-<span class="prompt">$</span> node bin/francesco.mjs install --agent opencode
+<span class="dim"># 2. installa la skill nel tuo agente (opencode, claude-code, cursor)</span>
+<span class="prompt">$</span> npx francesco-audit install --agent opencode
 <span class="dim">#    oppure in una cartella a scelta: install --target &lt;cartella&gt;</span>
 
-<span class="dim"># 4. facoltativo: prepara la wiki per un incarico</span>
-<span class="prompt">$</span> node bin/francesco.mjs init ../incarico-esempio --entity "Casa di Riposo Esempio" --period 2025</pre>
+<span class="dim"># 3. facoltativo: prepara la wiki per un incarico</span>
+<span class="prompt">$</span> npx francesco-audit init ../incarico-esempio --entity "Casa di Riposo Esempio" --period 2025</pre>
+      </div>
+      <div class="term">
+        <p class="term-title" id="t-clone">In alternativa, da una copia clonata: poi node bin/francesco.mjs al posto di npx francesco-audit</p>
+        <pre tabindex="0" role="region" aria-labelledby="t-clone"><span class="prompt">$</span> git clone https://github.com/xh74d82hl/francesco.git
+<span class="prompt">$</span> cd francesco
+<span class="prompt">$</span> node bin/francesco.mjs doctor</pre>
       </div>
       <div class="note">
-        <p><strong>Non è su npm.</strong> <code>francesco-audit</code> è il nome previsto, ma il pacchetto non è pubblicato: <code>npx francesco-audit</code> oggi non funziona. Quando funzionerà, lo scriveremo qui.</p>
-        <p><strong>Se il ramo principale mostra ancora la versione originale multi-skill</strong>, usa il ramo che contiene questa versione: i comandi qui sopra funzionano solo lì.</p>
         <p><strong>Senza terminale:</strong> per Claude Projects, ChatGPT Projects e Gemini Gems il repository contiene un bundle in un solo file, nella cartella <code>bundle/</code>, da caricare come file di conoscenza del progetto. Pesa circa 300 kB; i limiti di dimensione dei singoli servizi non li abbiamo provati.</p>
       </div>
     </div>
@@ -388,11 +388,11 @@ footer p { margin-bottom: 0.4rem; }
           <p class="term-title" id="t-help">node bin/francesco.mjs --help</p>
           <pre class="out" tabindex="0" role="region" aria-labelledby="t-help"><!-- cli:help:start -->francesco-audit — CLI zero-dependency per la skill Francesco 2.0
 
-Uso (dalla cartella del repository clonato o scaricato):
-  node bin/francesco.mjs &lt;comando&gt; [opzioni]
+Uso:
+  npx francesco-audit &lt;comando&gt; [opzioni]
 
-Nota: il pacchetto npm "francesco-audit" è previsto ma non ancora pubblicato;
-"npx francesco-audit" oggi non funziona.
+Da una copia clonata o scaricata del repository, nella sua cartella:
+  node bin/francesco.mjs &lt;comando&gt; [opzioni]
 
 Comandi:
   init &lt;dir&gt;        Inizializza la Wiki e il kit skill nel workspace indicato
@@ -418,10 +418,10 @@ Opzioni install:
   --target DIR      Cartella di destinazione esplicita
 
 Esempi:
-  node bin/francesco.mjs init ../incarico-esempio --entity "Casa di Riposo Esempio" --period 2025
-  node bin/francesco.mjs bundle --out bundle/CLOUD-BUNDLE.md
-  node bin/francesco.mjs install --agent opencode
-  node bin/francesco.mjs doctor<!-- cli:help:end --></pre>
+  npx francesco-audit init ../incarico-esempio --entity "Casa di Riposo Esempio" --period 2025
+  npx francesco-audit bundle --out francesco-cloud.md
+  npx francesco-audit install --agent opencode
+  npx francesco-audit doctor<!-- cli:help:end --></pre>
         </div>
       </details>
     </div>

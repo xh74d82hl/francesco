@@ -2,9 +2,8 @@
 /**
  * Francesco 2.0 — zero-dependency CLI.
  *
- * Run it from a local copy of the repository: `node bin/francesco.mjs <command>`.
- * The npm package `francesco-audit` is planned but not published yet, so `npx`
- * is not a supported way to run it today.
+ * Run it with `npx francesco-audit <command>`, or from a local copy of the
+ * repository with `node bin/francesco.mjs <command>`.
  *
  * Commands:
  *   init      initialize a working wiki in the current/selected directory
@@ -57,7 +56,7 @@ function fail(message) {
 // Usage errors (bad flags, missing values, unsafe paths) exit with code 2.
 function usageError(message) {
   process.stderr.write(`${C.red}error${C.reset} ${message}\n`);
-  process.stderr.write("Vedi: node bin/francesco.mjs help\n");
+  process.stderr.write("Vedi: npx francesco-audit help\n");
   process.exit(2);
 }
 
@@ -220,7 +219,8 @@ function cmdInit(args) {
   out("Prossimi passi:");
   out(`   1. Apri l'agente in ${target}`);
   out("   2. Di': \"usa la skill in .francesco/skill e leggi wiki/INDEX.md\"");
-  out(`   3. Oppure esporta il bundle cloud: node ${path.join(ROOT, "bin", "francesco.mjs")} bundle --out bundle.md`);
+  out("   3. Oppure esporta il bundle cloud: npx francesco-audit bundle --out bundle.md");
+  out(`      (da una copia clonata: node ${path.join(ROOT, "bin", "francesco.mjs")} bundle --out bundle.md)`);
 }
 
 /* ---------------------------------------------------------------- bundle */
@@ -328,7 +328,7 @@ function cmdInstall(args) {
     if (!mapped) {
       fail(`agente non supportato per install su disco: ${agent}`);
       out("Usa --target <dir> oppure --agent opencode|claude-code|cursor.");
-      out("Per Claude Web, ChatGPT o Gemini usa: node bin/francesco.mjs bundle");
+      out("Per Claude Web, ChatGPT o Gemini usa: npx francesco-audit bundle");
       return;
     }
     target = expandHome(mapped);
@@ -474,12 +474,13 @@ function cmdDoctor() {
 function cmdInfo() {
   out(`${C.bold}Francesco ${VERSION}${C.reset} — revisione legale e organo di controllo, AI-first, zero dipendenze`);
   out("");
-  out("Comandi (dalla cartella del repository; npm non ancora pubblicato):");
-  out("  node bin/francesco.mjs init [dir] [--entity Nome] [--period 2025] [--state wiki] [--force]");
-  out("  node bin/francesco.mjs bundle [--compact] [--out FILE]");
-  out("  node bin/francesco.mjs install [--agent opencode|claude-code|cursor] [--target DIR]");
-  out("  node bin/francesco.mjs doctor");
-  out("  node bin/francesco.mjs info");
+  out("Comandi:");
+  out("  npx francesco-audit init [dir] [--entity Nome] [--period 2025] [--state wiki] [--force]");
+  out("  npx francesco-audit bundle [--compact] [--out FILE]");
+  out("  npx francesco-audit install [--agent opencode|claude-code|cursor] [--target DIR]");
+  out("  npx francesco-audit doctor");
+  out("  npx francesco-audit info");
+  out("Da una copia clonata: node bin/francesco.mjs al posto di npx francesco-audit.");
   out("");
   out("Percorsi:");
   out(`  package: ${ROOT}`);
@@ -497,11 +498,11 @@ function cmdInfo() {
 function cmdHelp() {
   out(`${C.bold}francesco-audit${C.reset} — CLI zero-dependency per la skill Francesco 2.0
 
-Uso (dalla cartella del repository clonato o scaricato):
-  node bin/francesco.mjs <comando> [opzioni]
+Uso:
+  npx francesco-audit <comando> [opzioni]
 
-Nota: il pacchetto npm "francesco-audit" è previsto ma non ancora pubblicato;
-"npx francesco-audit" oggi non funziona.
+Da una copia clonata o scaricata del repository, nella sua cartella:
+  node bin/francesco.mjs <comando> [opzioni]
 
 Comandi:
   init <dir>        Inizializza la Wiki e il kit skill nel workspace indicato
@@ -527,10 +528,10 @@ Opzioni install:
   --target DIR      Cartella di destinazione esplicita
 
 Esempi:
-  node bin/francesco.mjs init ../incarico-esempio --entity "Casa di Riposo Esempio" --period 2025
-  node bin/francesco.mjs bundle --out bundle/CLOUD-BUNDLE.md
-  node bin/francesco.mjs install --agent opencode
-  node bin/francesco.mjs doctor
+  npx francesco-audit init ../incarico-esempio --entity "Casa di Riposo Esempio" --period 2025
+  npx francesco-audit bundle --out francesco-cloud.md
+  npx francesco-audit install --agent opencode
+  npx francesco-audit doctor
 `);
 }
 
