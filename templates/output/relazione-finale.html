@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Relazione del revisore — {{ENTE}} — {{PERIODO}}</title>
+<style>
+  :root {
+    --ink: #15191f;
+    --muted: #5b6472;
+    --line: #c9cfd8;
+    --soft: #f3f5f8;
+    --accent: #1f4e79;
+  }
+  * { box-sizing: border-box; }
+  html { font-size: 10.5pt; }
+  body {
+    margin: 0;
+    color: var(--ink);
+    background: #fff;
+    font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
+    line-height: 1.5;
+  }
+  .sheet { max-width: 180mm; margin: 20mm auto; padding: 0 2mm; }
+  .cover { border-top: 3px solid var(--accent); padding-top: 18px; margin-bottom: 26px; }
+  .kicker { color: var(--muted); font-size: 8.5pt; letter-spacing: .1em; text-transform: uppercase; }
+  h1 { font-size: 22pt; margin: 6px 0 4px; line-height: 1.15; }
+  .subtitle { color: var(--muted); font-size: 11pt; margin: 0; }
+  h2 { font-size: 12.5pt; margin: 22px 0 8px; color: var(--accent); border-bottom: 1px solid var(--line); padding-bottom: 3px; break-after: avoid; }
+  h3 { font-size: 10.5pt; margin: 14px 0 4px; break-after: avoid; }
+  p { margin: 5px 0 9px; text-align: justify; }
+  table { width: 100%; border-collapse: collapse; margin: 10px 0 14px; font-size: 9pt; font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  th, td { border: 1px solid var(--line); padding: 5px 6px; vertical-align: top; text-align: left; }
+  th { background: var(--soft); font-weight: 600; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .opinion { border: 1px solid var(--accent); border-left: 5px solid var(--accent); padding: 12px 14px; margin: 12px 0; background: #fff; break-inside: avoid; }
+  .opinion h2 { border: 0; margin: 0 0 6px; padding: 0; }
+  .note { color: var(--muted); font-size: 9pt; }
+  .signature { margin-top: 34px; break-inside: avoid; }
+  .signature .line { border-top: 1px solid var(--ink); width: 72mm; margin-top: 34px; padding-top: 5px; font-size: 9pt; }
+  .toc { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 9.5pt; }
+  .toc ol { margin: 6px 0; padding-left: 20px; }
+  .toc li { margin: 2px 0; }
+  footer.doc { margin-top: 30px; border-top: 1px solid var(--line); padding-top: 6px; font-size: 7.5pt; color: var(--muted); display: flex; justify-content: space-between; gap: 12px; }
+  @media print {
+    @page { size: A4; margin: 18mm 16mm 20mm; }
+    html { font-size: 10pt; }
+    body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .sheet { max-width: none; margin: 0; padding: 0; }
+    .page-break { break-before: page; }
+    table { break-inside: auto; }
+    thead { display: table-header-group; }
+    tr { break-inside: avoid; }
+    .opinion, .signature { break-inside: avoid; }
+    footer.doc { position: fixed; bottom: 0; left: 0; right: 0; }
+    a { color: inherit; text-decoration: none; }
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <div class="cover">
+    <div class="kicker">Relazione del revisore legale</div>
+    <h1>{{ENTE}}</h1>
+    <p class="subtitle">Bilancio d'esercizio {{PERIODO}} · {{FRAMEWORK}}</p>
+    <p class="note">Destinatari: {{DESTINATARI}} · Data: {{DATA}} · Versione: {{VERSIONE}}</p>
+  </div>
+
+  <div class="toc">
+    <h2>Indice</h2>
+    <ol>
+      <li>Giudizio</li>
+      <li>Base del giudizio</li>
+      <li>Richiami d'informativa</li>
+      <li>Aspetti chiave della revisione</li>
+      <li>Continuità aziendale</li>
+      <li>Responsabilità della direzione</li>
+      <li>Responsabilità del revisore</li>
+      <li>Firma</li>
+    </ol>
+  </div>
+
+  <div class="opinion page-break">
+    <h2>1. Giudizio</h2>
+    <p>{{GIUDIZIO}}</p>
+  </div>
+
+  <h2>2. Base del giudizio</h2>
+  <p>{{BASE_GIUDIZIO}}</p>
+  <table>
+    <thead><tr><th>Elemento</th><th>Dettaglio</th></tr></thead>
+    <tbody>
+      <tr><td>Bilancio</td><td>{{BILANCIO}}</td></tr>
+      <tr><td>Framework contabile</td><td>{{FRAMEWORK}}</td></tr>
+      <tr><td>Principi di revisione</td><td>{{PRINCIPI_REVISIONE}}</td></tr>
+      <tr><td>Indipendenza</td><td>{{INDIPENDENZA}}</td></tr>
+    </tbody>
+  </table>
+
+  <h2>3. Richiami d'informativa</h2>
+  <p>{{RICHIAMI}}</p>
+
+  <h2>4. Aspetti chiave della revisione</h2>
+  <h3>{{KAM_TITOLO}}</h3>
+  <p><b>Perché significativo:</b> {{KAM_MOTIVO}}</p>
+  <p><b>Come trattato:</b> {{KAM_TRATTAMENTO}}</p>
+
+  <h2>5. Continuità aziendale</h2>
+  <p>{{CONTINUITA}}</p>
+
+  <h2>6. Responsabilità della direzione</h2>
+  <p>{{RESP_DIRIZIONE}}</p>
+
+  <h2>7. Responsabilità del revisore</h2>
+  <p>{{RESP_REVISORE}}</p>
+
+  <div class="signature">
+    <p>{{LUOGO}}, {{DATA}}</p>
+    <div class="line">{{FIRMA}}<br>{{REVISORE}}</div>
+  </div>
+
+  <footer class="doc">
+    <span>{{ENTE}} · Relazione {{PERIODO}}</span>
+    <span>Versione {{VERSIONE}} · Documento di lavoro</span>
+  </footer>
+</div>
+</body>
+</html>

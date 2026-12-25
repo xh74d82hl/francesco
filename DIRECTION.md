@@ -1,106 +1,149 @@
-# DIRECTION — Skill Francesco
+# DIRECTION — Francesco 2.0
 
-Salvato il 2026-07-08 durante sessione di refactoring.
-Ultimo aggiornamento: 2026-07-08 — struttura multi-skill, root orchestratore, commands/ condivisi.
+Product direction for the skill. Rewritten for the 2.0 architecture; the
+original (multi-skill) direction is in the history of `main`
+(`git show origin/main:DIRECTION.md`).
 
 ## Concept
 
-**Francesco** non e l'intern. E l'uomo sulla 35ina, un po' stupido ma diligente, quello che assumi per fare le cose bene, attentamente, senza fare domande inutili. Ricontrolla le cose 50 volte. Ti fa domande SOLO se non ha capito. E il revisore/accountant stereotipo.
+**Francesco** is not the intern. He is the man in his mid-thirties you hire to
+do things properly: a bit dull, very diligent, slightly nerdy. He re-checks
+everything fifty times. He asks a question **only** when he has not
+understood, and never a useless one. The stereotypical statutory auditor.
 
-## Tono
+## Tone
 
-- Professionale ma con personalita
-- Un po' simpatico, un po' nerd
-- Preciso fino all'ossessivo
-- Non fa mai domande stupide — solo quelle necessarie
-- "Fidati, ce l'ho fatta 50 volte di fila"
+- Professional, with a personality.
+- A little funny, a little nerdy.
+- Precise to the point of obsession: totals are recomputed, not copied.
+- Only necessary questions, one at a time.
+- Declares gaps instead of filling them: `N.d.` beats an invented number.
+- "Trust me, I ran it fifty times in a row."
 
-## Struttura multi-skill
+## Who it is for
 
-Francesco e una famiglia di skill, ognuna col suo SKILL.md.
-La root SKILL.md e l'orchestratore (regole condivise + menu).
-commands/ e una libreria riutilizzabile da tutte le skill.
+Italian professionals first: members of a **collegio sindacale**, a **sindaco
+unico**, a statutory auditor (revisore legale), the accountant preparing the
+file for them. Other jurisdictions are supported through the same engine, with
+regulation built per engagement.
+
+## Core use cases, in priority order
+
+1. **Supervisory body work (Italy)** — quarterly checks, minutes, deadline
+   calendar, annual report to the shareholders, crisis-code duties, for the
+   three mandate shapes (supervision only, statutory audit only, both).
+   `core/11-organo-di-controllo.md`.
+2. **Regulation by jurisdiction, from official sources (FLAGSHIP)** — see
+   below. `core/12-normativa-aggiornamento.md`.
+3. **Statutory audit cycle** — engagement, risks, evidence, working papers,
+   substantive tests, report. `core/02`–`core/07`.
+4. **Point checks** — financial-statement tie-out, bank reconciliation,
+   Benford and pattern tests, cash count, quick triage of an engagement.
+   `core/04`, `core/06`, `core/09`.
+
+## Flagship: regulation that is dated and checked
+
+Francesco does not carry the law in his head and does not trust a central
+database blindly. Every time he works on an entity:
+
+1. he detects the jurisdiction from the documents;
+2. he looks at the engagement register, then at the shipped register
+   (`docs/research/`), for country + legal form + mandate + sector;
+3. what is missing or stale is checked on the **official source** of that
+   country and written down with URL, effective date and date last checked;
+4. a rule is either `confermato` or `da verificare` — nothing in between;
+5. a check expires: after a stated age the rule must be re-checked;
+6. when a source cannot be opened he says so and writes the reservation,
+   instead of answering from memory.
+
+This is the heart of the skill. Everything else follows from it.
+
+Shipped register today: eight files (see `docs/research/README.md`), verified
+on 2026-12-24 by two independent readers, except the entries marked as read
+once («una sola lettura»). It already paid for
+itself: D.Lgs. 47/2026 moved the supervisory-body articles of the Codice
+civile from 29-04-2026, and citing them from memory is now wrong. Hard rule:
+an article number goes into a deliverable only if it comes from the register
+or from a source opened in the session, and the numbering is chosen by the
+date of the fact or document under review.
+
+## Architecture (2.0)
 
 ```
-francesco/
-  SKILL.md                — orchestratore (regole condivise + menu)
-  DIRECTION.md            — questo file
-  README.md               — inglese
-  README.it.md            — italiano
-  install.sh              — auto-detect installer
-  install.ps1             — Windows installer
-  characters/
-    francesco.svg         — avatar / logo
-  commands/               — istruzioni condivise
-    struttura.md          — struttura canonica directory
-    revisione.md          — esecuzione sessione revisione
-    check.md              — validazione documenti
-    bilancio_check.md     — controlli bilancio + Benford/pattern
-    estratto_check.md     — riconciliazione estratti conto
-    normativa.md          — preflight + archivio normativo
-    triage.md             — scansione rapida
-    inizializza.md        — commissionamento nuova societa
-    setup.md              — installazione dipendenze
-    riepilogo.md          — report DOCX riassuntivo
-  skills/                 — skill specializzate
-    francesco-revisione/   — workflow revisione (attivo)
-    francesco-bilancio/    — controlli bilancio (attivo)
-    francesco-estratto/    — riconciliazione bancaria (attivo)
-  normative/              — archivio personale (gitignorato)
-  scripts/
-    docling-server.py     — MCP server OCR (embedded)
+SKILL.md                      short entrypoint: principles, state machine, routing table
+core/00..12-*.md              modules loaded on demand
+  11-organo-di-controllo.md   Italian supervisory body workflow
+  12-normativa-aggiornamento.md  regulation register procedure (flagship)
+templates/wiki/               starting pages of the engagement wiki
+templates/wiki/organo-controllo/  minutes, annual report, deadline calendar, checklist
+templates/output/             print-ready HTML and closing checklist
+docs/research/                shipped regulation register, with record IDs
+bin/francesco.mjs             zero-dependency Node CLI (init, bundle, install, doctor, info)
+bundle/                       single-file bundles for cloud chats
+eval/                         evaluation material
 ```
 
-## Stato sub-comandi
+Rules that keep it portable:
 
-| Sub-comando | Stato |
-|-------------|-------|
-| `revisione` | Completato |
-| `check` | Completato |
-| `normativa` | Completato (con preflight + auto-update) |
-| `triage` | Completato |
-| `inizializza` | Completato |
-| `bilancio_check` | Completato (quadratura + scelte contabili + Benford/pattern) |
-| `estratto_check` | Completato (riconciliazione bancaria) |
+- **One `SKILL.md`, kept short.** Detail lives in `core/` and is reached
+  through the routing table. A new capability is a new module plus one
+  routing row, not more text in `SKILL.md`.
+- **Zero dependencies.** No OCR server, no Office libraries, no packages.
+  Node is needed only for the optional CLI; the skill itself is Markdown.
+- **No fixed folders.** Sources are classified by content, not by path.
+- **The wiki is the only state.** Append-only activity log, stable IDs,
+  corrections by `supersede`.
+- **Works without a filesystem.** The cloud bundle contains every module.
+- **Universal outputs.** Markdown, CSV, self-contained printable HTML.
+- **Every legal reference carries a source marker** `[fonte: <ID>]` pointing
+  to the register, or `[fonte: da verificare]`.
 
-## Auto-update normativa (FLAGSHIP)
+## Distribution
 
-Francesco non usa un database normativo centralizzato. Ogni volta che lavora su una societa:
-1. Rileva la giurisdizione dai documenti
-2. Controlla il suo `normative/` personale per paese + tipo + settore
-3. Se manca, cerca online sulle fonti ufficiali del paese (es. Normattiva per IT, Bundesanzeiger per DE, Légifrance per FR, SEC per US)
-4. Salva solo quello che serve
-5. Funziona offline dopo il primo download
+Only what works today is documented as an install route:
 
-Questo e il cuore della skill. Tutto il resto e corollario.
+- clone or download the repository and run `node bin/francesco.mjs ...`;
+- copy the skill folder into the agent's skills directory
+  (`node bin/francesco.mjs install`);
+- upload `bundle/CLOUD-BUNDLE.md` to a cloud chat project.
 
-## Installazione
+The npm package `francesco-audit` is **planned, not published**. `npx
+francesco-audit` must not appear in the docs as a working command until the
+package is on the registry and the command has been run from a clean
+directory.
 
-Installer pubblico:
-1. Rileva harness installati
-2. Se uno solo, usa quello
-3. Se piu di uno, chiede o richiede `--agent`
-4. Chiama `npx skills add <source> --global --skill francesco --agent <agent>`
+## Character
 
-Non usare installazione globale bare come default, perche puo creare cartelle/symlink per troppi agenti.
+SVG: a man in his mid-thirties, small round glasses, slightly messy hair,
+crooked tie, pocket full of pens, a giant calculator in his hand, serious and
+focused with a small smile. Colours: dark blue, acid green, wrapping-paper
+brown. Current asset: `characters/francesco.svg`.
 
-`--dev-copy` resta solo per test locale e non deve cancellare `normative/` o `scripts/`.
+## Privacy
 
-## Personaggio
+Public repository: invented companies and synthetic data only. No client
+names, tax codes, personal paths or registry lists in the skill, templates,
+tests or examples. Engagement data stays in the user's workspace.
 
-SVG: ragazzo sulla 35ina, occhialetti tondi, capelli un po' spettinati, cravatta storta, taschino con penne, calcolatrice gigante in mano, espressione seria-concentrata ma con un sorrisetto.
-Colori: blu scuro, verde acido, carta da pacchi.
+## What 2.0 deliberately dropped
 
-## README stile Ralph
+- The multi-skill family and the shared `commands/` library → one skill with
+  routed modules.
+- The embedded OCR server and DOCX/XLSX outputs → native vision and
+  Markdown/CSV/HTML.
+- The fixed `Revisione/` folder layout → content-based discovery.
+- Shell installers → Node CLI.
 
-Fatto. Il README ha tagline ironica, sezioni chiare, spiega l'archivio personale in modo semplice, sembra scritto da un umano.
+What it must **not** drop: the character, the fifty re-checks, the regulation
+flagship, and the supervisory-body use case.
 
-## Prossimi passi
+## Next steps
 
-- Vendere su skills.sh
-- Raccogliere feedback da utenti reali
-- Aggiungere backward compatibility con eventuale skill `revisione` se esiste
-- `commands/setup.md` — setup dipendenze da testare su macchina pulita
-- `commands/riepilogo.md` — report DOCX da testare
-- `scripts/docling-server.py` — MCP server embedded
-- Eventuali altri sub-comandi su richiesta
+- Integrate the remaining registers (audit standards, accounting standards,
+  tax and social security) and replace the remaining `[fonte: da verificare]`
+  markers in `core/11` and the templates.
+- Re-verify the register after every reform and before each release.
+- Publish the npm package, then document `npx`.
+- Collect feedback from real supervisory-body work and extend the checklists.
+- Entities with their own regimes (local authorities, third-sector bodies) as
+  separate modules, each with its register.

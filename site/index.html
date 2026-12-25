@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Francesco — skill per revisione legale e organo di controllo</title>
+<meta name="description" content="Francesco è una skill per agenti AI: revisione legale, collegio sindacale e sindaco unico, registro normativo datato. Markdown puro, zero dipendenze, licenza MIT.">
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #fbf7ea;
+  --surface: #fffdf6;
+  --text: #1d1a12;
+  --muted: #5a5444;
+  --accent: #7a4a00;
+  --border: #d9cfb2;
+  --band: #ffc40c;
+  --band-text: #1d1a12;
+  --button-bg: #1d1a12;
+  --button-text: #fbf7ea;
+  --code-bg: #f0e9d2;
+  --term-bg: #0f1114;
+  --term-text: #d9dccf;
+  --term-ok: #7fd1a2;
+  --term-prompt: #f5c542;
+  --term-dim: #a3a898;
+  --strip-bg: #ffc40c;
+  --strip-text: #1d1a12;
+  --strip-edge: #ffc40c;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #16140e;
+    --surface: #201d14;
+    --text: #efe9d8;
+    --muted: #b8b09a;
+    --accent: #f5c542;
+    --border: #4a4433;
+    --band: #f5c542;
+    --band-text: #16140e;
+    --button-bg: #f5c542;
+    --button-text: #16140e;
+    --code-bg: #2b2719;
+    --strip-bg: #201d14;
+    --strip-text: #f5c542;
+    --strip-edge: #f5c542;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  overflow-wrap: break-word;
+}
+h1, h2, h3 { font-family: ui-serif, Georgia, "Times New Roman", serif; line-height: 1.15; margin: 0; }
+h1 { font-size: clamp(2.2rem, 6vw, 3.1rem); letter-spacing: -0.02em; text-wrap: balance; }
+h2 { font-size: clamp(1.6rem, 4vw, 2.3rem); margin-bottom: 0.9rem; }
+h3 { font-size: 1.1rem; margin-bottom: 0.4rem; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+p { margin: 0 0 1rem; }
+a { color: var(--accent); text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
+img { max-width: 100%; height: auto; display: block; }
+code, pre, kbd { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+code { background: var(--code-bg); padding: 0.1em 0.35em; border-radius: 4px; font-size: 0.9em; }
+.wrap { max-width: 68rem; margin: 0 auto; padding: 0 1.25rem; }
+.skip {
+  position: absolute; left: 1rem; top: -4rem; z-index: 10;
+  background: var(--button-bg); color: var(--button-text);
+  padding: 0.6rem 1rem; border-radius: 6px; font-weight: 600;
+}
+.skip:focus { top: 1rem; }
+
+.top { border-bottom: 1px solid var(--border); }
+.top .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 1.5rem; padding-top: 0.9rem; padding-bottom: 0.9rem; }
+.brand { font-family: ui-serif, Georgia, serif; font-weight: 700; font-size: 1.2rem; color: var(--text); text-decoration: none; margin-right: auto; }
+.top ul { display: flex; flex-wrap: wrap; gap: 0.2rem 1.1rem; list-style: none; margin: 0; padding: 0; }
+.top li a { display: inline-block; padding: 0.3rem 0; color: var(--text); text-decoration: none; border-bottom: 2px solid transparent; }
+.top li a:hover { border-bottom-color: var(--accent); }
+@media (max-width: 40rem) {
+  .top nav { width: 100%; }
+  .top ul { flex-wrap: nowrap; overflow-x: auto; gap: 0 0.7rem; }
+  .top li a { padding: 0.75rem 0; white-space: nowrap; font-size: 0.95rem; }
+}
+
+.hero { padding: 3rem 0 2.5rem; }
+.hero .wrap { display: grid; gap: 2rem; align-items: center; }
+.hero .wrap > * { min-width: 0; }
+@media (min-width: 60rem) { .hero .wrap { grid-template-columns: 1.1fr 1fr; gap: 3rem; } }
+.nb { white-space: nowrap; }
+.kicker { font-size: 0.85rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); font-weight: 600; margin-bottom: 0.8rem; }
+.lead { font-size: 1.2rem; color: var(--muted); margin-top: 1.1rem; max-width: 34rem; }
+.traits { font-family: ui-serif, Georgia, serif; font-style: italic; margin-top: 0.2rem; }
+.actions { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 1.5rem; }
+.btn {
+  display: inline-block; padding: 0.7rem 1.2rem; border-radius: 8px; font-weight: 600;
+  text-decoration: none; border: 2px solid var(--button-bg);
+}
+.btn.primary { background: var(--button-bg); color: var(--button-text); }
+.btn.ghost { color: var(--text); }
+.btn:hover { text-decoration: underline; }
+.portrait { margin: 0; }
+.portrait img { border-radius: 14px; border: 1px solid var(--border); }
+
+.band { background: var(--strip-bg); color: var(--strip-text); padding: 1rem 0; font-family: ui-serif, Georgia, serif; font-size: 1.25rem; }
+.band p { margin: 0; border-left: 3px solid var(--strip-edge); padding-left: 0.9rem; }
+
+section { padding: 3.2rem 0; }
+section + section { border-top: 1px solid var(--border); }
+.intro { color: var(--muted); max-width: 44rem; }
+.cards { display: grid; gap: 1rem; margin-top: 1.5rem; padding: 0; list-style: none; }
+@media (min-width: 48rem) { .cards { grid-template-columns: repeat(3, 1fr); } .cards.two { grid-template-columns: repeat(2, 1fr); } }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1.2rem 1.25rem; min-width: 0; }
+.card p:last-child, .card ul:last-child { margin-bottom: 0; }
+.card ul { padding-left: 1.1rem; margin: 0.4rem 0 0; }
+.card li { margin-bottom: 0.3rem; }
+
+.phases { list-style: none; margin: 1.5rem 0 0; padding: 0; display: grid; gap: 0.6rem; counter-reset: fase -1; }
+@media (min-width: 48rem) { .phases { grid-template-columns: repeat(3, 1fr); } }
+.phases li { counter-increment: fase; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 0.8rem 1rem 0.8rem 3.2rem; position: relative; min-width: 0; }
+.phases li::before {
+  content: counter(fase); position: absolute; left: 0.9rem; top: 0.8rem;
+  width: 1.6rem; height: 1.6rem; border-radius: 50%; display: grid; place-items: center;
+  background: var(--band); color: var(--band-text); font-weight: 700; font-size: 0.9rem;
+}
+.phases strong { display: block; }
+.phases span { color: var(--muted); font-size: 0.95rem; }
+@media (max-width: 30rem) {
+  .phases { grid-template-columns: repeat(2, 1fr); }
+  .phases li { padding: 0.7rem 0.6rem 0.7rem 2.7rem; }
+  .phases li::before { left: 0.6rem; top: 0.65rem; }
+  .phases span { display: none; }
+}
+
+.term { background: var(--term-bg); color: var(--term-text); border-radius: 12px; border: 1px solid #2a2e35; margin: 1.2rem 0 0; overflow: hidden; }
+.term-title { font: 600 0.8rem/1.4 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--term-dim); padding: 0.7rem 1rem; border-bottom: 1px solid #2a2e35; margin: 0; }
+.term pre { margin: 0; padding: 1rem; overflow-x: auto; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 0.82rem; line-height: 1.5; tab-size: 2; }
+.term pre.out { white-space: pre; overflow-wrap: normal; }
+.term pre.total { border-top: 1px solid #2a2e35; font-weight: 700; }
+.term details { border-top: 1px solid #2a2e35; }
+.term summary { cursor: pointer; padding: 0.7rem 1rem; color: var(--term-prompt); font-weight: 600; font-size: 0.9rem; }
+.term summary:focus-visible { outline: 3px solid var(--term-prompt); outline-offset: -3px; }
+.honest { border-left: 4px solid var(--band); padding-left: 0.9rem; margin-top: 1.1rem; max-width: 34rem; font-size: 0.98rem; }
+.term pre:focus-visible { outline: 3px solid var(--term-prompt); outline-offset: -3px; }
+.term .prompt { color: var(--term-prompt); }
+.term .ok { color: var(--term-ok); font-weight: 700; }
+.term .dim { color: var(--term-dim); }
+details.more { margin-top: 1.2rem; }
+details.more summary { cursor: pointer; font-weight: 600; padding: 0.4rem 0; width: fit-content; }
+.note { border-left: 4px solid var(--band); padding: 0.2rem 0 0.2rem 1rem; margin: 1.5rem 0 0; max-width: 46rem; }
+.note p:last-child { margin-bottom: 0; }
+dl.states { margin: 1rem 0 0; }
+dl.states dt { font-weight: 700; margin-top: 0.7rem; }
+dl.states dd { margin: 0.1rem 0 0; color: var(--muted); }
+.limits { padding-left: 1.2rem; max-width: 46rem; }
+.limits li { margin-bottom: 0.6rem; }
+footer { border-top: 1px solid var(--border); padding: 2rem 0 3rem; color: var(--muted); font-size: 0.95rem; }
+footer p { margin-bottom: 0.4rem; }
+</style>
+</head>
+<body>
+<a class="skip" href="#contenuto">Salta al contenuto</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#inizio">Francesco</a>
+    <nav aria-label="Sezioni della pagina">
+      <ul>
+        <li><a href="#cosa-fa">Cosa fa</a></li>
+        <li><a href="#fasi">Fasi</a></li>
+        <li><a href="#organo">Sindaci</a></li>
+        <li><a href="#installazione">Installa</a></li>
+        <li><a href="#output">Output</a></li>
+        <li><a href="#limiti">Limiti</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="contenuto">
+  <div class="hero" id="inizio">
+    <div class="wrap">
+      <div>
+        <p class="kicker">Skill per agenti AI · revisione legale · sindaci</p>
+        <h1>Francesco ricontrolla. <span class="nb">Poi ricontrolla.</span></h1>
+        <p class="lead">Una skill che accompagna il revisore e il sindaco dall'incarico alla relazione: legge i documenti, tiene traccia di tutto in una wiki Markdown e ti dice, in parole semplici, cosa manca ancora. Funziona con opencode, Claude Code e Cursor.</p>
+        <p class="traits">35 anni. Occhialetti tondi. Sguardo assente. Precisione maniacale.</p>
+        <p class="honest">Detto subito: legge e prepara, non firma. E le norme non ancora controllate sulla fonte restano segnate «da verificare».</p>
+        <div class="actions">
+          <a class="btn primary" href="#installazione">Installalo in quattro comandi</a>
+          <a class="btn ghost" href="https://github.com/xh74d82hl/francesco">Codice su GitHub</a>
+        </div>
+      </div>
+      <figure class="portrait">
+        <img src="assets/francesco.jpg" width="1376" height="768"
+             alt="Illustrazione: Francesco, revisore in giacca marrone e occhiali tondi, seduto alla scrivania con una mano sulla fronte, tra faldoni, una calcolatrice, una tazza di caffè e fogli sparsi. Alle sue spalle un cartello dice «Talk is cheap. Show me the code.»">
+      </figure>
+    </div>
+  </div>
+
+  <div class="band">
+    <div class="wrap">
+      <p>Fa solo le domande necessarie. In compenso, le fa tutte.</p>
+    </div>
+  </div>
+
+  <section id="cosa-fa" aria-labelledby="t-cosa-fa">
+    <div class="wrap">
+      <h2 id="t-cosa-fa">Cosa fa</h2>
+      <p class="intro">Francesco è un insieme di istruzioni in Markdown che un agente AI carica quando serve. Non è un programma che gira per conto suo: lavora dentro l'agente che usi già.</p>
+      <ul class="cards">
+        <li class="card">
+          <h3>Revisione legale</h3>
+          <p>Segue l'intero incarico in nove fasi, dall'intake alla chiusura: rischi, evidenze, carte di lavoro, controlli di sostanza, rilievi e relazione finale.</p>
+        </li>
+        <li class="card">
+          <h3>Organo di controllo</h3>
+          <p>Collegio sindacale e sindaco unico: verifiche trimestrali, verbali, scadenziario e relazione annuale ai soci, secondo il mandato ricevuto.</p>
+        </li>
+        <li class="card">
+          <h3>Normativa con la data</h3>
+          <p>Un registro delle norme, otto file per materia: ogni regola porta fonte ufficiale, link e data dell'ultimo controllo, oppure il marcatore «da verificare». In questa versione ne restano diversi. Le citazioni sono datate: quando una norma cambia, si vede a quale testo ci si riferisce.</p>
+        </li>
+      </ul>
+      <ul class="cards two">
+        <li class="card">
+          <h3>La wiki è l'unica memoria</h3>
+          <p>Lo stato dell'incarico vive in pagine Markdown leggibili da una persona: contesto dell'ente, rischi, mappa dei documenti, richieste, rilievi, carte di lavoro e un registro delle attività in sola aggiunta. Niente si cancella: le correzioni sono nuove voci datate.</p>
+        </li>
+        <li class="card">
+          <h3>Zero dipendenze</h3>
+          <p>Niente OCR, niente LibreOffice, niente librerie Office. PDF e scansioni li legge il modello. In uscita: Markdown, CSV e HTML autonomo, da stampare in PDF dal browser.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="fasi" aria-labelledby="t-fasi">
+    <div class="wrap">
+      <h2 id="t-fasi">Le fasi, in ordine</h2>
+      <p class="intro">Nove fasi, numerate da 0 a 8: per questo il banner qui sotto dice «Fase 3/8». Ogni sessione riparte dalla wiki e mostra a che punto sei. Francesco carica un modulo solo quando la fase lo richiede.</p>
+      <ol class="phases">
+        <li><strong>Intake</strong><span>Ente, periodo, obiettivo, documenti disponibili.</span></li>
+        <li><strong>Incarico</strong><span>Profilo, mandato, indipendenza, materialità.</span></li>
+        <li><strong>Rischi</strong><span>Cicli, asserzioni, frode, controlli, risposte.</span></li>
+        <li><strong>Evidenze</strong><span>Lettura delle fonti, fatti estratti, mappa documentale.</span></li>
+        <li><strong>Carte di lavoro</strong><span>Procedure, campioni, risultati, conclusioni.</span></li>
+        <li><strong>Sostanza</strong><span>Quadrature, riconciliazioni, analisi, test di Benford.</span></li>
+        <li><strong>Rilievi</strong><span>Gravità, evidenza, risposta della direzione.</span></li>
+        <li><strong>Relazione</strong><span>Giudizio, aspetti chiave, continuità aziendale, firma.</span></li>
+        <li><strong>Chiusura</strong><span>Snapshot, indice, archivio, prossima azione.</span></li>
+      </ol>
+      <div class="term">
+        <p class="term-title" id="t-banner">Il banner che Francesco mostra a ogni passo (esempio dal README, ente inventato)</p>
+        <pre tabindex="0" role="region" aria-labelledby="t-banner">[Francesco · Fase 3/8 · Evidenze]
+<span class="dim">Fatto:</span>    letto bilancio 2025 (D-003) ed estratto Banca Esempio (D-011)
+<span class="dim">Ora:</span>      aggiorno la mappa documentale
+<span class="dim">Mi serve:</span> nota integrativa 2025 (anche scansione)
+<span class="dim">Prossimo:</span> quadratura SP/CE</pre>
+      </div>
+    </div>
+  </section>
+
+  <section id="organo" aria-labelledby="t-organo">
+    <div class="wrap">
+      <h2 id="t-organo">Collegio sindacale e sindaco unico</h2>
+      <p class="intro">Prima di tutto Francesco chiarisce con quale mandato lavori: sola vigilanza, sola revisione legale, oppure entrambe. Se dai documenti non si capisce, si ferma e lo chiede.</p>
+      <ul class="cards two">
+        <li class="card">
+          <h3>Cosa prepara</h3>
+          <ul>
+            <li>Checklist della verifica trimestrale</li>
+            <li>Verbale della verifica trimestrale</li>
+            <li>Scadenziario dell'organo di controllo</li>
+            <li>Relazione annuale ai soci</li>
+          </ul>
+        </li>
+        <li class="card">
+          <h3>Come tratta le norme</h3>
+          <dl class="states">
+            <dt><code>confermato</code></dt>
+            <dd>Il testo è stato aperto sulla fonte ufficiale alla data indicata e dice ciò che la voce riporta.</dd>
+            <dt><code>da verificare</code></dt>
+            <dd>Tutto il resto: ricordato a memoria, letto altrove, fonte non raggiungibile, controllo scaduto.</dd>
+          </dl>
+        </li>
+      </ul>
+      <div class="note">
+        <p><strong>Detto con franchezza:</strong> in questa versione diversi riferimenti normativi dei moduli portano ancora il marcatore «da verificare». Francesco li segnala uno per uno invece di darli per buoni. Una regola senza fonte e senza data di controllo non entra in un verbale.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="installazione" aria-labelledby="t-installazione">
+    <div class="wrap">
+      <h2 id="t-installazione">Installazione</h2>
+      <p class="intro">Serve Node.js 18 o successivo, solo per il comando di installazione. La skill in sé è Markdown: senza Node puoi copiare a mano <code>SKILL.md</code>, <code>core/</code>, <code>templates/</code> e <code>docs/research/</code> nella cartella delle skill del tuo agente.</p>
+      <div class="term">
+        <p class="term-title" id="t-comandi">Terminale</p>
+        <pre tabindex="0" role="region" aria-labelledby="t-comandi"><span class="dim"># 1. prendi una copia locale</span>
+<span class="prompt">$</span> git clone https://github.com/xh74d82hl/francesco.git
+<span class="prompt">$</span> cd francesco
+
+<span class="dim"># 2. controlla che il pacchetto sia integro</span>
+<span class="prompt">$</span> node bin/francesco.mjs doctor
+
+<span class="dim"># 3. installa la skill nel tuo agente (opencode, claude-code, cursor)</span>
+<span class="prompt">$</span> node bin/francesco.mjs install --agent opencode
+<span class="dim">#    oppure in una cartella a scelta: install --target &lt;cartella&gt;</span>
+
+<span class="dim"># 4. facoltativo: prepara la wiki per un incarico</span>
+<span class="prompt">$</span> node bin/francesco.mjs init ../incarico-esempio --entity "Casa di Riposo Esempio" --period 2025</pre>
+      </div>
+      <div class="note">
+        <p><strong>Non è su npm.</strong> <code>francesco-audit</code> è il nome previsto, ma il pacchetto non è pubblicato: <code>npx francesco-audit</code> oggi non funziona. Quando funzionerà, lo scriveremo qui.</p>
+        <p><strong>Se il ramo principale mostra ancora la versione originale multi-skill</strong>, usa il ramo che contiene questa versione: i comandi qui sopra funzionano solo lì.</p>
+        <p><strong>Senza terminale:</strong> per Claude Projects, ChatGPT Projects e Gemini Gems il repository contiene un bundle in un solo file, nella cartella <code>bundle/</code>, da caricare come file di conoscenza del progetto. Pesa circa 300 kB; i limiti di dimensione dei singoli servizi non li abbiamo provati.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="output" aria-labelledby="t-output">
+    <div class="wrap">
+      <h2 id="t-output">Output reale</h2>
+      <p class="intro">Quello che segue è l'output dei comandi, copiato così com'è dalla versione da cui è costruita questa pagina; l'elenco dei controlli cresce insieme alla skill. Francesco controlla anche se stesso: <code>doctor</code> verifica file, frontmatter, assenza di dipendenze e di risorse esterne nei modelli di stampa.</p>
+      <div class="term">
+        <p class="term-title" id="t-doctor">node bin/francesco.mjs doctor</p>
+        <!-- cli:doctor:start -->
+        <pre class="out" tabindex="0" role="region" aria-labelledby="t-doctor">Francesco doctor — v2.0.0 — node v26.15.1
+
+  <span class="ok">PASS</span>  file presente: SKILL.md
+  <span class="ok">PASS</span>  file presente: skill.json
+  <span class="ok">PASS</span>  file presente: package.json
+  <span class="ok">PASS</span>  file presente: bin/francesco.mjs
+  <span class="ok">PASS</span>  file presente: core/00-motore-wiki.md
+  <span class="ok">PASS</span>  file presente: core/01-ingestione.md</pre>
+        <details>
+          <summary>Mostra gli altri 38 controlli</summary>
+          <pre class="out" tabindex="0" role="region" aria-labelledby="t-doctor">  <span class="ok">PASS</span>  file presente: core/02-onboarding-incarico.md
+  <span class="ok">PASS</span>  file presente: core/03-analisi-rischi.md
+  <span class="ok">PASS</span>  file presente: core/04-verifiche-periodiche.md
+  <span class="ok">PASS</span>  file presente: core/05-carte-lavoro.md
+  <span class="ok">PASS</span>  file presente: core/06-controlli-sostanza.md
+  <span class="ok">PASS</span>  file presente: core/07-relazione-finale.md
+  <span class="ok">PASS</span>  file presente: core/08-output-universali.md
+  <span class="ok">PASS</span>  file presente: core/09-guida-utente.md
+  <span class="ok">PASS</span>  file presente: core/10-principi-e-normativa.md
+  <span class="ok">PASS</span>  file presente: core/11-organo-di-controllo.md
+  <span class="ok">PASS</span>  file presente: core/12-normativa-aggiornamento.md
+  <span class="ok">PASS</span>  file presente: templates/wiki/INDEX.md
+  <span class="ok">PASS</span>  file presente: templates/wiki/organo-controllo/verbale-verifica-trimestrale.md
+  <span class="ok">PASS</span>  file presente: templates/wiki/organo-controllo/relazione-annuale-art-2429.md
+  <span class="ok">PASS</span>  file presente: templates/wiki/organo-controllo/scadenziario.md
+  <span class="ok">PASS</span>  file presente: templates/wiki/organo-controllo/checklist-verifica-trimestrale.md
+  <span class="ok">PASS</span>  file presente: docs/research/README.md
+  <span class="ok">PASS</span>  file presente: templates/wiki/contesto-ente.md
+  <span class="ok">PASS</span>  file presente: templates/wiki/rischi-controlli.md
+  <span class="ok">PASS</span>  file presente: templates/wiki/anomalie-findings.md
+  <span class="ok">PASS</span>  file presente: templates/output/carta-lavoro.html
+  <span class="ok">PASS</span>  file presente: templates/output/relazione-finale.html
+  <span class="ok">PASS</span>  SKILL.md ha frontmatter YAML
+  <span class="ok">PASS</span>  frontmatter: name
+  <span class="ok">PASS</span>  frontmatter: description
+  <span class="ok">PASS</span>  frontmatter: license
+  <span class="ok">PASS</span>  registro normativo: record presenti in docs/research
+  <span class="ok">PASS</span>  marcatori [fonte: ID] risolti nel registro
+  <span class="ok">PASS</span>  package.json: zero dependencies
+  <span class="ok">PASS</span>  package.json: zero devDependencies
+  <span class="ok">PASS</span>  package.json: bin definito
+  <span class="ok">PASS</span>  nessuna dipendenza legacy nel codice
+  <span class="ok">PASS</span>  CSS print: templates/output/carta-lavoro.html
+  <span class="ok">PASS</span>  nessuna risorsa esterna: templates/output/carta-lavoro.html
+  <span class="ok">PASS</span>  CSS print: templates/output/relazione-finale.html
+  <span class="ok">PASS</span>  nessuna risorsa esterna: templates/output/relazione-finale.html
+  <span class="ok">PASS</span>  bundle full aggiornato
+  <span class="ok">PASS</span>  bundle compact aggiornato</pre>
+        </details>
+        <pre class="out total" tabindex="0" role="region" aria-labelledby="t-doctor">44/44 controlli superati</pre>
+        <!-- cli:doctor:end -->
+      </div>
+      <details class="more">
+        <summary>Mostra anche l'aiuto completo della CLI (<code>--help</code>)</summary>
+        <div class="term">
+          <p class="term-title" id="t-help">node bin/francesco.mjs --help</p>
+          <pre class="out" tabindex="0" role="region" aria-labelledby="t-help"><!-- cli:help:start -->francesco-audit — CLI zero-dependency per la skill Francesco 2.0
+
+Uso (dalla cartella del repository clonato o scaricato):
+  node bin/francesco.mjs &lt;comando&gt; [opzioni]
+
+Nota: il pacchetto npm "francesco-audit" è previsto ma non ancora pubblicato;
+"npx francesco-audit" oggi non funziona.
+
+Comandi:
+  init &lt;dir&gt;        Inizializza la Wiki e il kit skill nel workspace indicato
+  bundle            Esporta il bundle unico per cloud (stdout o --out)
+  install           Copia la skill in una cartella agente
+  doctor            Verifica integrità, frontmatter e zero dipendenze
+  info              Mostra versione, comandi e percorsi
+  help              Questo messaggio
+
+Opzioni init:
+  --entity NOME     Nome ente (default: nome cartella)
+  --period 2025     Periodo: anno o intervallo, es. 2024-2025 (default: anno corrente)
+  --state DIR       Cartella stato Wiki (default: wiki), dentro la cartella dell'incarico
+  --allow-outside   Consente a --state di puntare fuori dalla cartella dell'incarico
+  --force           Sovrascrive i file esistenti
+
+Opzioni bundle:
+  --compact         Solo SKILL + core + template Wiki + checklist
+  --out FILE        Scrivi su file invece che stdout
+
+Opzioni install:
+  --agent NOME      opencode | claude-code | cursor
+  --target DIR      Cartella di destinazione esplicita
+
+Esempi:
+  node bin/francesco.mjs init ../incarico-esempio --entity "Casa di Riposo Esempio" --period 2025
+  node bin/francesco.mjs bundle --out bundle/CLOUD-BUNDLE.md
+  node bin/francesco.mjs install --agent opencode
+  node bin/francesco.mjs doctor<!-- cli:help:end --></pre>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section id="limiti" aria-labelledby="t-limiti">
+    <div class="wrap">
+      <h2 id="t-limiti">Cosa non è</h2>
+      <ul class="limits">
+        <li><strong>Non firma al posto tuo.</strong> Le conclusioni restano del professionista: Francesco chiede conferma prima di chiudere una carta di lavoro o la relazione.</li>
+        <li><strong>Non decide dove vanno i documenti.</strong> Li legge il modello dell'agente che usi: se è un servizio cloud, le carte del cliente escono dal tuo computer. Sceglilo di conseguenza.</li>
+        <li><strong>Non avvisa il cliente al posto tuo.</strong> La legge italiana (L. 132/2025, art. 13) chiede al professionista di informare il cliente quando usa strumenti di intelligenza artificiale. Questa pagina non è un parere legale: il testo va letto alla fonte.</li>
+        <li><strong>Non è una banca dati giuridica.</strong> Tiene un registro datato e ti dice cosa non è stato controllato. Il controllo sulla fonte ufficiale resta un passaggio da fare.</li>
+        <li><strong>Non produce DOCX o XLSX.</strong> Scelta voluta: Markdown, CSV e HTML stampabile si aprono ovunque e si verificano a occhio.</li>
+        <li><strong>Non legge le scansioni da solo.</strong> Serve un modello con capacità di visione; altrimenti gli si passa il testo.</li>
+        <li><strong>Non ha fretta.</strong> Questo, a dire il vero, è un pregio.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Francesco è software libero con <a href="https://github.com/xh74d82hl/francesco/blob/main/LICENSE">licenza MIT</a>. Codice e segnalazioni: <a href="https://github.com/xh74d82hl/francesco">github.com/xh74d82hl/francesco</a> · <a href="https://github.com/xh74d82hl/francesco/issues">apri una segnalazione</a>.</p>
+    <p>Dello stesso autore: <a href="https://github.com/xh74d82hl/italian-gaap-kpi-analyzer">italian-gaap-kpi-analyzer</a>, indici di bilancio dallo schema dell'art. 2424 c.c. · <a href="https://github.com/xh74d82hl">profilo GitHub</a>.</p>
+    <p>Gli enti citati negli esempi sono inventati. Questa pagina non carica font, script o tracciatori esterni.</p>
+  </div>
+</footer>
+</body>
+</html>

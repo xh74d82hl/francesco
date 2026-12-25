@@ -1,0 +1,54 @@
+{
+  "name": "francesco-audit",
+  "version": "2.0.0",
+  "description": "Francesco 2.0 — AI-first, zero-dependency skill for statutory audit and the Italian supervisory body (collegio sindacale, sindaco unico): incremental Markdown wiki, dated regulation register, Markdown/CSV/HTML outputs. Includes a Node CLI and cloud bundles. Not published on npm yet.",
+  "type": "module",
+  "bin": {
+    "francesco-audit": "bin/francesco.mjs",
+    "francesco": "bin/francesco.mjs"
+  },
+  "files": [
+    "SKILL.md",
+    "skill.json",
+    "AUDIT.md",
+    "README.md",
+    "README.it.md",
+    "LICENSE",
+    "bin/",
+    "core/",
+    "templates/",
+    "bundle/",
+    "DIRECTION.md",
+    "docs/research/"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "doctor": "node bin/francesco.mjs doctor",
+    "bundle": "node bin/da-verificare.mjs && node bin/francesco.mjs bundle --out bundle/CLOUD-BUNDLE.md && node bin/francesco.mjs bundle --compact --out bundle/CLOUD-BUNDLE.compact.md"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "audit",
+    "revisione-legale",
+    "accounting",
+    "commercialista",
+    "revisore",
+    "agent-skill",
+    "ai-skill",
+    "markdown",
+    "zero-dependency",
+    "collegio-sindacale",
+    "sindaco-unico"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xh74d82hl/francesco.git"
+  },
+  "bugs": {
+    "url": "https://github.com/xh74d82hl/francesco/issues"
+  },
+  "homepage": "https://github.com/xh74d82hl/francesco#readme"
+}
