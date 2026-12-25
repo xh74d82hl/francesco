@@ -66,6 +66,19 @@ test("init does not overwrite existing wiki pages without --force", () => {
   assert.match(fs.readFileSync(index, "utf8"), /Seconda/);
 });
 
+test("init run from an installed package does not print the clone path hint", () => {
+  const dir = tempDir();
+  const installed = path.join(dir, "node_modules", "francesco-audit");
+  const pkg = JSON.parse(fs.readFileSync(path.join(ROOT, "package.json"), "utf8"));
+  for (const entry of ["package.json", ...pkg.files]) fs.cpSync(path.join(ROOT, entry), path.join(installed, entry), { recursive: true });
+  const cli = path.join(installed, "bin", "francesco.mjs");
+  const result = spawnSync(process.execPath, [cli, "init", path.join(dir, "incarico")], { encoding: "utf8", timeout: 30000 });
+  assert.equal(result.status, 0, result.stderr);
+  assert.match(result.stdout, /npx francesco-audit bundle --out bundle\.md/);
+  assert.doesNotMatch(result.stdout, /copia clonata/);
+  assert.ok(!result.stdout.includes(`node ${fs.realpathSync(cli)} bundle`), "clone path hint");
+});
+
 test("bundle exports all modules and the compact variant excludes HTML templates", () => {
   const dir = tempDir();
   const full = path.join(dir, "full.md");
@@ -168,7 +181,7 @@ test("docs and CLI help give npx instructions for real commands and keep the clo
 test("no shipped or public text still says the package is unpublished", () => {
   const names = ["README.md", "README.it.md", "SKILL.md", "DIRECTION.md", "AUDIT.md", "package.json", "skill.json",
     "bin/francesco.mjs", "site/index.html", "bundle/CLOUD-BUNDLE.md", "bundle/CLOUD-BUNDLE.compact.md"];
-  const stale = /not (yet )?on npm|not (published|on npm) yet|planned[- ](and )?not[- ](yet[- ])?published|npm publication is planned|npm: (planned|previsto)|non (è )?(ancora )?(su npm|pubblicato)|pubblicazione su npm è prevista|pacchetto npm previsto|npm previsto|publish the npm package|original multi-skill|originale multi-skill/i;
+  const stale = /not (yet )?(published )?on npm|not (published|on npm) yet|nothing has been published|does not work today|planned[- ](and )?not[- ](yet[- ])?published|npm publication is planned|npm: (planned|previsto)|non (è )?(ancora )?(stato )?(su npm|pubblicato)|pubblicazione su npm è prevista|pacchetto npm previsto|npm previsto|publish the npm package|original multi-skill|originale multi-skill/i;
   for (const name of names) {
     const text = fs.readFileSync(path.join(ROOT, name), "utf8").replace(/<[^>\n]+>/g, "").replace(/\n> ?/g, " ").replace(/\*\*/g, "").replace(/\s+/g, " ");
     assert.doesNotMatch(text, stale, name);
