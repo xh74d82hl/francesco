@@ -1,8 +1,8 @@
 # DIRECTION — Francesco 2.0
 
 Product direction for the skill. Rewritten for the 2.0 architecture; the
-original (multi-skill) direction is in the history of `main`
-(`git show origin/main:DIRECTION.md`).
+original (multi-skill) direction is in the Git history
+(`git show 0935598:DIRECTION.md`).
 
 ## Concept
 
