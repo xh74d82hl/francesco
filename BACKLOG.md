@@ -4,13 +4,16 @@ Parked work, decisions and closed history. One line per item.
 
 ## Parked
 
-- Publish `francesco-audit` on npm: needs the owner; docs must not promise it until then.
+- Publish `francesco-audit` 2.0.0 right after the merge, then run `pages.yml` (docs already document `npx`).
 - Close the open entries in `docs/research/DA-VERIFICARE.md`; the largest gap is which ISA Italia versions are in force (`revisionelegale.mef.gov.it` never answered).
 - Evaluation round 3: harder cases, at least three runs per version, a key that settles the tax advances (`eval/RESULTS.md`).
 - Repeat the source check when D.Lgs. 173/2024, 33/2025 and 10/2026 start to apply, on 1 January 2027.
 - Bundle size (about 305 kB) not tested against the limits of the cloud services.
-- Enable GitHub Pages and run `pages.yml` by hand, after the merge to `main`.
 - France and USA in `core/10`: official sources did not open.
+
+## 2026-12-25
+
+- Website linked from both READMEs, landing page and CLI help ready for `francesco-audit` 2.0.0: docs now show the `npx` route. Rejected: announcing npm before publication.
 
 ## 2026-12-24
 

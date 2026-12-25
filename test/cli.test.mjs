@@ -41,6 +41,8 @@ test("init creates a wiki, kit and config with entity placeholders resolved", ()
   const dir = tempDir();
   const result = run(["init", dir, "--entity", "Ente Test", "--period", "2025"]);
   assert.equal(result.status, 0, result.stderr);
+  assert.match(result.stdout, /npx francesco-audit bundle --out bundle\.md/);
+  assert.ok(result.stdout.includes(`node ${CLI} bundle`), "clone path hint");
   assert.ok(fs.existsSync(path.join(dir, "wiki", "INDEX.md")));
   assert.ok(fs.existsSync(path.join(dir, "wiki", "carte-lavoro", "_TEMPLATE.md")));
   assert.ok(fs.existsSync(path.join(dir, ".francesco", "skill", "SKILL.md")));
@@ -62,6 +64,19 @@ test("init does not overwrite existing wiki pages without --force", () => {
   assert.equal(fs.readFileSync(index, "utf8"), "custom\n");
   assert.equal(run(["init", dir, "--entity", "Seconda", "--force"]).status, 0);
   assert.match(fs.readFileSync(index, "utf8"), /Seconda/);
+});
+
+test("init run from an installed package does not print the clone path hint", () => {
+  const dir = tempDir();
+  const installed = path.join(dir, "node_modules", "francesco-audit");
+  const pkg = JSON.parse(fs.readFileSync(path.join(ROOT, "package.json"), "utf8"));
+  for (const entry of ["package.json", ...pkg.files]) fs.cpSync(path.join(ROOT, entry), path.join(installed, entry), { recursive: true });
+  const cli = path.join(installed, "bin", "francesco.mjs");
+  const result = spawnSync(process.execPath, [cli, "init", path.join(dir, "incarico")], { encoding: "utf8", timeout: 30000 });
+  assert.equal(result.status, 0, result.stderr);
+  assert.match(result.stdout, /npx francesco-audit bundle --out bundle\.md/);
+  assert.doesNotMatch(result.stdout, /copia clonata/);
+  assert.ok(!result.stdout.includes(`node ${fs.realpathSync(cli)} bundle`), "clone path hint");
 });
 
 test("bundle exports all modules and the compact variant excludes HTML templates", () => {
@@ -144,20 +159,48 @@ test("every legal reference line in the supervisory body module carries a source
   assert.deepEqual(missing.map((b) => b.slice(0, 80)), []);
 });
 
-test("docs do not advertise the unpublished npm package as a working install", () => {
-  for (const name of ["README.md", "README.it.md", "SKILL.md"]) {
-    const text = fs.readFileSync(path.join(ROOT, name), "utf8");
-    const lines = text.split("\n").filter((l) => /npx/.test(l));
-    for (const line of lines) {
-      assert.doesNotMatch(line, /^\s*(\$ )?npx /, `${name}: ${line}`);
-    }
-  }
-  const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, "skill.json"), "utf8"));
-  assert.equal(manifest.distribution.npx, undefined);
-  assert.equal(manifest.distribution.npm.status, "planned-not-published");
+test("docs and CLI help give npx instructions for real commands and keep the clone path", () => {
   const help = run(["help"]).stdout;
-  assert.match(help, /node bin\/francesco\.mjs/);
-  assert.match(help, /non ancora pubblicato/);
+  const info = run(["info"]).stdout;
+  const page = fs.readFileSync(path.join(ROOT, "site", "index.html"), "utf8").replace(/<[^>]+>/g, "").replaceAll("&lt;", "<").replaceAll("&gt;", ">");
+  const read = (name) => fs.readFileSync(path.join(ROOT, name), "utf8");
+  const texts = { "README.md": read("README.md"), "README.it.md": read("README.it.md"), "SKILL.md": read("SKILL.md"), "site/index.html": page, help, info };
+  const commands = ["init", "bundle", "install", "doctor", "info", "help"];
+  for (const [name, text] of Object.entries(texts)) {
+    const used = [...text.matchAll(/npx francesco-audit[ \t]+([<a-z][a-z<>-]*)/g)].map((m) => m[1]);
+    assert.ok(used.length > 0, name + " has no npx instruction");
+    for (const command of used) assert.ok(commands.includes(command) || /^<\w+>$/.test(command), name + ": npx francesco-audit " + command);
+    assert.match(text, /node bin\/francesco\.mjs/, name + " lost the clone path");
+  }
+  const manifest = JSON.parse(read("skill.json"));
+  assert.equal(manifest.distribution.npm.status, "published");
+  assert.match(manifest.distribution.cli, /^npx francesco-audit /);
+  assert.match(manifest.distribution.cliFromClone, /^node bin\/francesco\.mjs /);
+});
+
+test("no shipped or public text still says the package is unpublished", () => {
+  const names = ["README.md", "README.it.md", "SKILL.md", "DIRECTION.md", "AUDIT.md", "package.json", "skill.json",
+    "bin/francesco.mjs", "site/index.html", "bundle/CLOUD-BUNDLE.md", "bundle/CLOUD-BUNDLE.compact.md"];
+  const stale = /not (yet )?(published )?on npm|not (published|on npm) yet|nothing has been published|does not work today|planned[- ](and )?not[- ](yet[- ])?published|npm publication is planned|npm: (planned|previsto)|non (è )?(ancora )?(stato )?(su npm|pubblicato)|pubblicazione su npm è prevista|pacchetto npm previsto|npm previsto|publish the npm package|original multi-skill|originale multi-skill/i;
+  for (const name of names) {
+    const text = fs.readFileSync(path.join(ROOT, name), "utf8").replace(/<[^>\n]+>/g, "").replace(/\n> ?/g, " ").replace(/\*\*/g, "").replace(/\s+/g, " ");
+    assert.doesNotMatch(text, stale, name);
+  }
+});
+
+test("both READMEs link the website near the top", () => {
+  for (const name of ["README.md", "README.it.md"]) {
+    const head = fs.readFileSync(path.join(ROOT, name), "utf8").split("\n").slice(0, 12).join("\n");
+    assert.match(head, /https:\/\/xh74d82hl\.github\.io\/francesco\//, name);
+  }
+});
+
+test("the CLI works through a bin symlink, as npm installs it", { skip: process.platform === "win32" }, () => {
+  const link = path.join(tempDir(), "francesco-audit");
+  fs.symlinkSync(CLI, link);
+  const result = spawnSync(process.execPath, [link, "info"], { encoding: "utf8", timeout: 30000 });
+  assert.equal(result.status, 0, result.stderr);
+  assert.match(result.stdout, /Francesco 2\.0\.0/);
 });
 
 function mdFiles(dir) {
@@ -449,13 +492,10 @@ test("init does not follow a wiki symlink that leaves the target; copy errors na
   }
 });
 
-test("page and READMEs agree on the default-branch warning, the register claim and the bundle size", () => {
+test("page and READMEs agree on the register claim and the bundle size", () => {
   const page = fs.readFileSync(path.join(ROOT, "site", "index.html"), "utf8");
   const it = fs.readFileSync(path.join(ROOT, "README.it.md"), "utf8").replace(/\n> ?/g, " ").replace(/\s+/g, " ");
   const en = fs.readFileSync(path.join(ROOT, "README.md"), "utf8").replace(/\n> ?/g, " ").replace(/\s+/g, " ");
-  assert.match(page.replace(/<[^>]+>/g, ""), /usa il ramo che contiene questa versione: i comandi qui sopra funzionano solo lì/);
-  assert.match(it, /usa il ramo che contiene questa versione: i comandi qui sopra funzionano solo lì/);
-  assert.match(en, /use the branch that contains this version: the commands above work only there/);
   assert.match(it, /due lettori indipendenti, salvo le voci segnate «una sola lettura»/);
   assert.match(en, /two independent readers, except the entries marked as read once/);
   const kb = fs.statSync(path.join(ROOT, "bundle", "CLOUD-BUNDLE.md")).size / 1000;

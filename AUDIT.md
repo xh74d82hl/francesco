@@ -45,7 +45,7 @@ sub-skill, 1 orchestratore, 1 direzione), 3 entry point skill, 1 server MCP,
 | `skills/francesco-*` (3) | Rimossi | Un solo `SKILL.md` + moduli `core/` caricati on demand |
 | `scripts/docling-server.py` | Rimosso | Vision/multimodal nativo dei modelli (Claude, Gemini, GPT) |
 | skill `docx` / `xlsx` | Rimossi | Markdown, CSV, HTML self-contained con CSS `@media print` |
-| `install.sh` / `install.ps1` | Rimossi | `bin/francesco.mjs` (`node bin/francesco.mjs`; pacchetto npm previsto, non pubblicato) |
+| `install.sh` / `install.ps1` | Rimossi | `bin/francesco.mjs` (`npx francesco-audit`, oppure `node bin/francesco.mjs` da una copia clonata) |
 | `DIRECTION.md` | Riscritto | Direzione prodotto 2.0 in `DIRECTION.md` (ripristinato: mancava dall'albero 2.0) |
 | `normative/` | Rimosso dal repo | Conoscenza normativa dentro la Wiki, citata con fonte e data |
 
@@ -59,7 +59,7 @@ repository: la rimozione riguarda solo istruzioni, script e installer.
 ```
 SKILL.md                     entry point universale (frontmatter standard)
 skill.json                   manifest per registry / portali
-package.json                 manifest zero-dependency (npm: previsto, non pubblicato)
+package.json                 manifest zero-dependency (npm: francesco-audit)
 bin/francesco.mjs            CLI: init | bundle | install | doctor | info
 core/                        moduli di lavoro caricati on demand
 templates/wiki/              pagine Wiki incrementale (stato del lavoro)
@@ -83,7 +83,7 @@ o file locali e costruisce la mappa documentale da ciò che trova.
 | Zero dipendenze / VL | `package.json` senza `dependencies`; nessun OCR/DOCX/XLSX; `core/08-output-universali.md` |
 | UX non tecnica | `core/09-guida-utente.md`; gate di conferma; banner di avanzamento |
 | Portabilità cloud | `bundle/CLOUD-BUNDLE.md` + `bundle/CLOUD-BUNDLE.compact.md`; `node bin/francesco.mjs bundle` |
-| Distribuzione CLI (npm previsto, non pubblicato) | `bin/francesco.mjs`; `init`, `bundle`, `install`, `doctor`; `test/` |
+| Distribuzione CLI (npm: `francesco-audit`) | `bin/francesco.mjs`; `init`, `bundle`, `install`, `doctor`; `test/` |
 
 Comandi di verifica eseguiti:
 
