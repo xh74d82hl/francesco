@@ -220,7 +220,9 @@ function cmdInit(args) {
   out(`   1. Apri l'agente in ${target}`);
   out("   2. Di': \"usa la skill in .francesco/skill e leggi wiki/INDEX.md\"");
   out("   3. Oppure esporta il bundle cloud: npx francesco-audit bundle --out bundle.md");
-  out(`      (da una copia clonata: node ${path.join(ROOT, "bin", "francesco.mjs")} bundle --out bundle.md)`);
+  if (!ROOT.split(path.sep).includes("node_modules")) {
+    out(`      (da una copia clonata: node ${path.join(ROOT, "bin", "francesco.mjs")} bundle --out bundle.md)`);
+  }
 }
 
 /* ---------------------------------------------------------------- bundle */

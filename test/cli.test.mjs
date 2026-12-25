@@ -41,6 +41,8 @@ test("init creates a wiki, kit and config with entity placeholders resolved", ()
   const dir = tempDir();
   const result = run(["init", dir, "--entity", "Ente Test", "--period", "2025"]);
   assert.equal(result.status, 0, result.stderr);
+  assert.match(result.stdout, /npx francesco-audit bundle --out bundle\.md/);
+  assert.ok(result.stdout.includes(`node ${CLI} bundle`), "clone path hint");
   assert.ok(fs.existsSync(path.join(dir, "wiki", "INDEX.md")));
   assert.ok(fs.existsSync(path.join(dir, "wiki", "carte-lavoro", "_TEMPLATE.md")));
   assert.ok(fs.existsSync(path.join(dir, ".francesco", "skill", "SKILL.md")));
