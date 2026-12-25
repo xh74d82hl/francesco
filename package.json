@@ -1,7 +1,7 @@
 {
   "name": "francesco-audit",
   "version": "2.0.0",
-  "description": "Francesco 2.0 — AI-first, zero-dependency skill for statutory audit and the Italian supervisory body (collegio sindacale, sindaco unico): incremental Markdown wiki, dated regulation register, Markdown/CSV/HTML outputs. Includes a Node CLI and cloud bundles. Not published on npm yet.",
+  "description": "Francesco 2.0 — AI-first, zero-dependency skill for statutory audit and the Italian supervisory body (collegio sindacale, sindaco unico): incremental Markdown wiki, dated regulation register, Markdown/CSV/HTML outputs. Includes a Node CLI (npx francesco-audit) and cloud bundles.",
   "type": "module",
   "bin": {
     "francesco-audit": "bin/francesco.mjs",

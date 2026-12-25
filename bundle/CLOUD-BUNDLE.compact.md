@@ -435,8 +435,8 @@ Un controllo fallito non si "aggiusta" in silenzio: si registra e si rifà.
 **CLI/IDE con filesystem**
 
 1. Leggi `wiki/INDEX.md`; se non esiste, crea la Wiki dai template oppure
-   proponi `node bin/francesco.mjs init <cartella>` dalla cartella della skill
-   (il pacchetto npm non è ancora pubblicato: non proporre `npx`).
+   proponi `npx francesco-audit init <cartella>` (oppure, da una copia clonata
+   del repository, `node bin/francesco.mjs init <cartella>`).
 2. Chiedi ente, periodo e obiettivo.
 3. Carica il modulo della fase corrente.
 4. Aggiorna la Wiki e mostra il banner.

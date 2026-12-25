@@ -5,6 +5,10 @@
 </p>
 
 <p align="center">
+  🌐 <b>Sito web: <a href="https://xh74d82hl.github.io/francesco/">xh74d82hl.github.io/francesco</a></b>
+</p>
+
+<p align="center">
   <img src="characters/francesco.svg" width="100%" alt="Francesco — il revisore legale">
 </p>
 
@@ -58,9 +62,10 @@ per la stampa da browser.
   Francesco produce bozze che il professionista rivede e firma, e contiene
   una bozza di clausola per la lettera di incarico. Vedi
   [`core/09-guida-utente.md`](core/09-guida-utente.md).
-- **Distribuzione cloud + CLI**: CLI Node zero-dipendenze eseguita da una copia
-  locale (`node bin/francesco.mjs`) e bundle unico per Claude Projects, ChatGPT
-  Projects e Gemini Gems. La pubblicazione su npm è prevista, non fatta.
+- **Distribuzione cloud + CLI**: CLI Node zero-dipendenze, su npm come
+  `francesco-audit` (oppure eseguita da una copia clonata con
+  `node bin/francesco.mjs`), e bundle unico per Claude Projects, ChatGPT
+  Projects e Gemini Gems.
 
 ---
 
@@ -69,32 +74,30 @@ per la stampa da browser.
 ### 1. CLI / IDE agentico (OpenCode, Claude Code, Cursor)
 
 ```bash
-# 1. procurati una copia locale (git clone, oppure scarica lo ZIP da GitHub)
-git clone https://github.com/xh74d82hl/francesco.git
-cd francesco
+# 1. verifica l'integrità del pacchetto
+npx francesco-audit doctor
 
-# 2. verifica l'integrità del pacchetto
-node bin/francesco.mjs doctor
-
-# 3. installa la skill nell'agente
-node bin/francesco.mjs install --agent opencode
+# 2. installa la skill nell'agente
+npx francesco-audit install --agent opencode
 # oppure: --agent claude-code / --agent cursor / --target <dir>
 
-# 4. (facoltativo) inizializza la Wiki di lavoro per un incarico
-node bin/francesco.mjs init ../mio-incarico --entity "Casa di Riposo Esempio" --period 2025
+# 3. (facoltativo) inizializza la Wiki di lavoro per un incarico
+npx francesco-audit init ../mio-incarico --entity "Casa di Riposo Esempio" --period 2025
+```
+
+In alternativa lavora da una copia clonata (git clone, oppure scarica lo ZIP da
+GitHub) e usa `node bin/francesco.mjs` al posto di `npx francesco-audit`:
+
+```bash
+git clone https://github.com/xh74d82hl/francesco.git
+cd francesco
+node bin/francesco.mjs doctor
 ```
 
 Requisiti: Node.js 18 o successivo, solo per la CLI. Senza Node, copia a mano
 `SKILL.md`, `core/`, `templates/` e `docs/research/` (il registro a cui
 rinviano i marcatori `[fonte: …]`) nella cartella delle skill del tuo agente:
 la skill è semplice Markdown.
-
-> **Non ancora su npm.** `francesco-audit` è il nome previsto, ma il
-> pacchetto non è stato pubblicato: `npx francesco-audit`
-> oggi **non** funziona. Sarà documentato qui quando funzionerà. Se il ramo
-> principale del repository mostra ancora la versione originale multi-skill,
-> usa il ramo che contiene questa versione: i comandi qui sopra funzionano solo
-> lì.
 
 `init` crea solo ciò che serve:
 
@@ -119,12 +122,12 @@ Poi scrivi all'agente:
 I bundle sono già nel repository: carica
 [`bundle/CLOUD-BUNDLE.md`](bundle/CLOUD-BUNDLE.md) oppure il poco più piccolo (oggi circa il 4%: toglie solo i template HTML)
 [`bundle/CLOUD-BUNDLE.compact.md`](bundle/CLOUD-BUNDLE.compact.md). Per
-rigenerarli da una copia locale:
+generarli tu:
 
 ```bash
-node bin/francesco.mjs bundle --out francesco-cloud.md
+npx francesco-audit bundle --out francesco-cloud.md
 # contesto più piccolo:
-node bin/francesco.mjs bundle --compact --out francesco-cloud-compact.md
+npx francesco-audit bundle --compact --out francesco-cloud-compact.md
 ```
 
 Carica il bundle come file di conoscenza del progetto o del gem. Pesa circa
@@ -248,12 +251,15 @@ agenti locali.
 ## Riferimento CLI
 
 ```
-node bin/francesco.mjs init [dir] [--entity NOME] [--period 2025] [--state wiki] [--force]
-node bin/francesco.mjs bundle [--compact] [--out FILE]
-node bin/francesco.mjs install [--agent opencode|claude-code|cursor] [--target DIR]
-node bin/francesco.mjs doctor
-node bin/francesco.mjs info
+npx francesco-audit init [dir] [--entity NOME] [--period 2025] [--state wiki] [--force]
+npx francesco-audit bundle [--compact] [--out FILE]
+npx francesco-audit install [--agent opencode|claude-code|cursor] [--target DIR]
+npx francesco-audit doctor
+npx francesco-audit info
 ```
+
+Da una copia clonata, sostituisci `npx francesco-audit` con
+`node bin/francesco.mjs`.
 
 - `init` non sovrascrive pagine Wiki esistenti senza `--force`.
 - `bundle` è deterministico: stesse fonti, stesso file.
@@ -291,9 +297,9 @@ l'ha, incolla il testo o fornisci un PDF testuale.
   `revisione-legale`, `accounting`, `commercialista`, `revisore`,
   `agent-skill`, `ai-skill`, `markdown`, `zero-dependency`,
   `collegio-sindacale`, `sindaco-unico`.
-- Il pacchetto npm `francesco-audit` è **previsto e non ancora pubblicato**; il
-  manifest lo indica come `planned-not-published`. Nessun build step e nessuna
-  dipendenza runtime.
+- La CLI è distribuita su npm come `francesco-audit`
+  (`npx francesco-audit <comando>`). Nessun build step e nessuna dipendenza
+  runtime.
 
 ---
 
@@ -302,7 +308,7 @@ l'ha, incolla il testo o fornisci un PDF testuale.
 ```
 SKILL.md                     entry point universale
 skill.json                   manifest per i registry
-package.json                 manifest zero-dependency (npm: previsto)
+package.json                 manifest npm zero-dependency
 bin/francesco.mjs            CLI: init | bundle | install | doctor | info
 core/                        tredici moduli operativi (00–12)
 templates/wiki/              template della Wiki incrementale

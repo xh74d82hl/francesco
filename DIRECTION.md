@@ -1,8 +1,8 @@
 # DIRECTION — Francesco 2.0
 
 Product direction for the skill. Rewritten for the 2.0 architecture; the
-original (multi-skill) direction is in the history of `main`
-(`git show origin/main:DIRECTION.md`).
+original (multi-skill) direction is in the Git history
+(`git show 0935598:DIRECTION.md`).
 
 ## Concept
 
@@ -100,17 +100,13 @@ Rules that keep it portable:
 
 ## Distribution
 
-Only what works today is documented as an install route:
+Only what works is documented as an install route:
 
+- run `npx francesco-audit <command>` (npm package `francesco-audit`);
 - clone or download the repository and run `node bin/francesco.mjs ...`;
 - copy the skill folder into the agent's skills directory
-  (`node bin/francesco.mjs install`);
+  (`npx francesco-audit install`);
 - upload `bundle/CLOUD-BUNDLE.md` to a cloud chat project.
-
-The npm package `francesco-audit` is **planned, not published**. `npx
-francesco-audit` must not appear in the docs as a working command until the
-package is on the registry and the command has been run from a clean
-directory.
 
 ## Character
 
@@ -143,7 +139,7 @@ flagship, and the supervisory-body use case.
   tax and social security) and replace the remaining `[fonte: da verificare]`
   markers in `core/11` and the templates.
 - Re-verify the register after every reform and before each release.
-- Publish the npm package, then document `npx`.
+- After each release, run `npx francesco-audit doctor` from an empty directory.
 - Collect feedback from real supervisory-body work and extend the checklists.
 - Entities with their own regimes (local authorities, third-sector bodies) as
   separate modules, each with its register.
